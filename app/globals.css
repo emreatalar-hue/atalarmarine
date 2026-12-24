@@ -319,7 +319,7 @@ input[type=checkbox],input[type=radio]{width:20px;height:20px;margin:0;flex:none
 }
 @media (max-width:760px){
   /* Dar ekranda sıra: kapak, ne sattığımız ve mağaza düğmesi, sonra günün bölümleri. */
-  .am-slide .am-cover-days{display:none}.am-cover-days.is-below{display:block;margin-top:8px}
+  .am-slide .am-cover-days{display:none}.am-cover-days.is-below{display:block;margin-top:8px;padding-inline:var(--kenar)}
   .am-cover-facts{padding:16px 20px;background:var(--pk-ink)}.am-cover-buy{flex-direction:column;align-items:flex-start;gap:16px}
   .am-cover{aspect-ratio:1/.92}.am-cover>img{height:118%;object-position:62% 0}
   .am-cover-w{inset:6cqw auto auto 5cqw;text-align:left;font-size:24.5cqw;line-height:.86;white-space:normal}
