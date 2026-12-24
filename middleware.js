@@ -20,6 +20,8 @@ export function middleware(request) {
   // GA4 / Google Ads tanımlıysa yalnız gerekli Google alanları eklenir (lib/analytics.js); tanımlı değilse politika aynen kalır.
   const g = googleCspSources(analyticsConfig({ GA4_ID: process.env.GA4_ID, GOOGLE_ADS_ID: process.env.GOOGLE_ADS_ID }));
   const add = (list) => (list.length ? ` ${list.join(' ')}` : '');
+  // Kart formu PayTR'de sayfa içinde açılır; yalnız PayTR seçiliyken izin verilir.
+  const frames = [...g.frame, ...(process.env.ODEME_SAGLAYICI === 'paytr' ? ['https://www.paytr.com'] : [])];
   const csp = [
     "default-src 'self'",
     `script-src 'self' 'nonce-${nonce}' 'strict-dynamic'${add(g.script)}${dev ? " 'unsafe-eval'" : ''}`,
@@ -27,7 +29,7 @@ export function middleware(request) {
     "img-src 'self' data: https:",
     "font-src 'self'",
     `connect-src 'self'${add(g.connect)}`,
-    g.frame.length ? `frame-src${add(g.frame)}` : "frame-src 'none'",
+    frames.length ? `frame-src ${frames.join(' ')}` : "frame-src 'none'",
     "frame-ancestors 'none'",
     "base-uri 'self'",
     "form-action 'self'",

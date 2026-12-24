@@ -729,3 +729,23 @@ CREATE TABLE IF NOT EXISTS slug_redirects (
 );
 -- Yerine yeni ürün eklenen eski ürünün kimliği (tarayıcıda kimlikle tutulan misafir favorileri yeni ürüne çözülür; lib/sku-alias.js).
 ALTER TABLE sku_aliases ADD COLUMN IF NOT EXISTS old_product_id uuid;
+
+-- Kartlı ödeme denemeleri (lib/payments). Kart bilgisi hiçbir zaman sunucumuza gelmez ve burada saklanmaz.
+CREATE TABLE IF NOT EXISTS payment_attempts (
+  id          uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+  order_id    uuid NOT NULL REFERENCES orders (id) ON DELETE CASCADE,
+  provider    text NOT NULL,
+  ref         text NOT NULL UNIQUE,             -- sağlayıcıya verilen işlem numarası (harf + rakam)
+  token_enc   text,                             -- iyzico ödeme oturumu belirteci (şifreli)
+  token_hash  text,
+  amount      numeric(12,2) NOT NULL,           -- siparişin toplamı
+  paid_amount numeric(12,2),                    -- karttan çekilen (taksit farkı dahil)
+  status      text NOT NULL DEFAULT 'basladi' CHECK (status IN ('basladi', 'odendi', 'basarisiz', 'inceleme')),
+  provider_id text,                             -- sağlayıcının ödeme numarası
+  error       text,
+  checked_at  timestamptz,
+  created_at  timestamptz NOT NULL DEFAULT now(),
+  updated_at  timestamptz NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS payment_attempts_order ON payment_attempts (order_id, created_at DESC);
+CREATE INDEX IF NOT EXISTS payment_attempts_token ON payment_attempts (token_hash);

@@ -68,6 +68,7 @@ function Row({ o }) {
             {' · '}<strong>Toplam {priceText(o.total)}</strong>
           </p>
         )}
+        <p>Ödeme: <strong>{o.method === 'kart' ? 'Kredi / banka kartı' : 'Havale / EFT'}</strong>{o.overpaid && <span className="pk-warn"> · DİKKAT: iptal edilmiş ya da zaten ödenmiş siparişe kartla ödeme geldi; sanal POS panelinden iade edin.</span>}</p>
         <Receipts list={o.receipts} orderNo={o.orderNo} />
         <p>{c.phone} · {c.email}<br />{c.address}, {c.district} / {c.city}</p>
         {c.invoice === 'kurumsal' && <p>Fatura: {c.company} · {c.taxOffice} · {c.taxNo}</p>}

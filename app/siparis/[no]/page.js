@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import { shownCode } from '@/lib/quote-only.js';
 import { lineShipLabel, priceText } from '@/lib/ui-money.js';
+import { cardProvider, lastAttempt } from '@/lib/payments/index.js';
 import { orderForViewer, sellerInfo } from '@/lib/shop.js';
 import { waHref } from '@/lib/contact.js';
 import { ORDER_NO_RE, bankStatus, BANK_UNAVAILABLE_TEXT, PAY_DAYS } from '@/lib/shop-rules.js';
@@ -60,13 +61,17 @@ function OrderSteps({ status }) {
 
 export default async function OrderPage({ params, searchParams }) {
   const { no } = await params;
-  const { k, dekont } = await searchParams;
+  const { k, dekont, odeme } = await searchParams;
   if (!ORDER_NO_RE.test(no)) notFound();
   const me = await currentCustomer();
   const o = await orderForViewer(no, { key: typeof k === 'string' ? k : '', userId: me?.id });
   if (!o) notFound();
   const banks = bankStatus().accounts;
-  const waiting = o.status === 'odeme-bekleniyor';
+  const unpaid = o.status === 'odeme-bekleniyor';
+  const kart = o.method === 'kart';
+  const waiting = unpaid && !kart;
+  const attempt = kart && unpaid ? await lastAttempt(o.id).catch(() => null) : null;
+  const payHref = `/odeme/kart/${encodeURIComponent(o.orderNo)}${typeof k === 'string' && k ? `?k=${encodeURIComponent(k)}` : ''}`;
   const payBy = waiting ? payByText(o.createdAt) : '';
   const c = o.customer || {};
   // Kargo dökümü: otomotiv parçalarının tek seferlik ücreti ayrı satırda (kayıtlı tutarla uyuşmazsa tek "Kargo" satırı).
@@ -76,7 +81,7 @@ export default async function OrderPage({ params, searchParams }) {
   const overFast = overFastLimit(o.total, fast);
   // Ölçüm (yalnız çerez onayıyla): yeni siparişin sayfası ilk açıldığında bir kez "purchase" (sipariş no + toplam, TRY).
   // Havale siparişi oluşturmak henüz ödenmiş satış değildir; "ödeme alındı" ölçümü için README'deki nota bakın.
-  const gaPurchase = waiting && isFreshOrder(o.createdAt)
+  const gaPurchase = (waiting || (kart && o.status === 'odeme-alindi')) && isFreshOrder(o.createdAt)
     ? { items: o.items.map((i) => gaItem({ sku: i.sku, name: i.name, price: i.price, qty: i.qty })), params: { transaction_id: o.orderNo, value: Number(o.total), currency: 'TRY', shipping: Number(o.shipping || 0) } }
     : null;
   // Doğrulanmış alıcı yorumu: yalnız teslim edilmiş siparişte, siparişteki her ürün için (yazma API'si aynı denetimi yapar).
@@ -84,7 +89,7 @@ export default async function OrderPage({ params, searchParams }) {
   const flash = typeof dekont === 'string' && RECEIPT_FLASH[dekont] ? { ok: dekont === 'ok', text: RECEIPT_FLASH[dekont] } : null;
   return (
     <div className="pk-wrap pk-mid">
-      <h1>{waiting ? 'Siparişiniz alındı' : 'Sipariş durumu'}</h1>
+      <h1>{waiting ? 'Siparişiniz alındı' : kart && unpaid ? 'Ödemeniz bekleniyor' : kart && o.status === 'odeme-alindi' ? 'Ödemeniz alındı' : 'Sipariş durumu'}</h1>
       <OrderSteps status={o.status} />
       {gaPurchase && <GaEvent name="purchase" items={gaPurchase.items} params={gaPurchase.params} once={purchaseKey(o.orderNo)} />}
       <p className="pk-meta">
@@ -98,6 +103,22 @@ export default async function OrderPage({ params, searchParams }) {
         </p>
       )}
       {k && <p className="pk-note"><strong>Bu sayfayı kaydedin.</strong> Sipariş numaranızı ({o.orderNo}) ve bu sayfanın adresini not alın; sipariş durumunu bu adresten takip edebilirsiniz. Adres siparişinize özeldir, başkasıyla paylaşmayın.</p>}
+
+      {kart && unpaid && (
+        <section className="pk-paystate" aria-labelledby="pk-card-title">
+          <h2 id="pk-card-title">Kartla ödeme</h2>
+          {attempt?.status === 'inceleme' ? (
+            <p role="status">Ödemeniz ödeme kuruluşunun incelemesinde. Sonuç bu sayfada görünür; yeniden ödeme yapmayın.</p>
+          ) : attempt?.status === 'basarisiz' ? (
+            <p className="pk-error" role="alert">Ödeme tamamlanamadı; kartınızdan tahsilat yapılmadı. Yeniden deneyebilir ya da başka bir kart kullanabilirsiniz.</p>
+          ) : odeme ? (
+            <p role="status">Ödeme sonucu bekleniyor. Ödemeyi tamamladıysanız sayfayı bir dakika sonra yenileyin; yeniden ödeme yapmayın.</p>
+          ) : (
+            <p>Bu siparişin ödemesi henüz tamamlanmadı. Ödenecek tutar: <strong>{priceText(o.total)}</strong>. 24 saat içinde ödenmeyen sipariş kapanır.</p>
+          )}
+          {attempt?.status !== 'inceleme' && cardProvider() && <p><a className="pk-btn" href={payHref}>{attempt?.status === 'basarisiz' ? 'Yeniden dene' : 'Ödemeye geç'}</a></p>}
+        </section>
+      )}
 
       {waiting && (
         <section className="pk-bank" aria-labelledby="pk-pay-title">

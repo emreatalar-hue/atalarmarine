@@ -25,7 +25,7 @@ export default async function AdminOrdersPage({ searchParams }) {
       <h1>Siparişler</h1>
       <AdminNav active="siparisler" admin={st.admin} />
       <form className="pk-form pk-inline" method="get" action="/admin/siparisler" role="search">
-        <label>Sipariş no<input name="no" defaultValue={search} placeholder="PK-261215-00012" maxLength={20} /></label>
+        <label>Sipariş no<input name="no" defaultValue={search} placeholder="AM-261215-00012" maxLength={20} /></label>
         <button>Ara</button>
       </form>
       {!search && (

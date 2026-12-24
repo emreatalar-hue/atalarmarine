@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { cardProvider } from '@/lib/payments/index.js';
 import { quote, createOrder, legalPreview } from '@/lib/shop.js';
 import { priceWithCoupon } from '@/lib/coupons.js';
 import { grandTotal } from '@/lib/shipping.js';
@@ -46,7 +47,7 @@ export async function POST(request, { params }) {
   if (action === 'legal') {
     if (!(await rateLimit(`legal:${ip}`, 120, 60))) return fail(429, 'Çok fazla istek. Lütfen biraz sonra tekrar deneyin.');
     const coupon = typeof body.coupon === 'string' && body.coupon.trim() ? body.coupon.slice(0, 60) : undefined;
-    const r = await legalPreview({ items: body.items, coupon, customer: body.customer && typeof body.customer === 'object' ? body.customer : {} });
+    const r = await legalPreview({ items: body.items, coupon, customer: body.customer && typeof body.customer === 'object' ? body.customer : {}, method: body.method === 'kart' ? 'kart' : 'havale' });
     if (r.error) return fail(409, r.error);
     return okJson(r);
   }
@@ -54,12 +55,14 @@ export async function POST(request, { params }) {
   // Sipariş: adres başına saatte en fazla 10 sipariş denemesi.
   if (!(await rateLimit(`order:${ip}`, 10, 3600))) return fail(429, 'Çok fazla sipariş denemesi yapıldı. Lütfen daha sonra tekrar deneyin.');
   if (!ordersOpen()) return fail(503, 'Sipariş alımı şu an geçici olarak kapalı. Lütfen daha sonra tekrar deneyin.');
+  const method = body.method === 'kart' ? 'kart' : 'havale';
+  if (method === 'kart' && !cardProvider()) return fail(409, 'Kartla ödeme şu an kapalı. Lütfen havale / EFT seçin.');
   const v = validateCustomer(body.customer || {});
   if (v.error) return fail(400, v.error);
   const me = await currentCustomer();
   try {
     const coupon = typeof body.coupon === 'string' && body.coupon.trim() ? body.coupon.slice(0, 60) : undefined;
-    const r = await createOrder({ items: body.items, customer: v.value, userId: me?.id, expectedTotal: Number(body.expectedTotal), coupon, legalHash: typeof body.legalHash === 'string' ? body.legalHash.slice(0, 128) : '' });
+    const r = await createOrder({ items: body.items, method, customer: v.value, userId: me?.id, expectedTotal: Number(body.expectedTotal), coupon, legalHash: typeof body.legalHash === 'string' ? body.legalHash.slice(0, 128) : '' });
     if (r.error) return fail(409, r.error, { refresh: Boolean(r.refresh), coupon: Boolean(r.coupon), legal: Boolean(r.legal) });
     // Sipariş oluştu: bu e-postanın bekleyen sepet hatırlatması silinir (hata siparişi etkilemez; işçi ayrıca denetler).
     await clearReminderForOrder(v.value.email).catch((err) => console.error('[order remind]', err.message));
@@ -68,7 +71,7 @@ export async function POST(request, { params }) {
     // Hata ya da 5 adres sınırı siparişi etkilemez.
     if (me && body.saveAddress === true) await saveAddress(me.id, v.value).catch((err) => console.error('[order save address]', err.message));
     if (me && body.saveInvoice === true && v.value.invoice === 'kurumsal') await saveInvoice(me.id, v.value).catch((err) => console.error('[order save invoice]', err.message));
-    return okJson({ orderNo: r.orderNo, url: `/siparis/${r.orderNo}?k=${encodeURIComponent(r.key)}` });
+    return okJson({ orderNo: r.orderNo, url: `${method === 'kart' ? '/odeme/kart/' : '/siparis/'}${r.orderNo}?k=${encodeURIComponent(r.key)}` });
   } catch (err) {
     console.error('[order]', err.message);
     return fail(500, 'Sipariş şu an oluşturulamadı. Lütfen biraz sonra tekrar deneyin.');

@@ -259,7 +259,8 @@ export function CartView({ updated = false, logos = {} }) {
 export const CITIES = ['Adana','Adıyaman','Afyonkarahisar','Ağrı','Aksaray','Amasya','Ankara','Antalya','Ardahan','Artvin','Aydın','Balıkesir','Bartın','Batman','Bayburt','Bilecik','Bingöl','Bitlis','Bolu','Burdur','Bursa','Çanakkale','Çankırı','Çorum','Denizli','Diyarbakır','Düzce','Edirne','Elazığ','Erzincan','Erzurum','Eskişehir','Gaziantep','Giresun','Gümüşhane','Hakkari','Hatay','Iğdır','Isparta','İstanbul','İzmir','Kahramanmaraş','Karabük','Karaman','Kars','Kastamonu','Kayseri','Kilis','Kırıkkale','Kırklareli','Kırşehir','Kocaeli','Konya','Kütahya','Malatya','Manisa','Mardin','Mersin','Muğla','Muş','Nevşehir','Niğde','Ordu','Osmaniye','Rize','Sakarya','Samsun','Şanlıurfa','Siirt','Sinop','Şırnak','Sivas','Tekirdağ','Tokat','Trabzon','Tunceli','Uşak','Van','Yalova','Yozgat','Zonguldak'];
 
 // saved (yalnız üye): { addresses: [{ id, isDefault, name, phone, city, district, address }], invoice: { invoice, company, taxOffice, taxNo } | null }
-export function CheckoutForm({ me, open = true, logos = {}, seller, saved = null, remind = false }) {
+export function CheckoutForm({ card = false, me, open = true, logos = {}, seller, saved = null, remind = false }) {
+  const [method, setMethod] = useState(card ? 'kart' : 'havale');
   const { items, ready, rename } = useCart();
   const [coupon, setCoupon] = useState(''); // sunucuya gönderilen kod; indirimi sunucu hesaplar
   const [code, setCode] = useState('');
@@ -315,14 +316,14 @@ export function CheckoutForm({ me, open = true, logos = {}, seller, saved = null
     setForm(Object.fromEntries(new FormData(el)));
   }, [fillTick, invoice]);
   const legalCustomer = { name: form.name || '', phone: form.phone || '', email: form.email || '', city: form.city || '', district: form.district || '', address: form.address || '', invoice, company: form.company || '', taxOffice: form.taxOffice || '', taxNo: form.taxNo || '' };
-  const legalSig = JSON.stringify({ items, coupon: q?.coupon || '', c: legalCustomer, t: legalTick });
+  const legalSig = JSON.stringify({ items, coupon: q?.coupon || '', c: legalCustomer, t: legalTick, m: method });
   const legalReady = Boolean(ready && q?.ok && q.lines?.length && (q.forCoupon ?? '') === coupon);
   useEffect(() => {
     if (!legalReady) return;
     let live = true;
     const sig = legalSig;
     const t = setTimeout(() => {
-      post('/api/shop/legal', { items, coupon: q.coupon || undefined, customer: legalCustomer }).then((r) => {
+      post('/api/shop/legal', { items, coupon: q.coupon || undefined, customer: legalCustomer, method }).then((r) => {
         if (!live) return;
         if (!r.ok) {
           setLegal({ sig, error: r.error || 'Sözleşme metni yüklenemedi.' });
@@ -378,7 +379,7 @@ export function CheckoutForm({ me, open = true, logos = {}, seller, saved = null
       return;
     }
     const extra = me ? { saveAddress: saveAddr === true, saveInvoice: saveInv === true && invoice === 'kurumsal' } : {};
-    const r = await post('/api/shop/order', { items, expectedTotal: q.total, coupon: q.coupon || undefined, legalHash: legal.hash, customer: { ...f, invoice, consent: consent === true }, ...extra });
+    const r = await post('/api/shop/order', { items, expectedTotal: q.total, coupon: q.coupon || undefined, method, legalHash: legal.hash, customer: { ...f, invoice, consent: consent === true }, ...extra });
     if (r.ok) {
       clearCart();
       window.location.href = r.url;
@@ -469,6 +470,22 @@ export function CheckoutForm({ me, open = true, logos = {}, seller, saved = null
         )}
 
         <h2>Ödeme</h2>
+        {card && (
+          <div className="pk-paymethods" role="radiogroup" aria-label="Ödeme yöntemi">
+            <label className={`pk-paymethod ${method === 'kart' ? 'is-on' : ''}`}>
+              <input type="radio" name="payMethod" value="kart" checked={method === 'kart'} onChange={() => setMethod('kart')} />
+              <span><strong>Kredi / banka kartı</strong><small>Güvenli ödeme ekranında, 3D Secure ile.</small></span>
+            </label>
+            <label className={`pk-paymethod ${method === 'havale' ? 'is-on' : ''}`}>
+              <input type="radio" name="payMethod" value="havale" checked={method === 'havale'} onChange={() => setMethod('havale')} />
+              <span><strong>Havale / EFT</strong><small>Siparişten sonra banka hesabımıza gönderirsiniz.</small></span>
+            </label>
+          </div>
+        )}
+        {method === 'kart' ? (
+          <p className="pk-paynote">Siparişi onayladığınızda ödeme kuruluşunun güvenli ödeme ekranı açılır. Kart bilgileriniz bize ulaşmaz ve sitemizde saklanmaz.</p>
+        ) : (
+          <>
         <p className="pk-paynote"><strong>Havale / EFT.</strong> Siparişiniz oluşunca banka hesap bilgilerimiz ve sipariş numaranız gösterilir. Ödemeyi yaparken açıklamaya sipariş numarasını yazmanız yeterlidir.</p>
         <SafePay seller={seller || undefined} />
         <ol className="pk-steps" aria-label="Havale ile sipariş nasıl tamamlanır">
@@ -476,6 +493,8 @@ export function CheckoutForm({ me, open = true, logos = {}, seller, saved = null
           <li><strong>Havale / EFT yapın.</strong> Açıklamaya sipariş numaranızı yazın.</li>
           <li><strong>Kargoya verilir.</strong> Ödeme hesabımıza geçince siparişiniz hazırlanır; durumunu sipariş sayfanızdan izlersiniz.</li>
         </ol>
+          </>
+        )}
         <h2>Ön bilgilendirme ve sözleşme</h2>
         <p className="pk-meta">Aşağıdaki metinler bu siparişin satıcı, alıcı, ürün, kargo ve tutar bilgileriyle doldurulmuştur; bilgilerinizi değiştirdiğinizde güncellenir. Onayladığınız metin siparişinizle birlikte saklanır ve sipariş onayı e-postanızla size gönderilir.</p>
         {legal?.error && <p className="pk-error" role="alert">{legal.error}</p>}
@@ -503,7 +522,7 @@ export function CheckoutForm({ me, open = true, logos = {}, seller, saved = null
         </label>
         <p className="pk-meta">Kişisel verileriniz siparişinizin teslimi ve faturalandırılması için işlenir. Ayrıntılar: <a href="/kvkk" target="_blank">KVKK aydınlatma metni</a>.</p>
         {error && <p className="pk-error" role="alert">{error}</p>}
-        <button disabled={submitOff}>{busy ? 'Sipariş oluşturuluyor…' : 'Siparişi tamamla'}</button>
+        <button disabled={submitOff}>{busy ? 'Sipariş oluşturuluyor…' : method === 'kart' ? 'Onayla ve ödemeye geç' : 'Siparişi tamamla'}</button>
       </form>
       <aside className="pk-summary-box">
         <h2>Sipariş özeti</h2>
@@ -527,7 +546,7 @@ export function CheckoutForm({ me, open = true, logos = {}, seller, saved = null
         <Totals q={q} />
         {/* Özetteki düğme soldaki sipariş formunu gönderir (form özniteliği): eksik alan ya da onay varsa tarayıcı o alana götürür. */}
         {error && <p className="pk-error pk-summary-error">{error}</p>}
-        <button type="submit" form="pk-checkout-form" className="pk-btn pk-summary-submit" disabled={submitOff}>{busy ? 'Sipariş oluşturuluyor…' : 'Siparişi tamamla'}</button>
+        <button type="submit" form="pk-checkout-form" className="pk-btn pk-summary-submit" disabled={submitOff}>{busy ? 'Sipariş oluşturuluyor…' : method === 'kart' ? 'Onayla ve ödemeye geç' : 'Siparişi tamamla'}</button>
         <Carriers logos={logos} />
         <a href="/sepet" className="pk-link">Sepeti düzenle</a>
       </aside>
