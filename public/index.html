@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atalar Marine | Motor, bot ve tekne malzemeleri</title>
+
+<meta name="description" content="Dıştan takma motor, şişme bot, balık bulucu, su altı scooterı, güverte ve kabin malzemeleri.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://atalarmarine.com/">
+<link rel="icon" href="img/ikon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="img/ikon.png">
+<meta name="theme-color" content="#0b2545">
+<meta property="og:type" content="website"><meta property="og:locale" content="tr_TR"><meta property="og:site_name" content="Atalar Marine"><meta property="og:url" content="https://atalarmarine.com/">
+<meta property="og:title" content="Atalar Marine"><meta property="og:description" content="Motor, bot ve tekne malzemeleri"><meta property="og:image" content="https://atalarmarine.com/img/paylasim.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--beyaz:#fff;--kopuk:#e6f0f8;--murekkep:#0b2545;--soluk:#48596c;--su:#a8481a;--cizgi:#ccd9e5;--gunes:#e07a3f;--gok:#a9d8f0;
+  --vurgu:#e07a3f;--vurgu-y:#0b2545;--bas:Newsreader,Georgia,serif;--govde:"Open Sans",Arial,sans-serif;--kenar:clamp(16px,3.4vw,56px);--ara:clamp(16px,2vw,32px);--bol:clamp(64px,9vw,136px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--beyaz);color:var(--murekkep);font:16px/1.6 var(--govde);-webkit-text-size-adjust:100%}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}ul{list-style:none;margin:0;padding:0}p,h1,h2,h3{margin:0}
+h1,h2,h3{font-family:var(--bas);font-weight:500;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(40px,5.2vw,84px);letter-spacing:-.025em}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--murekkep);outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.sar{width:100%;max-width:1680px;margin-inline:auto;padding-inline:var(--kenar)}
+.izgara{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--ara)}
+.gecis{position:absolute;left:-999px}.gecis:focus{left:8px;top:8px;z-index:50;background:#fff;padding:12px 16px}
+.dugme{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;background:var(--murekkep);color:#fff;font-weight:600;text-decoration:none}
+.dugme:hover{background:var(--su)}
+.bag{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:5px;text-decoration-thickness:2px}
+.bag:hover{color:var(--su)}
+
+/* ust bar ve menu */
+.serit{background:var(--kopuk);font-size:14px}
+.serit .sar{display:flex;gap:4px 32px;align-items:center;min-height:44px}
+.serit a{margin-left:auto;min-height:44px;display:flex;align-items:center}
+.ust{display:flex;align-items:center;gap:24px;padding-block:18px 12px}
+.logo{flex:none;display:flex;min-height:44px;align-items:center;}.logo img{width:246px;height:auto}.say{background:#a8481a;color:#fff;border-radius:12px;min-width:24px;padding:0 6px;line-height:24px;font-size:14px;text-align:center}.say[hidden]{display:none}
+.ara{flex:1;max-width:620px;margin-inline:auto;display:flex;border-bottom:2px solid var(--murekkep)}
+.ara input{flex:1;min-width:0;border:0;background:none;height:46px;padding:0 4px;font-size:17px}
+.ara input::placeholder{color:var(--soluk);opacity:1}
+.ara button,.simge{border:0;background:none;min-width:46px;height:46px;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;cursor:pointer;font-size:15px;font-weight:600}
+.menu{padding-bottom:10px}.menu>ul{display:flex;justify-content:space-between;gap:4px}
+.menu>ul>li{position:relative}
+.menu>ul>li>a{display:flex;align-items:center;gap:7px;min-height:48px;text-decoration:none;font-weight:600;white-space:nowrap;font-size:16px}
+.menu>ul>li:hover>a,.menu>ul>li:focus-within>a{box-shadow:inset 0 -4px var(--gunes)}
+.menu li ul{position:absolute;left:-20px;top:100%;z-index:20;background:#fff;min-width:250px;padding:12px 0;border:1px solid var(--cizgi);visibility:hidden;opacity:0}
+.menu>ul>li:nth-last-child(-n+3) ul{left:auto;right:-8px}
+.menu li:hover>ul,.menu li:focus-within>ul{visibility:visible;opacity:1}
+.menu li ul a{display:flex;align-items:center;min-height:44px;padding:4px 20px;text-decoration:none}
+.menu li ul a:hover{background:var(--kopuk)}.tum{font-weight:700}
+#ac{display:none}
+#cekmece{margin:0;border:0;padding:0;width:min(400px,100vw);max-width:none;height:100dvh;max-height:none;background:#fff;color:var(--murekkep)}
+#cekmece::backdrop{background:rgba(11,37,69,.5)}
+.cek-ust{display:flex;justify-content:space-between;align-items:center;padding:12px 12px 12px 20px;border-bottom:1px solid var(--cizgi);font:500 26px var(--bas)}
+.cek-ic{padding:4px 20px 32px}.cek-bas{font:500 24px var(--bas);margin:22px 0 4px}
+.cek-ic a,.cek-ic summary{display:flex;align-items:center;justify-content:space-between;min-height:48px;text-decoration:none;cursor:pointer}
+.cek-ic summary{list-style:none;font-weight:600;border-top:1px solid var(--cizgi)}.cek-ic summary::-webkit-details-marker{display:none}
+.cek-ic details[open] summary svg{transform:rotate(180deg)}.cek-ic details ul{padding:0 0 12px 16px}
+
+/* kapak: baslik, fotograf ile kesilmis bot arasinda durur */
+.kapak{position:relative;container-type:inline-size;aspect-ratio:1920/1010;overflow:hidden;background:#0a7f86}
+.kapak>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+.kapak h1{position:absolute;left:0;right:0;top:4cqw;text-align:center;font-size:19.6cqw;line-height:.86;letter-spacing:-.045em;font-weight:500;color:#fff;white-space:nowrap}
+.kapak .bot{pointer-events:none}
+.kapak-gun{position:absolute;left:3cqw;bottom:2.4cqw}
+.kapak-gun a{display:flex;align-items:center;min-height:max(44px,3.5cqw);font:500 clamp(22px,2.35cqw,40px)/1.1 var(--bas);color:#fff;text-decoration:none}
+.kapak-gun a:hover{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:#fff;text-underline-offset:6px}
+.kapak-not{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:center;background:var(--gunes);padding:clamp(22px,2.6vw,40px) 3.2%}.kapak-not .dugme:hover{background:#fff;color:var(--murekkep)}
+.kapak-not p{font:400 clamp(21px,1.9vw,30px)/1.35 var(--bas);max-width:44em}
+
+/* balonlar */
+.balon{padding-block:clamp(44px,5vw,76px) 0}
+.balon ul{display:flex;justify-content:space-between;gap:20px}
+.balon a{display:block;width:clamp(116px,10.6vw,176px);text-align:center;text-decoration:none;font-weight:600}
+.balon img{border-radius:50%;width:100%;aspect-ratio:1;margin-bottom:12px}
+.balon a:hover span{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+
+/* urunler */
+.urunler{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px var(--ara)}
+.dort{grid-template-columns:repeat(4,minmax(0,1fr));gap:56px var(--ara)}
+.urun{display:flex;flex-direction:column}
+.urun-gorsel{position:relative;aspect-ratio:1;margin-bottom:16px}
+.urun-gorsel img{position:absolute;inset:0;margin:auto;max-width:92%;max-height:92%;object-fit:contain;mix-blend-mode:multiply}
+.urun .dolu img,.satir .dolu img{max-width:none;width:100%;height:100%;max-height:none;object-fit:cover;mix-blend-mode:normal}
+.urun h3,.satir h3{font:600 17px/1.35 var(--govde);letter-spacing:0}
+.urun h3 a,.satir h3 a{text-decoration:none}.urun h3 a:hover,.satir h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.not{font-size:15px;line-height:1.45;color:var(--soluk);margin:4px 0 12px}
+.fiyat{font:500 28px/1.15 var(--bas);margin-top:auto;font-variant-numeric:lining-nums}
+.havale,.stok{font-size:15px;line-height:1.5}.stok{color:var(--soluk)}
+.incele{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;margin-top:12px;padding:6px 22px;border:2px solid var(--murekkep);font-weight:600;text-decoration:none;background:none}
+.incele:hover{background:var(--murekkep);color:#fff}
+
+/* gunun bolumleri */
+.gun{padding-top:var(--bol)}
+.gun .yazi p{font-size:18px;line-height:1.65;max-width:34em;margin:20px 0 10px}
+figcaption{font-size:14px;color:var(--soluk);margin-top:10px}
+figure{margin:0}figure img{width:100%}
+#sabah figure{grid-column:1/-1}#sabah figure img{aspect-ratio:2.5;object-fit:cover}
+#sabah .yazi{grid-column:1/6;margin-top:clamp(28px,3.4vw,56px)}#sabah .urunler{grid-column:7/-1;margin-top:clamp(28px,3.4vw,56px)}
+
+#oglen{background:var(--gok);margin-top:var(--bol);padding:0 0 var(--bol)}
+#oglen .sar{position:relative}
+#oglen{overflow-x:clip}#oglen .buyuk{grid-column:5/-1;margin-right:calc(-1*var(--kenar) - max(0px,(100vw - 1680px)/2))}
+#oglen .buyuk img{aspect-ratio:1.42;object-fit:cover}
+#oglen .yazi{grid-column:1/5;grid-row:1;align-self:end;padding-right:8px}
+#oglen .kucuk{grid-column:1/5;margin-top:var(--ara)}
+#oglen .urunler{grid-column:6/-1;margin-top:clamp(32px,4vw,64px)}
+#oglen .not,#oglen .stok,#oglen figcaption{color:var(--murekkep)}
+#oglen .urun-gorsel img{mix-blend-mode:normal}
+#oglen .urun-gorsel{aspect-ratio:1.15}
+
+#sualti .buyuk{grid-column:1/8;grid-row:1/3}
+#sualti .yazi{grid-column:8/-1;padding-left:clamp(0px,2vw,40px)}
+#sualti .kucuk{grid-column:8/-1;align-self:end;margin-top:40px;padding-left:clamp(0px,2vw,40px)}
+#sualti .urunler{grid-column:3/11;margin-top:clamp(40px,5vw,80px)}
+
+#yankoy{background:var(--kopuk);margin-top:var(--bol);padding-block:var(--bol)}
+#yankoy .yazi{grid-column:1/-1;display:grid;grid-template-columns:subgrid;align-items:end;margin-bottom:clamp(28px,3.4vw,52px)}
+#yankoy h2{grid-column:1/8}#yankoy .yazi div{grid-column:9/-1}#yankoy .yazi p{margin-top:0}
+#yankoy figure{grid-column:1/9}.foto{display:block;position:relative}#yankoy figure img{aspect-ratio:1.65;object-fit:cover}
+#yankoy figure{position:relative;align-self:start}
+.nokta{position:absolute;left:77%;top:46%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:var(--gunes);border:4px solid #fff;padding:0;cursor:pointer;display:grid;place-items:center}
+.nokta svg{transition:transform .2s}.nokta[aria-expanded=true] svg{transform:rotate(45deg)}
+.nokta-kart{position:absolute;left:4%;bottom:5%;width:260px;background:#fff;padding:16px 18px}
+.nokta-kart b{display:block}.nokta-kart[hidden]{display:none}
+.satirlar{grid-column:9/-1;display:flex;flex-direction:column;justify-content:space-between}
+.satir{display:grid;grid-template-columns:110px minmax(0,1fr);gap:0 18px;padding-block:20px;border-bottom:1px solid #b3c8db}
+.satir:first-child{padding-top:0}.satir:last-child{border:0;padding-bottom:0}
+.satir-gorsel{height:150px;display:flex;align-items:center;justify-content:center;grid-row:1/3}.satir-gorsel img{max-height:100%;width:auto;object-fit:contain;mix-blend-mode:multiply}
+.satir-gorsel.dolu img{height:100%;width:100%;mix-blend-mode:normal}
+.satir .not{margin-bottom:6px}.satir .fiyat{font-size:25px}.satir .incele{grid-column:2;justify-self:start}
+
+#aksam .genis{grid-column:1/8}
+#aksam .uzun{grid-column:8/-1;grid-row:1/3}
+#aksam .uzun img{aspect-ratio:3/4;object-fit:cover;object-position:62% 50%}
+#aksam .yazi{grid-column:2/8;padding:clamp(28px,3.4vw,56px) 24px 0 0}
+#aksam .urunler{grid-column:1/-1;margin-top:clamp(40px,5vw,72px);grid-template-columns:2fr 2fr 1.4fr}
+#aksam .urun-gorsel{aspect-ratio:auto;height:clamp(230px,25vw,380px)}
+
+/* magaza */
+.magaza{padding-top:var(--bol)}
+.sekmeler{display:flex;gap:clamp(20px,3vw,44px);border-bottom:1px solid var(--cizgi);margin:clamp(20px,2.4vw,36px) 0 40px}
+.sekmeler button{border:0;background:none;min-height:52px;padding:0;font:500 clamp(21px,1.9vw,28px) var(--bas);cursor:pointer;color:var(--soluk);white-space:nowrap}
+.sekmeler [aria-selected=true]{color:var(--murekkep);box-shadow:inset 0 -5px var(--gunes)}
+.panel[hidden]{display:none}.panel>.bag{margin-top:32px}
+.kategoriler{padding-top:var(--bol)}
+.kat-liste{columns:4;column-gap:var(--ara);margin-top:clamp(24px,3vw,48px)}
+.kat{break-inside:avoid;padding-bottom:36px}
+.kat h3{font-size:30px}.kat h3 a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.kat li a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.kat a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.markalar{padding-top:clamp(32px,4vw,64px)}
+.markalar ul{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:24px;gap:12px 0}
+.markalar li a{display:block;max-width:220px;margin:auto;aspect-ratio:2.2;background:url(img/c084.webp) no-repeat;background-size:1400% 100%}
+.gunluk{padding-top:var(--bol)}
+.gunluk figure{grid-column:3/7}.gunluk .yazi{grid-column:7/12;align-self:center;padding-left:clamp(0px,3vw,56px)}
+.gunluk h3{font-size:clamp(28px,2.8vw,44px);line-height:1.12;margin:0}.gunluk p{font-size:18px;margin:16px 0 8px;max-width:34em}
+.gunluk h2{grid-column:3/-1;margin-bottom:clamp(20px,2.6vw,40px)}
+.yardim{background:var(--kopuk);margin-top:var(--bol);padding-block:clamp(48px,6vw,96px)}
+.yardim .kol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(24px,5vw,88px)}
+.yardim h2{font-size:clamp(28px,2.4vw,36px);letter-spacing:-.01em;margin-bottom:12px}.yardim p{max-width:34em;margin-bottom:14px}
+
+/* altbilgi */
+footer{padding-block:clamp(44px,5vw,72px) 28px}
+.alt{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:36px var(--ara)}
+.alt h2{font:500 24px var(--bas);letter-spacing:0;margin-bottom:6px}
+.alt a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.alt a:hover{text-decoration:underline;text-underline-offset:4px}
+.son{border-top:1px solid var(--cizgi);margin-top:36px;padding-top:20px;font-size:14px;color:var(--soluk)}
+
+@media(max-width:1180px){#oglen .urunler,#sabah .urunler{grid-column:1/-1}#sabah .yazi{grid-column:1/10}#sualti .urunler{grid-column:1/-1}
+  #oglen .kucuk{display:none}#yankoy figure,.satirlar{grid-column:1/-1}.satirlar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--ara);margin-top:36px}
+  .satir,.satir:first-child{display:flex;flex-direction:column;border:0;padding:0}.satir-gorsel{height:200px;margin-bottom:14px}.satir .fiyat{margin-top:auto}
+  #yankoy h2{grid-column:1/-1;margin-bottom:16px}#yankoy .yazi div{grid-column:1/-1}.kat-liste{columns:3}
+  .menu>ul>li>a{font-size:15px}.menu>ul>li>a svg{display:none}}
+@media(max-width:999px){#ac{display:inline-flex}.menu{display:none}.simge span{display:none}.logo img{width:196px}
+  .ust{flex-wrap:wrap;gap:8px 4px}.logo{margin-right:auto}.ara{order:5;flex:1 0 100%;max-width:none}
+  .balon{padding-inline:0}.balon ul{overflow-x:auto;scroll-snap-type:x proximity;padding:4px var(--kenar) 12px;scroll-padding-left:var(--kenar);scrollbar-width:thin}.balon li{scroll-snap-align:start}
+  .serit span:nth-child(2){display:none}.serit{white-space:nowrap}.dort{gap:44px 18px}.markalar ul{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .gunluk h2,.gunluk figure{grid-column:1/7}.gunluk h2{grid-column:1/-1}.gunluk .yazi{grid-column:7/-1}.alt{grid-template-columns:1fr 1fr}
+  .yardim .kol{grid-template-columns:1fr}}
+.dar-gun{display:none}
+@media(max-width:760px){.genis-gun{display:none}.dar-gun{display:block}
+  .serit .sar{min-height:0;padding-block:8px;justify-content:space-between;gap:8px}.serit a{display:none}.serit span:nth-child(2){display:none}
+  .kapak{aspect-ratio:4/5}.kapak>img{object-position:62% 0;height:118%}
+  .kapak h1{white-space:normal;font-size:27.5cqw;line-height:.76;top:7.5cqw;text-align:left;left:4cqw;letter-spacing:-.05em}
+  .kapak-gun{position:static;border-bottom:1px solid var(--cizgi)}
+  .kapak-gun a{color:var(--murekkep);min-height:54px;font-size:26px;border-top:1px solid var(--cizgi)}.kapak-gun li:first-child a{border:0}
+  .kapak-not .dugme{justify-self:start}.kapak-not{grid-template-columns:1fr;padding:24px 20px}
+  .gun figure,.gun .yazi,#sabah .yazi,#sualti .buyuk,#sualti .yazi,#sualti .kucuk,#aksam .genis,#aksam .uzun,#aksam .yazi,#oglen .buyuk,#oglen .yazi,.gunluk figure,.gunluk .yazi{grid-column:1/-1;grid-row:auto;padding-left:0;padding-right:0}
+  #sabah figure{margin-inline:calc(-1*var(--kenar))}#sabah figure img{aspect-ratio:1.35;object-position:62% 50%}#sabah figcaption{padding-inline:var(--kenar)}
+  #oglen .buyuk{margin-inline:calc(-1*var(--kenar));order:-1}#oglen .yazi{margin-top:28px}
+  #sualti .yazi{margin-top:28px}#sualti .kucuk{grid-column:4/-1;margin-top:28px;margin-right:calc(-1*var(--kenar))}
+  #aksam .uzun{order:3;grid-column:1/10;margin-top:36px}#aksam .urunler{order:4}
+  .gun .yazi p,.gunluk p{font-size:17px}
+  .gun .urunler,#aksam .urunler{display:flex;overflow-x:auto;scroll-snap-type:x proximity;gap:20px;margin-inline:calc(-1*var(--kenar));padding:4px var(--kenar) 16px;scroll-padding-left:var(--kenar);scrollbar-width:thin}
+  .gun .urun{flex:0 0 62%;max-width:270px;scroll-snap-align:start}#aksam .urun-gorsel{height:210px}
+  .dort,.urunler.dort{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 16px}
+  .sekmeler{overflow-x:auto;margin-inline:calc(-1*var(--kenar));padding-inline:var(--kenar);scrollbar-width:none}
+  .nokta-kart{position:static;width:auto;padding:18px 0 0;background:none}
+  .satirlar{grid-template-columns:1fr;gap:0}.satir,.satir:first-child{display:grid;padding-block:20px;border-bottom:1px solid #b3c8db}.satir:last-child{border:0}.satir-gorsel{height:150px;margin:0}
+  .kat-liste{columns:2}.kat h3{font-size:25px}.kat{padding-bottom:22px}.markalar ul{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .gunluk .yazi{margin-top:24px}}
+@media(max-width:480px){.alt{grid-template-columns:1fr}.urun h3{font-size:16px}.fiyat{font-size:25px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(max-width:380px){.logo img{width:164px}.simge{min-width:44px!important}.ust{column-gap:0}}
+</style>
+</head>
+<body id="ust">
+<a class="gecis" href="#ana">İçeriğe geç</a>
+<div class="serit"><div class="sar"><span>WhatsApp: 0532 171 48 64</span><span>Telefon: 0232 504 86 33</span><a href="https://wa.me/905321714864" target="_blank" rel="noopener">WhatsApp'tan yazın</a></div></div>
+<header class="sar">
+  <div class="ust">
+    <button class="simge" id="ac" aria-label="Menüyü aç"><svg width="26" height="20" viewBox="0 0 26 20" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M1 3h24M1 10h24M1 17h24"/></svg></button>
+    <a class="logo" href="#ust" aria-label="Atalar Marine ana sayfa"><img src="img/logo.svg" width="252" height="31" alt="Atalar Marine"></a>
+    <form class="ara" role="search"><input type="search" name="s" required aria-label="Ürün ara" placeholder="Ürün ya da marka arayın"><button aria-label="Ara"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="9" cy="9" r="7"/><path d="m14.5 14.5 6 6"/></svg></button></form>
+    <button class="simge" data-sepet aria-label="Sepetim"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 7h16l-1.200 13H4.200zM7.500 9V6a3.500 3.500 0 0 1 7 0v3"/></svg><span>Sepetim</span><b class="say" data-sepet-say hidden></b></button>
+  </div>
+  <nav class="menu" aria-label="Ana menü"><ul><li><a href="#sabah">Deniz günü <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></a><ul><li><a href="#sabah">Sabah balığa</a></li><li><a href="#oglen">Öğlen koya</a></li><li><a href="#sualti">Suyun altına</a></li><li><a href="#yankoy">Yan koya, sessizce</a></li><li><a href="#aksam">Akşam güverteye</a></li></ul></li><li><a href="#" data-k="motor elektrikli pervane">Motorlar <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></a><ul><li><a href="#" data-k="motor">Benzinli motorlar</a></li><li><a href="#" data-k="elektrikli">Elektrikli motorlar</a></li><li><a href="#" data-k="pervane">Baş pervanesi</a></li></ul></li><li><a href="#" data-k="bot susporu scooter">Botlar <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></a><ul><li><a href="#" data-k="bot">Botlar</a></li><li><a href="#" data-k="susporu">Su sporları</a></li><li><a href="#" data-k="scooter">Su altı scooterları</a></li></ul></li><li><a href="#" data-k="guverte demirleme yelken">Güverte <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></a><ul><li><a href="#" data-k="guverte">Güverte donanımı</a></li><li><a href="#" data-k="demirleme">Demirleme</a></li><li><a href="#" data-k="yelken">Yelken donanımı</a></li></ul></li><li><a href="#" data-k="elektronik navigasyon">Elektronik <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></a><ul><li><a href="#" data-k="elektronik">Elektronik</a></li><li><a href="#" data-k="navigasyon">Navigasyon</a></li></ul></li><li><a href="#" data-k="kabin elektrik sintine">Kabin <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></a><ul><li><a href="#" data-k="kabin">Kabin ve mutfak</a></li><li><a href="#" data-k="elektrik">Işık ve elektrik</a></li><li><a href="#" data-k="sintine">Sintine pompaları</a></li></ul></li><li><a href="#" data-k="dumen">Dümen</a></li><li><a href="#" data-k="balik">Balıkçılık</a></li><li><a href="#" data-k="bakim guvenlik">Bakım ve güvenlik <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></a><ul><li><a href="#" data-k="bakim">Temizlik ve bakım</a></li><li><a href="#" data-k="guvenlik">Can güvenliği</a></li></ul></li></ul></nav>
+</header>
+<dialog id="cekmece" aria-label="Menü"><div class="cek-ust">Menü<button class="simge" id="kapat" aria-label="Menüyü kapat"><svg width="22" height="22" viewBox="0 0 22 22" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m4 4 14 14M18 4 4 18"/></svg></button></div><div class="cek-ic"><p class="cek-bas">Deniz günü</p><ul><li><a href="#sabah">Sabah balığa</a></li><li><a href="#oglen">Öğlen koya</a></li><li><a href="#sualti">Suyun altına</a></li><li><a href="#yankoy">Yan koya, sessizce</a></li><li><a href="#aksam">Akşam güverteye</a></li></ul><p class="cek-bas">Kategoriler</p><details><summary>Motorlar <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></summary><ul><li><a href="#" data-k="motor">Benzinli motorlar</a></li><li><a href="#" data-k="elektrikli">Elektrikli motorlar</a></li><li><a href="#" data-k="pervane">Baş pervanesi</a></li></ul></details><details><summary>Botlar <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></summary><ul><li><a href="#" data-k="bot">Botlar</a></li><li><a href="#" data-k="susporu">Su sporları</a></li><li><a href="#" data-k="scooter">Su altı scooterları</a></li></ul></details><details><summary>Güverte <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></summary><ul><li><a href="#" data-k="guverte">Güverte donanımı</a></li><li><a href="#" data-k="demirleme">Demirleme</a></li><li><a href="#" data-k="yelken">Yelken donanımı</a></li></ul></details><details><summary>Elektronik <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></summary><ul><li><a href="#" data-k="elektronik">Elektronik</a></li><li><a href="#" data-k="navigasyon">Navigasyon</a></li></ul></details><details><summary>Kabin <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></summary><ul><li><a href="#" data-k="kabin">Kabin ve mutfak</a></li><li><a href="#" data-k="elektrik">Işık ve elektrik</a></li><li><a href="#" data-k="sintine">Sintine pompaları</a></li></ul></details><ul><li><a href="#" data-k="dumen" style="font-weight:600;border-top:1px solid var(--cizgi)">Dümen</a></li></ul><ul><li><a href="#" data-k="balik" style="font-weight:600;border-top:1px solid var(--cizgi)">Balıkçılık</a></li></ul><details><summary>Bakım ve güvenlik <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg></summary><ul><li><a href="#" data-k="bakim">Temizlik ve bakım</a></li><li><a href="#" data-k="guvenlik">Can güvenliği</a></li></ul></details></div></dialog>
+
+<main id="ana">
+<section class="sar" aria-labelledby="kapak-b">
+  <div class="kapak">
+    <img src="img/c085.webp" width="1920" height="1200" alt="Turkuaz bir koyda demirli şişme bot ve yanında yüzen dalgıç, havadan görünüm" fetchpriority="high">
+    <h1 id="kapak-b">Deniz günü</h1>
+    <img class="bot" src="img/c086.webp" width="1920" height="1200" alt="">
+    <ul class="kapak-gun genis-gun"><li><a href="#sabah">Sabah balığa</a></li><li><a href="#oglen">Öğlen koya</a></li><li><a href="#sualti">Suyun altına</a></li><li><a href="#yankoy">Yan koya, sessizce</a></li><li><a href="#aksam">Akşam güverteye</a></li></ul>
+  </div>
+  <ul class="kapak-gun dar-gun"><li><a href="#sabah">Sabah balığa</a></li><li><a href="#oglen">Öğlen koya</a></li><li><a href="#sualti">Suyun altına</a></li><li><a href="#yankoy">Yan koya, sessizce</a></li><li><a href="#aksam">Akşam güverteye</a></li></ul>
+  <div class="kapak-not"><p>Motor, bot, balık bulucu, ringo ve su altı scooterı. Günün hangi saatindeyseniz oradan başlayın ya da doğrudan mağazaya geçin.</p><a class="dugme" href="#magaza">Mağazaya geçin</a></div>
+</section>
+
+<section class="balon sar" aria-label="Ürün türleri"><ul><li><a href="#" data-k="motor"><img src="img/c087.webp" width="320" height="320" alt="" loading="lazy"><span>Benzinli motor</span></a></li><li><a href="#" data-k="elektrikli"><img src="img/c088.webp" width="320" height="320" alt="" loading="lazy"><span>Elektrikli motor</span></a></li><li><a href="#" data-k="bot"><img src="img/c089.webp" width="320" height="320" alt="" loading="lazy"><span>Şişme bot</span></a></li><li><a href="#" data-ad-ara="ringo" data-baslik="Ringolar"><img src="img/c090.webp" width="320" height="320" alt="" loading="lazy"><span>Ringo</span></a></li><li><a href="#" data-ad-ara="kürek" data-baslik="Kürek sörfleri"><img src="img/c091.webp" width="320" height="320" alt="" loading="lazy"><span>Kürek sörfü</span></a></li><li><a href="#" data-k="scooter"><img src="img/c092.webp" width="320" height="320" alt="" loading="lazy"><span>Su altı scooterı</span></a></li></ul></section>
+
+<section class="gun" id="sabah"><div class="sar izgara">
+  <figure><img src="img/c094.webp" width="2000" height="800" alt="Gün doğarken teknenin iki ucunda olta atan iki balıkçı" loading="lazy"><figcaption>Kıçtaki motor Tohatsu.</figcaption></figure>
+  <div class="yazi"><h2>Sabah balığa</h2><p>Güneş çıkarken su genelde düzdür. Küçük bir tekneye 6 beygirlik motor ve dibi gösteren bir ekran takın. Balığın hangi derinlikte durduğunu görür, oltayı oraya indirirsiniz.</p><a class="bag" href="#" data-k="elektronik">Bütün elektronik</a></div>
+  <ul class="urunler "><li class="urun"><a class="urun-gorsel" href="#" data-u="piranha" tabindex="-1" aria-hidden="true"><img src="img/c095.webp" width="216" height="412" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="piranha">Humminbird PiranhaMax 4</a></h3><p class="not">4,3 inç renkli ekran, 180 m derinlik</p>
+<p class="fiyat">₺12.358</p>
+<a class="incele" href="#" data-u="piranha" aria-label="Humminbird PiranhaMax 4 ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="helix5" tabindex="-1" aria-hidden="true"><img src="img/c096.webp" width="485" height="351" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="helix5">Humminbird HELIX 5 CHIRP GPS G2</a></h3><p class="not">5 inç ekran, dahili GPS, 450 m derinlik</p>
+<p class="fiyat">₺28.115</p>
+<a class="incele" href="#" data-u="helix5" aria-label="Humminbird HELIX 5 CHIRP GPS G2 ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="mfs6" tabindex="-1" aria-hidden="true"><img src="img/c097.webp" width="419" height="560" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="mfs6">Tohatsu MFS6DDS</a></h3><p class="not">6 HP, kısa şaft, ipli</p>
+<p class="fiyat">₺63.342</p>
+<a class="incele" href="#" data-u="mfs6" aria-label="Tohatsu MFS6DDS ürününü incele">İncele</a></li></ul>
+</div></section>
+
+<section class="gun" id="oglen"><div class="sar izgara">
+  <figure class="buyuk"><img src="img/c098.webp" width="1700" height="1134" alt="Teknenin çektiği ringoda oturup gülen üç kişi" loading="lazy"></figure>
+  <div class="yazi"><h2>Öğlen koya</h2><p>Sıcak bastırınca ringoyu şişirin, ipi tekneye bağlayın. Fun 3'te üç kişi yan yana oturur. Hot Rod'a çocuklar yüzüstü yatar, yelekleri hep üstlerinde olsun.</p><a class="bag" href="#" data-ad-ara="ringo" data-baslik="Ringolar">Bütün ringolar</a></div>
+  <figure class="kucuk"><img src="img/c099.webp" width="1000" height="634" alt="Mavi Connelly ringoda yüzüstü yatan dört kişi" loading="lazy"><figcaption>Fotoğraftaki ringo Connelly.</figcaption></figure>
+  <ul class="urunler "><li class="urun"><a class="urun-gorsel" href="#" data-u="fun3" tabindex="-1" aria-hidden="true"><img src="img/c100.webp" width="560" height="444" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="fun3">Connelly Fun 3 ringo</a></h3><p class="not">3 kişilik, oturarak ya da diz üstünde</p>
+<p class="fiyat">₺34.912</p>
+<a class="incele" href="#" data-u="fun3" aria-label="Connelly Fun 3 ringo ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="hotrod" tabindex="-1" aria-hidden="true"><img src="img/c101.webp" width="560" height="256" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="hotrod">Connelly Hot Rod ringo</a></h3><p class="not">1 yetişkin ya da 2 çocuk, yatarak</p>
+<p class="fiyat">₺25.335</p>
+<a class="incele" href="#" data-u="hotrod" aria-label="Connelly Hot Rod ringo ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="bigo" tabindex="-1" aria-hidden="true"><img src="img/c102.webp" width="560" height="553" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="bigo">Connelly Big O ringo</a></h3><p class="not">1 kişilik, 152 cm</p>
+<p class="fiyat">₺16.993</p>
+<a class="incele" href="#" data-u="bigo" aria-label="Connelly Big O ringo ürününü incele">İncele</a></li></ul>
+</div></section>
+
+<section class="gun" id="sualti"><div class="sar izgara">
+  <figure class="buyuk"><img src="img/c103.webp" width="1500" height="1500" alt="Sublue Navbow su altı scooterıyla dalan maskeli yüzücü" loading="lazy"><figcaption>Fotoğraftaki scooter Sublue Navbow.</figcaption></figure>
+  <div class="yazi"><h2>Suyun altına</h2><p>Scooterı öne uzatın, sizi o çeksin. Palet çırpmadan ilerlersiniz. Navbow ve Vapor 40 metre derinliğe dayanır. Bu cihazın sınırıdır, siz eğitiminizin izin verdiği derinlikte kalın.</p><a class="bag" href="#" data-k="scooter">Bütün su altı scooterları</a></div>
+  <figure class="kucuk"><img src="img/c104.webp" width="1100" height="825" alt="Kayalık dibin üstünde scooter kullanan iki dalgıç" loading="lazy"></figure>
+  <ul class="urunler "><li class="urun"><a class="urun-gorsel" href="#" data-u="navbow" tabindex="-1" aria-hidden="true"><img src="img/c105.webp" width="560" height="387" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="navbow">Sublue Navbow</a></h3><p class="not">3 kademeli hız, 40 m derinlik</p>
+<p class="fiyat">₺74.252</p>
+<a class="incele" href="#" data-u="navbow" aria-label="Sublue Navbow ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="manta" tabindex="-1" aria-hidden="true"><img src="img/c106.webp" width="511" height="251" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="manta">Asiwo Manta, turuncu</a></h3><p class="not">3 hız seçeneği, tek batarya</p>
+<p class="fiyat">₺23.995</p>
+<a class="incele" href="#" data-u="manta" aria-label="Asiwo Manta, turuncu ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="vapor" tabindex="-1" aria-hidden="true"><img src="img/c107.webp" width="560" height="408" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="vapor">Sublue Vapor, sarı</a></h3><p class="not">9 km/sa hız, 40 m derinlik</p>
+<p class="fiyat">₺204.970</p>
+<a class="incele" href="#" data-u="vapor" aria-label="Sublue Vapor, sarı ürününü incele">İncele</a></li></ul>
+</div></section>
+
+<section class="gun" id="yankoy"><div class="sar izgara">
+  <div class="yazi"><h2>Yan koya, sessizce</h2><div><p>Elektrikli motorda benzin kokusu olmaz, sesi de çok azdır; sohbet yarıda kalmaz. Spirit 1.0 Plus’ın bataryası motorun üzerindedir, ayrı kutu taşımazsınız.</p></div></div>
+  <figure><span class="foto"><img src="img/a032.webp" width="1494" height="747" alt="Torqeedo elektrikli motorla ilerleyen beyaz şişme botta iki kişi" loading="lazy">
+    <button class="nokta" aria-expanded="false" aria-controls="nk" aria-label="Fotoğraftaki motoru göster"><svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M9 1v16M1 9h16"/></svg></button></span>
+    <div class="nokta-kart" id="nk" hidden><b>Torqeedo Cruise 3.0 TS</b>6 beygirlik benzinli motorla karşılaştırılabilir güçte.<br><a class="bag" href="#" data-u="cruise3">İncele</a></div></figure>
+  <ul class="satirlar"><li class="satir"><span class="satir-gorsel"><img src="img/c108.webp" width="420" height="560" alt="" loading="lazy"></span><div><h3><a href="#" data-u="cruise3">Torqeedo Cruise 3.0 TS</a></h3><p class="not">3 kW, kısa şaft, yekeli</p><p class="fiyat">₺226.789</p></div>
+<a class="incele" href="#" data-u="cruise3" aria-label="Torqeedo Cruise 3.0 TS ürününü incele">İncele</a></li><li class="satir"><span class="satir-gorsel"><img src="img/c109.webp" width="360" height="560" alt="" loading="lazy"></span><div><h3><a href="#" data-u="spirit1">ePropulsion Spirit 1.0 Plus</a></h3><p class="not">1 kW, bataryası üzerinde</p><p class="fiyat">₺148.107</p></div>
+<a class="incele" href="#" data-u="spirit1" aria-label="ePropulsion Spirit 1.0 Plus ürününü incele">İncele</a></li><li class="satir"><span class="satir-gorsel dolu"><img src="img/c110.webp" width="423" height="560" alt="" loading="lazy"></span><div><h3><a href="#" data-u="ultra290">Highfield Ultralite 290</a></h3><p class="not">Alüminyum taban, 290 cm</p><p class="fiyat">₺174.871</p></div>
+<a class="incele" href="#" data-u="ultra290" aria-label="Highfield Ultralite 290 ürününü incele">İncele</a></li></ul>
+</div></section>
+
+<section class="gun" id="aksam"><div class="sar izgara">
+  <figure class="genis"><img src="img/c111.webp" width="1000" height="667" alt="Gün batımında demirli Highfield botta oturan arkadaşlar" loading="lazy"></figure>
+  <figure class="uzun"><img src="img/c112.webp" width="1700" height="1133" alt="Yan yana demirli iki bot ve önlerinde kürek sörfü tahtasında oturan kadın" loading="lazy"></figure>
+  <div class="yazi"><h2>Akşam güverteye</h2><p>Demir atıldı, rüzgâr düştü. İçecekler soğuksa kimse dönmek istemez. Hava kararmadan kürek sörfüyle koyu bir kez daha dolaşın.</p><a class="bag" href="#" data-k="kabin">Kabin ve mutfak</a></div>
+  <ul class="urunler "><li class="urun"><a class="urun-gorsel" href="#" data-u="c47" tabindex="-1" aria-hidden="true"><img src="img/c113.webp" width="560" height="440" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="c47">Vitrifrigo C47 taşınabilir buzdolabı</a></h3><p class="not">47 litre, 12/24 V</p>
+<p class="fiyat">₺71.409</p>
+<a class="incele" href="#" data-u="c47" aria-label="Vitrifrigo C47 taşınabilir buzdolabı ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="c85" tabindex="-1" aria-hidden="true"><img src="img/c114.webp" width="493" height="560" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="c85">Vitrifrigo C85i buzdolabı</a></h3><p class="not">85 litre, dahili soğutucu</p>
+<p class="fiyat">₺80.335</p>
+<a class="incele" href="#" data-u="c85" aria-label="Vitrifrigo C85i buzdolabı ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="sup" tabindex="-1" aria-hidden="true"><img src="img/c115.webp" width="120" height="560" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="sup">Connelly Classic kürek sörfü</a></h3><p class="not">Epoksi gövde, karbon kürekli</p>
+<p class="fiyat">₺154.480</p>
+<a class="incele" href="#" data-u="sup" aria-label="Connelly Classic kürek sörfü ürününü incele">İncele</a></li></ul>
+</div></section>
+
+<section class="magaza sar" id="magaza"><h2>Mağaza</h2>
+  <div class="sekmeler" role="tablist" aria-label="Ürün grupları"><button role="tab" id="s1" aria-controls="p1" aria-selected="true">Motorlar</button><button role="tab" id="s2" aria-controls="p2" aria-selected="false" tabindex="-1">Şişme botlar</button><button role="tab" id="s3" aria-controls="p3" aria-selected="false" tabindex="-1">Su oyuncakları</button></div>
+  <div class="panel" role="tabpanel" id="p1" aria-labelledby="s1"><ul class="urunler dort"><li class="urun"><a class="urun-gorsel" href="#" data-u="tk250" tabindex="-1" aria-hidden="true"><img src="img/c116.webp" width="380" height="560" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="tk250">Tomking TK250</a></h3><p class="not">2,5 HP, 4 zamanlı, vitesli</p>
+<p class="fiyat">₺43.500</p>
+<a class="incele" href="#" data-u="tk250" aria-label="Tomking TK250 ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="mfs6" tabindex="-1" aria-hidden="true"><img src="img/c097.webp" width="419" height="560" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="mfs6">Tohatsu MFS6DDS</a></h3><p class="not">6 HP, kısa şaft, ipli</p>
+<p class="fiyat">₺63.342</p>
+<a class="incele" href="#" data-u="mfs6" aria-label="Tohatsu MFS6DDS ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="mfs20" tabindex="-1" aria-hidden="true"><img src="img/c117.webp" width="438" height="560" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="mfs20">Tohatsu MFS20E S</a></h3><p class="not">20 HP, kısa şaft, ipli</p>
+<p class="fiyat">₺136.074</p>
+<a class="incele" href="#" data-u="mfs20" aria-label="Tohatsu MFS20E S ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="mfs40" tabindex="-1" aria-hidden="true"><img src="img/c118.webp" width="272" height="560" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="mfs40">Tohatsu MFS40AETL</a></h3><p class="not">40 HP, uzun şaft, marşlı</p>
+<p class="fiyat">₺369.210</p>
+<a class="incele" href="#" data-u="mfs40" aria-label="Tohatsu MFS40AETL ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="spirit1" tabindex="-1" aria-hidden="true"><img src="img/c109.webp" width="360" height="560" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="spirit1">ePropulsion Spirit 1.0 Plus</a></h3><p class="not">1 kW, bataryası üzerinde</p>
+<p class="fiyat">₺148.107</p>
+<a class="incele" href="#" data-u="spirit1" aria-label="ePropulsion Spirit 1.0 Plus ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="spirit2" tabindex="-1" aria-hidden="true"><img src="img/c119.webp" width="421" height="560" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="spirit2">ePropulsion Spirit 2</a></h3><p class="not">2 kW, uzun şaft</p>
+<p class="fiyat">₺200.000</p>
+<a class="incele" href="#" data-u="spirit2" aria-label="ePropulsion Spirit 2 ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="cruise3" tabindex="-1" aria-hidden="true"><img src="img/c108.webp" width="420" height="560" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="cruise3">Torqeedo Cruise 3.0 TS</a></h3><p class="not">3 kW, kısa şaft, yekeli</p>
+<p class="fiyat">₺226.789</p>
+<a class="incele" href="#" data-u="cruise3" aria-label="Torqeedo Cruise 3.0 TS ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="x12" tabindex="-1" aria-hidden="true"><img src="img/c120.webp" width="296" height="560" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="x12">ePropulsion X12</a></h3><p class="not">12 kW</p>
+<p class="fiyat">₺716.271</p>
+<a class="incele" href="#" data-u="x12" aria-label="ePropulsion X12 ürününü incele">İncele</a></li></ul><a class="bag" href="#" data-k="motor elektrikli">Bütün deniz motorları</a></div>
+  <div class="panel" role="tabpanel" id="p2" aria-labelledby="s2" hidden><ul class="urunler dort"><li class="urun"><a class="urun-gorsel" href="#" data-u="xcape230" tabindex="-1" aria-hidden="true"><img src="img/c121.webp" width="560" height="300" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="xcape230">X-Cape ahşap tabanlı bot, 230 cm</a></h3><p class="not">Şişme omurga, ahşap taban</p>
+<p class="fiyat">₺46.653</p>
+<a class="incele" href="#" data-u="xcape230" aria-label="X-Cape ahşap tabanlı bot, 230 cm ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel dolu" href="#" data-u="ultra290" tabindex="-1" aria-hidden="true"><img src="img/c110.webp" width="423" height="560" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="ultra290">Highfield Ultralite 290</a></h3><p class="not">Alüminyum taban, 290 cm</p>
+<p class="fiyat">₺174.871</p>
+<a class="incele" href="#" data-u="ultra290" aria-label="Highfield Ultralite 290 ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel dolu" href="#" data-u="classic340" tabindex="-1" aria-hidden="true"><img src="img/c122.webp" width="560" height="422" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="classic340">Highfield Classic 340</a></h3><p class="not">Alüminyum taban, 340 cm</p>
+<p class="fiyat">₺297.837</p>
+<a class="incele" href="#" data-u="classic340" aria-label="Highfield Classic 340 ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="jf420" tabindex="-1" aria-hidden="true"><img src="img/c123.webp" width="560" height="389" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="jf420">Joker JF 420 PST</a></h3><p class="not">Fiber taban, 6 kişilik</p>
+<p class="fiyat">₺597.058</p>
+<a class="incele" href="#" data-u="jf420" aria-label="Joker JF 420 PST ürününü incele">İncele</a></li></ul><a class="bag" href="#" data-k="bot">Bütün şişme botlar</a></div>
+  <div class="panel" role="tabpanel" id="p3" aria-labelledby="s3" hidden><ul class="urunler dort"><li class="urun"><a class="urun-gorsel" href="#" data-u="fun3" tabindex="-1" aria-hidden="true"><img src="img/c100.webp" width="560" height="444" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="fun3">Connelly Fun 3 ringo</a></h3><p class="not">3 kişilik, oturarak ya da diz üstünde</p>
+<p class="fiyat">₺34.912</p>
+<a class="incele" href="#" data-u="fun3" aria-label="Connelly Fun 3 ringo ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="hotrod" tabindex="-1" aria-hidden="true"><img src="img/c101.webp" width="560" height="256" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="hotrod">Connelly Hot Rod ringo</a></h3><p class="not">1 yetişkin ya da 2 çocuk, yatarak</p>
+<p class="fiyat">₺25.335</p>
+<a class="incele" href="#" data-u="hotrod" aria-label="Connelly Hot Rod ringo ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="bigo" tabindex="-1" aria-hidden="true"><img src="img/c102.webp" width="560" height="553" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="bigo">Connelly Big O ringo</a></h3><p class="not">1 kişilik, 152 cm</p>
+<p class="fiyat">₺16.993</p>
+<a class="incele" href="#" data-u="bigo" aria-label="Connelly Big O ringo ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="softy" tabindex="-1" aria-hidden="true"><img src="img/b080.webp" width="143" height="601" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="softy">Connelly Softy kürek sörfü</a></h3><p class="not">Yumuşak üst yüzey, 350 cm</p>
+<p class="fiyat">₺84.037</p>
+<a class="incele" href="#" data-u="softy" aria-label="Connelly Softy kürek sörfü ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="mirage" tabindex="-1" aria-hidden="true"><img src="img/c124.webp" width="225" height="560" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="mirage">Connelly Mirage kneeboard</a></h3><p class="not">Yumuşak pedli diz kayağı</p>
+<p class="fiyat">₺19.217</p>
+<a class="incele" href="#" data-u="mirage" aria-label="Connelly Mirage kneeboard ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="sup" tabindex="-1" aria-hidden="true"><img src="img/c115.webp" width="120" height="560" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="sup">Connelly Classic kürek sörfü</a></h3><p class="not">Epoksi gövde, karbon kürekli</p>
+<p class="fiyat">₺154.480</p>
+<a class="incele" href="#" data-u="sup" aria-label="Connelly Classic kürek sörfü ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="navbow" tabindex="-1" aria-hidden="true"><img src="img/c105.webp" width="560" height="387" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="navbow">Sublue Navbow</a></h3><p class="not">3 kademeli hız, 40 m derinlik</p>
+<p class="fiyat">₺74.252</p>
+<a class="incele" href="#" data-u="navbow" aria-label="Sublue Navbow ürününü incele">İncele</a></li>
+<li class="urun"><a class="urun-gorsel" href="#" data-u="manta" tabindex="-1" aria-hidden="true"><img src="img/c106.webp" width="511" height="251" alt="" loading="lazy"></a>
+<h3><a href="#" data-u="manta">Asiwo Manta, turuncu</a></h3><p class="not">3 hız seçeneği, tek batarya</p>
+<p class="fiyat">₺23.995</p>
+<a class="incele" href="#" data-u="manta" aria-label="Asiwo Manta, turuncu ürününü incele">İncele</a></li></ul><a class="bag" href="#" data-k="susporu">Bütün su sporları</a></div>
+</section>
+
+<section class="kategoriler sar" id="kategoriler"><h2>Kategoriler</h2><div class="kat-liste"><div class="kat"><h3><a href="#" data-k="motor elektrikli pervane">Motorlar</a></h3><ul><li><a href="#" data-k="motor">Benzinli motorlar</a></li><li><a href="#" data-k="elektrikli">Elektrikli motorlar</a></li><li><a href="#" data-k="pervane">Baş pervanesi</a></li></ul></div><div class="kat"><h3><a href="#" data-k="bot susporu scooter">Botlar</a></h3><ul><li><a href="#" data-k="bot">Botlar</a></li><li><a href="#" data-k="susporu">Su sporları</a></li><li><a href="#" data-k="scooter">Su altı scooterları</a></li></ul></div><div class="kat"><h3><a href="#" data-k="guverte demirleme yelken">Güverte</a></h3><ul><li><a href="#" data-k="guverte">Güverte donanımı</a></li><li><a href="#" data-k="demirleme">Demirleme</a></li><li><a href="#" data-k="yelken">Yelken donanımı</a></li></ul></div><div class="kat"><h3><a href="#" data-k="elektronik navigasyon">Elektronik</a></h3><ul><li><a href="#" data-k="elektronik">Elektronik</a></li><li><a href="#" data-k="navigasyon">Navigasyon</a></li></ul></div><div class="kat"><h3><a href="#" data-k="kabin elektrik sintine">Kabin</a></h3><ul><li><a href="#" data-k="kabin">Kabin ve mutfak</a></li><li><a href="#" data-k="elektrik">Işık ve elektrik</a></li><li><a href="#" data-k="sintine">Sintine pompaları</a></li></ul></div><div class="kat"><h3><a href="#" data-k="bakim guvenlik">Bakım ve güvenlik</a></h3><ul><li><a href="#" data-k="bakim">Temizlik ve bakım</a></li><li><a href="#" data-k="guvenlik">Can güvenliği</a></li></ul></div><div class="kat"><h3><a href="#" data-k="dumen">Dümen ve kumanda</a></h3></div><div class="kat"><h3><a href="#" data-k="balik">Olta ve balıkçılık</a></h3></div></div></section>
+<section class="markalar sar"><h2>Markalar</h2><ul><li><a href="#" data-marka="Mercury" aria-label="Mercury ürünleri" style="background-position:0.000% 50%"></a></li><li><a href="#" data-marka="Tohatsu" aria-label="Tohatsu ürünleri" style="background-position:7.692% 50%"></a></li><li><a href="#" data-marka="Tomking" aria-label="Tomking ürünleri" style="background-position:15.385% 50%"></a></li><li><a href="#" data-marka="ePropulsion" aria-label="ePropulsion ürünleri" style="background-position:23.077% 50%"></a></li><li><a href="#" data-marka="Torqeedo" aria-label="Torqeedo ürünleri" style="background-position:30.769% 50%"></a></li><li><a href="#" data-marka="Highfield" aria-label="Highfield ürünleri" style="background-position:46.154% 50%"></a></li><li><a href="#" data-marka="Joker" aria-label="Joker ürünleri" style="background-position:61.538% 50%"></a></li><li><a href="#" data-marka="X-Cape" aria-label="X-Cape ürünleri" style="background-position:69.231% 50%"></a></li><li><a href="#" data-marka="Humminbird" aria-label="Humminbird ürünleri" style="background-position:76.923% 50%"></a></li><li><a href="#" data-marka="Vitrifrigo" aria-label="Vitrifrigo ürünleri" style="background-position:84.615% 50%"></a></li><li><a href="#" data-marka="Connelly" aria-label="Connelly ürünleri" style="background-position:92.308% 50%"></a></li><li><a href="#" data-marka="Sublue" aria-label="Sublue ürünleri" style="background-position:100.000% 50%"></a></li></ul></section>
+
+
+
+<section class="yardim"><div class="sar kol">
+  <div><h2>Hangi motor, hangi bot?</h2><p>Teknenizin boyunu ve ağırlığını yazın, uygun motoru birlikte seçelim.</p><a class="dugme" href="https://wa.me/905321714864" target="_blank" rel="noopener">WhatsApp'tan yazın</a><p style="margin-top:10px">0532 171 48 64</p></div>
+  <div><h2>Yerinde görün</h2><p>Bayraklı, İzmir'deyiz. Gelmeden önce arayın, görmek istediğiniz ürünü teyit edelim.</p><a class="bag" href="tel:+902325048633">0232 504 86 33</a></div>
+  <div><h2>Parçayı bulamadınız mı?</h2><p>Eski parçanın fotoğrafını ya da üstündeki kodu gönderin, karşılığını birlikte arayalım.</p><a class="bag" href="mailto:info@atalarmakina.com">info@atalarmakina.com</a></div>
+</div></section>
+</main>
+
+<footer class="sar"><div class="alt"><div><a class="logo" href="#ust" aria-label="Atalar Marine ana sayfa"><img src="img/logo.svg" width="252" height="31" alt="Atalar Marine"></a><p style="margin-top:10px">Mansuroğlu Mah. 288 Sokak No: 31-A<br>Bayraklı, İzmir</p></div><div><h2>Alışveriş</h2><ul><li><a href="#magaza">Mağaza</a></li><li><a href="#kategoriler">Kategoriler</a></li><li><a href="#" data-sepet>Sepetim</a></li></ul></div><div><h2>Atalar Marine</h2><ul><li><a href="#" data-sayfa="Hakkımızda">Hakkımızda</a></li><li><a href="#" data-sayfa="İletişim">İletişim</a></li><li><a href="mailto:info@atalarmakina.com">info@atalarmakina.com</a></li></ul></div><div><h2>Bilgilendirme</h2><ul><li><a href="#" data-sayfa="İade ve cayma hakkı">İade ve cayma hakkı</a></li><li><a href="#" data-sayfa="Mesafeli satış sözleşmesi">Mesafeli satış sözleşmesi</a></li><li><a href="#" data-sayfa="Ön bilgilendirme formu">Ön bilgilendirme formu</a></li><li><a href="#" data-sayfa="Kişisel veriler ve çerezler">Kişisel veriler ve çerezler</a></li></ul></div></div><p class="son">© 2026 Atalar Marine. Site hazırlık aşamasındadır. Fiyatlar örnektir, sipariş vermeden önce teyit edin.</p></footer>
+<script src="ortak.js"></script>
+<script>
+const $=s=>document.querySelector(s),c=$('#cekmece');
+// mobil cekmece
+$('#ac').onclick=()=>c.showModal();$('#kapat').onclick=()=>c.close();
+c.onclick=e=>{if(e.target===c||e.target.closest('a'))c.close()};
+// sekmeler
+const S=[...document.querySelectorAll('[role=tab]')];
+const sec=b=>S.forEach(t=>{const a=t===b;t.setAttribute('aria-selected',a);t.tabIndex=a?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!a});
+S.forEach((t,i)=>{t.onclick=()=>sec(t);t.onkeydown=e=>{const y={ArrowRight:1,ArrowLeft:-1}[e.key];if(y){const h=S[(i+y+S.length)%S.length];sec(h);h.focus()}}});
+// fotograftaki urun noktasi
+const n=$('.nokta');n.onclick=()=>{const a=n.getAttribute('aria-expanded')!=='true';n.setAttribute('aria-expanded',a);$('#nk').hidden=!a};
+document.querySelectorAll('[data-marka]').forEach(a=>a.onclick=e=>{e.preventDefault();const f=$('.ara');f.querySelector('input').value=a.dataset.marka;f.requestSubmit()});
+</script>
+</body>
+</html>
