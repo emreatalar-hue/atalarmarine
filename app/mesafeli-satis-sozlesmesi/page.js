@@ -1,0 +1,16 @@
+import { sellerInfo } from '@/lib/shop.js';
+import { PAY_DAYS } from '@/lib/shop-rules.js';
+import { contractHtml } from '@/lib/legal-docs.js';
+
+export const metadata = { title: 'Mesafeli satış sözleşmesi', alternates: { canonical: '/mesafeli-satis-sozlesmesi' } };
+export const dynamic = 'force-dynamic';
+
+// Metnin tek kaynağı lib/legal-docs.js: ödeme adımında aynı metin siparişin bilgileriyle doldurulur.
+export default function DistanceSale() {
+  return (
+    <div className="pk-wrap pk-mid pk-legal">
+      <h1>Mesafeli satış sözleşmesi</h1>
+      <div dangerouslySetInnerHTML={{ __html: contractHtml({ seller: sellerInfo(), payDays: PAY_DAYS }) }} />
+    </div>
+  );
+}
