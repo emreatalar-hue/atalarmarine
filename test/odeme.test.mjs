@@ -87,3 +87,10 @@ test('sipariş kurtarma alanı AM- numarasını kabul eder; kart ödemesi dönü
   const donus = await readFile(new URL('../app/odeme/donus/route.js', import.meta.url), 'utf8');
   assert.match(donus, /window\.top\.location\.replace/);
 });
+
+test('iyzico: reddedilmiş deneme belirteç ömrü boyunca yeniden sorgulanır; sipariş bundan önce kapanmaz', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const s = await readFile(new URL('../lib/payments/index.js', import.meta.url), 'utf8');
+  assert.match(s, /status = 'basarisiz' AND created_at > now\(\) - interval '150 minutes'/);
+  assert.match(s, /a\.created_at > now\(\) - interval '3 hours'/);
+});

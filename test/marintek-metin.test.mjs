@@ -77,3 +77,37 @@ test('seçim cümleleri: her alt grup için 3 farklı, kısa cümle; aksesuara a
   const t = marintekText(product({ title: 'Masa braketi' }), variant(), 'Masa braketi', { group: 'tekne-guverte', subgroup: 'masa-ve-sandalye' });
   assert.ok(!S['tekne-guverte/masa-ve-sandalye'].cumle.some((c) => t.html.includes(c)));
 });
+
+const text1 = (p, place, name = p.title) => marintekText({ props: [], desc: [], brand: '', ...p }, variant(p.v || {}), name, place);
+
+test('kitap: dil, sayfa, kapak ve basım yılı Türkçe yazılır; İngilizce künye ve montaj öğüdü çıkmaz', async () => {
+  const p = { title: 'Going Foreign', desc: ['Going Foreign', 'Barry Pickthall, Adlard Coles Nautical (2010) - 144 pages - Paperback'] };
+  const t = text1(p, { group: 'tekne-kitap', subgroup: 'ingilizce' });
+  assert.match(t.html, /İngilizcedir, basım yılı 2010\. 144 sayfadır ve karton kapaklıdır\./);
+  assert.doesNotMatch(t.html, /pages|Paperback|montaj/i);
+  const { toMarintekItem, realBrand } = await import('../lib/sync/marintek.js');
+  const page = (title) => ({ title, brand: realBrand('Kitap'), url: 'https://marintek.store/tr/urun/x/', variants: [{ sku: '1', attrs: [] }] });
+  const name = (title) => toMarintekItem(page(title), page(title).variants[0], 5, { place: { group: 'tekne-kitap', subgroup: 'ingilizce' } });
+  assert.deepEqual([name('Going Foreign').name, name('Going Foreign').brand], ['Going Foreign, kitap', null]);
+  assert.equal(name('Crewing: Around The World Crewing: Around The World').name, 'Crewing: Around The World, kitap');
+  assert.equal(realBrand('Yerli Üretim'), '');
+});
+
+test('öğüt ürünün türüne uyar: usturmaça halatına basınç, kelepçeye Waterlock, elastik halata yakma öğüdü verilmez', () => {
+  const many = (p, place) => Array.from({ length: 30 }, (_, i) => text1({ ...p, v: { sku: `K${i}` } }, place).html).join(' ');
+  assert.doesNotMatch(many({ title: 'Usturmaça halatı' }, { group: 'tekne-guverte', subgroup: 'usturmaca-ve-ekipmani' }), /basın[cç]/i);
+  assert.doesNotMatch(many({ title: 'Eurocover usturmaça kılıfı' }, { group: 'tekne-guverte', subgroup: 'usturmaca-ve-ekipmani' }), /basın[cç]/i);
+  assert.doesNotMatch(many({ title: 'AISI 316 paslanmaz çelik kelepçe' }, { group: 'tekne-motor-aksami', subgroup: 'egzoz-sistemi' }), /Waterlock/i);
+  assert.doesNotMatch(many({ title: 'Elastik halat' }, { group: 'tekne-guverte', subgroup: 'halat' }), /yakın/);
+  assert.doesNotMatch(many({ title: 'Rapid Coat renkli saten vernik' }, { group: 'tekne-boya-bakim', subgroup: 'vernik' }), /arasında hafif zımpara/);
+  assert.doesNotMatch(many({ title: 'Şişme botlar için taşıma tekerleği' }, { group: 'sisme-bot', subgroup: 'ekipman' }), /hypalon|Pompa/);
+  assert.match(text1({ title: 'ALEPH. Tamburlu model', brand: 'Quick' }, { group: 'tekne-demirleme-rihtim', subgroup: 'irgat' }).html, /ırgat/);
+});
+
+test('aynı güç iki kez, harf adlı ölçü hiç yazılmaz; 24 V çeşitte sayfanın 12 V satırı alınmaz', () => {
+  const t = text1({ title: 'HECTOR. Tambursuz model', props: [['Motor Gücü', '700W'], ['Voltaj', '12V']], v: { attrs: [['Watt', '700'], ['Volt', '24']] } }, { group: 'tekne-demirleme-rihtim', subgroup: 'irgat' });
+  assert.match(t.html, /motor gücü 700 W/);
+  assert.doesNotMatch(t.html, /, gücü/);
+  assert.ok(!t.specs.some(([k]) => k === 'Voltaj'));
+  assert.doesNotMatch(text1({ title: 'Kauçuk egzoz çıkışı', v: { attrs: [['A Ø (mm)', '97']] } }, { group: 'tekne-motor-aksami', subgroup: 'egzoz-sistemi' }).html, / a çapı/);
+});

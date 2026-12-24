@@ -71,6 +71,9 @@ export default async function OrderPage({ params, searchParams }) {
   const kart = o.method === 'kart';
   const waiting = unpaid && !kart;
   const attempt = kart && unpaid ? await lastAttempt(o.id).catch(() => null) : null;
+  // Ödeme ekranından yeni dönüldü, sonuç henüz gelmedi: ikinci ödemeye yönlendirilmez (yarım saat sonra yeniden denenebilir).
+  const bekleyen = Boolean(odeme) && attempt?.status === 'basladi' && Date.now() - new Date(attempt.created_at).getTime() < 30 * 60_000;
+  const yenileHref = `?${typeof k === 'string' && k ? `k=${encodeURIComponent(k)}&` : ''}odeme=1`;
   const payHref = `/odeme/kart/${encodeURIComponent(o.orderNo)}${typeof k === 'string' && k ? `?k=${encodeURIComponent(k)}` : ''}`;
   const payBy = waiting ? payByText(o.createdAt) : '';
   const c = o.customer || {};
@@ -113,14 +116,17 @@ export default async function OrderPage({ params, searchParams }) {
           <h2 id="pk-card-title">Kartla ödeme</h2>
           {attempt?.status === 'inceleme' ? (
             <p role="status">Ödemeniz ödeme kuruluşunun incelemesinde. Sonuç bu sayfada görünür; yeniden ödeme yapmayın.</p>
+          ) : attempt?.status === 'odendi' ? (
+            <p role="status">Bu sipariş için kart ödemeniz bize ulaştı; siparişinizin durumunu kontrol ediyoruz. Yeniden ödeme yapmayın.</p>
           ) : attempt?.status === 'basarisiz' ? (
             <p className="pk-error" role="alert">Ödeme tamamlanamadı; kartınızdan tahsilat yapılmadı. Yeniden deneyebilir ya da başka bir kart kullanabilirsiniz.</p>
-          ) : odeme ? (
+          ) : bekleyen ? (
             <p role="status">Ödeme sonucu bekleniyor. Ödemeyi tamamladıysanız sayfayı bir dakika sonra yenileyin; yeniden ödeme yapmayın.</p>
           ) : (
             <p>Bu siparişin ödemesi henüz tamamlanmadı. Ödenecek tutar: <strong>{priceText(o.total)}</strong>. 24 saat içinde ödenmeyen sipariş kapanır.</p>
           )}
-          {attempt?.status !== 'inceleme' && cardProvider() && <p><a className="pk-btn" href={payHref}>{attempt?.status === 'basarisiz' ? 'Yeniden dene' : 'Ödemeye geç'}</a></p>}
+          {bekleyen && <p><a className="pk-btn" href={yenileHref}>Sayfayı yenile</a></p>}
+          {!bekleyen && !['inceleme', 'odendi'].includes(attempt?.status) && cardProvider() && <p><a className="pk-btn" href={payHref}>{attempt?.status === 'basarisiz' ? 'Yeniden dene' : 'Ödemeye geç'}</a></p>}
         </section>
       )}
 

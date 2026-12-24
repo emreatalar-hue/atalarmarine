@@ -4,7 +4,7 @@ import { adminState, adminMfaRequired } from '@/lib/auth.js';
 import { query, one } from '@/lib/db.js';
 import { sameOrigin, readJson, audit } from '@/lib/security.js';
 import { parseRule, ipMatches } from '@/lib/ip.js';
-import { setOrderStatus } from '@/lib/shop.js';
+import { setOrderStatus, markRefunded } from '@/lib/shop.js';
 import { STATUS, ORDER_NO_RE } from '@/lib/shop-rules.js';
 import { answerQuestion, hideQuestion, markQuoteHandled, setQuoteStatus } from '@/lib/engage.js';
 import { createCoupon, setCouponActive } from '@/lib/coupons.js';
@@ -75,6 +75,15 @@ export async function POST(request, { params }) {
     if (r.invalid) return fail(409, 'Bu durum değişikliği yapılamaz. Sayfayı yenileyin.');
     audit('order_status', { kind: 'admin', id: st.admin.id, ip: st.ip, meta: { orderNo, status } });
     return NextResponse.json({ ok: true, status: r.status, statusLabel: STATUS[r.status] });
+  }
+
+  // Fazla ödeme sanal POS panelinden iade edildi.
+  if (action === 'order-refunded') {
+    const orderNo = String(body.orderNo || '');
+    if (!ORDER_NO_RE.test(orderNo)) return fail(400, 'Geçersiz istek.');
+    if (!(await markRefunded(orderNo))) return fail(404, 'Bu siparişte iade bekleyen ödeme yok; sayfayı yenileyin.');
+    audit('order_refunded', { kind: 'admin', id: st.admin.id, ip: st.ip, meta: { orderNo } });
+    return NextResponse.json({ ok: true });
   }
 
   // Ürün soruları: cevaplayıp yayınlama ya da gizleme.

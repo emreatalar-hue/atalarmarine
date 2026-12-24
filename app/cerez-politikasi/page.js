@@ -21,6 +21,8 @@ const STORAGE = [
   ['pk_cart_v1', 'Sepetinizdeki ürünlerin kodları ve adetleri. Fiyat ve stok her seferinde sunucudan alınır.'],
   ['pk_compare_v1', 'Karşılaştırma listenize eklediğiniz ürünlerin adresleri.'],
   ['pk_fav_v1', 'Üye girişi yapmadan favorilere eklediğiniz ürünlerin kimlikleri. Giriş yaptığınızda hesabınıza taşınır.'],
+  ['pk_chips_open', 'Ürün listesinde filtre düğmelerinin açık ya da kapalı bırakıldığı bilgisi.'],
+  ['pk_fav_rn', 'Favorilerinizdeki yenilenmiş ürün kayıtlarının bu oturumda denetlendiği bilgisi; sekme kapanınca silinir.'],
   ['pk_remind_v1', 'Yalnız ödeme sayfasında sepet hatırlatması kutusunu işaretlediyseniz: rastgele bir belirteç ve kaydın tarihi (hatırlatma kaydınızı güncellemek ya da kutuyu kaldırınca silmek için). E-posta adresiniz burada tutulmaz.'],
 ];
 

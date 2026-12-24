@@ -49,12 +49,25 @@ function Row({ o }) {
     }
     setBusy(false);
   }
+  async function refunded() {
+    if (!window.confirm(`${o.orderNo}: fazla tutarı sanal POS panelinden iade ettiniz mi?`)) return;
+    setBusy(true);
+    setError('');
+    try {
+      const r = await (await fetch('/api/admin/order-refunded', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ orderNo: o.orderNo }) })).json();
+      if (r.ok) setState({ ...state, overpaid: false });
+      else setError(r.error || 'Güncellenemedi.');
+    } catch {
+      setError('Sunucuya ulaşılamadı.');
+    }
+    setBusy(false);
+  }
   const c = o.customer || {};
   return (
     <details className="pk-order">
       <summary>
         <strong>{o.orderNo}</strong> · {new Date(o.createdAt).toLocaleString('tr-TR', { timeZone: 'Europe/Istanbul', dateStyle: 'short', timeStyle: 'short' })} · {c.name} · <strong>{priceText(o.total)}</strong> · <span className={`pk-st pk-st-${state.status}`}>{state.statusLabel}</span>
-        {o.overpaid && <> <span className="pk-st pk-warn">İade gerekli: fazla ödeme</span></>}
+        {state.overpaid && <> <span className="pk-st pk-warn">İade gerekli: fazla ödeme</span></>}
         {o.receipts?.length > 0 && <> <span className="pk-st pk-st-dekont">Dekont yüklendi</span></>}
       </summary>
       <div className="pk-order-body">
@@ -69,7 +82,8 @@ function Row({ o }) {
             {' · '}<strong>Toplam {priceText(o.total)}</strong>
           </p>
         )}
-        <p>Ödeme: <strong>{o.method === 'kart' ? 'Kredi / banka kartı' : 'Havale / EFT'}</strong>{o.overpaid && <span className="pk-warn"> · DİKKAT: iptal edilmiş ya da zaten ödenmiş siparişe kartla ödeme geldi; sanal POS panelinden iade edin.</span>}</p>
+        <p>Ödeme: <strong>{o.method === 'kart' ? 'Kredi / banka kartı' : 'Havale / EFT'}</strong>{state.overpaid && <span className="pk-warn"> · DİKKAT: iptal edilmiş ya da zaten ödenmiş siparişe kartla ödeme geldi; sanal POS panelinden iade edin.</span>}</p>
+        {state.overpaid && <p><button type="button" className="pk-btn is-ghost" disabled={busy} onClick={refunded}>İade edildi</button></p>}
         <Receipts list={o.receipts} orderNo={o.orderNo} />
         <p>{c.phone} · {c.email}<br />{c.address}, {c.district} / {c.city}</p>
         {c.invoice === 'kurumsal' && <p>Fatura: {c.company} · {c.taxOffice} · {c.taxNo}</p>}

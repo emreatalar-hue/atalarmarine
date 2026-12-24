@@ -17,7 +17,8 @@ import { isQuoteOnly, quoteWhatsapp, quoteWhatsappText, shownCode, QUOTE_LABEL, 
 import { CompareToggle } from '@/components/Compare.js';
 import { FavToggle } from '@/components/Favorites.js';
 import { publicQuestions } from '@/lib/engage.js';
-import { productMetaDescription } from '@/lib/meta.js';
+import { productPageDescription } from '@/lib/meta.js';
+import { one } from '@/lib/db.js';
 import { isShippingExtra, handlingText } from '@/lib/shipping.js';
 import Carriers from '@/components/Carriers.js';
 import { carrierLogos } from '@/lib/carrier-logos.js';
@@ -47,6 +48,10 @@ const load = (slug) => (/^[a-z0-9-]{1,160}$/.test(slug) ? productBySlug(slug) : 
 
 const brandOf = (x, p) => (x.slug ? x.brand : p.brand) || '';
 
+// Aynı başlığı taşıyan başka görünür ürün var mı (Marintek'te onlarca "Menteşe" vardır)? Varsa <title>'a ürün kodu eklenir.
+const titleOf = (p) => (typeof p.meta?.seoTitle === 'string' && p.meta.seoTitle ? p.meta.seoTitle : p.name);
+const sameTitle = (p) => one("SELECT 1 AS x FROM products WHERE id <> $1 AND NOT pending AND lower(coalesce(nullif(meta->>'seoTitle', ''), name)) = lower($2) LIMIT 1", [p.id, titleOf(p)]).then(Boolean, () => true);
+
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const p = await load(slug);
@@ -54,10 +59,12 @@ export async function generateMetadata({ params }) {
   // Sayfadaki openGraph kök düzendekinin yerine geçer (birleştirilmez): site bilgileri burada yeniden verilir.
   // Ürün fotoğrafı yoksa sitenin paylaşım görseline düşülür; boş liste görseli tamamen siler.
   const image = p.images?.[0] || { url: '/opengraph-image.png', width: 1200, height: 630, alt: 'Atalar Marine: motor, bot ve tekne malzemeleri' };
-  const description = productMetaDescription(p);
+  const quote = isQuoteOnly(p);
+  const description = productPageDescription({ ...p, name: quote ? titleOf(p) : p.name, quote, code: shownCode(p) });
+  const code = (await sameTitle(p)) ? shownCode(p) : '';
   return {
     // Teklif kataloğunda SEO başlığı verilmişse o kullanılır (products.meta.seoTitle).
-    title: productTitle(typeof p.meta?.seoTitle === 'string' && p.meta.seoTitle ? p.meta.seoTitle : p.name, p.price), // uzunsa site eki atılır (lib/seo.js)
+    title: productTitle(titleOf(p), p.price, code), // uzunsa site eki atılır (lib/seo.js)
     description,
     alternates: { canonical: `/urun/${p.slug}` },
     openGraph: { type: 'website', siteName: SITE_NAME, locale: 'tr_TR', url: `/urun/${p.slug}`, title: p.name, description, images: [image] },

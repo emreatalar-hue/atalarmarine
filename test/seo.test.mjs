@@ -154,3 +154,17 @@ test('site haritası, canonical ve 404 kaynakta doğru', () => {
   }
   assert.match(read('app/urun/[slug]/page.js'), /notFound\(\)/, 'olmayan ürün 404');
 });
+
+test('ürün meta açıklaması ürüne özgüdür: tam ad + kod + özet, fiyat rakamı yok; aynı adlı üründe başlığa kod eklenir', async () => {
+  const { productPageDescription } = await import('../lib/meta.js');
+  const { productTitle } = await import('../lib/seo.js');
+  const p = { name: 'Osculati Menteşe', sku: '3835650', short_html: '<p>Osculati menteşe: boyu 60 mm, eni 40 mm.</p>' };
+  const a = productPageDescription(p);
+  assert.ok(a.startsWith('Osculati Menteşe (3835650). Boyu 60 mm, eni 40 mm. KDV dahil fiyat, stok durumu ve teknik özellikler.'), a);
+  assert.ok(a.length >= 110 && a.length <= 160, String(a.length));
+  assert.notEqual(a, productPageDescription({ ...p, sku: '3835651' }));
+  assert.match(productPageDescription({ name: 'Yamaha F20 Motor', sku: 'YAMAHA-F20', code: 'Yamaha F20', quote: true, short_html: '' }), /fiyat teklifi/i);
+  assert.ok(productPageDescription({ name: 'Lamba', sku: '1', short_html: `<p>${'uzun metin '.repeat(60)}</p>` }).length <= 160);
+  assert.equal(productTitle('Osculati Menteşe', 0, '3835650'), 'Osculati Menteşe (3835650)');
+  assert.equal(productTitle('Kilit (3835650)', 0, '3835650'), 'Kilit (3835650)');
+});

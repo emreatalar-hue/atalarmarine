@@ -39,7 +39,7 @@ export default function ReturnsPage() {
 
       <h2 id="cayma-hakki">Cayma hakkı</h2>
       <p>6502 sayılı Tüketicinin Korunması Hakkında Kanun ve Mesafeli Sözleşmeler Yönetmeliği uyarınca, ürünü teslim aldığınız tarihten itibaren <strong>{WITHDRAWAL_DAYS} gün</strong> içinde herhangi bir gerekçe göstermeden ve cezai şart ödemeden sözleşmeden cayabilirsiniz. Cayma hakkını, siparişin verildiği andan ürünün teslimine kadar olan sürede de kullanabilirsiniz. Siparişinizdeki ürünler ayrı ayrı teslim edilirse cayma süresi son ürünün, birden fazla parçadan oluşan üründe ise son parçanın teslim alındığı tarihten itibaren başlar.</p>
-      <p>Siparişler, ödemeniz onaylandıktan sonra <span className="am-nowrap">{SHIP_WITHIN}</span> içinde kargoya verilir; teslimat her hâlükârda siparişin bize ulaştığı tarihten itibaren {MAX_DELIVERY_DAYS} günü aşmaz. Henüz ödemesini yapmadığınız bir siparişten vazgeçtiyseniz ödeme yapmamanız yeterlidir: {PAY_DAYS} gün içinde ödemesi yapılmayan siparişler iptal edilebilir. Dilerseniz bize yazarak hemen iptal ettirebilirsiniz.</p>
+      <p>Siparişler, ödemeniz onaylandıktan sonra <span className="am-nowrap">{SHIP_WITHIN}</span> içinde kargoya verilir; teslimat her hâlükârda siparişin bize ulaştığı tarihten itibaren {MAX_DELIVERY_DAYS} günü aşmaz. Henüz ödemesini yapmadığınız bir siparişten vazgeçtiyseniz ödeme yapmamanız yeterlidir: havale / EFT siparişinde {PAY_DAYS} gün, kartlı siparişte 24 saat içinde ödemesi yapılmayan siparişler iptal edilebilir. Dilerseniz bize yazarak hemen iptal ettirebilirsiniz.</p>
 
       <h2 id="nasil">Cayma hakkı nasıl kullanılır?</h2>
       <ol className="pk-steps">

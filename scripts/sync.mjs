@@ -19,10 +19,13 @@ const istanbulDay = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Eu
 const stamp = () => new Date().toISOString();
 
 async function run() {
+  let failed = false;
   try {
     const r = await syncAll((m) => console.log(`[sync ${stamp()}] ${m}`));
     if (r?.skipped) console.log(`[sync ${stamp()}] ${r.skipped}`);
+    failed = Boolean(r?.skipped || r?.failed?.length);
   } catch (err) {
+    failed = true;
     console.error(`[sync ${stamp()}] ${err.message}`);
   }
   // Eşitleme başarısız olsa da elle yazılmış açıklamalar uygulanır.
@@ -55,6 +58,7 @@ async function run() {
   } catch (err) {
     console.error(`[sync ${stamp()}] teklif fotoğraf kapısı: ${err.message}`);
   }
+  return !failed;
 }
 
 // marintek.store tam taraması (~90 dk, sırayla ve aralıklı); eşitlemeden bağımsız kendi kilidiyle çalışır, bitince eşitleme çağrılır.
@@ -71,11 +75,16 @@ if (once) {
   await pool().end();
 } else {
   let running = false;
+  // Bir kaynağa ulaşılamazsa 20 dakika sonra yeniden denenir (en çok 6 kez üst üste).
+  let retryAt = 0;
+  let retries = 0;
   const guarded = async () => {
     if (running) return;
     running = true;
     try {
-      await run();
+      const ok = await run();
+      retries = ok ? 0 : retries + 1;
+      retryAt = !ok && retries <= 6 ? Date.now() + 20 * 60_000 : 0;
     } catch (err) {
       console.error(`[sync ${stamp()}] ${err.message}`);
     } finally {
@@ -92,7 +101,8 @@ if (once) {
   };
   const tick = () => {
     const due = dueSlots();
-    if (!due.length || running) return;
+    if (running || (!due.length && !(retryAt && Date.now() >= retryAt))) return;
+    if (due.length) retries = 0;
     mark(due);
     guarded();
   };

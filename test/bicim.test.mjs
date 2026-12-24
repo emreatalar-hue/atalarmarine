@@ -48,6 +48,9 @@ test('ekler ve ürün türü', () => {
   assert.equal(baslikTuru('Masa braketi', ['masa']), 'masa braketi', 'masa braketi masa değildir');
   assert.equal(baslikTuru('Seyir fenerleri'), 'seyir feneri');
   assert.equal(baslikTuru('Vetus Firenze'), null);
+  for (const t of ['acil durum merdiveni', 'acil durum anahtarı', 'ilk yardım çantası', 'çöp torbası braketi', 'su altı dürbünü', 'su seviyesi göstergesi', 'fırın ön camı']) assert.equal(baslikTuru(`3 basamaklı ${t}`), t);
+  assert.equal(baslikTuru('Eno - 55036 Tutacak düğmesi', [], 'Eno'), 'tutacak düğmesi');
+  assert.deepEqual([tamlayan('sintine süzgeç'), tamlayan('elektro-valf'), tamlayan('sintine süzgeci')], ['sintine süzgecin', 'elektro-valfin', 'sintine süzgecinin']);
 });
 
 test('sualtiscooter adları', async () => {
@@ -76,4 +79,33 @@ test('T-Top güverteye yerleşir; bot, kürek, oturak ve gölgelik yerinde kalı
   assert.equal(placeByName(other, 'T-Top kamış yuvası'), other);
   for (const n of ['Bot küreği, alüminyum', 'Alüminyum oturak', 'Bot gölgeliği alüminyum', 'Şişme botlar için teleskopik tente']) assert.equal(subgroupFor('sisme-bot', n), 'ekipman', n);
   assert.equal(subgroupFor('sisme-bot', 'X-Cape Alüminyum Tabanlı Şişme Bot'), 'aluminyum');
+});
+
+test('"Diş Ø" yazım hatası: iç çap varsa ya da mm ise "Dış Ø"; gerçek diş ölçüsü kalır', () => {
+  const key = (v, extra = []) => bicimUrun({ props: extra, variants: [{ sku: '1', attrs: [['Diş Ø', v]] }] }).variants[0].attrs[0][0];
+  assert.equal(key('28mm', [['İç Ø', '19mm']]), 'Dış Ø');
+  assert.equal(key('1 5/16“ (33.3 mm)', [['İç Ø', '1“']]), 'Dış Ø');
+  assert.equal(key('50mm'), 'Dış Ø');
+  assert.equal(key('1 1/2“'), 'Diş Ø');
+  assert.equal(key('1/4“ NPT'), 'Diş Ø');
+});
+
+test('boşluklu kesme birleşir; kaynak yazım hataları düzelir', async () => {
+  const want = { "8 'li paket": "8'li paket", '3 kg’ lık tüp': "3 kg'lık tüp", '35 mm’ ye kadar': "35 mm'ye kadar", '1100 kg´ kadar': "1100 kg'a kadar", '1 bar´ da': "1 bar'da" };
+  for (const [a, b] of Object.entries(want)) assert.equal(bicimMetin(a), b);
+  const { fixTypos } = await import('../lib/sync/marintek-store.js');
+  assert.deepEqual(fixTypos({ slug: 'ruzgar', a: 'Butan/Propan 28-30 Bar', b: 'rüzgar imkanı', c: 'Kavelata ve kavelata', d: 'ampreraj', e: 'Kurtağızı' }), { slug: 'ruzgar', a: 'Butan/Propan 28-30 mbar', b: 'rüzgâr imkânı', c: 'Kavaleta ve kavaleta', d: 'amperaj', e: 'Kurtağzı' });
+});
+
+test('elle yazılmış metinlerde yazım birliği; ağır motorda "tek kişi" denmez', async () => {
+  const { readFileSync, readdirSync } = await import('node:fs');
+  const dir = new URL('../data/urun-metin/', import.meta.url);
+  for (const f of readdirSync(dir).filter((x) => x.endsWith('.json'))) {
+    const t = readFileSync(new URL(f, dir), 'utf8');
+    for (const re of [/kavelata/i, /rüzgar/i, /imkan/i, /\d ?lt\/dak/i, /otomotiv/i]) assert.doesNotMatch(t, re, `${f} ${re}`);
+  }
+  for (const m of JSON.parse(readFileSync(new URL('../data/marine-outboards.json', import.meta.url), 'utf8'))) {
+    const kg = Number(/[\d,]+/.exec(m.specs?.['Ağırlık'] || '')?.[0].replace(',', '.'));
+    if (/tek kişi/.test(m.description)) assert.ok(kg < 40, `${m.brand} ${m.code}: ${kg} kg`);
+  }
 });
