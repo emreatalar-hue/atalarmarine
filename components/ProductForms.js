@@ -47,9 +47,16 @@ function useSubmit(url, build) {
   return [state, onSubmit];
 }
 
-/** Ürün sayfası, fiyat kutusunun altı: stokta yoksa "Stoğa gelince haber ver", stoktaysa "Fiyatı düşünce haber ver". */
-export function AlertForm({ slug, inStock }) {
+/**
+ * Ürün sayfası, fiyat kutusu: stokta yoksa "Stoğa gelince haber ver", stoktaysa "Fiyatı düşünce haber ver".
+ * main: stokta olmayan ürünün sayfasında büyük ana düğme "Gelince haber ver" (yapışık çubuk da bunu açar; components/StickyBuy.js).
+ */
+export function AlertForm({ slug, inStock, main = false }) {
   const [open, setOpen] = useState(false);
+  const form = useRef(null);
+  useEffect(() => {
+    if (open && main) form.current?.querySelector('input[name="email"]')?.focus();
+  }, [open, main]);
   const [state, onSubmit] = useSubmit('/api/forms/bildirim', (f) => ({ slug, email: f.email }));
   const label = inStock ? 'Fiyatı düşünce haber ver' : 'Stoğa gelince haber ver';
   if (state.done) {
@@ -60,6 +67,7 @@ export function AlertForm({ slug, inStock }) {
       </div>
     );
   }
+  if (!open && main) return <button type="button" className="pk-btn ur-haber" aria-expanded="false" onClick={() => setOpen(true)}>Gelince haber ver</button>;
   if (!open) {
     return (
       <p className="pk-meta pk-b2b">
@@ -68,7 +76,7 @@ export function AlertForm({ slug, inStock }) {
     );
   }
   return (
-    <form className="pk-form pk-alertbox" onSubmit={onSubmit}>
+    <form ref={form} className="pk-form pk-alertbox" onSubmit={onSubmit}>
       <strong>{label}</strong>
       <Honeypot />
       <label>E-posta<input name="email" type="email" autoComplete="email" required maxLength={254} /></label>

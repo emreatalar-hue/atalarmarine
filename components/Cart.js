@@ -259,7 +259,7 @@ export function CartView({ updated = false, logos = {} }) {
 export const CITIES = ['Adana','Adıyaman','Afyonkarahisar','Ağrı','Aksaray','Amasya','Ankara','Antalya','Ardahan','Artvin','Aydın','Balıkesir','Bartın','Batman','Bayburt','Bilecik','Bingöl','Bitlis','Bolu','Burdur','Bursa','Çanakkale','Çankırı','Çorum','Denizli','Diyarbakır','Düzce','Edirne','Elazığ','Erzincan','Erzurum','Eskişehir','Gaziantep','Giresun','Gümüşhane','Hakkari','Hatay','Iğdır','Isparta','İstanbul','İzmir','Kahramanmaraş','Karabük','Karaman','Kars','Kastamonu','Kayseri','Kilis','Kırıkkale','Kırklareli','Kırşehir','Kocaeli','Konya','Kütahya','Malatya','Manisa','Mardin','Mersin','Muğla','Muş','Nevşehir','Niğde','Ordu','Osmaniye','Rize','Sakarya','Samsun','Şanlıurfa','Siirt','Sinop','Şırnak','Sivas','Tekirdağ','Tokat','Trabzon','Tunceli','Uşak','Van','Yalova','Yozgat','Zonguldak'];
 
 // saved (yalnız üye): { addresses: [{ id, isDefault, name, phone, city, district, address }], invoice: { invoice, company, taxOffice, taxNo } | null }
-export function CheckoutForm({ card = false, bank = true, me, open = true, logos = {}, seller, saved = null, remind = false }) {
+export function CheckoutForm({ card = false, bank = true, coupons = true, me, open = true, logos = {}, seller, saved = null, remind = false }) {
   const [method, setMethod] = useState(card ? 'kart' : 'havale');
   const { items, ready, rename } = useCart();
   const [coupon, setCoupon] = useState(''); // sunucuya gönderilen kod; indirimi sunucu hesaplar
@@ -527,7 +527,7 @@ export function CheckoutForm({ card = false, bank = true, me, open = true, logos
       <aside className="pk-summary-box">
         <h2>Sipariş özeti</h2>
         <Lines q={q} editable={false} />
-        <form
+        {coupons && <form
           className="pk-coupon"
           onSubmit={(e) => {
             e.preventDefault();
@@ -542,7 +542,7 @@ export function CheckoutForm({ card = false, bank = true, me, open = true, logos
           </div>
           {coupon && q.coupon && <p className="pk-coupon-ok" role="status">{q.coupon} kodu uygulandı. <button type="button" className="pk-link" onClick={() => { setCoupon(''); setCode(''); }}>Kaldır</button></p>}
           {coupon && q.couponError && <p className="pk-error" role="alert">{q.couponError} Kupon uygulanmadı; aşağıdaki toplam indirimsizdir. <button type="button" className="pk-link" onClick={() => { setCoupon(''); setCode(''); }}>Temizle</button></p>}
-        </form>
+        </form>}
         <Totals q={q} />
         {/* Özetteki düğme soldaki sipariş formunu gönderir (form özniteliği): eksik alan ya da onay varsa tarayıcı o alana götürür. */}
         {error && <p className="pk-error pk-summary-error">{error}</p>}

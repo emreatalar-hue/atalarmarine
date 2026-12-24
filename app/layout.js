@@ -81,7 +81,7 @@ export default async function RootLayout({ children }) {
           <div className="pk-wrap">
             {seller.mobile && <a href={waHref(seller.mobile)} target="_blank" rel="noopener noreferrer">WhatsApp<span className="am-wide-only">: {seller.mobile}</span></a>}
             {seller.phone && <a className="am-wide-only" href={telHref(seller.phone)}>Telefon: {seller.phone}</a>}
-            <span className="am-strip-end"><span className="am-wide-only">KDV dahil fiyat, </span>{thresholdText()} ve üzeri<span className="am-wide-only"> ürünlerde</span> kargo ücretsiz</span>
+            <span className="am-strip-end"><span className="am-wide-only">KDV dahil fiyat, </span>{thresholdText()} ve üzeri ürünlerde kargo ücretsiz</span>
           </div>
         </div>
         <header className="pk-header">

@@ -321,13 +321,13 @@ input[type=checkbox],input[type=radio]{width:20px;height:20px;margin:0;flex:none
   /* Dar ekranda sıra: kapak, ne sattığımız ve mağaza düğmesi, sonra günün bölümleri. */
   .am-slide .am-cover-days{display:none}.am-cover-days.is-below{display:block;margin-top:8px}
   .am-cover-facts{padding:16px 20px;background:var(--pk-ink)}.am-cover-buy{flex-direction:column;align-items:flex-start;gap:16px}
-  .am-cover{aspect-ratio:1/1.02}.am-cover>img{height:118%;object-position:62% 0}
+  .am-cover{aspect-ratio:1/.92}.am-cover>img{height:118%;object-position:62% 0}
   .am-cover-w{inset:6cqw auto auto 5cqw;text-align:left;font-size:24.5cqw;line-height:.86;white-space:normal}
   .am-cover-w span:first-child{display:block;width:min-content}
   .am-cover-days a{min-height:54px;font-size:22px;border-bottom:1px solid var(--pk-line)}.am-cover-days li:last-child a{border:0}
   .am-cover-facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:12px;font-size:14px}.am-cover-facts strong{font-size:20px}
   .am-slider-nav{flex-wrap:nowrap}.am-slider-nav ul{gap:0 14px}.am-slider-nav ul button{font-size:14px}.am-slider-nav>div .am-slider-ico:not(:first-child){display:none}
-  .am-cover-note{grid-template-columns:1fr;padding:24px 20px}.am-cover-note .am-btn{justify-self:start}
+  .am-cover-note{grid-template-columns:1fr;align-content:center;gap:12px;padding:14px 20px}.am-cover-note p{font-size:17px;line-height:1.4}.am-cover-note .am-btn{justify-self:start}
   .am-day figure,.am-day .am-txt,#sabah .am-txt,#sabah .am-wide,#sualti .am-big,#sualti .am-txt,#sualti .am-small-photo,#aksam .am-wide,#aksam .am-tall,#aksam .am-txt,#oglen .am-big,#oglen .am-txt{grid-column:1/-1;grid-row:auto;padding-inline:0}
   #sabah .am-wide{margin-inline:calc(-1*var(--kenar))}#sabah .am-wide img{aspect-ratio:1.35;object-position:62% 50%}#sabah figcaption{padding-inline:var(--kenar)}
   #oglen .am-big{order:-1;margin-inline:calc(-1*var(--kenar))}#oglen .am-txt,#sualti .am-txt{margin-top:28px}
@@ -1033,3 +1033,6 @@ body:has(.pk-cc)::after{content:"";display:block;height:48px}
 .pk-line-main>a{display:inline-flex;align-items:center;min-height:44px}
 .am-var-l a{display:inline-flex;align-items:center;justify-content:center;min-width:44px}
 .pk-cmp-page p+a.pk-btn,.pk-cmp-page p+p .pk-btn{margin-top:12px}
+@media (max-width:420px){.pk-strip .pk-wrap{gap:0 10px;font-size:14px}}
+.am-spot figcaption a{color:inherit;text-underline-offset:3px}
+.pk-dept>a.pk-dept-btn{min-width:44px;justify-content:center}

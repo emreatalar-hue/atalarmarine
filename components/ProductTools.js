@@ -65,3 +65,18 @@ export function AddOne({ sku, name, info, ga }) {
     </>
   );
 }
+
+/**
+ * Teknik tablolar: geniş ekranda hep açık; dar ekranda, değerleri zaten hızlı özelliklerde yazıyorsa (fold) "Tüm teknik özellikler" düğmesinin
+ * altında katlanır. İçerik her zaman HTML'dedir; JS kapalıyken ve yazdırırken açık görünür (urun.css).
+ */
+export function SpecFold({ fold = true, children }) {
+  const [open, setOpen] = useState(false);
+  if (!fold) return children;
+  return (
+    <div className={`ur-katla ${open ? 'is-acik' : ''}`}>
+      <button type="button" className="ur-katla-d" aria-expanded={open} aria-controls="teknik-tablolar" onClick={() => setOpen((v) => !v)}>Tüm teknik özellikler</button>
+      <div id="teknik-tablolar" className="ur-katla-i">{children}</div>
+    </div>
+  );
+}

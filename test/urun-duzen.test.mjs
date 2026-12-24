@@ -65,3 +65,32 @@ test('ürün sayfasının bölümleri kararlaştırılan sırada, tek h1', () =>
   assert.deepEqual([...order].sort((a, b) => a - b), order);
   assert.equal(s.match(/<h1/g).length, 1);
 });
+
+test('çeşit tablosu: yarıdan fazlası boş sütun gizlenir, farklı fotoğraf varsa fotoğraf sütunu çıkar', async () => {
+  const { variantOptions, variantTable } = await import('../lib/variants.js');
+  const row = (cells, thumb = 'a') => ({ cells, thumb });
+  const t = variantTable({ keys: ['Boy', 'Renk', 'Yük'], rows: [row(['1', '', '']), row(['2', 'Mavi', '']), row(['3', '', '5']), row(['4', 'Gri', ''])] });
+  assert.deepEqual(t.keys, ['Boy', 'Renk'], 'tam yarısı boş sütun kalır');
+  assert.deepEqual(t.rows.map((r) => r.cells.length), [2, 2, 2, 2]);
+  assert.equal(t.photos, false);
+  assert.equal(variantTable({ keys: [], rows: [row([]), row([], 'b'), row([], '')] }).photos, true);
+  assert.deepEqual(variantTable({ keys: ['X'], rows: [row(['1']), row(['']), row([''])] }, 1).keys, ['X'], 'yalnız görünen satırlara bakılır');
+  const m = variantTable({ keys: ['Boy', 'Renk', 'En'], rows: [row(['1 mm', '', '']), row(['', 'Mavi', '']), row(['', '', '5'])] });
+  assert.deepEqual([m.keys, m.rows.map((r) => r.cells)], [['Ölçüler'], [['Boy: 1 mm'], ['Renk: Mavi'], ['En: 5']]], 'ölçüler kaybolmaz');
+  const fam = [1, 2].map((id) => ({ id, slug: `s${id}`, sku: `k${id}`, name: `Kilit - Boy ${id}`, price: id, inStock: true, thumb: `f${id}`, attrs: { Boy: [`${id} mm`] } }));
+  assert.deepEqual(variantOptions(fam, 1).rows.map((r) => r.thumb), ['f1', 'f2']);
+});
+
+test('satın alma alanı: teyitli teslim, stokta yok ve fiyatsız ürün kuralları', async () => {
+  const { confirmDelivery } = await import('../lib/marka-bilgi.js');
+  assert.equal(confirmDelivery({ brand: 'Highfield' }), true);
+  assert.equal(confirmDelivery({ brand: 'Sublue', name: 'Sublue Navbow' }), false);
+  const read = (f) => readFileSync(new URL(`../${f}`, import.meta.url), 'utf8');
+  const s = read('app/urun/[slug]/page.js');
+  assert.match(s, /priced && !confirm \? shipBySentence\(\)/, 'teyitli üründe tarih hesaplanmaz');
+  assert.match(s, /\{buyable && <div className="ur-odeme">/, 'stokta yoksa ödeme rozeti yok');
+  assert.match(s, /mode=\{quote \? 'teklif' : buyable \? 'sepet' : 'haber'\}/);
+  assert.match(s, /isShippingExtra\(p\.price\) \? <li className="is-ucret">Kargo \{feeText\(\)\}/, 'ücret lib/shipping.js kaynaklı');
+  const b = read('components/StickyBuy.js');
+  for (const t of ['Fiyat teklifi al', 'Gelince haber ver', 'Sepete ekle', 'WhatsApp']) assert.ok(b.includes(t), t);
+});

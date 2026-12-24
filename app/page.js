@@ -78,7 +78,6 @@ export default async function HomePage() {
   };
   const balloons = BALLOONS.filter(([, , , need]) => names[need]);
   const brandKeys = new Set(data.brands.map((b) => b.key));
-  const spot = data.brands.find((b) => b.key === 'torqeedo');
   // Marka vitrini: logosu olan satıştaki markalar, ardından en çok ürünü olan diğer markalar (yazıyla), toplam en çok 18.
   const nameOf = (k) => data.brands.find((b) => b.key === k)?.name || k;
   const logos = LOGOS.filter((k) => brandKeys.has(k)).map((k) => ({ key: k, name: nameOf(k), logo: true }));
@@ -126,7 +125,6 @@ export default async function HomePage() {
             );
           })}
         </HeroSlider>
-        <ul className="am-cover-days is-below">{DAY.map(([id, t]) => <li key={id}><a href={`#${id}`}>{t}</a></li>)}</ul>
       </section>
 
       {balloons.length > 0 && (
@@ -138,6 +136,8 @@ export default async function HomePage() {
           </ul>
         </nav>
       )}
+
+      <ul className="am-cover-days is-below pk-wrap">{DAY.map(([id, t]) => <li key={id}><a href={`#${id}`}>{t}</a></li>)}</ul>
 
       <section className="am-day" id="sabah"><div className="pk-wrap am-12">
         <figure className="am-wide"><Photo f="sabah" w={[900, 2000]} width="2000" height="800" alt="Gün doğarken teknenin iki ucunda olta atan iki balıkçı" /><figcaption>Kıçtaki motor Tohatsu.</figcaption></figure>
@@ -180,13 +180,8 @@ export default async function HomePage() {
           </div>
         </div>
         <figure className="am-spot">
-          <Photo f="yankoy" w={[800, 1494]} width="1494" height="747" sizes="(max-width: 1180px) 100vw, 66vw" alt="Torqeedo elektrikli motorla ilerleyen beyaz şişme botta iki kişi" />
-          {spot ? (
-            <details>
-              <summary aria-label="Fotoğraftaki motoru göster"><svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" strokeWidth="2.6" aria-hidden="true"><path d="M9 1v16M1 9h16" /></svg></summary>
-              <p><b>Fotoğraftaki motor Torqeedo</b><a className="am-more" href="/ara?q=Torqeedo">Torqeedo ürünleri</a></p>
-            </details>
-          ) : <figcaption>Fotoğraftaki motor Torqeedo.</figcaption>}
+          <Photo f="yankoy-elite" w={[800, 1200]} width="1200" height="600" sizes="(max-width: 1180px) 100vw, 66vw" alt="Highfield şişme botta ePropulsion eLite elektrikli motorla ilerleyen iki kişi" />
+          <figcaption>Fotoğrafta <a href="/kategori/deniz-motoru/elektrikli">ePropulsion eLite motor</a> ve <a href="/kategori/sisme-bot">Highfield bot</a>.</figcaption>
         </figure>
         {yankoy?.length > 0 && <ul className="am-rows">{yankoy.map((p) => <ProductTile key={p.id} p={p} row />)}</ul>}
       </div></section>

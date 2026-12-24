@@ -41,12 +41,12 @@ import { subgroupGuide } from '@/lib/category-content.js';
 import { variantOptions } from '@/lib/variants.js';
 import { VariantPick, VariantTable } from '@/components/Variants.js';
 import { SpecIcon, specIconFor } from '@/components/SpecIcon.js';
-import { ProductTools, AddOne } from '@/components/ProductTools.js';
+import { ProductTools, AddOne, SpecFold } from '@/components/ProductTools.js';
 import { specGroups, specColumns } from '@/lib/spec-groups.js';
 import { togetherSkus } from '@/lib/together.js';
 import { brandLogos } from '@/lib/brand-logos.js';
 import { brandKey } from '@/lib/rows.js';
-import { infoLink } from '@/lib/marka-bilgi.js';
+import { confirmDelivery, infoLink } from '@/lib/marka-bilgi.js';
 import '../../urun.css';
 
 export const dynamic = 'force-dynamic';
@@ -92,7 +92,6 @@ const ICONS = {
   back: 'M4 9h11a5 5 0 0 1 0 10H8M4 9l4-4M4 9l4 4',
   shield: 'M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6zM9 12l2 2 4-4',
   chat: 'M4 19l1.4-4A8 8 0 1 1 9 18.6zM9 10h6M9 13h4',
-  star: 'M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z',
   list: 'M4 5h16M4 12h16M4 19h16M9 5v14',
   bank: 'M3 9l9-5 9 5zM5 9v8M10 9v8M14 9v8M19 9v8M3 20h18',
   out: 'M14 4h6v6M20 4l-9 9M18 14v6H4V6h6',
@@ -128,7 +127,7 @@ function Mini({ p, on = false }) {
       {p.rc > 0 && <p className="ur-mini-y"><Stars value={p.ra} size="sm" /> ({p.rc})</p>}
       <ul className={p.inStock ? '' : 'is-yok'}>
         <li>{p.quote ? QUOTE_BADGE : p.inStock ? 'Stokta' : 'Stokta yok'}</li>
-        {!p.quote && p.inStock && isPriced(p.price) && !isShippingExtra(p.price) && <li>Kargo ücretsiz</li>}
+        {!p.quote && p.inStock && isPriced(p.price) && (isShippingExtra(p.price) ? <li className="is-ucret">Kargo {feeText()}</li> : <li>Kargo ücretsiz</li>)}
       </ul>
       <p className="ur-mini-f">{p.quote ? QUOTE_LABEL : isPriced(p.price) ? <><strong>{priceText(p.price)}</strong> KDV dahil</> : 'Bize sorun'}</p>
     </div>
@@ -198,7 +197,10 @@ export default async function ProductPage({ params }) {
   // Garanti satırı: marintek ve teklif ürünlerinde "Türkiye distribütörü", diğerlerinde "Resmi dağıtıcı" (lib/warranty.js).
   const warranty = warrantyLine(p);
   // Stoktaki ürünlerde tahmini kargoya veriliş tarihi (iş günü; hafta sonu ve resmi tatiller atlanır). Teslim tarihi değildir.
-  const shipBy = p.in_stock && priced ? shipBySentence() : null;
+  // Teslim tarihi siparişte teyit edilen ürünlerde (Highfield) sabit tarih ya da süre yazılmaz.
+  const confirm = confirmDelivery(p);
+  const shipBy = p.in_stock && priced && !confirm ? shipBySentence() : null;
+  const shipText = confirm ? 'Teslim tarihini siparişte teyit ediyoruz.' : shipBy ? `${shipBy.lead} ${shipBy.date} ${shipBy.tail}` : `${handlingText()} içinde kargoda.`;
   // Ölçüm (GA4/Google Ads, yalnız çerez onayıyla; components/Analytics.js): view_item ve add_to_cart için ürün bilgisi.
   const ga = priced ? { sku: p.sku, name: p.name, price, brand: p.brand || '', category: labels[p.group_slug] || '' } : null;
   // Teklif ürünü (lib/quote-only.js): fiyat, kargo, kargoya veriliş, havale kutusu ve sepet yok; "Fiyat teklifi al" formu + WhatsApp + telefon.
@@ -297,17 +299,13 @@ export default async function ProductPage({ params }) {
         </nav>
 
         {/* 1. Üstte iki kutu: ad ve yorum özeti; kod, marka, garanti */}
+        {/* Dar ekranda sıra (urun.css): ad, galeri, satın alma, ürün kodu ve marka, teknik bilgiler, hizmetler. */}
+        <div className="ur-ust">
         <div className="ur-iki">
           <header className="ur-kutu ur-ad">
             <h1>{p.name}</h1>
             <ul>
-              <li>
-                <a href="#yorumlar">
-                  {reviewStats.count > 0
-                    ? <><Stars value={p.review_avg} /> <strong>{ratingText(p.review_avg)}</strong> <span>{reviewStats.count} değerlendirme</span></>
-                    : <><Icon d={ICONS.star} /><span>Alıcı yorumları</span></>}
-                </a>
-              </li>
+              {reviewStats.count > 0 && <li><a href="#yorumlar"><Stars value={p.review_avg} /> <strong>{ratingText(p.review_avg)}</strong> <span>{reviewStats.count} değerlendirme</span></a></li>}
               <li><a href="#sorular"><Icon d={ICONS.chat} /><span>Soru ve cevap{questions.length > 0 ? ` (${questions.length})` : ''}</span></a></li>
               <li><a href="#ozellikler"><Icon d={ICONS.list} /><span>Teknik özellikler</span></a></li>
             </ul>
@@ -345,7 +343,7 @@ export default async function ProductPage({ params }) {
                   </>
                 ) : (
                   <>
-                    <Check ok={buyable} title={buyable ? 'Stokta' : 'Stokta yok'}>{buyable ? (shipBy ? `${shipBy.lead} ${shipBy.date} ${shipBy.tail}` : `${handlingText()} içinde kargoda.`) : 'Gelince haber verelim: aşağıdan e-postanızı bırakın.'}</Check>
+                    <Check ok={buyable} title={buyable ? 'Stokta' : 'Stokta yok'}>{buyable ? shipText : 'E-postanızı bırakın, gelince haber verelim.'}</Check>
                     {priced && <Check ok title={shipExtra ? `Kargo ${feeText()}` : 'Kargo ücretsiz'}>{shipExtra ? `${thresholdText()} ve üzeri ürünlerde ücretsizdir.` : 'Kargo ücreti fiyata dahildir.'}</Check>}
                     <Check ok title={`${WITHDRAWAL_DAYS} gün cayma hakkı`}><a href="/iade-ve-cayma">İade ve cayma koşulları</a></Check>
                   </>
@@ -362,17 +360,19 @@ export default async function ProductPage({ params }) {
                   {priced ? (
                     <>
                       <p className="ur-fiyat"><strong>{priceText(price)}</strong> <span>{p.price_label ? `${p.price_label}, ` : ''}KDV dahil</span></p>
-                      <AddToCart sku={p.sku} inStock={p.in_stock} info={addedInfo} ga={ga} />
+                      {buyable && <AddToCart sku={p.sku} inStock info={addedInfo} ga={ga} />}
                       {ga && <GaEvent name="view_item" items={[gaItem(ga)]} />}
                     </>
                   ) : <p className="ur-fiyat is-teklif"><strong>Fiyat bilgisi için bize ulaşın</strong></p>}
-                  <div className="ur-odeme">
+                  {/* Stokta yoksa ana düğme "Gelince haber ver"dir; ödeme yöntemleri yazılmaz. */}
+                  {!buyable && <AlertForm slug={p.slug} inStock={false} main />}
+                  {buyable && <div className="ur-odeme">
                     <ul aria-label="Ödeme yöntemleri">
                       {cardProvider() && <li><Icon d={ICONS.card} />Kredi kartı</li>}
                       <li><Icon d={ICONS.bank} />Havale / EFT</li>
                     </ul>
                     <small>{cardProvider() ? 'Kart bilgileriniz sitemizde saklanmaz.' : 'Hesap bilgisi siparişten sonra bildirilir.'}</small>
-                  </div>
+                  </div>}
                   {(wa || seller.phone) && (
                     <div className="pk-pb-help">
                       {wa && <a className="pk-pb-wa" href={wa} target="_blank" rel="noopener noreferrer"><Icon d={ICONS.chat} />WhatsApp'tan sorun</a>}
@@ -383,7 +383,7 @@ export default async function ProductPage({ params }) {
               )}
               <div className="pk-pb-more">
                 <FavToggle id={p.id} name={p.name} inline />
-                {!quote && <AlertForm slug={p.slug} inStock={buyable} />}
+                {!quote && buyable && <AlertForm slug={p.slug} inStock />}
                 {!quote && <p className="pk-meta pk-b2b"><a className="pk-b2b-link" href={`/teklif?urun=${encodeURIComponent(p.slug)}`}>Toplu alım teklifi</a></p>}
               </div>
             </section>
@@ -391,7 +391,7 @@ export default async function ProductPage({ params }) {
             <section className="ur-kutu ur-hizmet" aria-labelledby="hizmet-baslik">
               <h2 id="hizmet-baslik">Hizmetlerimiz</h2>
               <ul>
-                {!quote && <li><Icon d={ICONS.truck} /><p><strong>Kargo</strong>{`${handlingText()} içinde kargoya verilir. ${thresholdText()} ve üzeri ürünlerde ücretsizdir.`}</p></li>}
+                {!quote && <li><Icon d={ICONS.truck} /><p><strong>Kargo</strong>{`${confirm ? 'Teslim tarihini siparişte teyit ediyoruz.' : `${handlingText()} içinde kargoya verilir.`} ${thresholdText()} ve üzeri ürünlerde ücretsizdir.`}</p></li>}
                 <li><Icon d={ICONS.back} /><p><strong>İade</strong><a href="/iade-ve-cayma">{WITHDRAWAL_DAYS} gün içinde cayma hakkı</a></p></li>
                 {warranty && <li><Icon d={ICONS.shield} /><p><strong>Garanti</strong>{warranty.strong} garantili ürün.</p></li>}
                 <li><Icon d={ICONS.chat} /><p><strong>Destek</strong><a href="/iletisim">Satış öncesi ve sonrası bize yazın</a></p></li>
@@ -412,6 +412,7 @@ export default async function ProductPage({ params }) {
               </dl>
             )}
             <ProductTools slug={p.slug} compare={!quote && priced} />
+            <SpecFold fold={quick.length > 0}>
             <div className={`ur-tablolar ${right.length ? '' : 'is-tek'}`}>
               {[left, right].filter((c) => c.length).map((col, i) => (
                 <div key={i}>
@@ -424,6 +425,7 @@ export default async function ProductPage({ params }) {
                 </div>
               ))}
             </div>
+            </SpecFold>
           </section>
           {how && (
               <section className="ur-kutu ur-nasil" id="nasil-secilir">
@@ -434,6 +436,8 @@ export default async function ProductPage({ params }) {
               </section>
             )}
           </div>
+        </div>
+
         </div>
 
         {opts.rows.length > 0 && <VariantTable opts={opts} quote={quote} />}
@@ -543,7 +547,7 @@ export default async function ProductPage({ params }) {
           </div>
         </section>
       </div>
-      {!quote && <StickyBuy sku={p.sku} inStock={buyable} price={priceText(price)} note={priceNote(price)} info={addedInfo} ga={ga} />}
+      <StickyBuy mode={quote ? 'teklif' : buyable ? 'sepet' : 'haber'} wa={quoteWa} sku={p.sku} price={priced ? priceText(price) : ''} note={buyable ? priceNote(price) : 'Stokta yok'} info={addedInfo} ga={ga} />
     </div>
   );
 }

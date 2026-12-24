@@ -63,14 +63,20 @@ const Tick = () => <svg width="14" height="14" viewBox="0 0 14 14" fill="none" s
 const Swap = () => <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 8h15l-4-4M20 16H5l4 4" /></svg>;
 const Basket = () => <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M3 4h2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6.1M9.5 20a.5.5 0 1 0 .01 0M17 20a.5.5 0 1 0 .01 0" /></svg>;
 
-/** Satırın özellik kutusu: ürünün gerçek özellikleri; ardından (yer varsa) seçenek sayısı, ürün grubu ve kod. */
+/**
+ * Satırın özellik kutusu: ürünün gerçek özellikleri; ardından (yer varsa) seçenek sayısı, ürün grubu ve kod. [simge, ad, değer, sınıf]:
+ * is-meta (seçenek, grup, kod) ve is-extra (beşinci özellikten sonrası) telefonda gizlenir. Gerçek özellik yoksa kutu çizilmez (rowMeta).
+ */
 export function rowSpecs(p, max = 12) {
-  const out = (p.specs || []).map(([k, v]) => [specIconFor(k), attrLabel(k), v]);
-  if (p.opts > 1) out.unshift(['paket', 'Seçenek', `${p.opts} ölçü / model`]);
-  if (p.sub && out.length < 6) out.push(['genel', 'Ürün grubu', p.sub]);
-  if (!(p.opts > 1) && out.length < max) out.push(['model', 'Ürün kodu', shownCode(p)]);
+  const real = (p.specs || []).map(([k, v], i) => [specIconFor(k), attrLabel(k), v, i > 3 ? 'is-extra' : undefined]);
+  if (!real.length) return [];
+  const out = p.opts > 1 ? [['paket', 'Seçenek', `${p.opts} ölçü / model`, 'is-meta'], ...real] : real;
+  if (p.sub && out.length < 6) out.push(['genel', 'Ürün grubu', p.sub, 'is-meta']);
+  if (!(p.opts > 1) && out.length < max) out.push(['model', 'Ürün kodu', shownCode(p), 'is-meta']);
   return out.slice(0, max);
 }
+/** Özelliği olmayan üründe kutu yerine tek satır: "Ürün grubu: Merdiven, kod: 4836536". */
+export const rowMeta = (p) => [p.sub && `Ürün grubu: ${p.sub}`, !(p.opts > 1) && `${p.sub ? 'kod' : 'Kod'}: ${shownCode(p)}`].filter(Boolean).join(', ');
 
 function CompareAdd({ slug, name }) {
   const { list, toggle } = useCompare();
@@ -82,7 +88,7 @@ function CompareAdd({ slug, name }) {
   }, [full]);
   const on = list.includes(slug);
   return (
-    <button type="button" className={`kt-btn is-cmp ${on ? 'is-on' : ''}`} aria-label={`${on ? 'Karşılaştırmadan çıkar' : 'Karşılaştırmaya ekle'}: ${name}`} onClick={() => setFull(!toggle(slug))}>
+    <button type="button" className={`kt-btn is-cmp ${on ? 'is-on' : ''} ${full ? 'is-full' : ''}`} aria-label={`${on ? 'Karşılaştırmadan çıkar' : 'Karşılaştırmaya ekle'}: ${name}`} onClick={() => setFull(!toggle(slug))}>
       {on ? <Tick /> : <Swap />}<span role={full ? 'status' : undefined}>{full ? `En fazla ${COMPARE_MAX} ürün` : on ? 'Karşılaştırmada' : 'Karşılaştırmaya ekle'}</span>
     </button>
   );
@@ -117,16 +123,17 @@ function Row({ p, priority, shipBy, logos, label }) {
         </p>
         <h3><a href={url}>{p.name}</a></h3>
         {p.note && <p className="kt-row-note">{p.note}</p>}
+        {!specs.length && <p className="kt-row-meta">{rowMeta(p)}</p>}
       </div>
       {specs.length > 0 && (
         <dl className="kt-specs">
-          {specs.map(([ico, k, v], i) => <div key={i}><SpecIcon name={ico} sprite /><dt>{k}</dt><dd>{v}</dd></div>)}
+          {specs.map(([ico, k, v, cls], i) => <div key={i} className={cls}><SpecIcon name={ico} sprite /><dt>{k}</dt><dd>{v}</dd></div>)}
         </dl>
       )}
       <div className="kt-row-stock">
         <p className={p.inStock || p.quote ? 'is-in' : 'is-out'}>{(p.inStock || p.quote) && <Tick />}{p.quote ? QUOTE_BADGE : p.inStock ? 'Stokta' : 'Stokta yok'}</p>
         {!p.quote && p.inStock && <p className={isShippingExtra(p.price) ? 'is-fee' : 'is-in'}>{isShippingExtra(p.price) ? `Kargo ${feeText()}` : <><Tick />Kargo ücretsiz</>}</p>}
-        {!p.quote && p.inStock && shipBy && <small>Bugün öderseniz en geç <b>{shipBy}</b> kargoda</small>}
+        {!p.quote && p.inStock && (p.confirm ? <small>Teslim tarihini siparişte teyit ediyoruz</small> : shipBy && <small>Bugün öderseniz en geç <b>{shipBy}</b> kargoda</small>)}
       </div>
       <div className="kt-row-price">
         {p.quote ? <strong className="is-quote">{QUOTE_LABEL}</strong> : <><strong>{priceText(p.price)}</strong><span>{p.from ? 'en düşük fiyat, KDV dahil' : 'KDV dahil'}</span></>}
@@ -137,7 +144,7 @@ function Row({ p, priority, shipBy, logos, label }) {
             : p.inStock ? <button type="button" className="kt-btn is-buy" onClick={buy} aria-label={`Sepete ekle: ${p.name}`}><Basket />Sepete ekle</button>
               : <a className="kt-btn is-buy" href={url} aria-label={`Ürünü incele: ${p.name}`}>Ürünü incele</a>}
         {/* Karşılaştırma fiyat ister: teklif ürününde düğme yok. */}
-        {p.quote ? <a className="kt-btn is-cmp" href={url} aria-label={`Ürünü incele: ${p.name}`}>Ürünü incele</a> : <CompareAdd slug={p.slug} name={p.name} />}
+        {p.quote ? <a className="kt-btn is-more" href={url} aria-label={`Ürünü incele: ${p.name}`}>Ürünü incele</a> : <CompareAdd slug={p.slug} name={p.name} />}
       </div>
     </li>
   );

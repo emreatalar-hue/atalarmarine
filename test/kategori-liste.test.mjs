@@ -51,3 +51,31 @@ test('simge: her özellik adı tanımlı bir simgeye gider', () => {
 test('görünüm: kategori.css içinde 14 px altında yazı yok', () => {
   assert.doesNotMatch(readFileSync(new URL('../app/kategori.css', import.meta.url), 'utf8'), /font(?:-size)?:[^;}]*?\b(?:[1-9]|1[0-3])(?:\.\d+)?px\/|font-size:\s*(?:1[0-3]|[1-9])(?:\.\d+)?px/);
 });
+
+test('önerilen sıra: stok, yan gruplar sonda, dönüşümlü alt grup, ortanca fiyat, 2,5–20 hp', async () => {
+  const { recommendOrder, hpOf } = await import('../lib/rec-order.js');
+  const p = (id, subgroup, price, o = {}) => ({ id, name: `${id} ürün`, brand: id, subgroup, inStock: true, price, power: null, ...o });
+  const list = [
+    p('pahali', 'scooter', 540000), p('orta', 'scooter', 60000), p('ucuz', 'scooter', 20000), p('stoksuz', 'scooter', 60000, { inStock: false }),
+    p('canta', 'batarya-aksesuar', 5000), p('tahta', 'yuzme-destekleyici', 14000),
+  ];
+  const ids = (l) => recommendOrder(l).map((r) => r.id);
+  assert.deepEqual(ids(list), ['orta', 'tahta', 'ucuz', 'pahali', 'canta', 'stoksuz']);
+  assert.deepEqual(ids([...list].reverse()), ids(list), 'girdi sırasından bağımsız: sayfalama kararlı');
+  assert.equal(new Set(ids(list)).size, list.length);
+  const m = (id, power) => p(id, 'benzinli', 0, { power });
+  assert.deepEqual(ids([m('b300', '300 Hp'), m('b8', '8 Hp'), m('b20', '20 Hp'), m('b40', '40 Hp'), m('yok', null)]), ['b8', 'b20', 'b40', 'b300', 'yok']);
+  assert.deepEqual(ids([p('x', 'scooter', 100), p('a', 'scooter', 100, { brand: 'Sublue' })])[0], 'a', 'eşit fiyatta öne çıkan marka önce');
+  assert.equal(ids([p('1', 'can-yelegi', 2000, { name: 'Can yeleği için tekrar kullanım kiti' }), p('2', 'can-yelegi', 3500, { name: 'Can yeleği 150 N' })])[0], '2');
+  assert.equal(Math.round(hpOf('6 kW')), 8);
+});
+
+test('liste satırı: yalnız grup ve kod varsa kutu yok; telefonda fazlası gizli; Highfield teslim notu', () => {
+  const v = readFileSync(new URL('../components/Vitrin.js', import.meta.url), 'utf8');
+  const css = readFileSync(new URL('../app/kategori.css', import.meta.url), 'utf8');
+  assert.match(v, /if \(!real\.length\) return \[\];/);
+  assert.match(v, /i > 3 \? 'is-extra'/);
+  assert.match(v, /p\.confirm \? <small>Teslim tarihini siparişte teyit ediyoruz<\/small>/);
+  assert.match(css, /\.kt-specs>:is\(\.is-meta,\.is-extra\),\.kt-row-meta\{display:none\}/);
+  assert.match(readFileSync(new URL('../lib/catalog.js', import.meta.url), 'utf8'), /confirmDelivery\(\{ brand: x\.brand, name: r\.name \}\) \? \{ confirm: true \}/);
+});
