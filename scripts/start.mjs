@@ -1,6 +1,7 @@
 // Kapsayıcı başlangıcı: şemayı uygular, eşitleme işçisini ve web sunucusunu başlatır.
 import { spawn } from 'node:child_process';
 import { migrate } from './migrate.mjs';
+import { seedCatalog } from './tohum.mjs';
 import { pool } from '../lib/db.js';
 import { encrypt, blindIndex } from '../lib/crypto.js';
 
@@ -35,6 +36,7 @@ for (let i = 0; ; i++) {
     await new Promise((r) => setTimeout(r, 3000));
   }
 }
+await seedCatalog().catch((err) => console.error(`Başlangıç kataloğu yüklenemedi: ${err.message}`));
 await pool().end();
 
 const children = [];
