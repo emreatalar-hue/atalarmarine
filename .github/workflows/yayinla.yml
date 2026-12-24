@@ -1,0 +1,51 @@
+# main'e gelen her sürümü test eder, geçerse Easypanel dağıtımını başlatır ve canlı siteyi kontrol eder.
+# Dağıtım adresi yalnız depo gizli değerindedir: EASYPANEL_DAGIT_URL (Easypanel > atalarmarine > Dağıtımlar > Dağıtım Tetikleyici).
+name: Yayınla
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: yayinla
+  cancel-in-progress: false
+
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - name: Dağıtımı başlat
+        env:
+          DAGIT_URL: ${{ secrets.EASYPANEL_DAGIT_URL }}
+        run: |
+          if [ -z "$DAGIT_URL" ]; then
+            echo "::error::EASYPANEL_DAGIT_URL gizli değeri tanımlı değil; dağıtım başlatılamadı."
+            exit 1
+          fi
+          # Adres kayda yazılmaz: curl çıktısı ve hatası gizlenir, yalnız durum kodu görünür.
+          KOD=$(curl -s -o /dev/null -w '%{http_code}' --max-time 60 -X POST "$DAGIT_URL" 2>/dev/null || true)
+          echo "Easypanel yanıtı: $KOD"
+          case "$KOD" in 2*) ;; *) echo "::error::Dağıtım isteği kabul edilmedi ($KOD)."; exit 1;; esac
+      - name: Canlı siteyi kontrol et
+        run: |
+          sleep 360
+          for i in 1 2 3 4 5 6; do
+            A=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 https://atalarmarine.com/ || true)
+            B=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 https://atalarmarine.com/blog || true)
+            echo "ana sayfa $A, blog $B"
+            [ "$A" = 200 ] && [ "$B" = 200 ] && exit 0
+            sleep 30
+          done
+          echo "::error::Canlı site beklenen yanıtı vermiyor."; exit 1
