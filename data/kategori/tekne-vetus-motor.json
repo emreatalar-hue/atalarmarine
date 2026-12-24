@@ -1,0 +1,89 @@
+{
+ "h1": "Vetus Motor Yedek Parçaları",
+ "title": "Vetus Motor Yedek Parça: Filtre, Kayış, Impeller",
+ "description": "Vetus deniz motorları için filtre, impeller, V kayışı, termostat ve ısıtma bujisi. Hangi parça ne zaman kontrol edilir, tablolarla görün.",
+ "giris": [
+  "Dizel motor kolay bozulmaz ama ihmali de unutmaz. Vetus içten takma motorlarda yolda bırakan arızaların önemli bölümü küçük parçalardan çıkar: tıkanan yakıt filtresi, kanadı kopan impeller, çatlayan kayış.",
+  "Bu sayfada motorun düzenli tüketilen parçaları yer alıyor. Motor modellerini Deniz Motorları kategorisinde bulabilirsiniz. Parça seçerken en sağlam yol, motor plakasındaki tip ve seri numarasıyla kılavuzdaki parça numarasını eşleştirmektir."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Hangi parça ne iş yapar, bozulunca ne olur?",
+   "aciklama": "Belirtiyi bilirseniz yanlış parçayı değiştirmezsiniz.",
+   "sutunlar": ["Parça", "Görevi", "Bozulunca görülen", "Yedeği teknede bulunsun mu"],
+   "satirlar": [
+    ["Yakıt filtresi", "Yakıttaki kiri ve suyu tutar", "Devir düşmesi, tekleme, yükte durma", "Evet, en az bir adet"],
+    ["Yağ filtresi", "Metal tozunu ve kurumu tutar", "Belirti vermeden aşınma artar", "Yağ değişiminde yenilenir"],
+    ["Impeller", "Deniz suyunu motora basar", "Hararet, egzozdan az su gelmesi", "Evet, contasıyla birlikte"],
+    ["V kayışı", "Alternatörü, modele göre su pompasını çevirir", "Şarj lambası, ötme sesi, hararet", "Evet"],
+    ["Termostat", "Motoru doğru ısıda tutar", "Geç ısınma ya da hararet", "Uzun yolda yararlı"],
+    ["Isıtma bujisi", "Soğukta yanma odasını ısıtır", "Zor çalışma, ilk anda beyaz duman", "Soğuk bölgede yararlı"]
+   ]
+  },
+  {
+   "baslik": "Yakıt filtresi ile yağ filtresi neden karışır?",
+   "aciklama": "İkisi de vidalı kutu biçiminde olabilir. Dıştan benzemeleri birbirinin yerine takılacakları anlamına gelmez.",
+   "sutunlar": ["Ölçüt", "Yakıt filtresi", "Yağ filtresi"],
+   "satirlar": [
+    ["Yeri", "Depo ile enjeksiyon pompası arası", "Motor bloğu üzerinde"],
+    ["Değişim zamanı", "Kılavuzdaki saat, kirli yakıtta daha erken", "Her yağ değişiminde"],
+    ["Montajdan sonra", "Sistemin havası alınır", "Seviye ve kaçak kontrol edilir"],
+    ["Takarken", "Conta temiz yakıtla ıslatılabilir", "Contaya ince yağ sürülür"]
+   ],
+   "not": "Eski filtrenin üzerindeki numarayı yazın. Diş ölçüsü aynı olsa bile iç yapı farklı olabilir."
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Doğru parçayı bulmak",
+   "paragraflar": [
+    "Vetus'un benzer adlı motor serileri farklı parçalar kullanabilir. Yalnız beygire bakarak sipariş vermeyin."
+   ],
+   "liste": [
+    "Motor plakasındaki model ve seri numarasını fotoğraflayın.",
+    "Eski parçanın üzerindeki kodu okuyun.",
+    "Kayışta kesit ve boyu, impellerde kanat sayısı, dış çap, genişlik ve mil yuvasını ölçün.",
+    "Emin değilseniz fotoğrafları bize gönderin, siparişten önce karşılaştıralım."
+   ]
+  },
+  {
+   "baslik": "Sezon başı bakım sırası",
+   "paragraflar": [
+    "Önce yağı ve filtresini değiştirin, sonra yakıt tarafına geçin. Yakıt filtresinden sonra sistemin havasını almadan motoru zorla çalıştırmak aküyü bitirir.",
+    "Soğutma tarafında impeller kapağını açın, kanatlarda çatlak ve kalıcı yatma arayın. Eksik kanat parçası varsa eşanjör girişinde kalmış olabilir, onu bulmadan işi bitmiş saymayın."
+   ]
+  },
+  {
+   "baslik": "Kayış gerginliği nasıl anlaşılır?",
+   "paragraflar": [
+    "Gevşek kayış kayar, öter ve aküyü doldurmaz. Fazla gergin kayış alternatör yatağını yer. İki kasnağın ortasından parmakla bastırıldığında kılavuzda verilen esnemeyi arayın.",
+    "Siyah lastik tozu ve yan yüzeylerde parlama, kayışın ömrünün sonuna geldiğini gösterir."
+   ]
+  },
+  {
+   "baslik": "Sık yapılan hatalar",
+   "paragraflar": [
+    "Çoğu arıza yeni parçadan değil, aceleyle takılmasından çıkar."
+   ],
+   "liste": [
+    "Deniz suyu vanasını kapatmadan pompa kapağını açmak.",
+    "Vanayı kapatıp açmayı unutmak ve motoru susuz çalıştırmak.",
+    "Yağ filtresini anahtarla ezercesine sıkmak.",
+    "Isıtma bujilerinden yalnız birini değiştirip ötekileri ölçmemek."
+   ]
+  }
+ ],
+ "sss": [
+  {"s": "Impelleri ne sıklıkla değiştirmeliyim?", "c": "Kılavuzdaki süre esastır. Birçok tekne sahibi sezon başında yeniler. Motor bir kez susuz çalıştıysa süreye bakmadan söküp kontrol edin."},
+  {"s": "Vetus motora başka marka filtre takılır mı?", "c": "Ölçüsü ve süzme değeri birebir uyan eşdeğerler vardır. Garantisi süren motorda üreticinin istediği parçayı kullanmak daha güvenlidir."},
+  {"s": "Termostat takmadan motoru çalıştırabilir miyim?", "c": "Önerilmez. Motor sürekli soğuk çalışır, kurum ve yakıt tüketimi artar. Arızalı termostatı yenisiyle değiştirin."},
+  {"s": "Isıtma bujisi bozuk mu, nasıl anlarım?", "c": "Buji söküldükten ya da bağlantısı ayrıldıktan sonra direnci ölçülür. Açık devre okunuyorsa bozuktur. Ölçümü bilen birine yaptırmak en doğrusudur."},
+  {"s": "Teknede hangi yedekler dursun?", "c": "Bir impeller ve contası, bir takım kayış, bir yakıt filtresi, biraz motor yağı ve bunları değiştirecek anahtarlar çoğu kıyı seyri için sağlam bir settir."}
+ ],
+ "altlar": {
+  "yedek-parca": {
+   "kisa": "Vetus dizel motorlar için filtre, impeller, kayış, termostat ve ısıtma bujisi. Bakımını kendi yapanlar ve servisler için.",
+   "giris": "Listede birbirine çok benzeyen parçalar görürsünüz, ayrım motor serisindedir. Önce plakadaki tipi okuyun, sonra ürün sayfasındaki uyumluluk bilgisine bakın. Bakım için alıyorsanız yağ filtresi, yakıt filtresi ve impelleri tek seferde almak işi bölmeden bitirmenizi sağlar. Arıza için alıyorsanız belirtiyi parçaya bağlayın: egzozdan az su geliyorsa impeller, şarj lambası yanıyorsa kayış, yükte tekliyorsa yakıt filtresi ilk şüphelidir. Termostat ve ısıtma bujisi daha seyrek değişir, ölçüp emin olduktan sonra sipariş verin."
+  }
+ }
+}

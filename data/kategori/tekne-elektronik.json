@@ -1,0 +1,148 @@
+{
+ "h1": "Tekne Elektroniği",
+ "title": "Tekne Elektroniği: Balık Bulucu, Anten, GPS, Ses",
+ "description": "Balık bulucu, VHF anteni, GPS, NMEA 2000 ve marin ses sistemi seçimi. Sonar türleri ile anten menzilini tablolarla karşılaştıran rehber.",
+ "giris": [
+  "Ekran büyüdükçe denizi daha iyi göreceğimizi sanırız. Oysa görüntünün kalitesini çoğunlukla ekranın arkasındaki parça belirler: teknenin altındaki gönderici, direğin tepesindeki anten, aralarındaki kablo.",
+  "Bu kategoride Humminbird balık bulucular ve göndericileri, Shakespeare ve Glomex antenler, NMEA 2000 ağ parçaları, marin hoparlör ve müzik çalarlar, hava durumu göstergeleri ve gece görüş kamerası bulunuyor. Cihazı seçmeden önce şunu yazın: neyi görmek, kiminle konuşmak, neyi paylaşmak istiyorsunuz? Üç sorunun yanıtı farklı raflara götürür."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Sonar türleri ne gösterir?",
+   "aciklama": "Modern balık bulucular birden çok yöntemi aynı ekranda sunabilir. Her birinin güçlü olduğu iş ayrıdır.",
+   "sutunlar": ["Sonar", "Görüntü", "En iyi olduğu iş", "Zayıf yanı"],
+   "satirlar": [
+    ["Geleneksel 2D ve CHIRP", "Yay biçiminde balık, renkli dip", "Derinlik, hareket halinde balık bulma", "Dip yapısını ayrıntılı çizmez"],
+    ["Aşağı görüntüleme", "Fotoğrafa yakın dikey kesit", "Batık, taş ve ağaç ayırt etme", "Derinde ayrıntı azalır"],
+    ["Yan görüntüleme", "İki yana geniş dip haritası", "Geniş alanı çabuk taramak", "Yavaş ve düz seyir ister"]
+   ],
+   "not": "Hangi yöntemlerin çalışacağı hem ekrana hem göndericiye bağlıdır. İkisinin de aynı özelliği desteklemesi gerekir."
+  },
+  {
+   "baslik": "VHF menzilini anten yüksekliği belirler",
+   "aciklama": "VHF dalgası ufkun biraz ötesine kadar gider. Tablo, iki antenin su üstü yüksekliğine göre hesaplanan kuramsal menzili deniz mili olarak verir.",
+   "sutunlar": ["Sizin anteniniz", "Karşıda 2 m anten", "Karşıda 15 m direk", "Kıyıda 100 m istasyon"],
+   "satirlar": [
+    ["2 m", "6 mil", "12 mil", "25 mil"],
+    ["4 m", "8 mil", "13 mil", "27 mil"],
+    ["15 m", "12 mil", "17 mil", "31 mil"]
+   ],
+   "not": "Gerçek menzil kablo kaybı, bağlantı kalitesi, kara engeli ve hava koşuluyla değişir. El telsizinde anten alçakta kaldığı için menzil kısadır."
+  },
+  {
+   "baslik": "Gönderici nereye takılır?",
+   "aciklama": "Balık bulucunun kulağı göndericidir. Yerleşim, görüntüyü ekran boyutundan daha çok etkiler.",
+   "sutunlar": ["Montaj", "Gövdede delik", "Hızda okuma", "Uygun tekne"],
+   "satirlar": [
+    ["Kıç aynaya", "Küçük vida delikleri", "Hava kabarcığından etkilenebilir", "Dıştan takmalı küçük tekne"],
+    ["Gövde içine", "Yok", "İyi, sinyal bir miktar zayıflar", "Dolu fiber gövde"],
+    ["Gövdeden geçme", "Var", "En temiz sinyal", "İçten takmalı ve büyük tekne"],
+    ["Trolling motora", "Yok", "Yavaş seyirde çok iyi", "Pruvada balık avlayanlar"]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Balık bulucuda frekans ne demek?",
+   "paragraflar": [
+    "Yüksek frekans ince ayrıntı gösterir ama derine inemez. Düşük frekans derine iner, görüntü kabalaşır. Kıyı balıkçılığında yüksek ve orta frekans, derin suda düşük frekans iş görür.",
+    "CHIRP tek bir ses yerine bir frekans aralığını tarar. Birbirine yakın iki balığı ayrı ayrı görmenizi sağlayan budur."
+   ]
+  },
+  {
+   "baslik": "NMEA 2000 ağı nasıl kurulur?",
+   "paragraflar": [
+    "Bir ana hat düşünün. Üzerinde T parçaları, her T'den cihaza inen kısa bir ara kablo vardır. Ana hattın iki ucuna birer sonlandırıcı takılır, ağ tek noktadan beslenir. Böylece GPS, derinlik ve motor bilgisi bütün ekranlarda görünür.",
+    "Ağ kurulduktan sonra bilgi gelmiyorsa ilk bakılacak iki yer sonlandırıcılar ve güç kablosudur."
+   ]
+  },
+  {
+   "baslik": "Anten ve kablo seçimi",
+   "paragraflar": [
+    "Yüksek kazançlı anten sinyali ufka doğru yassı bir demete sıkıştırır, düz duran motorlu teknede uzağa götürür. Yelkenli yattığında bu demet gökyüzüne ya da suya bakar, bu yüzden direk tepesinde düşük kazançlı anten daha tutarlıdır.",
+    "Uzun direkte ince kablo sinyalin büyük bölümünü yer. Konnektörü özenle takın, ucunu nemden koruyun."
+   ]
+  },
+  {
+   "baslik": "Marin ses sistemi neden farklı?",
+   "paragraflar": [
+    "Sıradan bir hoparlörün kâğıt konisi ilk sezonda dağılır. Marin model su iten koni, paslanmayan ızgara ve güneşe dayanan gövde kullanır. Pusula yakınına koyarken mıknatısın sapmaya yol açabileceğini hesaba katın."
+   ]
+  },
+  {
+   "baslik": "Montajda sık görülen hatalar",
+   "paragraflar": [
+    "Cihaz arızası sanılan çoğu şikâyet kurulumdan gelir."
+   ],
+   "liste": [
+    "Göndericiyi pervanenin ya da bir gövde çıkıntısının arkasına takmak.",
+    "Gönderici kablosunu kesip eklemek.",
+    "Balık bulucuyu ırgat ve pompayla aynı sigortaya bağlamak.",
+    "GPS alıcısını metal çatı altına koymak.",
+    "VHF ile müzik sistemine aynı anteni ayırıcısız bağlamak."
+   ]
+  }
+ ],
+ "sss": [
+  {"s": "Balık bulucu aynı zamanda harita gösterir mi?", "c": "GPS'li modeller konumunuzu ve harita gösterir, yalnız sonarlı modeller göstermez. Ürün adında GPS ibaresini, içerikte de bölgenizin haritasını kontrol edin."},
+  {"s": "Eski göndericim yeni ekrana uyar mı?", "c": "Aynı markada bile her zaman değil. Fiş tipi, frekans ve görüntüleme özelliği uyuşmalıdır. Bazı durumlarda adaptör kablosu yeterlidir."},
+  {"s": "VHF kullanmak için izin gerekir mi?", "c": "Deniz telsizi cihazı ve kullanıcısı için izin ve belge kuralları vardır. Güncel koşulları almadan önce liman başkanlığından öğrenin."},
+  {"s": "NMEA 2000 kabloları bütün markalarla çalışır mı?", "c": "Standart konnektör kullanan cihazlar aynı ağa bağlanabilir. Bazı markalar kendi fişini kullandığı için geçiş kablosu gerekir."},
+  {"s": "Dynaplate nedir, neden gövde altına takılır?", "c": "Gözenekli bronz bir topraklama plakasıdır. Telsiz ve elektronik cihazlara deniz suyuyla iyi temas eden bir toprak yüzeyi sağlar."},
+  {"s": "Radar küçük tekneye gerekir mi?", "c": "Gece ve siste sık seyir yapıyorsanız değerlidir. Yalnız gündüz ve açık havada çıkan tekne için önce iyi bir harita ekranı, VHF ve radar reflektörü düşünülmelidir."}
+ ],
+ "altlar": {
+  "anten": {
+   "kisa": "VHF, AM/FM ve TV antenleri, montaj braketleri ve konnektörler.",
+   "giris": "Anten alırken ilk iş hangi yayın için olduğunu ayırmaktır, VHF telsiz anteni radyo ya da televizyon için kullanılmaz. VHF tarafında kazanç değerine bakın. Motorlu ve az yatan teknede yüksek kazançlı uzun anten, yelkenli direğinde kısa ve düşük kazançlı anten daha iyi sonuç verir. Fiber gövdeli uzun antenler sert dalgada destek braketi ister, katlanan taban köprü altından geçerken kolaylık sağlar. Konnektör ve kablo hattın en zayıf yeridir, altın kaplama temas yüzeyi oksiti geciktirir. Acil durum anteni ise direk kırıldığında telsizi yeniden konuşturur."
+  },
+  "derinlik-gostergesi": {
+   "kisa": "Yalnız derinliği gösteren dijital cihazlar ve el iskandili. Balık değil, dip bilgisi isteyenler için.",
+   "giris": "Koyda demir atacak ya da sığ girişten geçecek kaptanın ihtiyacı çoğu zaman tek bir sayıdır. Dijital derinlik göstergesi bunu büyük rakamla verir, menüye boğmaz ve alarm kurmanıza izin verir. Balık bulucuya göre ucuzdur, akımı azdır ama dip yapısını göstermez. El iskandili ise pilsiz çalışır, elektrik gittiğinde güvenilir yedektir, dipten örnek almayı bile sağlar. Göstergeyi kurduktan sonra değerin su yüzünden mi, omurgadan mı ölçüldüğünü ayarlayın. Bu ayar atlanırsa ekranda iki metre görürken salmanız dibe değebilir."
+  },
+  "dynaplate": {
+   "kisa": "Elektronik ve telsiz için gövde altına takılan gözenekli bronz topraklama plakaları.",
+   "giris": "Topraklama plakası, gözenekli yapısı sayesinde küçük boyuna göre deniz suyuyla geniş bir temas yüzeyi kurar. Uzun mesafeli telsiz kullananlar ve fiber gövdede parazitle uğraşanlar için anlamlıdır. Boy seçerken bağlanacak cihazın istediği yüzeye bakın, birden çok cihaz varsa büyük plakaya geçin. Plaka gövdenin sürekli suda kalan yerine, düz bir yüzeye cıvatalanır. Üzerine zehirli boya sürülmez, gözenekler dolarsa temas kaybolur. Metal ya da karbon gövdeli teknede topraklama ayrı bir uzmanlık işidir, plakayı takmadan önce galvanik etkisini değerlendirin."
+  },
+  "gosterge": {
+   "kisa": "Barometre, higrometre, saat, klinometre ve rüzgâr ölçer. Kabin ve seyir için ölçüm aletleri.",
+   "giris": "Barometre denizcinin en eski hava habercisidir. Anlık değerden çok, birkaç saat içindeki düşüş hızı önemlidir, bu yüzden her gün aynı saatte deftere yazın. Higrometre kabindeki nemi, klinometre teknenin yatma açısını gösterir. Rüzgâr ölçer, hissettiğiniz rüzgârla gerçek değer arasındaki farkı öğretir. Seriler aynı çapta kadranlar içerir, saat ve barometreyi yan yana asacaksanız aynı seriden seçin. Pirinç kaplama kabinde sıcak durur ve parlatma ister, paslanmaz ve mat yüzey bakımı azaltır. Barometreyi astıktan sonra bulunduğunuz yerin basıncına göre bir kez ayarlayın."
+  },
+  "gps": {
+   "kisa": "Harici GPS alıcıları ve bağlantı aksesuarları. Ekranın konum bilgisini güçlendirmek için.",
+   "giris": "Birçok ekranın içinde GPS vardır, harici alıcı ise anteni gökyüzünü gören yere taşır. Köprüüstü metal çatılıysa ya da ekran kabin içinde kalıyorsa farkı hemen görürsünüz. Yön sensörü de içeren alıcı, tekne dururken bile pruvanın baktığı yeri gösterir, haritayı doğru çevirir ve trolling motorla yer tutarken işe yarar. Almadan önce ekranınızın modelini ve bağlantı biçimini kontrol edin, marka ağı ile NMEA 2000 girişleri aynı değildir. Alıcıyı radar demetinin ve büyük hoparlör mıknatıslarının uzağına, yatay bir yüzeye yerleştirin."
+  },
+  "hoparlor": {
+   "kisa": "Neme ve güneşe dayanıklı marin hoparlör, subwoofer ve harici telsiz hoparlörleri.",
+   "giris": "İki ayrı ihtiyaç var. Müzik için çiftli hoparlör alınır, burada çap, derinlik ve ohm değeri önemlidir. Bordonun arkasındaki boşluğu ölçmeden derin mıknatıslı model seçmeyin. Telsiz için olan harici hoparlör ise konuşma sesini motor gürültüsünde anlaşılır kılar, müzik için uygun değildir. Çalıcının çıkış gücü ile hoparlörün sürekli gücü birbirine yakın olmalı, kutudaki tepe değeriyle kıyaslama yapmayın. Açık havada bas kaybolur, dolgun ses isteyen subwoofer ekler ve besleme kablosunu ona göre kalınlaştırır. Pusuladan uzak tutmayı unutmayın."
+  },
+  "humminbird-balik-bulucu": {
+   "kisa": "Humminbird ekranlar, göndericiler, uzatma kabloları, braket ve koruyucu kılıflar.",
+   "giris": "Humminbird ekranlarda model adı size çok şey söyler: ekran boyu, sonar türü ve GPS bulunup bulunmadığı adın içindedir. Kıyıda ve gölde yem balığı arıyorsanız CHIRP ve aşağı görüntüleme yeterlidir, geniş kırma taşlık alan tarayacaksanız yan görüntülemeli modele geçin. Göndericiyi ekranla birlikte düşünün. Kıç aynaya takılan plastik model kolay kurulur, gövdeden geçen model hızlı seyirde daha temiz okur. Uzatma kablosu ve braket alırken fiş kuşağını kontrol edin. Güneşte kalan ekran için kılıf, en ucuz ve en çok işe yarayan aksesuardır."
+  },
+  "kamera": {
+   "kisa": "Karanlıkta seyir ve yanaşma için marin gece görüş kamerası.",
+   "giris": "Gece görüş kamerası iki yolla çalışır. Işığı kuvvetlendiren dijital kamera ay ve yıldız ışığını kullanır, şamandırayı, kıyıyı ve yakamozu tanıdık biçimde gösterir. Isıl kamera ise sıcaklık farkını görür, tamamen karanlıkta insanı ayırt eder ama yazı ve renk göstermez, fiyatı da genellikle daha yüksektir. Dijital tip çok karanlık ve kapalı havada zorlanır. Montaj yerini demir feneri ve güverte ışığından uzak seçin, parlama görüntüyü öldürür. Kameranın ekranınıza hangi bağlantıyla görüntü verdiğini önceden kontrol edin. Gözcünün yerini tutmaz, ona yardım eder."
+  },
+  "nmea-2000-kablo-ve-konnektor": {
+   "kisa": "Tekne ağı için ana hat kablosu, T parçası, sonlandırıcı ve güç kablosu.",
+   "giris": "Listeyi kâğıt üzerinde çizerek çıkarın. Bağlanacak her cihaz ve bir güç girişi için birer T parçası, ana hattın iki ucuna bir erkek bir dişi sonlandırıcı, cihazlara inen ara kablolar ve T'ler arasında ana hat kablosu gerekir. Ara kabloları kısa tutun, standart tek bir ara kablo için 6 metreyi aşmamayı ister. Cihazları zincir gibi birbirine bağlamak ağı bozar. İleride eklenecek cihaz için bir boş T bırakmak sonradan sökme işini önler. Konnektörleri elle sıkın, boş uçları kapatın, güç kablosunu kendi sigortasıyla besleyin."
+  },
+  "oto-pilot": {
+   "kisa": "Hidrolik dümenle çalışan oto pilotlar için elektro hidrolik pompa ve ekipman.",
+   "giris": "Oto pilot üç parçadan oluşur: yönü ölçen pusula, kararı veren beyin ve dümeni çeviren güç ünitesi. Hidrolik dümende bu son işi elektrikle çalışan pompa yapar. Pompanın debisi silindir hacmine göre seçilir, küçük kalırsa dalgada dümen geç kalır, büyük kalırsa sert ve sinirli düzeltir. Silindirin hacmini etiketinden okuyup pompanın verdiği aralıkla karşılaştırın, voltajı da kontrol edin. Telli dümende bu pompa kullanılmaz, mekanik tahrik gerekir. Oto pilot devredeyken gözcülük bitmez, devreden çıkarma düğmesinin yerini herkes bilmelidir."
+  },
+  "radar": {
+   "kisa": "Radar ve ekran bağlantıları, ağ modülleri ve kablolar.",
+   "giris": "Radar çevredeki tekneyi, kıyıyı ve yağmuru sizin görüşünüzden bağımsız gösterir. Kendi başına bir kutu değildir, ekranla konuşan bir sistemdir. Bu nedenle ilk bakılacak şey ekranınızın hangi ağ bağlantısını desteklediğidir. Bu grupta ekran, sonar modülü ve sensörleri buluşturan bağlantı parçaları da yer alır, sipariş öncesinde cihaz model numaralarını karşılaştırın. Küçük teknede kapalı kubbeli anten hafif ve güvenlidir, büyük teknede açık döner anten yakın hedefleri daha iyi ayırır. Anteni insanların baş hizasından yüksekte tutun, çalışırken yakınında durmayın."
+  },
+  "radyo-muzik-calar": {
+   "kisa": "Neme dayanıklı radyo ve medya çalarlar, uzaktan kumandalar, USB ve AUX girişleri.",
+   "giris": "Kapalı kabinde duracak çalar ile sprey alan konsolda duracak çalar aynı ürün olmamalıdır. Açıkta olan için su geçirmez gövde ya da kapaklı yuva gerekir. Bugün çoğu kişi müziği telefondan verdiğinden Bluetooth ve USB, CD'den daha önemlidir. Küçük gizli çalarlar panele yalnız bir kumanda bırakır, yer sorunu olan tekneye uyar. Baş tarafta ya da kıçta ikinci kumanda istiyorsanız modelin bunu desteklediğini kontrol edin. Hoparlör sayısını çıkış kanalına göre belirleyin. Beslemeyi servis aküsünden alın ki gece müziği sabah marşını etkilemesin."
+  },
+  "vhf-aksesuarlari": {
+   "kisa": "VHF telsiz için harici hoparlör ve bant ayırıcı gibi tamamlayıcı parçalar.",
+   "giris": "Telsizin kendisi çalışıyor ama kanal 16 motor sesinde duyulmuyorsa harici hoparlör sorunu çözer. Dümenin yakınına, kulağınıza bakacak biçimde takın, watt değerinin telsizin çıkışına uyduğunu kontrol edin. Bant ayırıcı ise tek antenden telsiz ve radyoyu birlikte beslemenizi sağlar, direkte ikinci antene yer yoksa kullanışlıdır. Karşılığında az da olsa sinyal kaybı getirir. Güvenlik iletişimi önce gelir diyorsanız VHF için ayrı anten bırakın. Her iki parçada da bağlantı uçlarını nemden koruyun, telsiz kontrolünü sezon başında yapın."
+  }
+ }
+}

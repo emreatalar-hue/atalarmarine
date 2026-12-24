@@ -1,0 +1,250 @@
+{
+ "h1": "Tekne Pis Su ve Tuvalet Sistemleri",
+ "title": "Tekne Tuvaleti, Pis Su Tankı ve Pompa Seçimi",
+ "description": "Manuel ve elektrikli tekne tuvaleti, pis su tankı, macerator, hortum ve koku filtresi karşılaştırması; kurulum sırası, bakım ve atık kuralları.",
+ "giris": [
+  "Pis su tesisatı doğru kurulduğunda kimsenin aklına gelmez, yanlış kurulduğunda bütün tekne ondan konuşur. Kokunun kaynağı da genellikle tuvaletin kendisi değildir: geçirgen hortum, tıkalı tank havalandırması ya da içinde deniz suyu bekleyen hat olur.",
+  "Sistem dört halkadan oluşur: tuvalet, hortum ve vanalar, depo, boşaltma. Bu bölümde her halkanın parçası ve yedeği vardır. Yeni sistem kuruyorsanız depodan başlayın, çünkü nereye sığdığı hortum yolunu ve tuvalet tipini belirler."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Tekne tuvaleti tipleri",
+   "aciklama": "Bakım yapmaya ne kadar istekli olduğunuz ile akünüzün gücü bu tabloda birlikte okunmalı.",
+   "sutunlar": [
+    "Tip",
+    "Elektrik",
+    "Artısı",
+    "Eksisi",
+    "Kime uygun"
+   ],
+   "satirlar": [
+    [
+     "Manuel pompalı",
+     "Yok",
+     "Ucuz, tamir takımı bulunur",
+     "Pompalama ve düzenli conta ister",
+     "Küçük yelkenli, az kullanım"
+    ],
+    [
+     "Elektrikli, öğütücülü",
+     "Kısa süre yüksek akım",
+     "Düğmeyle çalışır, atığı parçalar",
+     "Yabancı cisme hassas, sesli",
+     "Aile teknesi, sık misafir"
+    ],
+    [
+     "Vakumlu",
+     "Orta",
+     "Az su ile depo geç dolar",
+     "Parça sayısı ve maliyeti yüksek",
+     "Büyük tekne"
+    ],
+    [
+     "Taşınabilir kimyasal",
+     "Yok",
+     "Tesisat gerekmez",
+     "Hazne elle boşaltılır",
+     "Küçük kabin, geçici çözüm"
+    ]
+   ]
+  },
+  {
+   "baslik": "Hangi pompa hangi işi yapar?",
+   "aciklama": "Macerator ile diyafram pompa sık karıştırılır; biri parçalar, diğeri olduğu gibi taşır.",
+   "sutunlar": [
+    "Pompa",
+    "Çalışma ilkesi",
+    "Kuru çalışma",
+    "Uygun kullanım"
+   ],
+   "satirlar": [
+    [
+     "Macerator",
+     "Bıçakla parçalar, impellerle basar",
+     "Kısa sürede impeller zarar görür",
+     "Depo boşaltma, dar hortum"
+    ],
+    [
+     "Diyafram",
+     "Zar ve valflerle emer, basar",
+     "Kısa süre dayanır",
+     "Uzun emiş, depo transferi, duş suyu"
+    ],
+    [
+     "Manuel diyafram",
+     "Kol ile",
+     "Dayanır",
+     "Akü bittiğinde yedek boşaltma"
+    ],
+    [
+     "Santrifüj",
+     "Çarkla iter",
+     "Modele bağlı, emiş yapmaz",
+     "Yalnız temiz ve gri su, pis suda değil"
+    ]
+   ]
+  },
+  {
+   "baslik": "Sabit tank ve esnek tank",
+   "aciklama": "Depo kararı yer kadar uzun ömürle de ilgilidir.",
+   "sutunlar": [
+    "Ölçüt",
+    "Kalın duvarlı plastik",
+    "Esnek (torba)"
+   ],
+   "satirlar": [
+    [
+     "Yerleşim",
+     "Düzgün, ölçülü boşluk ister",
+     "Biçimsiz dolaba uyar"
+    ],
+    [
+     "Kokuya direnç",
+     "Duvar kalınlığıyla iyidir",
+     "Malzemeye ve bağlantıya bağlıdır"
+    ],
+    [
+     "Sürtünme riski",
+     "Düşük",
+     "Keskin kenar ve dalgada yüksektir"
+    ],
+    [
+     "Seviye ölçümü",
+     "Kolay",
+     "Zor"
+    ],
+    [
+     "Uygun durum",
+     "Kalıcı sistem",
+     "Dar yer, geçici ya da az kullanım"
+    ]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Hat nasıl kurulur?",
+   "paragraflar": [
+    "Tuvaletten çıkan hat ya doğrudan depoya ya da üç yollu vanadan geçerek depoya ve boşaltmaya ayrılır. Depo dolduğunda iki yolu vardır: güvertedeki ağızdan kıyı tesisinin emmesi ya da izin verilen koşullarda pompa ile boşaltma.",
+    "Su kesiminin altında kalan tuvalette giriş ve çıkış hattına, tekne yattığında bile su üstünde kalacak yükseklikte havalı sifon kırıcı takılır. Bu küçük parça olmadan açık unutulan vana kamaraya su doldurabilir."
+   ]
+  },
+  {
+   "baslik": "Koku nereden gelir, nasıl kesilir?",
+   "paragraflar": [
+    "Temiz bir bezi sıcak suya batırıp sıkın ve hortuma sarın; soğuyunca bezde koku varsa hortum gaz geçiriyordur."
+   ],
+   "liste": [
+    "Pis su için üretilmiş, iç yüzeyi düz ve geçirgenliği düşük hortum kullanın",
+    "Hortumda çukur bırakmayın, bekleyen atık kokuyu duvardan geçirir",
+    "Tank havalandırmasını kısa, geniş ve temiz tutun; hava girmezse kötü koku yapan bakteri çoğalır",
+    "Havalandırma hattındaki karbon filtreyi ıslatmayın ve süresinde yenileyin",
+    "Tekneyi bırakmadan önce tuvaletten tatlı su geçirin"
+   ]
+  },
+  {
+   "baslik": "Depo hacmi nasıl düşünülür?",
+   "paragraflar": [
+    "Manuel tuvalette kullanım başına birkaç litre su gider; vakumlu sistemde bu belirgin azalır. Kişi sayısını, günlük kullanım sayısını ve emdirme yapabileceğiniz iki nokta arasındaki gün sayısını çarpın, üzerine dörtte bir pay ekleyin. Dolu depo ağırdır: 80 litre yaklaşık 80 kg eder ve tekne yattığında bu yük yana kayar. Depoyu mümkünse ortaya, alçağa ve kayışla sabitleyerek yerleştirin."
+   ]
+  },
+  {
+   "baslik": "Kural ne diyor?",
+   "paragraflar": [
+    "Türkiye’de gemi atıklarını denize bırakmak yasaktır; atıklar yetkili atık kabul tesisine ya da atık alma gemisine verilir. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı’nın Mavi Kart sistemi, daha büyük gemilerin izlendiği GATS kapsamı dışında kalan ve atık üretecek donanımı bulunan tekneleri kapsar. Atık motor yağı dışında atık üretecek donanımı olmayan deniz araçları kapsam dışında tutulmuştur.",
+    "Koruma bölgelerinde ek kurallar olabilir ve düzenlemeler değişir. Sefere çıkmadan bağlama limanınızın liman başkanlığından ve il müdürlüğünden güncel uygulamayı öğrenin; atık verdiğinizde kaydın işlendiğini görün."
+   ]
+  },
+  {
+   "baslik": "Bakım ve kışa hazırlık",
+   "paragraflar": [
+    "Manuel tuvaletin conta ve valfleri sarf malzemesidir; pompa kolu sertleştiğinde ya da su geri geldiğinde tamir takımı zamanı gelmiştir. Kireç, deniz suyuyla idrarın birleşmesinden oluşur ve hattı daraltır, üreticinin onayladığı kireç çözücü kullanın. Çamaşır suyu ile güçlü solvent contayı sertleştirebilir. Dondurucu havada hattı tamamen boşaltın."
+   ]
+  },
+  {
+   "baslik": "En sık yapılan hatalar",
+   "paragraflar": [
+    "Tıkanan tuvaleti sökmek zorunda kalanların çoğu bunlardan birini söyler."
+   ],
+   "liste": [
+    "Islak mendil, tampon ya da pamuklu çubuk atmak",
+    "Standart su hortumunu pis su hattında kullanmak",
+    "Boşaltma vanası kapalıyken pompalamak",
+    "Havalandırma ağzını yıkarken su doldurmak",
+    "Deposu olan teknede yedek pompa takımı bulundurmamak"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Tekne tuvaletine kâğıt atılır mı?",
+   "c": "Çabuk çözünen tuvalet kâğıdı az miktarda atılabilir. Manuel ve dar hortumlu sistemlerde kapaklı çöp kutusu daha güvenlidir. Islak mendil hiçbir tipte atılmaz."
+  },
+  {
+   "s": "Deniz suyuyla mı tatlı suyla mı yıkamalı?",
+   "c": "Deniz suyu depoyu tüketmez, ama hatta kalan canlılar çürüyünce koku ve kireç yapar. Tatlı su daha az kokutur, karşılığında içme suyu harcar ve içme hattına geri kaçmayı önleyen düzenek ister."
+  },
+  {
+   "s": "Macerator ne kadar süre çalışabilir?",
+   "c": "Üreticinin belirttiği kesintili çalışma süresini aşmayın. Depo boşalınca ses incelir; o an kapatın, çünkü susuz çalışan impeller kısa sürede bozulur."
+  },
+  {
+   "s": "Pis su hortumu kaç yılda değişir?",
+   "c": "Kesin süre malzemeye bağlıdır. Yaklaşık beş yıldan sonra her sezon koku testini yapın, sertleşme veya koku geçirme başladığında bekletmeden yenileyin."
+  },
+  {
+   "s": "Seviye göstergesi neden yanlış okur?",
+   "c": "Şamandıraya ya da çubuğa yapışan atık en yaygın nedendir. Tankı temizleyip tekrar deneyin. Sıvıya değmeyen ultrasonik algılayıcı bu sorunu azaltır, köpük oluşumundan ise etkilenebilir."
+  },
+  {
+   "s": "Mavi Kart teknem için gerekli mi?",
+   "c": "Tuvalet, depo ya da sintine atığı üreten bir donanımınız varsa kapsamda olabilirsiniz. En doğru cevabı en yakın atık kabul tesisi ya da liman başkanlığı verir; kaydı da oradan başlatabilirsiniz."
+  }
+ ],
+ "altlar": {
+  "dus-bosaltma-sistemi": {
+   "kisa": "Duş ve lavabo suyunu toplayan kutu, süzgeç, şamandıra ve pompadan oluşan hazır takım. Gideri su kesiminin altında kalan banyo için.",
+   "giris": "Hazır kutu, pompa ile flatörü birbirine göre ayarlanmış olarak getirir; parça parça kurmaktan daha az sorun çıkarır. Kutunun yüksekliği duş teknenizin altına giriyor mu, asıl soru budur. Saydam kapak süzgecin dolduğunu açmadan gösterir. Pompa debisi duş başlığının verdiğinden yüksek olmalı, yoksa su ayağınızda birikir. Yüksekliği uymayan yerde kutusuz diyafram pompa daha iyi emer ve kıl ile sabuna dayanır, ama ön süzgeç ister. Çıkışı su üstüne ya da varsa gri su deposuna verin. Süzgeci haftada bir temizlemek flatörün takılmasını önler."
+  },
+  "gosterge": {
+   "kisa": "Pis su deposunun doluluğunu dümenden ya da banyodan gösteren ibreli ve dijital göstergeler.",
+   "giris": "Gösterge tek başına çalışmaz, depodaki algılayıcıyla aynı direnç aralığında olmalıdır. Avrupa tipi 10-180 ohm, Amerikan tipi 240-33 ohm olduğundan karışan çift ya ters ya da eksik okur. Voltajın 12 mi 24 mü olduğunu ürün adından doğrulayın. Ultrasonik algılayıcıyla gelen dijital gösterge farklı biçimli tanklara göre ayarlanabilir, buna karşılık kurulumu biraz sabır ister. İbreli model sade ve arızasını bulması kolaydır. Tek ihtiyacınız \"doldu\" uyarısıysa basit bir ışıklı seviye anahtarı daha ucuz ve güvenilirdir. Taktıktan sonra boş ve dolu noktayı suyla sınayın."
+  },
+  "guverte-cikis-agzi": {
+   "kisa": "Kıyı tesisinin vakum hortumunu bağladığı, kapaklı güverte ağzı. Depoyu denize değil karaya boşaltmanın kapısı.",
+   "giris": "Ağzın üzerinde pis su olduğunu belirten yazı bulunmalı ve su dolum ağzından uzağa, mümkünse karşı bordaya takılmalıdır; bir karışıklık bütün içme suyunu kirletir. Yaygın hortum ölçüsü 38 mm ise de deponuzun emme borusunu ölçün. Paslanmaz gövde anahtarla açılıp kapanmaya iyi dayanır, plastik hafif ve ucuzdur. Kare flanş bazı modern tekne serilerinde diğer kapaklarla görünüm birliği sağlar. Kapağın contası koku kaçağının ilk şüphelisidir. Emdirmeden önce tank havalandırmasının açık olduğunu kontrol edin, güçlü vakum tıkalı tankı içe çökertebilir."
+  },
+  "hortum": {
+   "kisa": "Koku geçirmeyen pis su hortumu, konnektör ve geri dönüşsüz valfler. Kokusuz bir teknenin asıl yatırımı.",
+   "giris": "Metre fiyatı düşük su hortumu ilk ay iş görür, birkaç ay sonra kokuyu dışarı verir. Pis su için üretilmiş, geçirgenliği düşük ve iç yüzeyi düz hortum seçin; boğumlu iç yüzey atığı tutar. En sık kullanılan çap 38 mm, birçok tuvalet ve tankta karşılığı budur, yine de rakoru ölçün. En küçük bükülme yarıçapını aşmak yerine dirsek kullanın. Takarken aleve tutmayın, ucunu sıcak suda yumuşatın. Her uca iki kelepçe koyun. Geri dönüşsüz valf uzun dikey hatta suyun geri gelmesini azaltır, ancak sifon kırıcı yerine geçmez ve temizlik ister."
+  },
+  "koku-filtresi": {
+   "kisa": "Tank havalandırma hattına bağlanan karbonlu filtreler ve yedekleri. Güvertedeki kokuyu tutar.",
+   "giris": "Filtre kokuyu tutar, kaynağını çözmez. Kamarada koku varsa önce hortum ve contaya, güvertede ya da kokpitte varsa filtreye bakın. Çapı havalandırma hortumuyla aynı olmalı; daraltan filtre tankın nefesini keser, emdirme sırasında da sorun çıkarır. Karbon ıslanırsa görevini yapamaz, bu yüzden tanktan yüksek ve taşma suyunun ulaşmayacağı bir noktaya takın. Değiştirilebilen elemanlı gövde uzun vadede ekonomiktir, yedeğinin bulunur olduğunu baştan kontrol edin. Üreticinin verdiği değişim süresini takvime yazın; koku başladıktan sonra değiştirmek hep bir gezi geç kalır."
+  },
+  "pompa": {
+   "kisa": "Macerator, diyafram ve manuel boşaltma pompaları. Depoyu ya da duş suyunu istenen yere taşır.",
+   "giris": "Yoğun atık dar hortumdan geçecekse macerator gerekir; ezilmiş atığı ileri basar, ama kuru çalışmayı hiç sevmez. Emiş yüksekliği fazla ya da hat uzunsa diyafram pompa daha uygundur, geniş hortum ister ve yabancı cisme biraz daha hoşgörülüdür. Manuel pompa elektriksiz yedektir; güverteye ya da bölmeye takılan modeller vardır. Karşılaştırırken debi yanında emiş yüksekliği, hortum çapı ve sigorta değerini yazın. Pompayı sökülebilecek bir yere koyun, tamir takımının bulunduğunu doğrulayın. Çalıştırma düğmesini yanlışlıkla basılmayacak, tercihen kilitli bir yere takın."
+  },
+  "samandira": {
+   "kisa": "Tank içindeki seviyeyi ölçen klasik kollu ve ultrasonik algılayıcılar. Göstergeyi besleyen parça.",
+   "giris": "Kollu şamandıra ucuzdur, pis suda ise atık ve kâğıt mafsalını tutabilir. Çubuk içinde kayan tip dar tanka girer, düzenli temizlik ister. Ultrasonik algılayıcı tankın tepesinden ölçtüğü için sıvıya değmez; montaj yeri düz, altı engelsiz ve havalandırma çıkışından uzak olmalıdır. Sipariş vermeden önce tank derinliğini ve üst yüzeydeki flanş deliği düzenini ölçün. Direnç aralığının göstergenizle uyuştuğunu kontrol edin. Pis su için onaylı malzemesi olmayan yakıt şamandırasını bu tanka takmayın. Söktüğünüzde contasını yeniden kullanmak yerine yenileyin, kokunun ince bir yolu orasıdır."
+  },
+  "esnek-tank": {
+   "kisa": "Biçimsiz dolap ve dar boşluğa uyan torba tanklar ile konnektörleri. Sabit deponun sığmadığı tekneye pratik çözüm.",
+   "giris": "Torba tankı pis suda kullanacaksanız ürünün bu iş için üretildiğini açıklamasından doğrulayın; içme suyu modelini buraya bağlamayın. Güçlü yanı kolay yerleşmesi, zayıf yanı hareket etmesidir. Dolduğunda sürtünen kenar zamanla delinir, bu yüzden altına yumuşak ped koyun, köşeleri zımparalayın ve torbayı kayışla sınırlayın. Düzenli ve yoğun kullanımda kalın duvarlı sabit tank daha uzun ömürlüdür. Hacmi seçerken dolapta tam şişmiş ölçüsünü esas alın. Hortum bağlantısının torbayı çekmemesi için hattı ayrıca bağlayın. Doluluğu göstermek zor olduğundan kullanım sayısını not etmek akıllıcadır."
+  },
+  "plastik-tank": {
+   "kisa": "Kalın duvarlı polietilen sabit depolar; bazıları pompalı ya da bağlantı kitli gelir. Kalıcı pis su sistemi için.",
+   "giris": "Tank ölçüsünde yalnız gövdeye değil, üstten çıkan rakorların ve hortum dönüşünün istediği yere de bakın. Dar ve yüksek tank altından daha iyi boşalır, geniş ve yassı olan ise tekne yatınca emme borusunu havada bırakabilir. İç bölme dalgalanmayı azaltır. Emiş dipten, havalandırma en üst noktadan alınmalı. Macerator ile birlikte gelen model bağlantı sayısını azaltır, arızada ise bütün tankı düşünmenizi gerektirir. Kontrol kapağı olması temizlikte fark yaratır. Tankı düz bir tabana oturtun, geniş kayışlarla sabitleyin; dolu ağırlığını göz önüne almadan ince çıtaya emanet etmeyin."
+  },
+  "tuvalet": {
+   "kisa": "Manuel ve elektrikli tekne tuvaletleri ile conta, salmastra, valf ve anti-sifon gibi yedekleri.",
+   "giris": "Yeni tuvalet alırken tabandaki vida deliklerini, giriş ve çıkış çaplarını ve oturma yüksekliğini eskisiyle karşılaştırın; aynı ailenin yenisi çoğu zaman tesisata dokunmadan oturur. Kompakt hazne yer kazandırır, büyük hazne ev konforuna yaklaşır. Elektrikliye geçecekseniz kablo kesiti ve sigorta için ayrı hat hesaplayın. Manuel tipte tamir takımını tuvaletin model numarasıyla eşleştirin, benzer görünen valfler birbirine uymaz. Su kesimi altında montajda sifon kırıcı şarttır. Yedek conta takımı teknede bulunursa arıza bir kahve molası, bulunmazsa bir marina randevusu demektir."
+  },
+  "vana": {
+   "kisa": "Küresel vana, üç yollu Y vana, flanş ve çek valfler. Atığın nereye gideceğine siz karar verirsiniz.",
+   "giris": "Gövdeden geçen her su altı hattında kolu görülebilen ve bir çeyrek turla kapanan vana bulunmalı. Deniz suyunda sıradan pirinç yerine bronz, çinko kaybına dirençli pirinç ya da güçlendirilmiş kompozit tercih edilir. Üç yollu vana, tuvalet çıkışını depo ile boşaltma arasında yönlendirir; konum işareti açık okunmalı ve izin verilmeyen sularda depo yönünde sabitlenmelidir. Bağlantı dişinin aynı standartta olduğunu kontrol edin, uymayan diş zorla sıkıldığında gövdeyi çatlatır. Vanaları ayda bir açıp kapamak donmalarını önler. Her birinin yanına bağlı ahşap tapa asmak eski ama geçerli bir kuraldır."
+  }
+ }
+}

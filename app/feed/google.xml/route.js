@@ -1,4 +1,4 @@
-// Google Merchant Center ürün feed'i: https://pesinkaca.com/feed/google.xml (RSS 2.0 + g: ad alanı).
+// Google Merchant Center ürün feed'i: https://atalarmarine.com/feed/google.xml (RSS 2.0 + g: ad alanı).
 // Kurallar ve alanlar: lib/merchant-feed.js; Merchant Center'a kayıt: docs/merchant-center.md.
 // Site haritasında yer almaz; robots.txt'te izinlidir (yalnız /admin, /api vb. kapalı).
 //

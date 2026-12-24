@@ -4,14 +4,14 @@ import { priceNote, priceText } from '@/lib/ui-money.js';
 import SafeImg from './SafeImg.js';
 import useFitPlaceholder from './useFitPlaceholder.js';
 import { SEARCH_PLACEHOLDERS, CATEGORY_PLACEHOLDERS, LIST_PLACEHOLDERS } from '@/lib/fit-text.js';
-import { unpackRows, BANDS, pageHref, DEFAULT_FILTERS } from '@/lib/rows.js';
+import { unpackRows, BANDS, pageHref, isFiltered, DEFAULT_FILTERS } from '@/lib/rows.js';
 import { CompareToggle } from './Compare.js';
 import { FavToggle } from './Favorites.js';
 import { ratingText, ratingLabel } from '@/lib/review-rules.js';
 import { QUOTE_LABEL, QUOTE_BADGE, shownCode } from '@/lib/quote-only.js';
 
 // Kart fotoğrafı: ızgarada mobilde 2 sütun, masaüstünde ~230-330 px; varyantlar 240/400/800 (yüksek yoğunluklu ekranlar).
-export const CARD_SIZES = '(max-width: 600px) calc(50vw - 21px), 320px';
+export const CARD_SIZES = '(max-width: 600px) 50vw, 320px';
 const CARD_WIDTHS = [240, 400, 800];
 
 /** priority: 'high' (sayfanın en büyük görseli olabilecek ilk kart: hemen ve öncelikli), 'eager' (ilk satırlar), yoksa tembel. */
@@ -22,18 +22,11 @@ export function Card({ p, label, priority, children = null }) {
     <li className="pk-card">
       <FavToggle id={p.id} name={p.name} />
       <a className="pk-img" href={url} tabIndex={-1} aria-hidden="true">
-        <SafeImg src={p.thumb} alt="" width="300" height="225" widths={CARD_WIDTHS} sizes={CARD_SIZES} loading={priority ? 'eager' : 'lazy'} fetchPriority={priority === 'high' ? 'high' : undefined} decoding="async" />
-        {p.quote ? (
-          <span className="pk-stock is-in">{QUOTE_BADGE}</span>
-        ) : (
-          <span className={`pk-stock ${p.inStock ? 'is-in' : 'is-out'}`}>{p.inStock ? 'Stokta' : 'Stokta yok'}</span>
-        )}
+        <SafeImg src={p.thumb} alt="" width="400" height="400" widths={CARD_WIDTHS} sizes={CARD_SIZES} loading={priority ? 'eager' : 'lazy'} fetchPriority={priority === 'high' ? 'high' : undefined} decoding="async" />
       </a>
       <div className="pk-body">
-        {/* Karşılaştırma fiyat ister: teklif ürününde düğme yok. */}
-        {!p.quote && <CompareToggle slug={p.slug} name={p.name} />}
-        <div className="pk-sku">{label} · Kod: {shownCode(p)}</div>
         <h3 className="pk-title"><a href={url}>{p.name}</a></h3>
+        <div className="pk-sku">{label ? `${label}, kod: ` : 'Kod: '}{shownCode(p)}</div>
         {p.rc > 0 && ratingText(p.ra) && (
           <p className="pk-card-rating"><span aria-hidden="true"><span className="pk-card-star">★</span> {ratingText(p.ra)} <span className="pk-card-rc">({p.rc})</span></span><span className="pk-sr">{`${ratingLabel(p.ra)} puan, ${p.rc} değerlendirme`}</span></p>
         )}
@@ -41,9 +34,16 @@ export function Card({ p, label, priority, children = null }) {
         {p.quote ? (
           <div className="pk-price pk-price-quote"><span>{QUOTE_LABEL}</span></div>
         ) : (
-          <div className="pk-price"><span>{priceText(p.price)}</span> <small>{p.label ? `${p.label} · ` : ''}{priceNote(p.price, { auto: p.auto === true })}</small></div>
+          <div className="pk-price"><span>{priceText(p.price)}</span> <small>{p.label ? `${p.label}, ` : ''}{priceNote(p.price, { auto: p.auto === true })}</small></div>
         )}
-        {children || <a className="pk-btn" href={url}>Ürünü incele</a>}
+        <span className={`pk-stock ${p.inStock ? 'is-in' : 'is-out'}`}>{p.quote ? QUOTE_BADGE : p.inStock ? 'Stokta' : 'Stokta yok'}</span>
+        {children || (
+          <div className="pk-card-acts">
+            <a className="pk-btn is-ghost" href={url} aria-label={`${p.name}, incele`}>İncele</a>
+            {/* Karşılaştırma fiyat ister: teklif ürününde düğme yok. */}
+            {!p.quote && <CompareToggle slug={p.slug} name={p.name} />}
+          </div>
+        )}
       </div>
     </li>
   );
@@ -51,7 +51,7 @@ export function Card({ p, label, priority, children = null }) {
 
 /** Ürün ızgarası: kategori ve fiyat filtresi, arama, sıralama; kaydırdıkça devamı yüklenir. Gelen sıra "karışık" sıradır. */
 // eager: ilk kaç kart hemen yüklenir (sayfanın ilk ekranı; React bunlar için önyükleme bağlantısı da üretir), ilki öncelikli. Ana sayfada vitrin rayların altındadır: 0.
-export default function Vitrin({ rows: firstRows, moreUrl = null, total = null, groupCounts = null, labels, step = 60, mixedLabel = 'Karışık', showGroups = true, stockCount = null, server = null, eager = 4, stockWord = 'stokta' }) {
+export default function Vitrin({ rows: firstRows, moreUrl = null, total = null, groupCounts = null, labels, step = 60, mixedLabel = 'Karışık', showGroups = true, stockCount = null, server = null, eager = 4, stockWord = 'stokta', showLabel = true }) {
   // server: { base, filters } verilirse (sayfalı kategoriler) fiyat aralığı, arama ve sıralama sunucuda tüm kategoriye
   // uygulanır: araçlar adres parametreleriyle (?fiyat=&sirala=&q=) çalışır, liste istemcide yeniden süzülmez.
   const sf = server ? { ...DEFAULT_FILTERS, ...(server.filters || {}) } : null;
@@ -94,6 +94,7 @@ export default function Vitrin({ rows: firstRows, moreUrl = null, total = null, 
   // Filtre kutusu üstte takılı kalır; aşağı kaydırırken gizlenir, yukarı kaydırınca geri gelir.
   // İçinde odak varken (arama yazılırken) gizlenmez.
   const [barHidden, setBarHidden] = useState(false);
+  const [toolsOpen, setToolsOpen] = useState(false); // dar ekranda süzgeç kutusu (geniş ekranda her zaman açık)
   // Kategori bulutu açılıp kapanabilir; tercih bu tarayıcıda hatırlanır.
   const [chipsOpen, setChipsOpen] = useState(true);
   useEffect(() => {
@@ -165,7 +166,7 @@ export default function Vitrin({ rows: firstRows, moreUrl = null, total = null, 
   const searchRef = useRef(null);
   const ph = useFitPlaceholder(searchRef, sf ? (server.searchPlaceholder ? SEARCH_PLACEHOLDERS : CATEGORY_PLACEHOLDERS) : LIST_PLACEHOLDERS);
   return (
-    <section className="pk-vitrin">
+    <section className={`pk-vitrin ${sf ? 'has-side' : ''}`}>
       <div className={`pk-bar ${barHidden ? 'is-hidden' : ''}`} ref={bar} onFocus={() => setBarHidden(false)}>
         {showGroups && (
           <div className="pk-chips-head">
@@ -185,9 +186,15 @@ export default function Vitrin({ rows: firstRows, moreUrl = null, total = null, 
             ))}
           </div>
         )}
+        {sf && (
+          <button type="button" className="pk-tools-toggle" aria-expanded={toolsOpen} aria-controls="pk-tools" onClick={() => setToolsOpen((v) => !v)}>
+            Süzgeçler ve sıralama{isFiltered({ ...sf, q: '' }) ? ' (seçili)' : ''}
+            <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="m1 1 5 5 5-5" /></svg>
+          </button>
+        )}
         {sf ? (
           // Sunucu süzgeci: arama Enter ile, sıralama seçilince gönderilir; fiyat aralıkları bağlantıdır (JS olmadan da çalışır).
-          <form className="pk-tools" method="get" action={server.base} role="search">
+          <form id="pk-tools" className={`pk-tools ${toolsOpen ? 'is-open' : ''}`} method="get" action={server.base} role="search">
             <label className="pk-search"><span className="sr-only">{server.searchLabel || 'Bu kategoride ara'}</span><input ref={searchRef} type="search" name="q" defaultValue={sf.q} maxLength={server.qMax || 60} placeholder={ph} /></label>
             {sf.fiyat !== '0-0' && <input type="hidden" name="fiyat" value={sf.fiyat} />}
             {sf.grup && <input type="hidden" name="grup" value={sf.grup} />}
@@ -254,15 +261,15 @@ export default function Vitrin({ rows: firstRows, moreUrl = null, total = null, 
         // Kategori sayfaları stokta olmayan ürünleri de listeler: stoktaki ve toplam ürün sayısı ayrı yazılır (alt kategori düğmeleri
         // stoktaki sayıyı gösterir). Sunucu süzgecinde sayılar süzülmüş sonucun tamamına aittir.
         <p className="pk-meta">{server || unfiltered
-          ? <><strong>{stockCount}</strong> {stockWord} · {total ?? allCount} ürün</>
-          : <><strong>{list.filter((r) => r.inStock).length}</strong> {stockWord} · {list.length} ürün</>}</p>
+          ? <><strong>{stockCount}</strong> {stockWord}, toplam {total ?? allCount} ürün</>
+          : <><strong>{list.filter((r) => r.inStock).length}</strong> {stockWord}, toplam {list.length} ürün</>}</p>
       ) : (
         <p className="pk-meta"><strong>{!full && unfiltered ? (cat === 'all' ? allCount : counts[cat] ?? list.length) : list.length}</strong> ürün</p>
       )}
       {cat !== 'all' && showGroups && <p className="pk-catlink">Bu kategorinin tüm ürünleri için: <a href={`/kategori/${cat}`}>Kategori sayfasını aç</a></p>}
       <ul className="pk-grid">
         {/* Sayfalı kategoriler (server): sayfanın tüm ürünleri HTML'de (JS'siz de görünür, taranır); diğerleri kaydırdıkça açılır. */}
-        {(server ? list : list.slice(0, shown)).map((p, i) => <Card key={p.id} p={p} label={labels[p.group] || ''} priority={i < eager ? (i === 0 ? 'high' : 'eager') : undefined} />)}
+        {(server ? list : list.slice(0, shown)).map((p, i) => <Card key={p.id} p={p} label={showLabel ? labels[p.group] || '' : ''} priority={i < eager ? (i === 0 ? 'high' : 'eager') : undefined} />)}
       </ul>
       {list.length === 0 && <p className="pk-empty">Bu filtrelerle ürün bulunamadı.</p>}
       {!server && <div ref={more} aria-hidden="true" />}

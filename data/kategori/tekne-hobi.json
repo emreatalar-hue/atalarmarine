@@ -1,0 +1,82 @@
+{
+ "h1": "Teknede Hobi ve Boş Zaman Ürünleri",
+ "title": "Tekne Hobi Ürünleri: Sırtı Avı ve El Aletleri",
+ "description": "Sırtıda yemi istenen derinlikte gezdiren fish seeker, batmaz tornavida seti ve teknede vakit geçirmeyi keyifli kılan ürünler için kısa seçim rehberi.",
+ "giris": [
+  "Rüzgâr düşüp yelken sarkınca ya da koyda öğle uzayınca tekne bir atölyeye, bir balıkçı kayığına dönüşür. Bu küçük bölüm o saatler içindir.",
+  "Ürün sayısı az, amaç bellidir: seyir hâlinde misinayı doğru derinliğe indirmek ve elinizin altındaki ufak tefek işi aletini denize düşürmeden bitirmek."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Yemi derine indirmenin yolları",
+   "aciklama": "Sırtıda balık yüzeyde değilse yem aşağı inmelidir. Yöntemler maliyet ve hız sınırıyla ayrılır.",
+   "sutunlar": [
+    "Yöntem",
+    "Nasıl iner",
+    "Artısı",
+    "Sınırı"
+   ],
+   "satirlar": [
+    [
+     "Kurşun ağırlık",
+     "Ağırlığıyla",
+     "Basit ve ucuz",
+     "Hız artınca yükselir, balığın mücadelesini hissettirmez"
+    ],
+    [
+     "Dalan plaka (fish seeker tipi)",
+     "Su direncini aşağı itişe çevirir",
+     "Delik değiştirilerek derinlik seçilir",
+     "Önerilen ağır sırtı hızında çalışır"
+    ],
+    [
+     "Dalar dudaklı rapala",
+     "Dudağının açısıyla",
+     "Ek donanım istemez",
+     "Derinliği modele bağlı ve sınırlıdır"
+    ],
+    [
+     "Downrigger",
+     "Ağır gülle ve ayrı makara",
+     "Derinlik en belirgin biçimde ayarlanır",
+     "Montaj ve yer ister"
+    ]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Dalan plakayı kullanma",
+   "paragraflar": [
+    "Plakanın üzerindeki deliklerin her biri ayrı bir derinliğe karşılık gelir. Misinayı uygun deliğe bağlar, teknenin arkasında yeterli mesafeyi bırakır, ardından yavaş yol verirsiniz. Üreticinin belirttiği derinlikler düşük sırtı hızına göredir; hız değişince derinlik de değişir. Balık vurduğunda plakanın serbest kalıp kalmadığını sığ suda önceden deneyin."
+   ]
+  },
+  {
+   "baslik": "Küçük bir güverte takımı",
+   "paragraflar": [
+    "Batmaz tornavida, bir pense, bant ve bir metre ince halat çoğu ufak işi görür. Hepsini tek kutuda, kuru bir dolapta tutun. Paslanmaz aletler bile tuzlu suyla ıslanınca durulanıp kurulanmak ister."
+   ]
+  },
+  {
+   "baslik": "Balığa çıkmadan önce",
+   "paragraflar": [
+    "Amatör avcılıkta tür, boy ve av miktarı sınırlarını Tarım ve Orman Bakanlığı belirler ve düzenli günceller. Çıkmadan önce yürürlükteki tebliğe bakın; bazı koylar ve koruma alanları tamamen kapalı olabilir."
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Fish seeker hangi hızda kullanılır?",
+   "c": "Ağır sırtı hızında. Üretici derinlik değerlerini yaklaşık 2 mil sürat için verir; daha hızlı gittiğinizde plaka beklenen derinliği tutmayabilir."
+  },
+  {
+   "s": "Batmaz tornavida günlük işte yeterli mi?",
+   "c": "Tente, kilit ve panel vidaları için yeterlidir. Motor işi ve sıkışmış cıvata için sertleştirilmiş uçlu, normal bir takım bulundurun."
+  },
+  {
+   "s": "Yelkenliyle sırtı çekilir mi?",
+   "c": "Çekilir. Hafif havada hız zaten uygundur. Dönüşlerde ve tramolada misinayı toplamayı unutmayın."
+  }
+ ],
+ "altlar": {}
+}

@@ -1,0 +1,102 @@
+{
+ "h1": "Denizcilik Kitapları",
+ "title": "Denizcilik Kitapları: Motorlu Tekne, Yelken, Gezi",
+ "description": "Motorlu tekne rehberi, yelken yarış egzersizleri, seyir günlüğü ve deniz öyküleri: seviyenize ve dilinize göre denizcilik kitabı seçme rehberi.",
+ "giris": [
+  "Gemici düğümünü videodan öğrenirsiniz, ama koyda çekmeyen telefonla motoru sökerken elinizin altında duran bir kitap ararsınız. Basılı kaynak teknede hâlâ en az pil harcayan donanımdır.",
+  "Raftaki kitaplar kabaca ikiye ayrılır: iş öğretenler ve yola çıkaranlar. Türkçe ve İngilizce başlıklar ayrı alt bölümlerdedir."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Hangi kitap hangi okura?",
+   "aciklama": "Türü belirlemek, dili belirlemekten önce gelir.",
+   "sutunlar": [
+    "Tür",
+    "Ne kazandırır",
+    "Kime uygun",
+    "Teknede mi, evde mi?"
+   ],
+   "satirlar": [
+    [
+     "Tekne kullanma rehberi",
+     "Manevra, bakım, temel seyir bilgisi",
+     "Yeni başlayan, tekne almayı düşünen",
+     "Önce evde, sonra teknede"
+    ],
+    [
+     "Yarış ve antrenman kitabı",
+     "Alıştırma planı ve taktik",
+     "Yelken ekibi, eğitmen",
+     "Antrenman öncesi"
+    ],
+    [
+     "Onarım, motor değişimi",
+     "Adım adım iş sırası",
+     "Kendi işini yapan tekne sahibi",
+     "Atölyede, tezgâh üstünde"
+    ],
+    [
+     "Seyir kayıt defteri",
+     "Mil ve deneyim belgesi",
+     "Kurs alan, belge biriktiren",
+     "Her seyirde"
+    ],
+    [
+     "Anı, gezi, öykü",
+     "Rota fikri ve keyif",
+     "Her denizsever",
+     "Demirde, hamakta"
+    ]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Baskı yılı neden önemli?",
+   "paragraflar": [
+    "Manevra, düğüm ve yelken trimi yıllar geçse de değişmez. Mevzuat, elektronik ve belge kuralları ise değişir. Teknik kitapta baskı yılına bakın; kural ve harita bilgisini her zaman güncel resmî yayınlardan doğrulayın. Kitap, seyir haritasının ya da kılavuzunun yerine geçmez."
+   ]
+  },
+  {
+   "baslik": "Kitabı teknede saklama",
+   "paragraflar": [
+    "Nem sayfayı dalgalandırır, güneş sırtını açar. Kitapları lomboz altına değil iç bölmeye, dik ve hafif sıkışık koyun."
+   ],
+   "liste": [
+    "Başvuru kitabını kilitli torbada tutun",
+    "Islanan sayfaların arasına kâğıt havlu yerleştirip ağırlık altında kurutun",
+    "Rafın önüne dalgada düşmeyi önleyen çıta ekleyin"
+   ]
+  },
+  {
+   "baslik": "Birinci tekne için küçük kitaplık",
+   "paragraflar": [
+    "Bir kullanım rehberi, bir bakım kitabı, bir de sizi yola heveslendiren gezi kitabı iyi bir üçlüdür. Kursa gidiyorsanız kayıt defterini ilk günden tutmaya başlayın; geriye dönük mil hatırlamak zordur."
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Kitaplar denizcilik belgesi sınavına yeter mi?",
+   "c": "Konuyu anlamanıza yardımcı olur, ancak sınav içeriği ilgili kurumun güncel müfredatına göredir. Kaynak listesini kurs yerinizden doğrulayın."
+  },
+  {
+   "s": "İngilizce teknik kitabı okumak zor mu?",
+   "c": "Denizcilik dili kısa ve terim ağırlıklıdır. Bir terim sözlüğüyle başlarsanız çizimli kitaplar orta düzey İngilizceyle rahat takip edilir."
+  },
+  {
+   "s": "Seyir defteri tutmak zorunlu mu?",
+   "c": "Özel gezi teknelerinde uygulama tekneye ve kullanım biçimine göre değişir; geçerli kuralı liman başkanlığından öğrenin. Zorunlu olmasa da bakım ve mil kaydı satışta ve sigortada işinize yarar."
+  }
+ ],
+ "altlar": {
+  "ingilizce": {
+   "kisa": "Avrupa seyri, motor değişimi, yelken ve deniz gezginliği üzerine İngilizce kitaplar ve kayıt defterleri.",
+   "giris": "Türkçede karşılığı az bulunan konular için bu rafa bakın: içten motor yenileme gibi özel teknik işler, ya da başka ülkenin sularına kendi teknenle gitme hazırlığı. Kitabın hangi ülke için yazıldığını kontrol edin; İngiliz yayını gelgit ve oradaki belge düzenini varsayar, bir bölümü Akdeniz için geçerli olmayabilir. Kayıt defteri alırken kurs programınızla uyumlu olup olmadığını okulunuza sorun. Resimli ve kısa bölümlü kitap teknede, düz metin ağırlıklı kitap evde daha kolay okunur. Baskı yılı eskiyse yalnız ilkelere güvenin, kurallara değil."
+  },
+  "turkce": {
+   "kisa": "Motorlu tekne kullanımı, yelken yarışı antrenmanı, gezi anıları ve deniz öyküleri içeren Türkçe kitaplar.",
+   "giris": "Yeni başlayan için motorlu tekne rehberi en verimli ilk adımdır, çünkü yanaşma ve bakım gibi günlük konuları sırayla anlatır. Yarışan ekip, egzersiz ve plan içeren antrenman kitabından haftalık program çıkarabilir. Öykü ve kaptan anıları ise öğretmeye çalışmadan deniz kültürünü taşır; uzun demir günlerinde en çok elden ele dolaşanlar da bunlardır. Seçerken sayfa sayısından çok içindekiler bölümüne bakın. Çeviri teknik kitapta terimlerin Türkiye denizciliğindeki kullanımla uyuşması okumayı kolaylaştırır. Hediye için gezi kitabı, konuyu bilmediğiniz birine güvenli tercihtir."
+  }
+ }
+}

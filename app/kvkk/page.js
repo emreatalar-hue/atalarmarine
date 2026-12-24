@@ -16,7 +16,7 @@ export default function Kvkk() {
   return (
     <div className="pk-wrap pk-mid pk-legal">
       <h1>Kişisel verilerin işlenmesine ilişkin aydınlatma metni</h1>
-      <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) uyarınca, veri sorumlusu sıfatıyla aşağıda bilgileri yer alan şirket tarafından, pesinkaca.com üzerinden elde edilen kişisel verileriniz bu metinde açıklanan şekilde işlenir.</p>
+      <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) uyarınca, veri sorumlusu sıfatıyla aşağıda bilgileri yer alan şirket tarafından, atalarmarine.com üzerinden elde edilen kişisel verileriniz bu metinde açıklanan şekilde işlenir.</p>
 
       <h2>1. Veri sorumlusu</h2>
       {complete ? <table className="pk-specs"><tbody>{rows.map(([k, v]) => <tr key={k}><th scope="row">{k}</th><td>{/^https?:\/\//.test(v) ? <a href={v} target="_blank" rel="noopener noreferrer">{v}</a> : v}</td></tr>)}</tbody></table> : <p className="pk-error">Veri sorumlusu bilgileri güncelleniyor.</p>}
@@ -49,10 +49,10 @@ export default function Kvkk() {
       <p>hukuki sebeplerine; analiz çerezlerinde ise açık rızanıza (m. 5/1) dayanılarak işlenir.</p>
 
       <h2>6. Aktarım</h2>
-      <p>Verileriniz yalnızca amaçla sınırlı ve ölçülü olarak şu alıcılarla paylaşılır: siparişinizin teslimi için kargo firmaları ({carriers}); faturalandırma ve muhasebe kayıtları için muhasebe ve e-fatura hizmet sağlayıcısı (Bizimhesap); hizmet aldığımız barındırma ve e-posta gönderim hizmeti sağlayıcıları; talep hâlinde ve mevzuat gereği yetkili kamu kurum ve kuruluşları ile yargı mercileri. Verileriniz pazarlama amacıyla üçüncü kişilerle paylaşılmaz.</p>
+      <p>Verileriniz yalnızca amaçla sınırlı ve ölçülü olarak şu alıcılarla paylaşılır: siparişinizin teslimi için kargo firmaları ({carriers}); kartla ödeme seçtiğinizde ödemenin alınması için anlaşmalı ödeme kuruluşu (kart bilgilerinizi doğrudan bu kuruluşun ekranına yazarsınız, bize ulaşmaz); faturalandırma ve muhasebe kayıtları için muhasebe ve e-fatura hizmet sağlayıcısı (Bizimhesap); hizmet aldığımız barındırma ve e-posta gönderim hizmeti sağlayıcıları; talep hâlinde ve mevzuat gereği yetkili kamu kurum ve kuruluşları ile yargı mercileri. Verileriniz pazarlama amacıyla üçüncü kişilerle paylaşılmaz.</p>
 
       <h2>7. Saklama ve güvenlik</h2>
-      <p>Sipariş, iletişim ve form bilgileriniz (yayınlanan değerlendirmeler — puan, başlık, yorum metni ve görünen ad — hariç; bunlar herkese açık yayınlandığından şifrelenmez) veritabanında şifrelenmiş olarak saklanır ve ilgili mevzuatta öngörülen süreler boyunca tutulur; süre sonunda silinir, yok edilir ya da anonim hâle getirilir. Bağlantılar HTTPS ile şifrelenir.</p>
+      <p>Sipariş, iletişim ve form bilgileriniz (yayınlanan değerlendirmelerin puanı, başlığı, yorum metni ve görünen adı hariç; bunlar herkese açık yayınlandığından şifrelenmez) veritabanında şifrelenmiş olarak saklanır ve ilgili mevzuatta öngörülen süreler boyunca tutulur; süre sonunda silinir, yok edilir ya da anonim hâle getirilir. Bağlantılar HTTPS ile şifrelenir.</p>
 
       <h2>8. Haklarınız (KVKK m. 11)</h2>
       <p>Veri sorumlusuna başvurarak:</p>

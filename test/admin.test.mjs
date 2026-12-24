@@ -48,7 +48,7 @@ test('e-posta: gönderen adı başlığı', () => {
   assert.equal(fromHeader('destek@pesinkaca.com', 'Peşinkaça'), '=?UTF-8?B?UGXFn2lua2HDp2E=?= <destek@pesinkaca.com>');
   assert.equal(fromHeader('a@b.co', 'Pesin "x" <y>'), '"Pesin x y" <a@b.co>');
   assert.equal(fromHeader('a@b.co', ''), 'a@b.co');
-  assert.equal(senderName({}), 'Peşinkaça');
+  assert.equal(senderName({}), 'Atalar Marine');
   assert.equal(senderName({ SMTP_FROM_NAME: 'Mağaza\r\nBcc: x@y.z' }), 'MağazaBcc: x@y.z');
   const msg = buildMessage({ from: 'destek@pesinkaca.com', fromName: 'Peşinkaça', to: 'm@ornek.com', subject: 'Deneme', text: 'merhaba' });
   assert.match(msg, /^From: =\?UTF-8\?B\?UGXFn2lua2HDp2E=\?= <destek@pesinkaca\.com>\r$/m);
@@ -79,7 +79,7 @@ test('e-posta: ortam durumu değer göstermez, gönderen alan adı', () => {
   assert.equal(st.find((v) => v.name === 'SMTP_PASS').set, true);
   assert.equal(st.find((v) => v.name === 'SMTP_USER').set, false);
   assert.ok(!JSON.stringify(st).includes('gizli-parola'));
-  assert.deepEqual(senderInfo({ MUSTERI_EPOSTA_GONDEREN: 'Destek@Pesinkaca.com', SMTP_USER: 'b@c.de' }), { address: 'Destek@Pesinkaca.com', domain: 'pesinkaca.com', name: 'Peşinkaça' });
+  assert.deepEqual(senderInfo({ MUSTERI_EPOSTA_GONDEREN: 'Destek@Pesinkaca.com', SMTP_USER: 'b@c.de' }), { address: 'Destek@Pesinkaca.com', domain: 'pesinkaca.com', name: 'Atalar Marine' });
   assert.equal(senderInfo({}).domain, null);
 });
 

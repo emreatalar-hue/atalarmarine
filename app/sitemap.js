@@ -12,7 +12,7 @@ const LISTED = 'NOT p.pending AND (p.price > 0 OR p.quote_only)';
 const LIVE = `p.in_stock AND ${LISTED}`;
 
 export default async function sitemap() {
-  const base = process.env.APP_URL || 'https://pesinkaca.com';
+  const base = process.env.APP_URL || 'https://atalarmarine.com';
   // lastmod: ürünün içeriği, fiyatı, stoğu ya da fotoğrafı gerçekten değiştiğinde yazılan products.updated_at.
   // Kategoriler: stokta ürünü olmayan (boş) kategori ve alt kategoriler haritaya girmez; lastmod listelenen ürünlerinin en yenisidir.
   const [cats, subs, products] = await Promise.all([

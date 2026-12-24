@@ -1,0 +1,118 @@
+{
+ "h1": "Dümen ve Motor Kumanda Sistemleri",
+ "title": "Tekne Dümen Sistemi: Telli ve Hidrolik Kumanda",
+ "description": "Telli ve hidrolik dümen sistemlerini, mekanik ve elektronik motor kumandalarını karşılaştırın. Tel boyu ölçme ve montaj notlarıyla seçim rehberi.",
+ "giris": [
+  "Direksiyonu bıraktığınızda tekne kendi kendine dönüyorsa ya da gazı ittiğinizde motor yarım saniye sonra cevap veriyorsa sorun sizde değil, aradaki bağlantıdadır. Dümen ve kumanda sistemi, elinizin hareketini motora taşıyan zincirdir.",
+  "Sayfada SeaStar, Vetus ve Seafirst gibi markaların direksiyon kutuları, hidrolik pompa ve silindirleri, kumanda kolları ve telleri bulunuyor. İlk karar telli mi, hidrolik mi sorusudur. Yanıtını motor gücü ve direksiyonda geçireceğiniz süre verir."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Telli dümen mi, hidrolik dümen mi?",
+   "aciklama": "İkisi de aynı işi yapar, fark yük artınca ortaya çıkar.",
+   "sutunlar": ["Ölçüt", "Telli", "Geri tepmesiz telli", "Hidrolik"],
+   "satirlar": [
+    ["Direksiyon hissi", "Motorun çekişi ele gelir", "Çekiş büyük ölçüde kesilir", "Yumuşak, yükte de aynı"],
+    ["Uygun güç", "Küçük motorlar", "Orta güç, üretici sınırına kadar", "Orta ve yüksek güç, çift motor"],
+    ["Montaj", "Kutu ve tek tel, en kolay", "Telliyle aynı", "Pompa, hortum, silindir ve hava alma"],
+    ["Bakım", "Tel ve tilt borusunu greslemek", "Aynı", "Yağ seviyesi, keçe ve hortum kontrolü"],
+    ["Maliyet", "En düşük", "Biraz üstünde", "En yüksek"]
+   ],
+   "not": "Her sistemin izin verdiği azami beygir ayrıdır. Motorun gücünü ürün bilgisindeki sınırla karşılaştırın."
+  },
+  {
+   "baslik": "Mekanik ve elektronik motor kumandası",
+   "aciklama": "Kumanda kolu gazı ve vitesi yönetir. Tel ile mi, elektrik sinyaliyle mi çalışacağı motora bağlıdır.",
+   "sutunlar": ["Ölçüt", "Mekanik, telli", "Elektronik"],
+   "satirlar": [
+    ["Kol sertliği", "Tel boyu ve dönüş arttıkça sertleşir", "Mesafeden etkilenmez"],
+    ["İkinci kumanda yeri", "Ek tel ve ünite ister", "Kabloyla eklenir"],
+    ["Arıza", "Tel paslanır, kopabilir, yedeği kolaydır", "Elektrik ve ayar bilgisi gerekir"],
+    ["Uygun motor", "Mekanik gaz ve vitesli motorlar", "Elektronik kumandaya uygun motor ya da aktüatörlü sistem"],
+    ["Maliyet", "Düşük", "Yüksek"]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Kumanda teli nasıl ölçülür?",
+   "paragraflar": [
+    "Eski teli söküp uçtan uca ölçmek en doğru yoldur, çoğu telin kılıfında boy ve seri kodu da yazar. Yeni kurulumda kumanda kolundan motora kadar telin izleyeceği gerçek yolu iple ölçün, dönüşleri ve motorun hareket payını ekleyin.",
+    "Kısa tel gerilir ve motor döndüğünde vitesi oynatabilir. Çok uzun tel ise halka yapar, sürtünme artar. Keskin dönüşlerden kaçının, tek büyük kavis birkaç küçük kıvrımdan iyidir."
+   ]
+  },
+  {
+   "baslik": "Hidrolik sistem nasıl çalışır?",
+   "paragraflar": [
+    "Direksiyonun arkasındaki pompa, çevirdiğiniz yöne yağ basar. Yağ hortumla motorun önündeki ya da yanındaki silindire gider ve motoru iter. İçeride kilitleme valfi bulunduğu için pervanenin çekişi direksiyona geri dönmez.",
+    "Direksiyonu kaç tur çevireceğinizi pompa hacmi ile silindir hacminin oranı belirler. Az tur çabuk tepki, çok tur hafif direksiyon demektir."
+   ]
+  },
+  {
+   "baslik": "Arızayı belirtisinden tanımak",
+   "paragraflar": [
+    "Sertleşen dümeni zorlamak teli koparır, önce nedeni bulun."
+   ],
+   "liste": [
+    "Telli direksiyon kışın kilitlendiyse: tilt borusunda pas ve kurumuş gres.",
+    "Hidrolik direksiyon yumuşak ve boşluklu ise: sistemde hava ya da yağ kaçağı.",
+    "Vites geç giriyorsa: tel ayarı kaçmış ya da kılıf kırılmış.",
+    "Gaz kolu geri kayıyorsa: sürtünme ayarı gevşemiş."
+   ]
+  },
+  {
+   "baslik": "Direksiyon simidi seçimi",
+   "paragraflar": [
+    "Simidin mili konik ve kamalı olur, göbek ölçüsünün kutuya uyması gerekir. Büyük çap kolu hafifletir ama dizinize değebilir. Güneş altında duran konsolda açık renkli ve kaplamalı simit elinizi yakmaz, paslanmaz çelik ise tuzdan en az etkilenen seçenektir."
+   ]
+  },
+  {
+   "baslik": "Bakım ve güvenlik",
+   "paragraflar": [
+    "Dümen teknede yedeği en az bulunan sistemdir, küçük bakımlar bu yüzden değerlidir. Tel uçlarını ve silindir milini tatlı suyla silin, deniz tipi gresle yağlayın. Havuz körüğünü çatlak için kontrol edin, yırtık körük havuza su alır.",
+    "Hidrolik sistemde yalnız üreticinin istediği yağı kullanın. Fren hidroliği keçeleri bozar. Bağlantı cıvatalarında emniyetli somun olmalı, tek kullanımlık somunu yeniden takmayın."
+   ]
+  }
+ ],
+ "sss": [
+  {"s": "Telli sistemi hidroliğe çevirebilir miyim?", "c": "Çoğu dıştan takma motorlu teknede mümkündür. Pompa için konsolda yer, silindir için motorun önünde ya da yanında boşluk ve hortum yolu gerekir. Motor modelinizle silindirin uyumunu kontrol edin."},
+  {"s": "Hidrolik dümenin havası nasıl alınır?", "c": "Pompadan yağ verilirken direksiyon uçtan uca yavaşça çevrilir ve silindirdeki hava alma vidaları sırayla açılır. İşlem iki kişiyle kolaydır, kabarcık bitene kadar sürer."},
+  {"s": "Gaz ve vites teli aynı mı?", "c": "Çoğu sistemde aynı tipte iki tel kullanılır, uç bağlantıları ve ayarları farklı olabilir. İkisini aynı anda değiştirmek işi bir kez yapmanızı sağlar."},
+  {"s": "Kumanda kolu her motora bağlanır mı?", "c": "Hayır. Kolun telleri çekme ve itme yönü, strok ve uç ölçüsüyle motora uymalıdır. Gerekirse bağlantı kiti kullanılır. Elektronik kumandalı motorda ise motor üreticisinin sistemi gerekebilir."},
+  {"s": "Vitesteyken marş basılmaması nasıl sağlanır?", "c": "Birçok kumanda kolunda boş vites anahtarı vardır ve marş devresini yalnız boşta tamamlar. Yeni kol takarken bu bağlantıyı atlamayın."}
+ ],
+ "altlar": {
+  "direksiyon-ekipmani": {
+   "kisa": "Dümen açı göstergesi, sabitleyici, topuz, yeke, hidrolik yağ ve tel bakım ürünleri.",
+   "giris": "Dümen sistemini tamamlayan küçük parçalar burada. Dümen açı göstergesi, kıçı görmeden manevra yapanlara dümenin ortada olup olmadığını söyler ve gönderici sensörle birlikte seçilir. Direksiyon topuzu tek elle çok tur çevirmeyi kolaylaştırır, hidrolik sistemde rahat, sert telli sistemde yorucudur. Sabitleyici, yekeyi kısa süre bırakmanızı sağlar, oto pilot yerine geçmez. Hidrolik yağı mevcut sistemin istediği tipte alın. Eskiyen teli değiştirmeden önce yağlama kitiyle rahatlatmayı deneyebilirsiniz, sertlik geçmiyorsa kılıf içi paslanmıştır ve tel yenilenmelidir."
+  },
+  "direksiyon-simidi": {
+   "kisa": "Farklı çap ve kaplamada tekne direksiyon simitleri.",
+   "giris": "Beğendiğiniz simidin teknenize oturması için üç ölçü gerekir: dış çap, mil konikliği ve göbek derinliği. Eski simidin arkasından milimetreyle ölçün, konsola ve dizinize kalan boşluğu da yazın. Paslanmaz kollu ve poliüretan kaplı simit güneşe ve tuza iyi dayanır, ahşap görünümlü ya da deri kaplı olan klasik kabine yakışır ama örtü ister. Telli dümende bir boy büyük çap kolu hafifletir, hidrolikte küçük çap yeterli olur. Sökerken çektirme kullanın, simide arkadan çekiçle vurmak direksiyon kutusunu bozar."
+  },
+  "direksiyon-sistemi": {
+   "kisa": "Dıştan takma ve kuyruklu motorlar için telli dümen kutuları ve komple setler.",
+   "giris": "Telli sistemde kutu, tel ve bağlantı kolu birlikte çalışır, parça parça toplamak yerine set almak çoğu zaman daha kolaydır. Küçük motorda standart kutu yeter. Güç arttıkça pervanenin yana çekişi direksiyona vurur, bu durumda geri tepmesiz model kollarınızı dinlendirir. Tilt özellikli olan, direksiyonun açısını oturma ve ayakta kullanma arasında değiştirir. Her setin beygir ve hız sınırı vardır, motorunuz bu sınıra yakınsa hidroliği de fiyatlayın. Teli eski boyuyla sipariş edin, konsolun yeri değişecekse yolu yeniden ölçün."
+  },
+  "elektronik-motor-kumanda-sistemi": {
+   "kisa": "Gaz ve vitesi tel yerine elektrik sinyaliyle yöneten kumandalar. Uzun mesafe ve çift kumanda yeri olan tekneler için.",
+   "giris": "Köprüüstü motordan uzaklaştıkça tel sertleşir, elektronik kumandada bu sorun yoktur. Kolu hafifçe itersiniz, sinyal kabloyla gider, motorun kendi elektronik gazını ya da araya konan aktüatörü çalıştırır. Alt ve üst kumanda yeri olan motoryatta iki istasyon arasında geçiş kolaydır. Mekanik kumandaya göre kurulumu bilgi ister ve besleme voltajının sağlam olması gerekir. Almadan önce motorunuzun gaz girişinin hangi sinyali kabul ettiğini öğrenin. Aküsüz kalındığında ne yapılacağını kılavuzdan okuyun ve yedek yöntemi teknede bir kez deneyin."
+  },
+  "havuz-korugu": {
+   "kisa": "Dıştan takma motorun tel ve hortumlarının geçtiği deliği sızdırmaz tutan kauçuk körükler.",
+   "giris": "Motor kuyusunun duvarından geçen kablo, tel ve hortumlar bir delikte toplanır. Körük bu deliği kapatır, motor dönerken esner, dalga suyunun sintineye inmesini engeller. Seçerken gövdedeki deliğin çapını, flanşın vida aralığını ve içinden geçecek demetin kalınlığını ölçün. Hidrolik dümende hortumlar telden kalındır, dar körük onları sıkar. Eskiyen körükte kıvrım dipleri çatlar, parmakla açıp bakmadan görünmez. Montajda flanşın altına deniz tipi mastik sürün, dar ucu kelepçeyle boğmadan sabitleyin. Spiral kılıf, demetin körükten sonraki bölümünü güneşten ve sürtünmeden korur."
+  },
+  "hidrolik-dumen-sistemi": {
+   "kisa": "Pompa, silindir ve hortumdan oluşan hafif ve geri tepmesiz dümen setleri.",
+   "giris": "Uzun yolda bir saat direksiyon tutan herkes hidroliğin farkını anlar: pervane tekneyi çekse de simit elinizde sakin durur. Set seçiminde ilk soru motorun gücü ve sayısıdır, küçük güçler için ekonomik seriler, büyük ve çift motor için ağır hizmet serileri bulunur. Önden montajlı silindir dar motor kuyusunda yer kazandırır, yandan montajlı olan bazı eski motorlara daha iyi uyar. Hortum boyunu konsoldan motora ölçüp motorun tam dönüşü için pay ekleyin. İleride oto pilot takacaksanız pompanın buna uygun bağlantısı olmasına dikkat edin."
+  },
+  "kumanda-kolu": {
+   "kisa": "Gaz ve vitesi tek ya da çift kolla yöneten, yandan veya üstten montajlı kumandalar.",
+   "giris": "Montaj yeri seçimi yarıya indirir. Yandan montajlı kol açık teknede bordoya, üstten montajlı kol konsola bağlanır. Tek kol hem vitesi hem gazı yönetir ve manevrada karışıklığa yer bırakmaz, çift kollu düzende ikisi ayrıdır. Motorunuzda elektrikli trim varsa düğmesi kolun üzerinde olan model elinizi kaldırmadan ayar yaptırır. Boş vites kilidi ve marş koruması arayacağınız iki güvenlik özelliğidir. Kullanacağınız tel serisinin kolla uyuştuğunu kontrol edin, aynı marka içinde bile farklı tel ailesi isteyen kollar vardır."
+  },
+  "kumanda-teli": {
+   "kisa": "Gaz ve vites için itme çekme telleri, adaptörler ve koruyucu spiraller.",
+   "giris": "Bir kumanda telini belirleyen iki bilgi vardır: seri ve boy. Seri, uçların dişini ve strokunu anlatır, eski telin kılıfında basılı koddan okunur. Marka motorların bazıları kendine özgü uç kullanır, bu durumda adaptör kiti gerekir. Standart tel kısa ve düz hatlarda iyi çalışır. Uzun ve dönüşlü yolda düşük sürtünmeli seri belirgin biçimde daha yumuşaktır, fiyat farkını ilk sezonda hissettirir. İçi paslanan tel yağla kurtarılamaz, değiştirilir. Gaz ve vites telini birlikte yenileyin, eskisini de çalışır durumdaysa yedek olarak teknede saklayın."
+  }
+ }
+}

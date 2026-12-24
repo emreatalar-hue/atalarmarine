@@ -237,7 +237,7 @@ export function CartView({ updated = false, logos = {} }) {
       {updated && <p className="pk-error" role="alert">Sepetinizdeki fiyat ya da stok bilgisi güncellendi. Lütfen yeni tutarı kontrol edip siparişi yeniden tamamlayın.</p>}
       <Lines q={q} setQty={setQty} editable />
       {q.lines.some((l) => l.inStock) && <Totals q={q} />}
-      <p className="pk-meta">Ödeme yalnızca havale / EFT ile alınır. Gösterilen fiyatlar havale fiyatıdır; {thresholdText()} ve üzeri ürünlerde kargo ücretsizdir.</p>
+      <p className="pk-meta">Fiyatlara KDV dahildir. {thresholdText()} ve üzeri ürünlerde kargo ücretsizdir. Kredi kartı ya da havale / EFT ile ödeyebilirsiniz.</p>
       <Carriers logos={logos} />
       {blocked ? (
         <>
@@ -247,10 +247,10 @@ export function CartView({ updated = false, logos = {} }) {
         </>
       ) : <a className="pk-btn" href="/odeme">Siparişi tamamla</a>}
       <ShareCart items={items} />
-      <ol className="pk-steps" aria-label="Havale ile sipariş nasıl tamamlanır">
-        <li><strong>Siparişi oluşturun.</strong> Sipariş numaranız ve şirket banka hesaplarımız gösterilir.</li>
-        <li><strong>Havale / EFT yapın.</strong> Açıklamaya sipariş numaranızı yazın.</li>
-        <li><strong>Kargoya verilir.</strong> Ödeme hesabımıza geçince siparişiniz hazırlanır; durumunu sipariş sayfanızdan izlersiniz.</li>
+      <ol className="pk-steps" aria-label="Sipariş nasıl tamamlanır">
+        <li><strong>Siparişi oluşturun.</strong> Teslimat bilgilerinizi yazın, ödeme yöntemini seçin. Üye olmanız gerekmez.</li>
+        <li><strong>Ödeyin.</strong> Kartla güvenli ödeme ekranında ya da sipariş numaranızı yazarak havale / EFT ile.</li>
+        <li><strong>Kargoya verilir.</strong> Ödemeniz onaylanınca siparişiniz hazırlanır; durumunu sipariş sayfanızdan izlersiniz.</li>
       </ol>
     </>
   );

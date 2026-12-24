@@ -1,0 +1,158 @@
+{
+ "h1": "Tekne Yakıt Sistemi: Tank, Hortum, Filtre",
+ "title": "Tekne Yakıt Sistemi: Tank, Filtre, Hortum, Vana",
+ "description": "Portatif, plastik ve esnek yakıt tanklarını karşılaştırın. Filtre, hortum, konnektör, şamandıra ve havalandırma parçalarını doğru eşleştirin.",
+ "giris": [
+  "Denizde duran motorların hikâyesi çoğunlukla aynı cümleyle başlar: yakıta su karışmıştı. Tanktan motora uzanan hat kısa görünse de üzerinde havalandırma, vana, filtre, puar, konnektör ve hortum bulunur, zayıf halka hepsini durdurur.",
+  "Bu kategoride iki farklı dünya buluşuyor. Dıştan takma motorlu küçük teknede taşınabilir tank, puar ve hızlı konnektör vardır. İçten takma motorlu teknede sabit tank, dolum hattı, seviye göndericisi ve topraklama öne çıkar. Parçayı seçmeden önce hangi tarafta olduğunuzu ve yakıtın benzin mi, mazot mu olduğunu belirleyin."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Hangi yakıt tankı size uygun?",
+   "aciklama": "Kapasite kadar tankın nerede doldurulacağı da önemlidir.",
+   "sutunlar": ["Tank", "Nerede doldurulur", "Artısı", "Eksisi", "Uygun tekne"],
+   "satirlar": [
+    ["Portatif", "Tekne dışında, yerde", "Sökülür, temizliği kolay", "Güvertede yer kaplar, sabitlenmesi gerekir", "Bot, sandal, küçük açık tekne"],
+    ["Sabit plastik", "Güverte dolum ağzından", "Paslanmaz, hafif", "Biçimi sabittir, yer ölçüsü ister", "Kabinli ve konsollu tekneler"],
+    ["Esnek", "Dolum hattından", "Düzensiz boşluğa uyar", "Sürtünme ve delinmeye karşı yatak ister", "Sonradan ek kapasite arayanlar"],
+    ["Taşıma bidonu", "Akaryakıt istasyonunda", "Yedek yakıt taşır", "Motora doğrudan bağlanmaz", "Pompası olmayan koylarda kalanlar"]
+   ],
+   "not": "Tankın üzerinde hangi yakıt için üretildiği yazar. Mazot tankına benzin koymayın."
+  },
+  {
+   "baslik": "Yakıt filtreleri arasındaki fark",
+   "aciklama": "Hatta tek filtre yeterli olmayabilir. Önce suyu ve iri kiri alan ayırıcı, sonra motorun kendi ince filtresi gelir.",
+   "sutunlar": ["Filtre", "Ne tutar", "Yeri", "Bakım işareti"],
+   "satirlar": [
+    ["Su ayırıcı", "Su ve kir", "Tank ile motor arası", "Haznede su görülmesi, güç düşmesi"],
+    ["Hat filtresi", "İri kir", "Küçük motorda hortum üzeri", "İçinde renk değişimi"],
+    ["Motor üzeri ince filtre", "İnce parçacık", "Motor bloğu", "Kılavuzdaki çalışma saati"],
+    ["Filtreli huni", "Dolumdaki kir ve serbest su", "Dolum ağzı", "Her kullanımdan sonra temizlik"]
+   ]
+  },
+  {
+   "baslik": "Seviye göstergesi ile şamandıra uyumu",
+   "aciklama": "Şamandıra, seviyeyi elektrik direncine çevirir. Gösterge aynı aralığı bekliyorsa doğru okur.",
+   "sutunlar": ["Standart", "Tank boş", "Tank dolu", "Eşleşmezse"],
+   "satirlar": [
+    ["Avrupa tipi", "10 ohm dolayı", "180 ohm dolayı", "İbre ters ya da eksik gösterir"],
+    ["Amerikan tipi", "240 ohm dolayı", "33 ohm dolayı", "Boş tank dolu görünebilir"],
+    ["Ultrasonik sensör", "Şamandıra kolu yoktur", "Çıkışı ayarlanabilir", "Kurulum ayarı gerekir"]
+   ],
+   "not": "Eski şamandırayı söküp boş ve dolu konumda ölçü aletiyle okumak doğru tipi kesinleştirir."
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Hortum seçerken yangın dayanımı",
+   "paragraflar": [
+    "Makine dairesinden geçen yakıt hattında yangına dayanıklı deniz tipi hortum kullanılır. Bu hortumlarda ISO 7840 işareti aranır. Sıradan benzin hortumu dışarıdan aynı görünür ama alevle temas ettiğinde çok daha çabuk erir.",
+    "Dolum hortumu ile besleme hortumu birbirinin yerine geçmez. İlki kalın ve esnek, ikincisi basınca ve sürekli yakıta göre üretilmiştir."
+   ]
+  },
+  {
+   "baslik": "Konnektörler neden kaçırır?",
+   "paragraflar": [
+    "Hızlı konnektörün içinde küçük bir yay ve conta vardır. Kum ya da kuruma yüzünden oturmadığında motor yakıt yerine hava emer, tekleyip durur. Puar sürekli yumuşuyorsa ilk şüpheli burasıdır.",
+    "Konnektör motor markasına göre değişir. Tank tarafı ile motor tarafı da aynı parça değildir, sipariş verirken ikisini ayrı düşünün."
+   ]
+  },
+  {
+   "baslik": "Güvenli dolum",
+   "paragraflar": [
+    "Benzin buharı havadan ağırdır, dökülmez ama sintineye çöker. Koku duyuyorsanız marşa basmayın."
+   ],
+   "liste": [
+    "Portatif tankı tekneden çıkarıp yere koyarak doldurun, tabanca ağza değsin.",
+    "Motoru, ocağı ve elektrikli cihazları kapatın, kapakları ve lumbozları kapayın.",
+    "Tankı ağzına kadar doldurmayın, ısınan yakıta genleşme payı bırakın.",
+    "Dolum bitince havalandırın, benzinli içten takmada sintine fanını çalıştırıp öyle marş yapın."
+   ]
+  },
+  {
+   "baslik": "Suyu ve bakteriyi uzak tutmak",
+   "paragraflar": [
+    "Yarı boş tankın duvarında gece nem yoğuşur ve dibe iner. Mazotta bu suyla yakıtın birleştiği yerde mikroorganizma ürer, siyah bir çamur filtreleri tıkar. Dizel teknede kışa dolu tankla girmek yoğuşmayı azaltır.",
+    "Benzinde ise bayatlama öne çıkar. Uzun süre kullanmayacaksanız yakıtı bitirin ya da katkıyla koruyun."
+   ]
+  },
+  {
+   "baslik": "Montajda gözden kaçanlar",
+   "paragraflar": [
+    "Yakıt hattında her birleşim bir risktir, sayısını az tutun."
+   ],
+   "liste": [
+    "Havalandırma ağzını dolumdan yüksekte ve dalga almayan yerde açın.",
+    "Metal dolum ağzı ve metal tankı topraklayın.",
+    "Vana, yangın anında ulaşabileceğiniz yerde olsun.",
+    "Hortumu keskin kenardan geçirirken kılıf kullanın."
+   ]
+  }
+ ],
+ "sss": [
+  {"s": "Portatif tankın havalandırma vidası ne zaman açılır?", "c": "Motor çalışırken açık, taşırken ve motor dururken kapalı olmalıdır. Kapalı unutulursa tank vakum yapar ve motor birkaç dakika sonra durur. Bazı yeni tanklar kendiliğinden havalanır."},
+  {"s": "Filtre kaç mikron olmalı?", "c": "Motorun kılavuzundaki değer geçerlidir. Ön filtreyi gereğinden ince seçmek çabuk tıkanmaya yol açar."},
+  {"s": "Mazot kokusu neden geçmiyor?", "c": "Kaynak çoğu zaman kaçak değil, havalandırma hattıdır. Önce hortum ve kelepçeleri kontrol edin, sorun yoksa havalandırma hattına koku filtresi ekleyin."},
+  {"s": "Eski yakıt hortumunu ne zaman değiştirmeliyim?", "c": "Üzerinde çatlak, yapışkanlık, şişme varsa ya da bezle sildiğinizde yakıt kokusu geliyorsa bekletmeyin. Üretim tarihi çoğu deniz tipi hortumun üzerinde yazar."},
+  {"s": "Tank topraklaması ne işe yarar?", "c": "Dolum sırasında oluşan durgun elektriği denize ya da teknenin toprak hattına iletir. Kıvılcım riskini azaltır, özellikle benzin için önemlidir."},
+  {"s": "Dıştan takma motor için tank kapasitesi nasıl hesaplanır?", "c": "Kılavuzdaki tam gaz tüketimini planladığınız saatle çarpın. Üçte birini gidişe, üçte birini dönüşe, kalanı yedeğe ayırın."}
+ ],
+ "altlar": {
+  "benzin-konnektoru": {
+   "kisa": "Tank, hortum ve motor arasındaki hızlı bağlantı parçaları. Portatif tank kullananlar için.",
+   "giris": "Bu küçük parçada marka uyumu her şeydir. Honda, Yamaha, Tohatsu ya da başka bir motorun girişleri birbirine benzer ama tırnak ve iğne düzeni ayrıdır. Eskisini söküp yandan ve önden fotoğraflayın, hortum iç çapını da not edin. Plastik model hafif ve paslanmazdır, metal olan darbeye dayanır ama oksitlenebilir. Tank tarafı dişli, motor tarafı geçmeli olabilir. Yolda bırakan arızaların çoğu yıpranmış contadan çıktığı için bir yedek taşımak mantıklıdır. Takınca puarı sıkın, sertleşiyor ve öyle kalıyorsa bağlantı sızdırmıyordur."
+  },
+  "filtre": {
+   "kisa": "Benzin ve mazot için su ayırıcı filtreler, yedek elemanlar ve hat filtreleri.",
+   "giris": "Yakıt filtresi alırken önce yakıt cinsini, sonra debiyi yazın. Benzin için üretilen su ayırıcı ile mazot filtresi birbirinin yerine kullanılmaz. Debi değeri motorunuzun tam gaz tüketiminin üzerinde olmalıdır, yoksa temiz filtre bile yakıtı kısar. Şeffaf hazneli model suyu gözle gösterir, benzinli makine dairesinde ise ısıya dayanıklı metal hazne tercih edilir. Yalnız eleman değiştirecekseniz gövdenin üzerindeki numarayı okuyun. Kirli yakıt aldığınızdan şüpheleniyorsanız iki yedek taşıyın, ilk filtre çoğu zaman birkaç saat içinde dolar."
+  },
+  "gosterge": {
+   "kisa": "Tanktaki yakıt seviyesini konsoldan gösteren analog ve sensörlü göstergeler.",
+   "giris": "Kadranı beğenmeden önce tankın içindeki göndericiyi tanıyın. Gösterge Avrupa ya da Amerikan direnç aralığına göre çalışır ve ikisi karışınca yanlış okur. İkisini birlikte değiştirmek en temiz yoldur. Ultrasonik sistemde yakıta değen kol yoktur, bu da takılma ve aşınma derdini azaltır, buna karşılık ilk ayarı özen ister. Delik çapını, çerçeve rengini ve 12 ya da 24 V beslemeyi kontrol edin. Tekne dalgada yattıkça ibre oynar, bu normaldir. Göstergeyi son damlaya kadar güvenilecek bir ölçü saymayın, çalışma saatini de yazın."
+  },
+  "hortum": {
+   "kisa": "Yakıt besleme ve dolum hortumları ile benzin puarları.",
+   "giris": "Yakıt hortumunda iç çap akışı, dış işaret ise güvenliği anlatır. Makine dairesinden geçen hatta yangına dayanıklı, ISO 7840 işaretli hortum seçin. Dıştan takma motorla portatif tank arasında puarlı esnek hortum kullanılır, puarın üzerindeki ok motoru göstermelidir. Hazır takım, konnektörüyle birlikte geldiği için ilk kurulumda kolaylık sağlar, metreyle alınan hortum tamir ve özel boy içindir. Uzunluğu motor tam dönüş yaptığında gerilmeyecek kadar tutun, fazlası da kıvrılıp yakıtı keser. Güneşte sertleşen hortumu kesip kısaltmak yerine tamamen yenileyin."
+  },
+  "huni": {
+   "kisa": "Yakıt dolumunda dökülmeyi, kiri ve suyu engelleyen huniler.",
+   "giris": "Bidonla dolum yapan herkesin elinin altında bir huni durmalı, ama hangisi olduğu fark eder. Düz huni yalnız dökmeden aktarır. Filtreli huni ise kiri süzer, su geçirmeyen süzgeci olan modeller yakıttaki serbest suyu dipte tutar. Bu ayrım şüpheli yakıt aldığınızda motoru kurtarabilir. Küçük boy portatif tankın ağzına, geniş boy hızlı dolum gereken yere uygundur. Süzgeçli model daha yavaş akıtır, sabır ister. Kullandıktan sonra kurulayıp kapalı torbada saklayın, süzgecin üzerinde kalan toz bir sonraki dolumda tanka gider."
+  },
+  "koku-filtresi": {
+   "kisa": "Tank havalandırmasından gelen mazot kokusunu tutan aktif karbonlu filtreler.",
+   "giris": "Güneş tankı ısıttığında içerideki hava genleşir ve havalandırmadan çıkar, kokuyu da havuzluğa taşır. Koku filtresi bu hatta takılır, havayı geçirir ama kokuyu içindeki karbonda tutar. Seçimde hortum çapı ve tankın büyüklüğü belirleyicidir, dar filtre dolum sırasında tankın nefesini keser ve yakıtı geri püskürtür. Filtreyi dikey ve sıvı yakıtın ulaşmayacağı yükseklikte bağlayın. Karbon zamanla doyar, koku geri döndüğünde eleman yenilenir. Kokunun kaynağı ıslak bir kelepçeyse filtre çözüm değildir, önce hattı elinizle yoklayıp kaçak olmadığından emin olun."
+  },
+  "samandira": {
+   "kisa": "Yakıt ve su tankının seviyesini göstergeye ileten şamandıra ve sensörler.",
+   "giris": "Buradaki şamandıra denizde yüzen değil, tankın içinde seviyeyle inip çıkan göndericidir. Sipariş için önce tankın iç derinliğini ölçün, dikey tip şamandırada boy buna göre seçilir ve tabana değmemelidir. Sonra göstergenin direnç aralığını kontrol edin. Paslanmaz çelik gövdeli tipler hem su hem yakıtta kullanılabilir, yine de ürün bilgisinden doğrulayın. Kollu tip ucuzdur ama geniş hareket alanı ister, içinde bölme olan tankta takılabilir. Ultrasonik sensör yukarıdan ölçer, sıvıya değmez. Contayı yakıta dayanıklı seçin ve vidaları çaprazlama sıkın."
+  },
+  "tank-havalandirma": {
+   "kisa": "Tankın dolarken ve boşalırken nefes almasını sağlayan bordo çıkışları ve sifonlu ağızlar.",
+   "giris": "Yakıt motora giderken yerine hava girmelidir. Havalandırma tıkalıysa tank içine çöker, motor yakıtsız kalır, dolumda ise tabanca sürekli atar. Bağlantı çapı tankın çıkışıyla aynı ya da daha büyük olmalıdır. Paslanmaz çelik ağız bordoda uzun ömürlüdür, plastik olan hafif ve ekonomiktir. Dalga alan bordoda sifonlu ya da su girişini kesen model seçin. Yakıt tutuculu tipler dolumun sonunda denize taşmayı azaltır. Ağzı böcek teliyle birlikte takın ve sezon başında kontrol edin, arılar ve tuz kabuğu bu küçük deliği kapatmayı sever."
+  },
+  "esnek-tanklar": {
+   "kisa": "Düzensiz boşluklara yerleşen, dolunca şekil alan tanklar ve bağlantıları.",
+   "giris": "Sert tankın girmediği yere giren tek çözüm esnek tanktır. Baş altı, oturak içi gibi köşeli boşluklarda ek kapasite sağlar, boşaldığında yer kaplamaz. Buna karşılık her hareketinde altındaki yüzeye sürtünür. Bu yüzden zemini düzgün, çıkıntısız ve yumuşak yataklı olmalı, tank bağlama noktalarından sabitlenmelidir. Alırken yakıt mı, içme suyu mu, pis su mu için üretildiğini mutlaka okuyun, malzemeler ayrıdır. Plastik tankla kıyaslandığında kurulumu kolay, ömrü kısadır. Hortum bağlantılarını tank dolu ve boşken ayrı ayrı kontrol edin, ağırlık değişince açı da değişir."
+  },
+  "plastik-tanklar": {
+   "kisa": "Güverte altına sabitlenen, paslanmayan yakıt tankları ve bağlantı kitleri.",
+   "giris": "Sabit plastik tank paslanmaz, dikişsiz gövdesi sayesinde sızıntı noktası azdır. Seçime litreyle değil, yerin ölçüsüyle başlayın: en, boy ve yükseklikten hortum bağlantıları için pay düşün. Dolum, besleme, dönüş, havalandırma ve şamandıra girişlerinin hangi yüzde olduğuna bakın. Mazot ve benzin için aynı tankın uygun olup olmadığını ürün bilgisinden kontrol edin. Dolu tank ağırdır, 100 litre yakıt yaklaşık 75-85 kilo eder. Sabitleme braketlerini bu yüke göre seçin ve plastiğin doldukça biraz genişleyeceğini hesaba katıp kayışları aşırı sıkmayın."
+  },
+  "portatif-tanklar": {
+   "kisa": "Dıştan takma motorlar için elde taşınan yakıt tankları. Bot ve küçük tekne sahipleri için.",
+   "giris": "Portatif tankın güzelliği teknede doldurulmak zorunda olmamasıdır. Karada doldurur, yerine koyar, konnektörü takarsınız. Kapasite büyüdükçe taşımak zorlaşır, 25 litre benzin tankın kendisi hariç yaklaşık 19 kilo eder. Kısa mesafeli bot için küçük tank, gün boyu balık için büyük ya da iki orta tank daha kullanışlıdır. Alçak ve geniş gövde dalgada devrilmez, seviye göstergesi olan kapak iş görür. Konnektörün motorunuza uyup uymadığını kontrol edin. Tankı kayışla bağlayın, güneşte bırakacaksanız havalandırma ayarını unutmayın."
+  },
+  "tasima-bidonu": {
+   "kisa": "Yedek yakıt taşımak ve tekneye aktarmak için bidonlar ve aktarma pompası.",
+   "giris": "Bidon, motora bağlanan portatif tankın yerine geçmez, onun yedeğidir. Yakıt için üretildiği yazan, kapağı sızdırmaz modeli seçin. Su bidonuna yakıt koymak hem plastiği yumuşatır hem karışıklığa yol açar. Benzin ve mazot için ayrı renk ya da etiket kullanın. Dolu 20 litrelik bidonu dalgada tek elle boşaltmak zordur, bu nedenle uzun ağızlık ya da çevirmeli aktarma pompası büyük kolaylıktır. Bidonu kapalı ambarda değil, havalanan ve bağlı bir yerde taşıyın. Ağzına kadar doldurmayın, sıcakta genleşen yakıt kapağı zorlar."
+  },
+  "topraklama": {
+   "kisa": "Metal tank ve dolum ağzındaki durgun elektriği güvenle boşaltan bağlantılar.",
+   "giris": "Yakıt hortumdan akarken elektrik yükü biriktirir. Metal dolum ağzı ile tank birbirine ve teknenin toprak hattına bağlı değilse bu yük küçük bir kıvılcımla boşalabilir. Topraklama parçası bu bağı kurar, ucuzdur ve montajı kısa sürer. Bağlantı yüzeyindeki boyayı ve oksidi temizleyin, kalaylı bakır kablo kullanın, ucu paslanmaz cıvatayla sıkın. Plastik tankta tankın kendisi değil, metal ağız ve rekorlar düşünülür. Yılda bir ölçü aletiyle devamlılığı kontrol edin. Göz önünde olmadığı için unutulur, oysa yakıt hattının en ucuz güvenlik adımıdır."
+  },
+  "vana": {
+   "kisa": "Yakıtı elle ya da elektrikle kesen vanalar. Bakım ve acil durum için.",
+   "giris": "Yakıt vanasının iki görevi vardır: filtre değişiminde hattı kapatmak ve tehlike anında motoru yakıtsız bırakmak. İkinci görev yüzünden yeri çok önemlidir, yangın çıkabilecek bölmenin içinden uzanmak zorunda kalmamalısınız. Elle çalışan küresel vana sade ve güvenilirdir. Elektro valf kontağa bağlanır, uzaktan kapanır ama elektriğe bağımlıdır, enerjisi kesildiğinde açık mı kapalı mı kaldığını ürün bilgisinden öğrenin. Diş ölçüsünü ve iç geçişi hattın çapıyla eşleştirin. İki tanklı teknede yön değiştiren vana, tek hareketle depo seçmenizi sağlar. Ayda bir açıp kapayın, yerinde kaynamasın."
+  }
+ }
+}

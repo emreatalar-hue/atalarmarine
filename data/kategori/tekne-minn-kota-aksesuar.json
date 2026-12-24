@@ -1,0 +1,90 @@
+{
+ "h1": "Minn Kota Aksesuar ve Yedek Parçaları",
+ "title": "Minn Kota Aksesuar: Pervane, Braket, Şarj, Fiş",
+ "description": "Minn Kota trolling motorlar için pervane, sökülebilir braket, fiş priz, sigorta, akü kutusu ve şarj cihazı seçimi. Karşılaştırma tablolarıyla.",
+ "giris": [
+  "Trolling motoru alan çoğu kişi asıl farkı ilk ay sonunda, motorun çevresindeki küçük parçalarda görür. Gevşek bir fiş gücü düşürür, zayıf akü günü yarıda keser, yerinden oynayan braket ses yapar.",
+  "Burada Minn Kota motorların pervaneleri, sökülebilir braketleri, fiş ve prizleri, sigortaları, kumanda aksesuarları ile akü ve şarj tarafı bir arada. Uyum, motorun serisine ve voltajına bağlı olduğu için sipariş öncesinde motor üzerindeki model etiketini okuyun."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "İtiş, voltaj ve akü sayısı",
+   "aciklama": "Üreticinin seçim kılavuzundaki değerler, dolu tekne ağırlığına göre kiloya çevrilerek özetlenmiştir. Fiş, kablo, sigorta ve şarj cihazı bu satıra göre seçilir.",
+   "sutunlar": ["Dolu tekne ağırlığı", "En az itiş", "Sistem", "12 V akü"],
+   "satirlar": [
+    ["680 kg'a kadar", "30 lb", "12 V", "1 adet"],
+    ["900 kg dolayı", "40-45 lb", "12 V", "1 adet"],
+    ["1.130 kg dolayı", "50-55 lb", "12 V", "1 adet"],
+    ["1.360-1.590 kg", "70 lb", "24 V", "2 adet, seri"],
+    ["1.800 kg dolayı", "80 lb", "24 V", "2 adet, seri"],
+    ["2.000 kg ve üzeri", "101-112 lb", "36 V", "3 adet, seri"]
+   ],
+   "not": "Rüzgâr ve akıntının güçlü olduğu yerde bir üst itiş sınıfını düşünün."
+  },
+  {
+   "baslik": "Hangi aksesuar hangi sorunu çözer?",
+   "aciklama": "Ne aldığınızdan önce neyi düzeltmek istediğinizi belirleyin.",
+   "sutunlar": ["Aksesuar", "Çözdüğü sorun", "Alırken bakılacak"],
+   "satirlar": [
+    ["Yedek pervane", "Kırık kanat, titreşim, yosuna takılma", "Motor serisi, mil ve pim ölçüsü"],
+    ["Sökülebilir braket", "Motorun çalınması ve güvertede yer kaplaması", "Motor serisi, güverte malzemesi"],
+    ["Fiş ve priz", "Isınan bağlantı, güç kaybı", "Akım değeri, voltaj, kablo kesiti"],
+    ["Sigorta ya da devre kesici", "Zorlanmada kablo ve motorun korunmaması", "Kılavuzda verilen amper"],
+    ["Stabilizatör", "Pruvadaki motorun yolda sallanması", "Şaft çapı ve montaj yeri"],
+    ["Akü kutusu", "Serbest duran akü, açıkta kutup başı", "Akü grubu ve iç ölçü"]
+   ]
+  },
+  {
+   "baslik": "Kurşun asit mi, AGM mi, lityum mu?",
+   "aciklama": "Trolling motor aküsü marş aküsünden farklı çalışır, saatler boyu az az boşalır. Bu nedenle derin deşarj tipi gerekir.",
+   "sutunlar": ["Tip", "Güçlü yanı", "Zayıf yanı", "Şarj cihazı"],
+   "satirlar": [
+    ["Sulu derin deşarj", "Uygun fiyat", "Su takibi ister, ağırdır, havalandırma gerekir", "Standart kademeli"],
+    ["AGM", "Bakım istemez, sarsıntıya dayanır", "Ağır, derin boşaltmak ömrünü kısaltır", "AGM ayarı olan"],
+    ["Lityum (LiFePO4)", "Hafif, voltajı uzun süre sabit", "İlk maliyeti yüksek", "Lityum ayarı şart"]
+   ],
+   "not": "Lityuma geçmeden önce motorun kılavuzundaki akü ve hız ayarı uyarılarını okuyun."
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Elektrik bağlantısı",
+   "paragraflar": [
+    "Trolling motor düşük voltajda yüksek akım çeker. İnce ya da uzun kablo doğrudan itiş kaybıdır. Aküyü motora yakın koymak, kabloyu kalınlaştırmaktan bile daha etkili olabilir.",
+    "Sigorta ya da devre kesiciyi artı kutba yakın yerleştirin. Değerini tahminle değil, motorunuzun kılavuzundaki tabloyla seçin."
+   ]
+  },
+  {
+   "baslik": "Şaft boyunu yeniden düşünmek",
+   "paragraflar": [
+    "Pervane dalgada su yüzüne çıkıyorsa sorun motorda değil, şaft boyunda ya da montaj yüksekliğindedir. Üretici, motor gövdesinin merkezinin en az 30 cm suyun altında kalmasını ister. Bu ölçü sağlanmıyorsa braket yerini gözden geçirin."
+   ]
+  },
+  {
+   "baslik": "Pervane değişimi",
+   "paragraflar": [
+    "Akü bağlantısını ayırmadan pervaneye dokunmayın."
+   ],
+   "liste": [
+    "Somunu ve rondelayı alın, pervaneyi düz çekin.",
+    "Milin çevresine misina dolanmış mı bakın. Misina keçeyi keser ve motora su sokar.",
+    "Pimi kontrol edin, eğilmişse yenileyin.",
+    "Yeni pervaneyi yerine oturtup somunu fazla zorlamadan sıkın."
+   ]
+  },
+  {
+   "baslik": "Yapılan üç yaygın yanlış",
+   "paragraflar": [
+    "Birincisi marş aküsüyle balığa çıkmaktır, birkaç derin boşalma aküyü bitirir. İkincisi eski ve yeni aküyü seri bağlamaktır, zayıf olan güçlü olanı da çeker. Üçüncüsü tatlı su için üretilmiş motor ve bağlantıları tuzlu suda kullanıp yıkamadan bırakmaktır."
+   ]
+  }
+ ],
+ "sss": [
+  {"s": "Pervane bütün Minn Kota motorlara uyar mı?", "c": "Hayır. Pervaneler motor gövdesi ve mil ölçüsüne göre ayrılır. Eski pervanenin numarası ile motorun modelini karşılaştırın."},
+  {"s": "Sökülebilir braket takınca motor sallanır mı?", "c": "Doğru braket sağlam zemine cıvatalandığında oynamaz. Boşluk varsa genellikle güverte altındaki destek plakası eksiktir."},
+  {"s": "24 V motoru tek 12 V aküyle çalıştırabilir miyim?", "c": "Hayır. İki adet 12 V akü seri bağlanır. İkisinin de tipi, kapasitesi ve yaşı aynı olmalıdır."},
+  {"s": "Çok çıkışlı şarj cihazı ne işe yarar?", "c": "Her çıkış bir aküyü ayrı ayrı doldurur. Seri bağlı aküleri sökmeden şarj edebilirsiniz, zayıf kalan akü de ötekini etkilemez."},
+  {"s": "Kumanda aksesuarları eski motora uyar mı?", "c": "Kumandalar motorun elektronik sistemine göre üretilir. Seri adı ve üretim dönemi uymuyorsa eşleşmez, siparişten önce model numarasını bize iletin."}
+ ],
+ "altlar": {}
+}

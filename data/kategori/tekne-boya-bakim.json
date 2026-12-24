@@ -1,0 +1,277 @@
+{
+ "h1": "Tekne Boya ve Bakım Ürünleri",
+ "title": "Tekne Boya ve Bakım: Zehirli Boya, Vernik, Pasta",
+ "description": "Sert ve aşınan zehirli boya, vernik, mastik, pasta ve cila arasındaki farklar; yüzeye göre seçim, uygulama sırası ve sık yapılan hatalar.",
+ "giris": [
+  "Karaya alınan teknede iş listesi hep aynı yerden açılır: karinada yosun, bordada matlaşmış jelkot, ahşapta kalkan vernik, bir iki noktada da sızdıran mastik. Bunların her biri ayrı kimya ister; yanlış sırayla ya da yanlış ürünle yapılan iş birkaç ay içinde yeniden önünüze gelir.",
+  "Bu bölümde temizlik, onarım, parlatma, yalıtım ve koruma ürünleri birlikte durur. Aşağıdaki tablolar yüzeyinizi ve tekneyi kullanma biçiminizi esas alarak seçim yapmanız için hazırlandı.",
+  "Kural basit: önce yüzeyin ne olduğunu bilin (jelkot, boyalı, ahşap, alüminyum, akrilik), sonra ürünün teknik föyünde o yüzeyin adını arayın. Föyde yazmıyorsa küçük bir köşede denemeden devam etmeyin."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Zehirli boya tipleri: hangisi hangi tekneye?",
+   "aciklama": "Karina boyasında asıl ayrım, filmin yerinde kalıp kalmadığıdır. Teknenin hızı ve yılda kaç kez karaya çıktığı sonucu belirler.",
+   "sutunlar": [
+    "Tip",
+    "Nasıl çalışır",
+    "Uygun olduğu kullanım",
+    "Zayıf yanı"
+   ],
+   "satirlar": [
+    [
+     "Sert",
+     "Film yerinde kalır, etken madde suya geçer",
+     "Hızlı motoryat, fırçalanarak temizlenen ya da oturma yapan tekne",
+     "Yıllar içinde kat biriktirir; karada uzun bekleyince etkisi düşer"
+    ],
+    [
+     "Aşınan (yumuşak)",
+     "Su sürtünmesiyle incelir, taze yüzey açılır",
+     "Yelkenli, ağır yol yapan ve düzenli kullanılan tekne",
+     "Yüksek hızda ve sert fırçalamada çabuk biter"
+    ],
+    [
+     "Kendini parlatan kopolimer",
+     "Yüzeyden denetimli biçimde erir",
+     "Birden çok sezon suda kalan, düzenli seyir yapan tekne",
+     "Ürün föyündeki kat kalınlığına uyulmazsa ömrü kısalır"
+    ],
+    [
+     "Pervane ve metal kaplaması",
+     "Çoğu üründe canlının tutunmasını zorlaştıran kaygan bir yüzey oluşturur",
+     "Pervane, şaft, kuyruk, su altı lambası",
+     "Yüzey hazırlığı kusursuz değilse soyulur"
+    ]
+   ],
+   "not": "Alüminyum gövde ve kuyrukta bakır oksit içeren boya doğrudan kullanılmaz; galvanik korozyona yol açabilir. Alüminyuma uygun olduğu föyünde yazan ürünü seçin."
+  },
+  {
+   "baslik": "Mastik ve yapıştırıcı seçimi",
+   "aciklama": "Yanlış mastiğin bedeli, parçayı bir daha sökememek ya da plastiği çatlatmaktır.",
+   "sutunlar": [
+    "Tür",
+    "Güçlü olduğu iş",
+    "Sökülebilirlik",
+    "Uzak durulacak yer"
+   ],
+   "satirlar": [
+    [
+     "Poliüretan",
+     "Kalıcı yapıştırma, gövde birleşimi, su altı donanımı",
+     "Zor",
+     "Bazı plastikler; sökülmesi beklenen parça"
+    ],
+    [
+     "Polisülfit",
+     "Tik güverte derzi, ahşap ve metal yataklama",
+     "Orta",
+     "ABS ve polikarbonat"
+    ],
+    [
+     "Silikon",
+     "Conta, farklı metallerin arasını ayırma",
+     "Kolay",
+     "Sonradan boyanacak yüzey; kalıntısı boyayı tutturmaz"
+    ],
+    [
+     "MS polimer (polieter)",
+     "Su üstü güverte donanımı, genel sızdırmazlık",
+     "Orta",
+     "Föyünde su altı onayı yoksa karina"
+    ]
+   ],
+   "not": "Akrilik ve polikarbonat camlarda her zaman cam üreticisinin önerdiği mastiği kullanın."
+  },
+  {
+   "baslik": "Matlaşan yüzeyde ne kullanmalı?",
+   "aciklama": "Pasta kazır, parlatıcı inceltir, cila korur. Sırayı atlamak gereksiz jelkot kaybı demektir.",
+   "sutunlar": [
+    "Yüzeyin durumu",
+    "İlk adım",
+    "İkinci adım",
+    "Son adım"
+   ],
+   "satirlar": [
+    [
+     "Kirli ama parlak",
+     "Tekne şampuanı",
+     "Gerekmez",
+     "Koruyucu cila"
+    ],
+    [
+     "Hafif mat",
+     "Şampuan",
+     "İnce parlatıcı",
+     "Koruyucu cila"
+    ],
+    [
+     "Tebeşirlenmiş, elde toz bırakan",
+     "Şampuan",
+     "Kalın pasta, ardından ince parlatıcı",
+     "Koruyucu cila"
+    ],
+    [
+     "Çizik ya da çatlak var",
+     "Hasarı jelkot veya epoksiyle onarma",
+     "Su zımparası ve pasta",
+     "Koruyucu cila"
+    ]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Karinayı boyaya hazırlama",
+   "paragraflar": [
+    "Boyanın tutmasını markasından çok altındaki yüzey belirler. Tekne sudan çıkar çıkmaz basınçlı suyla yıkanır; kabuk ve yosun kurumadan çok daha kolay gider. Midye ayağı kalan yer zımparayla tamamen temizlenir.",
+    "Zehirli boya kuru zımparalanmaz. Tozu zararlıdır; ıslak zımpara, maske, gözlük, eldiven ve tulum kullanılır, dökülen artık toplanıp çekek yerinin atık alanına verilir."
+   ],
+   "liste": [
+    "Eski boyanın tipini öğrenin; bilmiyorsanız astar ya da ara kat sorusunu boya üreticisine yöneltin",
+    "Su kesimi, dümen ve salma ön kenarına fazladan bir kat sürün",
+    "Tutya (anot), iskandil yüzeyi ve deniz suyu girişlerini boyamayın",
+    "Katlar arası ve suya iniş sürelerini föyden okuyun, takvimi buna göre kurun"
+   ]
+  },
+  {
+   "baslik": "Eski boyanın üstüne yenisi: uyum meselesi",
+   "paragraflar": [
+    "Sağlam duran sert bir filmin üzerine aşınan boya genellikle sürülebilir. Tersi sorunludur: alttaki yumuşak kat aşınmaya devam eder, üstündeki sert film de onunla birlikte kalkar. Altta ne olduğu bilinmiyorsa üreticinin önerdiği ayırıcı astar ya da tam söküm daha güvenli yoldur."
+   ]
+  },
+  {
+   "baslik": "Vernikte tek bileşen mi, iki bileşen mi?",
+   "paragraflar": [
+    "Tek bileşenli vernik esner, bölgesel onarımı kolaydır ve ahşabın mevsimle çalışmasına ayak uydurur. İki bileşenli poliüretan daha sert ve aşınmaya dayanıklıdır; ancak hareketli ahşapta çatlayabilir, yenilemesi de daha zahmetlidir.",
+    "Açıkta duran küpeşte ve yeke için çoğu tekne sahibi tek bileşenli ürünü, sabit iç mobilya ve iyi yalıtılmış yüzeyler içinse iki bileşenliyi yeğler. İkisinde de ömrü uzatan şey, vernik kalkmadan yapılan hafif zımpara ve tazeleme katıdır."
+   ]
+  },
+  {
+   "baslik": "Fiber onarımda polyester mi epoksi mi?",
+   "paragraflar": [
+    "Yüzeydeki küçük kopuk ve çizik jelkotla kapatılır. Kırık, delik ya da su almış bölge ise cam elyaf ve reçine ister. Epoksi, sertleşmiş eski laminata polyesterden daha iyi yapışır; bu yüzden yapısal tamirde sık seçilir. Üstüne jelkot sürülecekse uyumu ayrıca kontrol edilmelidir, çünkü polyester esaslı jelkot tam sertleşmemiş epoksinin üstünde kürlenmeyebilir."
+   ]
+  },
+  {
+   "baslik": "Sezon boyu bakım düzeni",
+   "paragraflar": [
+    "Tuzu her çıkıştan sonra tatlı suyla akıtmak, yıl sonunda yapılacak pasta işini yarıya indirir. Bulaşık deterjanı koruyucu cilayı da söker; tekne için hazırlanmış şampuan bu nedenle tercih edilir."
+   ],
+   "liste": [
+    "Haftalık: tatlı suyla durulama, paslanmazı kurulama",
+    "Aylık: metal parlatıcı, conta ve menteşe kontrolü",
+    "Sezonda bir iki kez: koruyucu cila tazeleme",
+    "Kışa girerken: nem alıcı, temiz sintine, hafif aralık dolap kapakları"
+   ]
+  },
+  {
+   "baslik": "En çok pahalıya patlayan hatalar",
+   "paragraflar": [
+    "Aşağıdakiler çekek yerinde her bahar yeniden görülür."
+   ],
+   "liste": [
+    "Silikon kalıntısı üzerine boya ya da mastik uygulamak",
+    "Solvent veya amonyaklı temizleyiciyle akrilik hatch silmek",
+    "Güneşin altında ısınmış jelkota pasta yapmak",
+    "Paslanmaz vidayı alüminyuma yalıtım macunu olmadan takmak",
+    "Bütün karinaya boya sürüp pervaneyi çıplak bırakmak"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Zehirli boya her yıl yenilenmeli mi?",
+   "c": "Ürüne, su sıcaklığına ve tekneyi ne kadar kullandığınıza bağlıdır. Sezonluk ürünler yılda bir, çok sezonluk olanlar yeterli kalınlık kaldıysa daha seyrek yenilenir. Föydeki süre ile karinadaki gerçek durumu birlikte değerlendirin."
+  },
+  {
+   "s": "Pervaneye karina boyası sürülür mü?",
+   "c": "Genellikle uzun dayanmaz; dönen kanat boyayı kısa sürede atar. Pervane ve şaft için yapılmış kaplama kullanmak, yüzeyi de metali görene kadar temizleyip astarlamak gerekir."
+  },
+  {
+   "s": "Römorkta duran bota zehirli boya gerekir mi?",
+   "c": "Her çıkıştan sonra sudan alınan bot için çoğunlukla gerekmez. Yıkama ve koruyucu cila yeterlidir. Haftalarca suda kalacaksa boya gündeme gelir."
+  },
+  {
+   "s": "Pasta ile cila arasındaki fark nedir?",
+   "c": "Pasta aşındırıcıdır, oksitlenmiş tabakayı alır. Cila koruyucudur, parlaklığın üstüne ince bir film bırakır. Yalnız cila matlığı gidermez, yalnız pasta da yüzeyi korumasız bırakır."
+  },
+  {
+   "s": "Jelkotla boya aynı şey mi?",
+   "c": "Değil. Jelkot, laminatın dışındaki kalın reçine katmanıdır; pastayla defalarca parlatılabilir. Boya filmi çok daha incedir ve sert pastayla kısa sürede delinir."
+  },
+  {
+   "s": "Poliüretan mastikle yapıştırılan parça sökülebilir mi?",
+   "c": "Sökülür ama emek ister; ince tel, ısı ya da mastik çözücü gerekebilir. İleride açacağınız kapak ve donanım için baştan daha az yapıştıran bir ürün seçin."
+  }
+ ],
+ "altlar": {
+  "bakim-ve-onarim-urunleri": {
+   "kisa": "Jelkot, macun, renk canlandırıcı ve koruyucu kaplama gibi hasarı gideren ya da yüzeyi yenileyen ürünler. Kendi teknesine bakan herkes için temel raf.",
+   "giris": "Önce hasarı sınıflandırın. Renk solması canlandırıcı ve pasta işidir; yüzeysel çentik jelkotla dolar; metalde ya da derin boşlukta epoksi macun gerekir. Alüminyum ile paslanmaz bir arada çalışıyorsa araya yalıtım bileşiği sürmek, sonradan pul pul kabaran boyayla uğraşmaktan ucuzdur. Koruyucu polimer kaplama ise onarım değil son kattır; altındaki kusuru gizlemez, olduğu gibi kilitler. Karar verirken ürünün hangi yüzeye uygun olduğuna, kürlenme sıcaklığına ve üstüne boya tutup tutmadığına bakın."
+  },
+  "bantlar-ve-maskeleme-sistemleri": {
+   "kisa": "Düzgün boya çizgisi için maskeleme bandı, acil hortum ve kablo onarımı için silikon bant. İkisi birbirinin yerine geçmez.",
+   "giris": "Maskeleme bandında aranan şey yapışma gücü değil, temiz ayrılmadır. Dış mekâna uygun bant güneşte kuruyup iz bırakmaz; kâğıt esaslı ucuz bant ise jelkotta tek tek kazınır. Bandı boya tam sertleşmeden, geriye doğru dar açıyla çekin. Kendine kaynayan silikon bant bambaşka bir iştir: yapışkanı yoktur, gerilerek sarıldığında kendi üstüne tutunur, hortum sızıntısında ya da kablo ucunda zaman kazandırır. Geçici çözüm saymak ve limana dönünce parçayı yenilemek doğrusudur."
+  },
+  "epoksi-fiber-tamir-kiti": {
+   "kisa": "Reçine, sertleştirici ve cam elyafı bir arada sunan takımlar. Küçük delik, çatlak ve kopuk için iskelede yapılabilecek onarımlara uygundur.",
+   "giris": "Kit seçerken hasarın derinliği belirleyicidir. Yalnız jelkot kopmuşsa renkli jelkot yeter; elyaf görünüyorsa dokuma ve reçine içeren takım gerekir. Epoksi eski laminata güçlü tutunur ve az çeker, polyester ise daha çabuk işlenir ve üstüne jelkot almaya elverişlidir. Karışım oranını göz kararı değil ölçüyle yapın; fazla sertleştirici epoksiyi hızlandırmaz, bozar. Onarım yerinin kenarını geniş açıyla pahlayın ve laminat tamamen kurumadan kapatmayın. Omurga, postalar ve salma bağlantısındaki hasar uzman işidir."
+  },
+  "firca-rulo": {
+   "kisa": "Boya, vernik ve reçine için ayrı ayrı üretilmiş fırça ve rulolar. Son kat görünümünü boya kadar uygulama aracı da belirler.",
+   "giris": "Zehirli boyada kısa tüylü, solvente dayanıklı rulo yeterlidir; yüzeyin ayna gibi olması beklenmez. Son kat boya ve vernikte ince gözenekli sünger rulo ile hemen arkasından geçen yumuşak uçlu fırça, kabarcığı en aza indirir. Reçine işinde ise oluklu metal ya da plastik fiber rulosu elyafın içindeki havayı dışarı iter, boya rulosu bu işi görmez. Doğal kıl vernikte iyi akış verir, sentetik kıl su bazlı üründe biçimini korur. Vernik fırçanızı boyadan ayrı tutun; dipte kalan tek pigment bütün katı kirletir."
+  },
+  "is-guvenligi": {
+   "kisa": "Zımpara, reçine ve boya sırasında cildi ve giysiyi koruyan tulum gibi donanım. Tek kullanımlık ürünler çekek yeri için pratiktir.",
+   "giris": "Karina zımparası yapacaksanız koruyucu tulum lüks değildir; zehirli boya tozu giysiyle eve taşınır. Hafif kâğıt tulum toz ve sıçramaya karşı iş görür, uzun süre solventle çalışacaksanız kimyasala dayanımı belirtilmiş bir model arayın. Bedeni bir boy büyük seçin, eğilip kalkarken dikişten açılmasın. Tulum tek başına yetmez: toz için uygun sınıfta partikül maskesi, solvent buharı için karbon filtreli maske, ayrıca gözlük ve nitril eldiven gerekir. Kapalı kamarada boya yaparken havalandırmayı mutlaka çalıştırın."
+  },
+  "kova": {
+   "kisa": "Güverte yıkamaktan yem taşımaya kadar her işe koşan kovalar; katlanır, kauçuk ve ağır hizmet modelleri.",
+   "giris": "Teknede kovayı en çok kulpu ele verir. Denizden su çekecekseniz sap bağlantısı güçlü, halat bağlanabilen bir model alın ve seyirde asla ele dolayarak daldırmayın; su kovayı sert çeker. Katlanır kova dar dolaba sığar, küçük teknede yer kazandırır, ama ağır yükte biçimini sert gövdeli kadar korumaz. Kauçuk kova güverteye çarpınca çizmez ve ses çıkarmaz. Yıkama için ayrı, yakıt ve yağ işi için ayrı kova bulundurmak, şampuanlı suyla güverteye yağ sürmenin önüne geçer."
+  },
+  "nem-alici": {
+   "kisa": "Kapalı kalan kamarada havadaki nemi toplayan, elektrik istemeyen kaplar ve yedek dolgular. Kış bağlaması için küf ve kokuya karşı ucuz bir önlem.",
+   "giris": "Kabın büyüklüğünü teknenin boyuna göre değil, kapalı hacim sayısına göre düşünün. Baş kamara, tuvalet ve dolaplar birbirinden ayrıysa birkaç küçük kap, ortadaki tek büyük kaptan daha çok işe yarar. Askılı modeller gardıropta, kubbeli kaplar masa üstünde kullanışlıdır. Kristaller çektikçe suya dönüşür; dolan kabı boşaltmaya kimse gelmeyecekse taşma riski olmayan sızdırmaz model seçin. Havalandırma tamamen açıkken nem alıcı dış havayla savaşır; giderek boşa çalışır. Sürekli elektrik varsa elektrikli cihaz daha çok su toplar."
+  },
+  "pastalar-parlaticilar-ve-cilalar": {
+   "kisa": "Jelkot, boya, metal, cam ve plastik için ayrı ayrı hazırlanmış aşındırıcı ve koruyucular. Matlaşmış bordaya parlaklığını geri verir.",
+   "giris": "Etikette iki bilgi arayın: ne kadar aşındırıyor ve hangi yüzey için? En ince üründen başlayıp sonuç alamadıkça kalına geçmek, jelkotu korumanın yoludur. Metal parlatıcı paslanmazda çay lekesini alır; cam cilası suyun akmasını kolaylaştırır; akrilik hatch için yalnız plastik ürünleri kullanın. Seramik katkılı koruyucular klasik mumdan daha uzun ömürlü olabilir, fakat yüzey hazırlığında hata affetmez. Makineyle çalışıyorsanız düşük devirde ve pedi sürekli gezdirerek ilerleyin; köşede duran ped jelkotu yakar."
+  },
+  "sabun-sampuan": {
+   "kisa": "Denizci temalı ipli masaj sabunu gibi kişisel bakım ürünleri. Tekne duşunda elden kaymaz, asılarak kurur.",
+   "giris": "Bu raf teknenin değil denizcinin sabunudur; güverte yıkamak için temizlik kimyasallarına bakın. İpli sabunun teknedeki asıl faydası düzen: duş askısında durur, dalgada yere düşüp eriyen kalıp sabun derdini bitirir. Seçerken koku tercihini ve cilt hassasiyetinizi göz önüne alın. Demirde denize girip sabunlanma alışkanlığı varsa vazgeçmekte yarar var; doğal içerikli ürün bile durgun koyda suya karışır. Gri su tankı olan teknede az köpüren sabun, duş boşaltma pompasını ve süzgeci de rahatlatır. Küçük bir hediye olarak da iyi gider."
+  },
+  "su-katkisi": {
+   "kisa": "İçme suyu deposunda bekleyen suyun tazeliğini korumaya yardımcı katkılar. Tankı hafta sonundan hafta sonuna dolu kalan tekneler için.",
+   "giris": "Katkı, kirli tankı temizlemez; temiz tanktaki suyun bozulmasını geciktirir. Bu yüzden önce depoyu ve hatları temizleyin, sonra dozu tank hacmine göre hesaplayın. Klorsuz, gümüş bazlı ürünlerin tada etkisi azdır; klor esaslı çözümler hızlı etki gösterir ama tat bırakır ve bazı filtrelerle su yapıcı membranına zarar verebilir. Toz, sıvı ve tablet biçimleri arasında karar verirken deponuzun litresini ve ne sıklıkla doldurduğunuzu esas alın. Kaynağı şüpheli suyu katkıya güvenerek içmeyin; etikette yazan koruma süresini de aşmayın."
+  },
+  "temizlik-bakim-kimyasallari": {
+   "kisa": "Şampuan, leke çıkarıcı, bot ve usturmaça temizleyici, pas ve kireç giderici. Her biri belirli bir kir türünü çözer.",
+   "giris": "Kiri tanımadan ürün seçmek, aynı yeri üç kez silmek demektir. Tuz ve toz için şampuan, siyah akıntı çizgisi için jelkot temizleyici, su kesimindeki sarı kuşak için asitli ürün, küf için fungisit içeren sprey düşünülür. PVC ve Hypalon bot tüpünde solventli temizleyici kullanmayın, malzemeye uygun olanı seçin. Asitli ürünü galvaniz, alüminyum ve taze zehirli boyadan uzak tutun; klorlu ürünle asla karıştırmayın. Marinada kolay parçalanan formülleri tercih edin ve köpüğü denize değil süngerle kovaya alın."
+  },
+  "temizlik-gerecleri": {
+   "kisa": "Fırça, sap, sünger ve paspas türü el aletleri. Kıl sertliği yüzeye göre seçilirse hem emek hem jelkot korunur.",
+   "giris": "Yumuşak kıl boyalı ve cilalı bordaya, orta sert kıl jelkot ve kaymaz güverteye, sert kıl ise yalnız karina, usturmaça ve zincirliğe uygundur. Tikte sert fırça ve özellikle damara paralel fırçalama yumuşak dokuyu oyar; yumuşak fırçayla damara dik çalışın. Uzun ya da teleskopik sap bordayı iskeleden yıkamanızı sağlar; başlığın geçmeli olması yedek almayı kolaylaştırır. İçinden su geçen saplar hortumu ayrıca taşımaktan kurtarır. Çelik yünü teknede kullanmayın: kopan kıllar ertesi gün güvertede pas noktası olarak çıkar."
+  },
+  "vernik": {
+   "kisa": "Ahşabı nemden ve güneşten koruyan parlak ya da saten son kat ürünleri ile uyumlu tinerler. Küpeşte, yeke, masa ve iç mobilya için.",
+   "giris": "Parlak vernik dışarıda genellikle daha iyi korur; saten olanı iç mekânda göz yormaz, istenirse parlak katların üstüne son kat olarak sürülür. İlk katı ürüne uygun tinerle inceltmek ahşaba işlemesini sağlar, sonraki katlar giderek koyulaşır. Hızlı kat atılan ürünler zımpara aralığını azaltır, zamanı kısıtlı olan için iyidir. Yağlı ahşap olan tiki sürmeden önce solventle silin. Güneşli ve rüzgârlı öğle saatinden, çiy düşen akşamdan kaçının; tozsuz ve ılık bir sabah, pahalı fırçadan daha çok iş görür."
+  },
+  "yag": {
+   "kisa": "Motor yağı, kuyruk (şanzıman) yağı, marin gres ve teflonlu yağlayıcı. Dıştan takma ve içten motor bakımının sarf malzemeleri.",
+   "giris": "Burada marka değil motorun el kitabı konuşur: viskozite ve onay sınıfı orada yazar. Dört zamanlı deniz motoru yağı, otomobil yağından farklı olarak nemli ve yüksek devirli çalışmaya göre katkılanır. Kuyruk yağı bambaşka bir üründür; 80W90 gibi değerler motor karterine değil dişli kutusuna aittir. Boşalttığınız kuyruk yağı sütlü görünüyorsa keçeden su giriyor demektir, yalnız yağ değiştirmek sorunu çözmez. Suya dayanıklı gres mafsal, şaft kaması ve römork göbeğine; teflonlu ince yağ menteşe ve makaraya yakışır."
+  },
+  "yapistiricilar-ve-sizdirmazlik-saglayicilar": {
+   "kisa": "Mastik, epoksi macun, yalıtım bileşiği ve kendine kaynayan bant. Suyu dışarıda, parçayı yerinde tutar.",
+   "giris": "Kendinize iki soru sorun: bu parçayı bir daha sökecek miyim ve bağlantı su altında mı? Sökülecek güverte donanımına esnek, orta tutuculukta ürün; kalıcı birleşime poliüretan uygundur. Plastik ve akrilik yüzeyde ürün uyumunu özellikle doğrulayın. Epoksi macun boşluk doldurur ve taşır, ama esnemez; titreşen yerde çatlar. Farklı metalleri birleştirirken mastik yerine yalıtım bileşiği kullanın. Uygulamada yüzeyi temizleyip kenarları bantlayın, vidayı önce hafif sıkın, mastik conta kıvamına gelince son turu verin; hepsini baştan sıkarsanız araya ürün kalmaz."
+  },
+  "zehirli-boya": {
+   "kisa": "Yosun ve kabuklunun tutunmasını önleyen kaplamalar; pervane, kuyruk ve su altı lambasına özel ürünler dahil.",
+   "giris": "Önce kaplanacak malzemeyi yazın: fiber karina, bronz pervane, alüminyum kuyruk ve lamba camı aynı ürünü kabul etmez. Alüminyum kuyrukta bakır oksitli boya kullanılmaz; bu iş için üretilmiş şeffaf ya da alüminyuma uygun sprey aranır. Pervane kaplamasında metal parlayana kadar temizlenir, astar ve son kat verilen süre içinde art arda sürülür. Su altı lambasında ışığı kesmeyen saydam ürün gerekir. Karina boyasında ise hız, oturma ve karada kalma süresi sert ile aşınan tip arasındaki kararı verdirir."
+  },
+  "zimparalar": {
+   "kisa": "Su zımparası ve disk çeşitleri. Kum numarası işin aşamasına göre artar; kaba kumdan ince kuma atlanmadan geçilir.",
+   "giris": "Küçük numara çok keser, büyük numara iz siler. Eski karina boyasını kaldırmak kaba kum ister; vernik katları arasında ince, jelkot onarımında ise pastadan önce çok ince su zımparası kullanılır. Her aşamada bir önceki kumun izini tamamen çıkarın, sonra numara büyütün; aceleyle atlanan basamak son katta güneşte görünür. Su zımparası tozu bastırır ve kâğıdın tıkanmasını geciktirir, bu nedenle zehirli boyada ilk tercihtir. Geniş yüzeyde takoz kullanın; parmakla zımpara dalga bırakır. Metalde kullandığınız kâğıdı fiberde tekrar kullanmayın."
+  }
+ }
+}

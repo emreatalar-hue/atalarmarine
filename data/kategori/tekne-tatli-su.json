@@ -1,0 +1,253 @@
+{
+ "h1": "Tekne Tatlı Su Sistemleri",
+ "title": "Tekne Hidrofor, Boiler, Su Tankı ve Pompa Seçimi",
+ "description": "Hidrofor debisi, boiler ısıtma yolları, plastik ve esnek su tankı farkı, hortum ve rakor uyumu: teknede tatlı su tesisatı kurma ve bakım rehberi.",
+ "giris": [
+  "Musluğu açınca pompa tıkır tıkır çalışıyor, su da nabız gibi geliyorsa sorun çoğu kez pompada değildir. Dar hortum, havasız basınç tankı ya da tıkalı süzgeç aynı sonucu verir. Tatlı su sistemini parça değil hat olarak görmek, gereksiz pompa almaktan kurtarır.",
+  "Depodan duş başlığına kadar kullanılan her şey bu bölümdedir: hidrofor, boiler, tank, seviye ölçümü, musluk, vana, rakor ve kelepçe. Dikkat edilecek tek ortak kural şudur: içme suyuna değen her parça bu iş için uygun malzemeden olmalı."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Hidrofor debisi kaç musluğa yeter?",
+   "aciklama": "Tek seferde açık olan çıkış sayısı esas alınır, toplam musluk sayısı değil.",
+   "sutunlar": [
+    "Aynı anda açık çıkış",
+    "Yaklaşık debi",
+    "Basınç tankı",
+    "Tipik tekne"
+   ],
+   "satirlar": [
+    [
+     "1-2",
+     "11 L/dk’ya kadar",
+     "İsteğe bağlı",
+     "Mutfak ve tek tuvalet"
+    ],
+    [
+     "2-3",
+     "15 L/dk’ya kadar",
+     "Önerilir",
+     "Mutfak, tuvalet ve kıç duşu"
+    ],
+    [
+     "4 ve üzeri",
+     "15 L/dk üzeri",
+     "Büyük tank önerilir",
+     "Birden çok banyolu yat"
+    ]
+   ],
+   "not": "Kendi musluklarınızın debisini kabı kaç saniyede doldurduğunuzla ölçmek en sağlıklısıdır."
+  },
+  {
+   "baslik": "Suyu ısıtmanın yolları",
+   "aciklama": "Boiler çoğu teknede iki kaynağı birlikte kullanır.",
+   "sutunlar": [
+    "Yöntem",
+    "Ne zaman ısıtır",
+    "Artısı",
+    "Dikkat"
+   ],
+   "satirlar": [
+    [
+     "Motor eşanjörlü boiler",
+     "Motor çalışırken",
+     "Seyir sonunda bedava sıcak su",
+     "Su çok ısınabilir, karışım valfi takın"
+    ],
+    [
+     "Rezistanslı boiler",
+     "Kara elektriği ya da jeneratörde",
+     "Marinada kolay",
+     "Boşken çalıştırmak rezistansı yakar"
+    ],
+    [
+     "Solar duş",
+     "Güneşli saatlerde",
+     "Tesisatsız, elektriksiz",
+     "Hacim az, hava koşuluna bağlı"
+    ]
+   ]
+  },
+  {
+   "baslik": "Su tankı: sert mi esnek mi?",
+   "aciklama": "Boş bir dolabı ölçerken hangisinin gerçekten girdiğini kâğıtla deneyin.",
+   "sutunlar": [
+    "Ölçüt",
+    "Sert plastik",
+    "Esnek"
+   ],
+   "satirlar": [
+    [
+     "Yerleşim",
+     "Kapaktan geçebilecek boyda olmalı",
+     "Katlanıp dar kapaktan girer"
+    ],
+    [
+     "Temizlik",
+     "Kontrol kapağından elle",
+     "Sınırlı, yıkama ve çalkalama"
+    ],
+    [
+     "Dayanım",
+     "Uzun ömürlü",
+     "Sürtünen köşede delinebilir"
+    ],
+    [
+     "Ağırlık denetimi",
+     "İç bölmeyle dalga azalır",
+     "Sabitlenmezse kayar"
+    ],
+    [
+     "Kime uygun",
+     "Kalıcı kurulum",
+     "Ek hacim, küçük ve eski tekne"
+    ]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Hat hangi sırayla kurulur?",
+   "paragraflar": [
+    "Tank, kapatma vanası, süzgeç, hidrofor, basınç tankı, soğuk kollektör ve boiler sıralaması çoğu tekneye uyar. Süzgeç pompadan önce durur; tankta kalan plastik talaşı zarı ve valfi bozan ilk şeydir.",
+    "Boiler girişine çek valf ve basınç emniyeti konur. Isınan su genleşir, gidecek yeri yoksa hattın en zayıf ekini açar."
+   ]
+  },
+  {
+   "baslik": "Basınç tankı ne sağlar?",
+   "paragraflar": [
+    "Hava yastığı suyu biriktirir, böylece bardağı doldururken pompa her saniye açılıp kapanmaz. Ön hava basıncı, su hattı boşken ölçülür ve pompanın çalışmaya başladığı basıncın biraz altına ayarlanır. Tank tamamen suyla dolmuşsa içindeki zar delinmiş demektir. Basıncı artırmak musluğu daha hızlı akıtmaz, yalnız hortum eklerini zorlar."
+   ]
+  },
+  {
+   "baslik": "Depo suyunu temiz tutma",
+   "paragraflar": [
+    "İçme deposuna yılda en az bir kez temizlik yapın; sezon başında tortuyu alın, ürünün talimatına göre dezenfekte edin ve iyice durulayın."
+   ],
+   "liste": [
+    "Dolum hortumunu içme suyuna uygun seçin ve başka işte kullanmayın",
+    "Doldurmadan önce iskele hortumundan bir dakika su akıtın",
+    "Boiler suyunu uzun aradan sonra yenileyin",
+    "Koku filtreden önce mi sonra mı başlıyor, ayrı ayrı deneyin",
+    "Klorla dezenfekteden önce karbon filtreyi çıkarın"
+   ]
+  },
+  {
+   "baslik": "Rakor ve hortumda ölçü dili",
+   "paragraflar": [
+    "Aynı hat üzerinde milimetre, inç, metrik ve BSP dişler karışabilir. Diş ölçüsündeki 1/2 inç, dişin dıştan 12,7 mm olduğu anlamına gelmez; boru dişi yaklaşık 21 mm ölçülür. Hortumda iç çapı, boru ve hızlı bağlantıda ise dış çapı ölçün. Plastik dişi teflon bantla elle sıkıp sonra yarım tur vermek yeterlidir, zorlanan plastik ertesi gün çatlar."
+   ]
+  },
+  {
+   "baslik": "Su tüketimini azaltma",
+   "paragraflar": [
+    "Daha büyük tank koymak ağırlık demektir: 100 litre, 100 kg ek yük getirir. Düğmeli duş başlığı, ince akışlı perlatör ve deniz suyu için ayrı ayak pompası çoğu teknede tank büyütmek kadar işe yarar."
+   ]
+  },
+  {
+   "baslik": "En çok görülen arızalar",
+   "paragraflar": [
+    "Pompayı değiştirmeden bu listeyi baştan sona yoklayın."
+   ],
+   "liste": [
+    "Hiç musluk açık değilken çalışıyor: kaçak, boş tank ya da kaçıran çek valf",
+    "Çalışıyor, su gelmiyor: hava emen rakor veya kapalı vana",
+    "Durmuyor: basınç şalteri veya düşük voltaj",
+    "Sıcak su cılız: boilerde kireç ya da karışım valfi",
+    "Sudan demir tadı geliyor: bitmiş anot, eski boiler"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Hidrofor susuz çalışırsa bozulur mu?",
+   "c": "Diyafram tip kısa süre dayanır, uzun süre ısınır. Deposu bitmeye yakın teknede pompa şalterini kapatmak alışkanlık olmalı."
+  },
+  {
+   "s": "Boilerin anodu neden değişir?",
+   "c": "Magnezyum anot, tankın yerine kendisi aşınır. Suyun yapısına göre süre değişir; yılda bir bakıp yarısı eridiyse yenilemek tankı korur."
+  },
+  {
+   "s": "Karışım valfi gerçekten gerekli mi?",
+   "c": "Motor soğutma suyuyla ısınan boilerde su haşlayıcı sıcaklığa ulaşabilir. Termostatik valf çıkışı düşürür ve çocuklu teknede vazgeçilmezdir."
+  },
+  {
+   "s": "İçme suyu filtresi tuzlu suyu tatlı yapar mı?",
+   "c": "Hayır. Karbonlu filtre tat, koku ve klorla ilgilenir. Tuzu ancak ters ozmoslu su yapıcı ayırır."
+  },
+  {
+   "s": "Su tankı göstergesi neden yarıda kalıyor?",
+   "c": "Çoğu zaman gösterge ve şamandıranın direnç aralığı farklıdır. Şamandıra kolunun tanka değip değmediğine de bakın."
+  },
+  {
+   "s": "Hangi kelepçe kullanılmalı?",
+   "c": "Deniz ortamında bandı ve vidası dâhil tamamı paslanmaz, kenarı kıvrılmış kelepçe. Vidası karbon çelik olan, bant sağlamken bile kopar."
+  }
+ ],
+ "altlar": {
+  "boiler": {
+   "kisa": "Motor suyu ve 230 V rezistansla ısıtan yalıtımlı su depoları; yedek rezistans, anot, termostat ve karışım valfi.",
+   "giris": "Litreyi duş sayısıyla belirleyin: sıcak su musluktan soğukla karışarak çıktığı için depodaki litre, kullanabileceğiniz ılık sudan azdır. İki kısa duşa küçük gövde yeter, kalabalık aile bir üst boyu arar. Yatay ya da dikey montaj için üretilmiş gövdeyi ters yönde takmayın. Eşanjör rakor çapı motorunuzun kalorifer çıkışına uymalıdır. Kalın yalıtım, sabah akşamki sıcak suyu bulmanızı sağlar. Rezistansı voltaj ve güç değerine, kara bağlantınızın sigortasına göre seçin. Boiler motordan yüksekteyse genleşme deposu ve hava alma ayrıca düşünülür. Yedek anot ve contasını yanınızda bulundurun, su ısınınca çalışan emniyet valfinin ucunu sintineye yönlendirin."
+  },
+  "dus-ve-dus-yuvasi": {
+   "kisa": "Kıç platform için gömme kutulu duşlar, mikserli modeller ve başlıklar. Tuzdan kamaraya girmeden kurtulmak için.",
+   "giris": "Yalnız ayak yıkanacaksa tek soğuk su çıkışlı küçük yuva yeter; boiler varsa sıcak-soğuk mikserli model yazın dışında da kullanılır. Kesimden önce arkadaki derinliği ve hortumun toplanacağı boşluğu ölçün, hortum hareketli bir parçaya takılmamalı. Düğmeli başlık suyu yalnız basınca verir ve depoyu korur. Kapağı kendiliğinden kapanan yuva ayağa takılmaz. Dondurucu mevsimde su çıkışını boşaltacak vana ekleyin. Metal örgülü hortum şıktır, tuzda zamanla lekelenir; plastik örgülü olan esnek ve ucuz kalır. Başlık ile hortum dişinin aynı ölçüde olduğunu kontrol edin."
+  },
+  "filtre": {
+   "kisa": "İçme hattına takılan, tat ve kokuyu azaltan karbonlu filtreler. Mutfak musluğunda ya da ana hatta kullanılır.",
+   "giris": "Filtreyi tek musluğa mı bütün tekneye mi takacağınıza karar verin. İçme musluğunda küçük kartuş daha yavaş dolar, sık değişmez. Bütün hattı süzecekseniz debi kaybına ve hortum çapına bakın. Karbon, klor ve tat üzerinde etkilidir; tuz, sertlik ve mikrop için ayrı çözüm gerekir ve ürünün ne vaat ettiği açıklamasından okunmalıdır. Takma tarihini gövdeye yazın, uzun süre bekleyen ıslak kartuş bakteri yuvasına dönüşür. Pompa önü süzgeciyle karıştırmayın: o pompayı kirden korur, bu size gelen suyu iyileştirir. Çoğu sistem ikisini de ister."
+  },
+  "fitting-malzemeleri": {
+   "kisa": "Hortum adaptörü, dirsek, redüksiyon ve T gibi plastik ile paslanmaz bağlantı parçaları. Farklı ölçüleri birbirine bağlar.",
+   "giris": "Her bağlantıda iki uç vardır ve ikisi de ayrı ölçülür: hortum tarafında iç çap, dişli tarafta erkek ya da dişi oluş ile diş standardı. Avrupa ürünlerinde BSP, Amerikan pompalarında NPT sık görülür; ilk turda uyar gibi görünüp sızdıran çoğu bağlantı bu karışımdır. Plastik hafiftir ve korozyon yapmaz, sıcak su ile motor bölmesinde paslanmaz ya da uygun değerli model alın. Redüksiyonu mümkünse pompa çıkışından uzak koyun, daralma basıncı düşürür. Gereksiz dirsek yerine hortumu geniş yayla döndürün. Bir T parçası ve yedek adaptör yolda gününüzü kurtarır."
+  },
+  "gosterge": {
+   "kisa": "Su deposunun doluluğunu gösteren ibreli, dijital ve ultrasonik göstergeler.",
+   "giris": "Panelde görünümden önce algılayıcının dilini sorun: 10-180 ohm ile 240-33 ohm çalışan ürün ailesi birbirine karıştırılmaz. Zaten şamandıranız varsa göstergeyi ona göre alın, sıfırdan kuruyorsanız ikisini aynı seriden seçin. Dijital sistem birden fazla tankı tek ekranda toplar ve tankın biçimine göre ayarlanabilir. İbreli model besleme kesilince bile ne olduğunu düşündürmez, basittir. Delik çapını eski göstergenizle kıyaslayın, 52 mm yaygındır ama tek değildir. Kritik miktarda uyarı verebilen modeller uzun yolda işe yarar. Aydınlatmanın gece dümende göz almadığına bakın."
+  },
+  "hidrofor": {
+   "kisa": "Musluk açılınca kendiliğinden çalışan basınçlı su pompası, basınç tankı, şalter ve düşürücü. Evdeki gibi akan su için.",
+   "giris": "Debiyi yukarıdaki çıkış tablosuna göre, basıncı ise armatürünüzün dayanımına göre belirleyin. Hız değiştiren modeller az açılan muslukta sessiz çalışır, klasik şalterli hidrofor ucuz ve onarımı kolaydır. Basınç tankı eklemek her iki tipte de aç kapa sayısını azaltır. İskele suyuna doğrudan bağlanacaksanız basınç düşürücü şarttır, tekne tesisatı şehir basıncına göre yapılmaz. Pompayı titreşimi emen takozla sert zemine takın, giriş süzgecini unutmayın. Yedek olarak basınç şalteri ve zar takımı bulundurun. Damacana pompası küçük teknede tesisatsız çözüm olur."
+  },
+  "hortum-ve-hortum-baglantilari": {
+   "kisa": "İçme suyuna uygun hortum, bronz ve plastik rakorlar. Tanktan musluğa kadar bütün hattı oluşturur.",
+   "giris": "Üç hat, üç ayrı istek demektir: tanktan pompaya giden hortum emişte büzüşmemeli, basınçlı hat örgü takviyeli olmalı, sıcak su hattı ise yüksek sıcaklık değerini taşımalıdır. İçme suyuna uygunluk hepsinde aranır. Saydam hortum kiri gösterir, ışıkta yosun yapar; opak ve kapalı hatta bu sorun azalır. Rakorun kademeli ucu hortumun iç çapına sıkı girmeli, gevşek olanı kelepçeyle kapatmaya çalışmayın. Bronz rakor su altında ve motor bölmesinde güven verir, plastik iç tesisatta yeterlidir. Döndürme noktasında 90° adaptör, ezilmiş hortumdan daha iyi akış sağlar."
+  },
+  "impeller": {
+   "kisa": "Kauçuk çark değiştirmeyi kolaylaştıran çektirme aletleri ve impeller ürünleri. Motor soğutma pompası bakımında gerekir.",
+   "giris": "Dar motor bölmesinde çarkı penseyle çıkarmak kanat koparır ve pompa gövdesini çizer; çektirme düz çeker, pompayı yerinden sökmeyi gereksiz kılabilir. Aletin hangi impeller çapı ve mil tipine uyduğunu üreticinin listesinden kontrol edin. Yeni çark alırken eski parçanın numarası, kanat sayısı ve genişliği ölçüden daha güvenilirdir. Kopan kanat parçalarını eşanjöre gidene dek arayın, orada kalan küçük kauçuk motoru hararete sokar. Montajda gliserin bazlı ya da üreticinin verdiği yağlayıcıyı kullanın, petrol yağı kauçuğu şişirir. Teknede her zaman bir yedek çark ve kapak contası olsun."
+  },
+  "kelepce": {
+   "kisa": "Tamamı AISI 316 paslanmaz hortum kelepçeleri. Hortum bağlantılarını sızdırmadan ve paslanmadan tutar.",
+   "giris": "Kelepçeyi hortumun iç çapına göre değil, rakora takıldıktan sonraki dış çapına göre alın ve ayar aralığının ortasında kalan ölçüyü seçin. Bant kenarı kıvrılmış olan hortumu kesmez. Vida ile gövdenin de 316 olduğunu kontrol edin, mıknatıslanan ucuz vida en erken kopan yerdir. Su altındaki hatlarda, rakor boyu izin veriyorsa iki kelepçeyi vidaları karşılıklı gelecek biçimde takın. Fazla sıkmak kauçuğu keser; dışarı taşan hortum bunun işaretidir. Sezon başında lokma anahtarla yoklayın ve pas izi bırakan her kelepçeyi değiştirin. Artan sivri uca koruyucu kılıf geçirin."
+  },
+  "musluk": {
+   "kisa": "Tek su ve mikserli armatürler, katlanır çıkışlar ve güverte yıkama bağlantıları. Dar tezgâha uygun ölçüler.",
+   "giris": "Eviye derin ama kapağı kapanacaksa yatan borulu musluk aranır; sabit yüksek boru tencere doldurmayı kolaylaştırır. Sıcak su varsa mikser, yalnız soğuk hat varsa tek girişli model alın, boşta kalan giriş tapa ister. Tezgâh delik çapını, kalınlığını ve alttan somuna uzanacak anahtar payını ölçün. Mikroanahtarlı musluk basınç şaltersiz pompayı doğrudan çalıştırır, hidroforla kullanılana göre farklı bağlanır. Güverte yıkama ağzı deniz suyuna bağlanacaksa tatlı hattan tamamen ayrı tutulmalıdır. Krom kaplamayı asitli kireç çözücüyle bekletmeyin. Hızlı bağlantılı çıkışta kapağın zincirli olması kaybı önler."
+  },
+  "pompa": {
+   "kisa": "Ayak pompası, transfer, sirkülasyon ve güverte yıkama pompaları. Her biri ayrı bir su işine göre yapılmıştır.",
+   "giris": "Önce suyu nereden nereye ve ne sıklıkla taşıdığınızı yazın. Ayak pompası iki eli boş bırakır, elektrik tüketmez ve su harcamasını gözle görülür azaltır. Güverte yıkama pompası yüksek basınç verir, ama mutfak için fazla sert akar ve suyu çabuk bitirir. Manyetik sirkülasyon pompası kapalı devrede suyu döndürür, emiş yapmadığı için sıvının altında durmalıdır. Matkapla çalışan küçük pompa ara sıra aktarma içindir. Deniz suyuna uygun olmayan modeli tuzlu hatta kullanmayın. Karşılaştırırken debi, basınç, emiş yüksekliği ve sürekli çalışma süresini birlikte okuyun; tek başına litre değeri yanıltır."
+  },
+  "solar-dus": {
+   "kisa": "Güneşte ısınan siyah su torbası ve benzeri taşınabilir duşlar. Tesisatı olmayan tekne, bot ve kamp için.",
+   "giris": "Kapasite kadar asılacağı yer de önemlidir: 20 litrelik dolu torba 20 kg eder ve bumbadan ya da sağlam bir mapadan asılmalıdır, vardavela teli buna uygun değildir. Küçük hacim çabuk ısınır, büyük olan iki kişiye yeter. Torbayı yatay ve koyu yüzü güneşe bakacak biçimde serin, su birkaç saatte ılır, yaz öğlesinde ise yakacak kadar ısınabilir; önce elinizle deneyin. Geniş dolum ağzı ve açma kapama valfli başlık kullanımı kolaylaştırır. İçinde beklemiş suyu içmeyin. Kaldırmadan önce tamamen boşaltıp kurutmak küfü ve yapışmayı önler."
+  },
+  "esnek-su-tanklari": {
+   "kisa": "Katlanarak dar kapaktan giren torba depolar ve konnektörleri. Sert tankın girmediği dolapta ek su kapasitesi.",
+   "giris": "Ürünün içme suyuna uygun malzemeden olduğunu baştan doğrulayın, yakıt ya da pis su torbası bu iş için kullanılamaz. Hacmi, boşluğun duvarlarına sürtmeyecek kadar küçük seçin; bütün alanı doldurmaya çalışmak ömrünü kısaltır. Altına kaymaz ve yumuşak zemin serin, vida ucu ve keskin fiber kalmadığını elinizle yoklayın. Dört köşesinden bağlanabilen model dalgada yerinden oynamaz. Giriş ve çıkış ağzının yönü hortumunuza uymalı. İlk dolumlarda plastik tadı gelebilir, birkaç kez yıkayıp boşaltın. Kışın içindeki suyu ve havayı alıp düz biçimde saklayın."
+  },
+  "plastik-su-tanklari": {
+   "kisa": "Sabit polietilen içme suyu depoları, dolum ve havalandırma bağlantıları. Uzun ömürlü ana tank arayanlar için.",
+   "giris": "Tekneye sığan en büyük tankı değil, ağırlığını taşıyabilecek yerdeki tankı alın; dolu 80 litrelik depo bir yetişkin kadar gelir ve yeri trimi etkiler. Kapı ve hatch açıklığından geçip geçmediğini karton kutuyla deneyin. Kontrol kapağı olmayan depoyu temizlemek güçtür. Dolum, emiş ve havalandırma ağızlarının yerini sizin hortum yolunuza göre karşılaştırın, fabrikadan boş yüzle gelen model daha esnektir. Hava çıkışı dar kalırsa dolumda su geri püskürür. Tabanı bütün yüzeyde destekleyip kayışla bağlayın. Koyu renkli duvar ışığı keserek yosunu azaltır."
+  },
+  "samandira": {
+   "kisa": "Tatlı su ve yakıt tankı için paslanmaz ya da ultrasonik seviye algılayıcıları. Göstergenin gözüdür.",
+   "giris": "Paslanmaz tüp içinde yüzen tip kolay takılır ve dalgada okuma daha durgundur; boyu tank derinliğinden biraz kısa olmalıdır. Kollu model farklı derinliklere ayarlanabilir, dar tankta ise duvara takılabilir. Ultrasonik algılayıcı deliksiz ya da küçük delikle üstten ölçer, cihaz üreticisinin istediği boş mesafeyi bırakın. Flanş vida sayısını kontrol edin, beş delikli SAE düzeni yaygındır ve delikler yalnız tek konumda oturur. Direnç aralığını gösterge ile eşleştirmeden sipariş vermeyin. Su ile yakıt için aynı ürün önerilmiş olsa bile, yakıtta kullanılmış olanı içme deposuna taşımayın."
+  },
+  "vana": {
+   "kisa": "Küresel, üç yollu ve plastik vanalar. Tankları ayırır, bakımda suyu keser, akışı yönlendirir.",
+   "giris": "İki depolu teknede üç yollu vana hangi tanktan çektiğinizi seçtirir ve bir depodaki kaçağın bütün suyu boşaltmasını engeller. Tatlı su iç hattında plastik vana hafif ve yeterlidir, su altından gelen hatta ise bronz veya onaylı kompozit kullanın; kromajlı sarı vana ev tesisatına yakın, kuru yerlere uygundur. Tam geçişli küre debiyi kısmaz. Kolun açılma alanını ölçün, dolap duvarına çarpan kol yarım açılır. Vanaları tank çıkışına, boiler girişine ve pompa önüne koymak arızada bütün suyu boşaltmadan çalışmanızı sağlar. Yılda birkaç kez hareket ettirin, etiketleyin."
+  }
+ }
+}

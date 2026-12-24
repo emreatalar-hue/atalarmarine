@@ -73,14 +73,14 @@ test('kargoya veriliş tarihi: 3 iş günü, hafta sonu ve resmi tatiller atlan�
   // Tatil tablosunda olmayan yıla taşan tarih vaat edilmez
   assert.equal(shipByDate(at('2027-12-29T09:00:00+03:00'), 3), null);
   assert.equal(shipBySentence(at('2027-12-29T09:00:00+03:00'), 3), null);
-  assert.deepEqual(shipBySentence(at('2026-12-16T10:00:00+03:00'), 3), { lead: 'Bugün havale ederseniz en geç', date: '21 Aralık, Pazartesi', tail: 'kargoda.' });
+  assert.deepEqual(shipBySentence(at('2026-12-16T10:00:00+03:00'), 3), { lead: 'Bugün öderseniz en geç', date: '21 Aralık, Pazartesi', tail: 'kargoda.' });
   // Ürün sayfası: yalnız stoktaki, fiyatlı ürünlerde; teslim tarihi vaat edilmez.
   const page = read('app/urun/[slug]/page.js');
   assert.match(page, /const shipBy = p\.in_stock && priced \? shipBySentence\(\) : null;/);
   assert.doesNotMatch(read('lib/ship-date.js'), /teslim edilir|kapınızda/);
 });
 
-test('güvenli havale kutusu: ortak bileşen, unvan seller-config/sellerInfo\'dan, üç sayfada', () => {
+test('güvenli havale kutusu: ortak bileşen, unvan seller-config/sellerInfo\'dan, ödeme ve sipariş sayfasında', () => {
   const c = read('components/SafePay.js');
   assert.match(c, /import \{ SELLER \} from '@\/lib\/seller-config\.js';/);
   assert.doesNotMatch(c, /Zentra|TR\d{2}/, 'unvan / IBAN sabit yazılmaz');
@@ -88,26 +88,24 @@ test('güvenli havale kutusu: ortak bileşen, unvan seller-config/sellerInfo\'da
   assert.match(c, /farklı bir IBAN iletmeyiz/);
   assert.match(c, /telHref\(t\.phone\)/);
   assert.doesNotMatch(c, /'use client'|useState|useEffect/, 'durumsuz, sunucu ve istemcide kullanılır');
-  assert.match(read('app/urun/[slug]/page.js'), /<SafePay seller=\{seller\} compact \/>/);
-  assert.match(read('components/Cart.js'), /<h2>Ödeme<\/h2>[\s\S]{0,400}<SafePay seller=\{seller \|\| undefined\} \/>/);
+  assert.match(read('components/Cart.js'), /<h2>Ödeme<\/h2>[\s\S]{0,2000}<SafePay seller=\{seller \|\| undefined\} \/>/);
   assert.match(read('app/odeme/page.js'), /seller=\{\{ title: sellerInfo\(\)\.title, phone: sellerInfo\(\)\.phone \}\}/);
   assert.match(read('app/siparis/[no]/page.js'), /<BankAccounts accounts=\{banks\} \/>[\s\S]{0,200}<SafePay seller=\{sellerInfo\(\)\} \/>/);
 });
 
 test('marka adı ve ana sayfa SEO: tek biçim, uzunluk sınırları, WebSite + SearchAction', async () => {
   const { SITE_NAME, SITE_ALT_NAMES, HOME_TITLE, HOME_DESCRIPTION, websiteJsonLd } = await import('../lib/brand.js');
-  assert.equal(SITE_NAME, 'peşin kaça?');
+  assert.equal(SITE_NAME, 'Atalar Marine');
   assert.ok(HOME_TITLE.length <= 60, `başlık ${HOME_TITLE.length} karakter`);
   assert.ok(HOME_DESCRIPTION.length <= 155, `açıklama ${HOME_DESCRIPTION.length} karakter`);
-  for (const w of ['Bilgisayar', 'Tarım', 'Enerji', 'Deniz']) assert.ok(HOME_TITLE.includes(w), w);
-  for (const w of ['yazıcı', 'tarım', 'gıda işleme', 'enerji', 'deniz', 'KDV dahil peşin fiyat', 'havale/EFT']) assert.ok(HOME_DESCRIPTION.includes(w), w);
-  assert.doesNotMatch(HOME_TITLE + HOME_DESCRIPTION, /200\.000 altı|kart/i);
-  const ld = websiteJsonLd('https://pesinkaca.com/');
+  for (const w of ['Motor', 'Bot', 'Tekne']) assert.ok(HOME_TITLE.includes(w), w);
+  assert.doesNotMatch(HOME_TITLE + HOME_DESCRIPTION, /peşin|tarım|bilgisayar|otomotiv|zentra/i);
+  const ld = websiteJsonLd('https://atalarmarine.com/');
   assert.equal(ld['@type'], 'WebSite');
-  assert.equal(ld.url, 'https://pesinkaca.com/');
-  assert.deepEqual(ld.alternateName, ['Peşin Kaça', 'pesinkaca.com']);
-  assert.deepEqual(SITE_ALT_NAMES, ['Peşin Kaça', 'pesinkaca.com']);
-  assert.equal(ld.potentialAction.target.urlTemplate, 'https://pesinkaca.com/ara?q={search_term_string}');
+  assert.equal(ld.url, 'https://atalarmarine.com/');
+  assert.deepEqual(ld.alternateName, ['atalarmarine.com']);
+  assert.deepEqual(SITE_ALT_NAMES, ['atalarmarine.com']);
+  assert.equal(ld.potentialAction.target.urlTemplate, 'https://atalarmarine.com/ara?q={search_term_string}');
   assert.equal(ld.potentialAction['query-input'], 'required name=search_term_string');
   const layout = read('app/layout.js');
   assert.doesNotMatch(layout, /peşinkaça\?'|'Peşin Kaça\?/, 'tutarsız marka yazımı kalmadı');
@@ -115,27 +113,28 @@ test('marka adı ve ana sayfa SEO: tek biçim, uzunluk sınırları, WebSite + S
   assert.match(layout, /name: SITE_NAME,\n\s+alternateName: \[\.\.\.SITE_ALT_NAMES\]/);
   const home = read('app/page.js');
   assert.match(home, /title: \{ absolute: HOME_TITLE \}/);
-  assert.match(home, /<script type="application\/ld\+json" nonce=\{nonce\} dangerouslySetInnerHTML=\{\{ __html: JSON\.stringify\(siteLd\)\.replace\(\/<\/g, '\\\\u003c'\) \}\} \/>/);
+  assert.match(home, /<script type="application\/ld\+json" suppressHydrationWarning nonce=\{nonce\} dangerouslySetInnerHTML=\{\{ __html: JSON\.stringify\(siteLd\)\.replace\(\/<\/g, '\\\\u003c'\) \}\} \/>/);
   assert.match(read('app/ara/page.js'), /q/);
 });
 
-test('mobil ilk ekran: kısa açılış, ince istatistik şeridi, kategori kısayolları; kategori yazısı JS\'siz "Devamını oku"', () => {
+test('ana sayfa ve kategori sayfası: bölümler gerçek veriden, içerik eksikse sayfa açılır', async () => {
   const home = read('app/page.js');
-  assert.match(home, /className="pk-hero-short"/);
-  assert.match(home, /className="pk-hero-long"/);
-  assert.match(home, /toDepartments\(menu\)\.flatMap\(\(d\) => d\.items\)/);
-  assert.match(home, /className="pk-wrap pk-homecats" aria-label="Kategori kısayolları"/);
-  assert.match(home, /href=\{`\/kategori\/\$\{c\.slug\}`\}/);
-  const css = read('app/globals.css');
-  const block = css.slice(css.indexOf('/* === w-urun:'), css.indexOf('/* === w-urun sonu === */'));
-  assert.ok(block.length > 100, 'yorumlu CSS bloğu dosya sonunda');
-  assert.match(block, /\.pk-hero-short,\.pk-homecats,\.pk-readmore-cb,\.pk-readmore-btn\{display:none\}/, 'masaüstünde gizli');
-  const mobile = block.slice(block.indexOf('@media (max-width:760px){'));
-  assert.match(mobile, /\.pk-homecats\{display:block/);
-  assert.match(mobile, /\.pk-readmore-text\{max-height:3\.3em;overflow:hidden\}/);
-  const cv = read('components/CategoryView.js');
-  assert.match(cv, /<input type="checkbox" id=\{id\} className="pk-readmore-cb" \/>/);
-  assert.match(cv, /Devamını oku/);
-  assert.doesNotMatch(cv, /'use client'/);
-  assert.match(cv, /dangerouslySetInnerHTML=\{\{ __html: nbspTL\(category\.description_html\) \}\}/, 'metin HTML\'de tam (tutarlarda bölünmez boşluk)');
+  for (const id of ['sabah', 'oglen', 'sualti', 'yankoy', 'aksam', 'rota', 'magaza', 'kategoriler', 'markalar']) assert.match(home, new RegExp(`id="${id}"`), id);
+  assert.match(read('lib/home.js'), /in_stock AND NOT pending AND thumb IS NOT NULL/);
+  const { normalizeContent, categoryContent, categoryImage, faqLd } = await import('../lib/category-content.js');
+  assert.deepEqual(categoryContent('olmayan-kategori').sss, []);
+  assert.equal(categoryContent('../../package').h1, '', 'dizin dışına çıkılmaz');
+  assert.equal(categoryImage('olmayan-kategori'), '');
+  assert.equal(faqLd([]), null);
+  const c = normalizeContent({ h1: 'A', giris: 'tek', karsilastirma: [{ baslik: 'T', sutunlar: ['a', 'b', 'c'], satirlar: [['1', 2], 'bozuk'] }, { sutunlar: ['a'] }], sss: [{ s: 'x' }, { s: 's', c: 'c' }], altlar: { 'a-b': { kisa: 'k' }, 'A B': {} } });
+  assert.deepEqual(c.giris, ['tek']);
+  assert.deepEqual(c.karsilastirma.map((t) => t.satirlar), [[['1', '2', '']]]);
+  assert.equal(c.sss.length, 1);
+  assert.deepEqual(Object.keys(c.altlar), ['a-b']);
+  const { descBlocks } = await import('../lib/desc-blocks.js');
+  assert.deepEqual(descBlocks('<p>g</p><h2>Bir</h2><p>1</p><h2>Boş</h2><h2 id="x">İki</h2><ul><li>2</li></ul>').map((b) => b.title), ['', 'Bir', 'İki']);
+  assert.deepEqual(descBlocks(''), []);
+  const { specBadges, specLine } = await import('../lib/spec-badges.js');
+  assert.deepEqual(specBadges({ Marka: ['X'], Renk: ['Mavi'], 'Güç': ['6 Hp'], 'Maksimum güç': ['4,4 kW'] }).map((x) => x.k), ['Güç', 'Renk']);
+  assert.equal(specLine({ Marka: ['X'] }), '');
 });

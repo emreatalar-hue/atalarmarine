@@ -1,0 +1,180 @@
+{
+ "h1": "Tekne ve Kıyı İçin Balıkçılık Malzemeleri",
+ "title": "Balıkçılık Malzemeleri: Kamış, Makine, Misina, Yem",
+ "description": "Kamış, makine, misina, yem ve iğneyi av türüne göre karşılaştırın. Tekneden ve kıyıdan balık için uyumlu bir takım kurma rehberi.",
+ "giris": [
+  "İyi takım, pahalı parçaların toplamı değil, birbirini tamamlayan parçaların uyumudur. Sert kamışa ince misina, küçük makineye kalın ip koyduğunuzda balık değil takım kaybedersiniz.",
+  "Bu kategoride oltanın ucundaki fırdöndüden teknenin bordasındaki outrigger'a kadar geniş bir aralık var. Aramaya balığın adıyla değil, avlanma biçimiyle başlayın: kıyıdan atıp çekmek mi, tekneden dibe inmek mi, sırtı çekmek mi? Kamış, makine ve yem ondan sonra kendiliğinden daralır."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Av biçimine göre takım",
+   "aciklama": "Başlangıç için dengeli bir çerçevedir. Kamışın üzerinde yazan atar ve misina aralığı son sözü söyler.",
+   "sutunlar": ["Av biçimi", "Kamış", "Makine", "Yem"],
+   "satirlar": [
+    ["Spin, at çek", "2,1-3 m, hafif ve hızlı", "Küçük, orta spinning", "Sert yem, kaşık, silikon"],
+    ["Surf, kıyıdan uzağa", "Uzun, güçlü, çoğu 4 m dolayı", "Büyük makaralı surf", "Doğal yem, ağır kurşun"],
+    ["Bolo, şamandıralı", "Uzun, ince, teleskopik", "Küçük spinning", "Hamur, kurt, küçük iğne"],
+    ["Jigging, tekneden dikey", "Kısa, sırtı güçlü", "Sağlam frenli spinning ya da çıkrık", "Metal jig"],
+    ["Sırtı, seyir halinde", "Kısa, kalın, makaralı halka", "Çıkrık", "Dalıcı sert yem, tüy"]
+   ]
+  },
+  {
+   "baslik": "Naylon, florokarbon, örgü ip",
+   "aciklama": "Üçünü aynı takımda birlikte kullanmak da mümkündür: makarada ip, uçta beden.",
+   "sutunlar": ["Tip", "Esneme", "Suda görünme", "Aşınma dayanımı", "En iyi yeri"],
+   "satirlar": [
+    ["Naylon (monofilament)", "Yüksek, darbeyi yutar", "Orta", "Orta", "Genel kullanım, sırtı, yeni başlayan"],
+    ["Florokarbon", "Daha az", "En az", "İyi", "Beden ve köstek"],
+    ["Örgü ip", "Yok denecek kadar az", "Belirgin", "Taşa sürtünmede zayıf", "Jigging, spin, derin su"]
+   ],
+   "not": "Örgü ip aynı çekerde çok daha incedir, makaraya daha uzun sarılır. Kaymaması için alta birkaç tur naylon sarın."
+  },
+  {
+   "baslik": "Yapay yemler nasıl ayrılır?",
+   "aciklama": "Renk en son bakılacak özelliktir. Önce yemin suda hangi derinlikte ve hızda çalıştığını seçin.",
+   "sutunlar": ["Yem", "Hareketi", "Güçlü olduğu yer", "Dikkat"],
+   "satirlar": [
+    ["Sert yem", "Dilinin boyu dalış derinliğini belirler", "Kıyı, sırtı", "Üçlü iğneler ağa ve ele takılır"],
+    ["Kaşık", "Döner ya da yalpalar", "Akıntılı ve bulanık su", "Fırdöndüsüz kullanılırsa misinayı burar"],
+    ["Yumuşak yem", "Kuyruğu titrer, yavaş çekişte çalışır", "Dibe yakın, nazlı balık", "Dişli balık çabuk koparır"],
+    ["Metal jig", "Düşerken ve çekerken parlar", "Tekneden derin su", "Derinlik ve akıntıya göre ağırlık"]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Makine numarası ve devir oranı",
+   "paragraflar": [
+    "Spinning makinede numara büyüdükçe makaranın misina kapasitesi artar, ama markalar arasında tam ortak bir ölçü yoktur. Devir oranı, kolun bir turunda makaranın kaç tur attığını gösterir. Yüksek oran yemi hızlı toplar, düşük oran ağır balığı daha az zorlanarak çeker.",
+    "Freni, misinanın çekerinin yaklaşık dörtte biri ile üçte biri arasında açılacak biçimde ayarlayın. Sıkı fren ilk hamlede bedeni koparır."
+   ]
+  },
+  {
+   "baslik": "Tekneyi balığa göre donatmak",
+   "paragraflar": [
+    "Kamış yuvası, el boşaltan ilk yatırımdır. Outrigger misinaları iki yana açar, daha çok yemi karıştırmadan çektirir. Downrigger ise ağır bir kurşunla yemi istenen derinlikte tutar, balık vurduğunda misina klipsten kurtulur.",
+    "Canlı yem taşıyacaksanız livar suyunun sürekli yenilenmesi, tankın büyüklüğünden daha önemlidir."
+   ]
+  },
+  {
+   "baslik": "İğne seçimi",
+   "paragraflar": [
+    "Numaralama ters çalışır: 1'den sonraki sayılar büyüdükçe iğne küçülür, 1/0'dan sonra büyüdükçe iğne büyür. İğneyi balığın boyuna değil, yemin ve ağzın boyuna göre alın.",
+    "İnce telli iğne kolay batar ve canlı yemi az yorar. Kalın telli olan büyük balıkta açılmaz ama sert vuruş ister."
+   ]
+  },
+  {
+   "baslik": "Takımın ömrünü uzatmak",
+   "paragraflar": [
+    "Tuz makaranın düşmanıdır. Av dönüşü makineyi basınçlı suya tutmadan durulayın, frenini gevşetip kurutun."
+   ],
+   "liste": [
+    "Kamış halkalarındaki çatlağı pamukla kontrol edin, pamuk takılıyorsa halka misinayı keser.",
+    "Teleskopik kamışı içindeki tuzu akıtmadan kapatmayın.",
+    "İğneleri ıslak kutuya koymayın, bir paslı iğne ötekileri de paslandırır.",
+    "Misinanın son birkaç metresini her avdan sonra kesin."
+   ]
+  },
+  {
+   "baslik": "Kurallar ve denize saygı",
+   "paragraflar": [
+    "Amatör avcılıkta tür, boy, adet, yer ve zaman sınırları vardır ve belirli aralıklarla yenilenir. Çıkmadan önce Tarım ve Orman Bakanlığı'nın yürürlükteki amatör avcılık tebliğine bakın. Boy sınırının altındaki balığı ıslak elle tutup hemen bırakın, kopan misinayı denizde bırakmayın."
+   ]
+  },
+  {
+   "baslik": "Yeni başlayanların düştüğü hatalar",
+   "paragraflar": [
+    "Çoğu birkaç dakikada düzeltilebilir."
+   ],
+   "liste": [
+    "Her işe tek kamış aramak ve hiçbirinde rahat edememek.",
+    "Makarayı ağzına kadar doldurmak, misina kuş yuvası yapar.",
+    "Düğümü kuru sıkmak. Önce ıslatın, sonra yavaşça oturtun.",
+    "Küçük balık için kalın takım kullanmak, vuruşu hissetmemek."
+   ]
+  }
+ ],
+ "sss": [
+  {"s": "İlk olta takımı için ne almalıyım?", "c": "2,4 metre dolayında orta atarlı bir spin kamış, orta boy spinning makine ve naylon misina çoğu kıyı avına yeter. Birkaç kaşık, silikon yem ve fırdöndü ekleyerek başlayabilirsiniz."},
+  {"s": "Kamıştaki atar değeri ne demek?", "c": "Kamışın rahat fırlatabildiği toplam ağırlıktır. Yem ile kurşunun toplamı bu aralıkta kalmalıdır, üstü kamışı kırabilir."},
+  {"s": "Örgü ipi doğrudan iğneye bağlayabilir miyim?", "c": "Bağlanır ama önerilmez. Suda görünür ve taşta çabuk kesilir. Araya florokarbon ya da naylon beden koymak daha iyi sonuç verir."},
+  {"s": "Outrigger ile downrigger arasındaki fark nedir?", "c": "Outrigger misinaları teknenin iki yanına açar ve yüzeye yakın sırtıda kullanılır. Downrigger yemi ağırlıkla derine indirir."},
+  {"s": "Balık bulucu küçük teknede işe yarar mı?", "c": "Balıktan önce derinliği, taşlığı ve kırılmayı gösterir. Nerede duracağınızı bilmek küçük teknede de zaman kazandırır."},
+  {"s": "Livar pompası sürekli çalışmalı mı?", "c": "Suyun ısısına ve yem yoğunluğuna bağlıdır. Sıcak havada kesintisiz, serin havada zamanlayıcıyla çalıştırmak çoğu yemi canlı tutar."}
+ ],
+ "altlar": {
+  "balik-bulucu": {
+   "kisa": "Dip yapısını, derinliği ve balığı gösteren sonar ekranları ve gönderici parçaları.",
+   "giris": "Balıkçı için balık bulucunun asıl değeri dibi okumaktır. Kırılma, taşlık ve ısı farkı balığın duracağı yeri anlatır. Kıyıda demirleyip avlananlar CHIRP sonarla rahat eder, geniş alan arayanlar yan görüntülemeden yararlanır. GPS'li modelde verimli noktayı işaretleyip bir sonraki çıkışta aynı yere dönersiniz. Ekran boyunu, ona ne kadar uzaktan bakacağınıza göre seçin. Göndericiyi kabarcıksız suya bakacak yere takın, yoksa hız artınca görüntü kaybolur. Küçük sandalda taşınabilir akü ve sökülebilir braket iyi bir ikilidir."
+  },
+  "cannon-downrigger": {
+   "kisa": "Yemi istenen derinlikte çektiren Cannon downrigger sistemleri, ağırlık, klips ve montaj parçaları.",
+   "giris": "Yazın yüzey ısındığında balık derine iner, sırtıda üstten giden yem boşa döner. Downrigger ağır bir kurşunu çelik ya da örgü kabloyla indirir, olta misinası klipsle bu kabloya tutturulur. Balık vurunca klips açılır ve mücadele yalnız oltayla sürer. Elle çevrilen model küçük tekne için yeterlidir, elektrikli olan sık derinlik değiştireni yormaz. Montaj tabanının bağlanacağı yer yükü taşımalı, gerekirse alttan plaka konmalıdır. Klips sertliğini yemin çekişine göre ayarlayın. Sığ ve taşlık yerde derinliği sürekli izleyin, takılan kurşun tekneyi yana çekebilir."
+  },
+  "capari": {
+   "kisa": "Çok iğneli hazır çapari takımları, tüy ve bağlama ipleri. İstavrit, uskumru ve yemlik balık için.",
+   "giris": "Çaparide iki şey sonucu değiştirir: iğne boyu ve tüyün rengi. Küçük istavrit için ince iğne ve kısa köstek, uskumru ve kolyoz için bir boy büyüğü seçin. Bulanık suda ve erken saatte parlak ya da fosforlu tüy, berrak suda doğal renkler daha iyi iş görür. Beden kalınlığı ipten zayıf olsun ki dibe takılınca bütün takım gitmesin. Uçtaki kurşunu akıntıya göre ağırlaştırın. Kendi çaparisini bağlayanlar için doğal tüy ve ipek ip de var. Kullandıktan sonra kartona sarın, iğneler başka takıma dolanmasın."
+  },
+  "firdondu": {
+   "kisa": "Misinanın burulmasını önleyen ve takım değiştirmeyi kolaylaştıran küçük bağlantılar.",
+   "giris": "Dönen kaşık ve sırtı yemi misinayı burar, fırdöndü bu dönüşü üzerine alır. Fıçı tipi hafif takım için ekonomiktir. Rulmanlı olan yük altında bile döner, büyük balık ve hızlı sırtı için farkı değer. Klipsli model yem değiştirmeyi hızlandırır ama küçük yemin hareketini ağırlaştırabilir. Üçlü ve serpme fırdöndü köstek ayırmaya yarar. Çekerini misinanızın biraz üzerinde seçin, gereğinden büyüğü suda dikkat çeker. Sert yem ve yumuşak yemde çoğu zaman yalnız klips yeterlidir, dönmeyen yeme fırdöndü eklemek gereksiz ağırlıktır."
+  },
+  "genel-ekipman": {
+   "kisa": "Makas, kova, zil, stoper, fosforlu çubuk ve takım makarası gibi küçük yardımcılar.",
+   "giris": "Balığın vurduğu anda aradığınız şey hep en küçük parçadır. Bu yüzden genel ekipmanı kutuda bölmelere ayırın. Gece avında fosforlu çubuk ve zil vuruşu haber verir, kıyıda birkaç kamışı birlikte izlerken çok iş görür. Stoper ve boncuk, şamandıra derinliğini ayarlamaya yarar. Örgü ip kullanıyorsanız sıradan makas yetmez, ince dişli makas gerekir. Kamış tutucu kumsalda makineyi kumdan korur. Takım makarası hazır bedenleri dolaşmadan taşır. Liste uzun görünse de temel set küçük bir çantaya sığar, eksik olanı her avdan sonra not edin."
+  },
+  "igne": {
+   "kisa": "Farklı biçim ve numaralarda olta iğneleri. Doğal yemden jige kadar her takım için.",
+   "giris": "İğnenin biçimi, balığın ağzına nasıl oturacağını belirler. Uzun saplı iğne kurt ve hamur için kullanışlıdır, balığın ağzından çıkarması kolaydır. Kısa ve geniş kıvrımlı olan canlı yemde ve güçlü balıkta tutar. Yuvarlak iğne ise balığı çoğunlukla dudaktan yakalar, sert vuruş istemez, bırakacağınız balık için iyi seçimdir. Jig iğnesi metalin üst halkasına iple bağlanır. Aynı numara farklı modelde farklı boy çıkabilir, eldeki örnekle karşılaştırın. Ucu tırnağınızda kaymıyor, çiziyorsa keskindir. Körelen iğneyi bilemek yerine değiştirmek daha hesaplıdır."
+  },
+  "kamis": {
+   "kisa": "Spin, surf, bolo, casting ve jigging için olta kamışları.",
+   "giris": "Kamışta üç sayı okuyun: boy, atar ve parça sayısı. Uzun kamış uzağa atar, kısa kamış teknede çevik kalır ve balığa daha çok güç uygular. Teleskopik model araca ve motosiklete sığar, iki parçalı geçme kamış ise aynı fiyatta genellikle daha dengeli bükülür. Aksiyon da önemlidir. Uçtan bükülen kamış vuruşu çabuk iletir, ortadan bükülen yemi yumuşak atar ve balığı kaçırmaz. Karbon hafif ve duyarlı, cam elyaf ağır ama darbeye dayanıklıdır. Almadan önce elinizdeki makineyle ağırlık dengesini düşünün, burnu ağır takım bileği yorar."
+  },
+  "kamis-yuvasi": {
+   "kisa": "Bordaya, vardavelaya ve yan yüzeye takılan kamış tutucular. Seyirde ve avda eli boşaltmak için.",
+   "giris": "Yuvayı taşıyacağı yüke göre seçin. Yalnız kamış saklayacaksanız plastik ve yana takılan model yeterlidir. Sırtı çekerken balığın bütün gücü yuvaya biner, bu iş için alttan destekli döküm paslanmaz çelik gerekir. Gömme yuva bordayı temiz bırakır ama delme işidir, alt ucunun açık mı kapalı mı olduğuna bakın, kapalı olanda su için tahliye hortumu gerekir. Vardavelaya bağlanan tip boru çapına göre alınır ve delik istemez. Açısı kamışı hem dik hem dışa tutmalıdır. İçindeki lastik astar kamış sapını çizilmekten korur."
+  },
+  "kasik": {
+   "kisa": "Suda parlayıp yalpalayan metal ve biyoplastik kaşık yemler.",
+   "giris": "Kaşığın sırrı parıltıyla birlikte yaydığı titreşimdir, bu yüzden bulanık suda sert yemden önce denenir. İnce ve geniş kaşık yavaş çekilir, sığ suda kalır. Kalın ve dar olan uzağa gider, çabuk batar, akıntıda tutunur. Gümüş renk açık havada, altın ve bakır tonlar alacakaranlıkta sık tercih edilir. Ağırlığı kamışın atar aralığına göre alın. Çekerken arada durup düşmesine izin verin, vuruşların çoğu o anda gelir. Dönen kaşıkta fırdöndü şarttır. İğne halkası zamanla açılır, büyük balıktan önce halkayı ve iğneyi güçlendirin."
+  },
+  "kesme-tablasi": {
+   "kisa": "Teknede balık ayıklama ve servis için tablalar ile montaj kitleri.",
+   "giris": "Güvertede balık temizlemenin zor yanı bıçak değil, kayan zemindir. Sabit tabla bu sorunu çözer ve temizliği borda dışına taşır. Bağlantı yerini önce seçin: kamış yuvasına takılan tabla delik istemez, vardavelaya bağlanan boru çapına uyar, güverteye monte edilen en sağlam duran çözümdür. Tek ayaklı model küçük tekneye, çift ayaklı olan büyük balık ve servis için uygundur. Kenarında bıçak ve misina yuvası bulunması işi hızlandırır. Bıçak izleri koku tutar, her kullanımdan sonra deniz suyuyla değil, sabun ve tatlı suyla fırçalayın."
+  },
+  "kursun": {
+   "kisa": "Takımı dibe indiren ve şamandırayı dengeleyen kurşun ve ağırlıklar.",
+   "giris": "Doğru ağırlık, dibi hissettiren en hafif ağırlıktır. Fazlası vuruşu saklar, azı takımı akıntıya bırakır. Kutu içindeki yarık kurşunlar şamandıralı takımda ince ayar yapmaya yarar, misinaya penseyle değil parmakla sıkın ki ezilmesin. Kıyıdan uzağa atışta gövdesi akıntıyı kesen ya da kuma tutunan büyük kurşun gerekir. Taşlık yerde kaybı azaltmak için kurşunu daha zayıf bir ara iple bağlayın. Yanınızda her zaman iki üç farklı ağırlık bulundurun, gün içinde akıntı değişir. Kurşunu elledikten sonra ellerinizi yıkayın."
+  },
+  "livar-ve-livar-pompasi": {
+   "kisa": "Canlı yem ve balık için su devridaimi sağlayan pompa, sprey başlığı, filtre ve lambalar.",
+   "giris": "Yemi yaşatan tankın kendisi değil, içinden geçen taze sudur. Pompayı seçerken livarın hacmini saatte birkaç kez yenileyebilecek debiyi hedefleyin. Hortum yükseldikçe gerçek debi düşer, kutudaki değer sıfır yükseklik içindir. Sprey başlığı suyu havayla karıştırıp oksijeni arttırır, giriş filtresi yosunu tutar ve pompayı korur. Köşeli livarda yem köşeye sıkışır, yuvarlak kenarlı olan daha iyidir. Kartuşu sökülebilen pompa, arızada gövdeyi yerinden çıkarmadan değişir. Pompayı su hattının altına takın, kuru çalıştırmayın ve kendi sigortasıyla besleyin."
+  },
+  "makineler": {
+   "kisa": "Spinning, surf, jigging ve serbest makaralı olta makineleri.",
+   "giris": "Makineyi kamışa göre alın, tersi pahalıya gelir. Hafif spin kamışa küçük gövde, uzun surf kamışa geniş makaralı büyük gövde gider. Jigging için dayanıklı dişli ve güçlü fren ararsınız. Serbest makara özelliği olan modelde balık yemi alıp götürebilir, kolu çevirdiğiniz anda asıl fren devreye girer, dip avında çok iş görür. Rulman sayısına tek başına güvenmeyin, düzgün dönüş ve boşluksuz kol daha anlamlıdır. Metal gövde yük altında esnemez, kompozit gövde hafiftir ve paslanmaz. Yedek makara, misina tipini sahada değiştirmenizi sağlar."
+  },
+  "misina": {
+   "kisa": "Naylon, florokarbon ve örgü ip çeşitleri. Kıyıdan ve tekneden her takım için.",
+   "giris": "Etikette iki değer yazar, çap ve çeker. Çekeri balığın ağırlığına eşitlemeye çalışmayın, fren ve kamış yükün çoğunu karşılar. Naylon esner, hatayı affeder ve düğümü kolaydır, ilk takım için en rahat seçimdir. Örgü ip ince ve esnemesizdir, derinde vuruşu elinize taşır ama taşa dayanmaz, sekiz kat örgülü olan halkadan daha sessiz geçer. Berrak suda uca görünmesi az bir beden ekleyin. Renk kararı için şunu düşünün: siz görmek istiyorsanız canlı, balık görmesin istiyorsanız nötr renk. Güneşte kalan makarayı her sezon yenileyin."
+  },
+  "outrigger": {
+   "kisa": "Sırtıda misinaları tekneden dışa açan kollar, ip, klips ve donatım kitleri.",
+   "giris": "İki yana açılan kollar, dört beş yemi birbirine dolaşmadan ve pervane suyunun dışında çektirir. Kol boyunu teknenin genişliği ve montaj yeri belirler, küçük teknede kısa ve teleskopik kol daha mantıklıdır. Taban, kolu seyirde yukarı alıp avda dışa yatırabilmelidir. Gömme taban temiz görünür, bordaya binen model kurulumu kolaylaştırır. Donatım kiti ip, makara ve klipsi birlikte verir, ayrı toplamaktan pratiktir. Klips gerginliğini, yemin çekişinde açılmayacak ama balıkta bırakacak kadar ayarlayın. Marinaya girerken kolları kaldırdığınızı ve yüksekliği kontrol edin."
+  },
+  "sert-yem": {
+   "kisa": "Dalıcı balık taklitleri ve metal jigler. Spin, sırtı ve tekneden dikey av için.",
+   "giris": "Bu grupta iki aile var. Dilli plastik yem çekildikçe dalar, dili uzun olan derine, kısa olan yüzeye yakın gider. Yüzen tipi taşlık kıyıda takılmayı azaltır, batan tipi derinde ve akıntıda kalır. Metal jig ise ağırlığıyla iner, kolu ve kamışı ritimle çalıştırarak canlandırılır. Uzun ve dar jig hızlı düşer, geniş olan süzülerek iner ve nazlı balığa daha iyi gelir. Ağırlık için pratik başlangıç, sakin akıntıda her metre derinlik için bir gramdan biraz fazlasıdır. Yemin düz yüzdüğünü teknenin yanında gözle kontrol edin."
+  },
+  "samandira": {
+   "kisa": "Oltanın derinliğini ayarlayan ve vuruşu gösteren olta şamandıraları.",
+   "giris": "Şamandıra yemi istediğiniz derinlikte asar ve vuruşu gözünüze taşır. Sakin limanda ince uzun gövde en küçük dokunuşu gösterir. Dalgada ve akıntıda yuvarlak ve hacimli gövde daha iyi durur, uzağa atmak için kendinden ağırlıklı olanı seçin. Üzerindeki gram değeri taşıyacağı kurşunu anlatır, antenin yalnız ucu suyun üstünde kalana kadar kurşun ekleyin. Kamış boyunu aşan derinlikte stoperli sürgülü takım kurulur. Alacakaranlıkta parlak renk ya da ışıklı uç işe yarar. Farklı güçte üç şamandıra çoğu kıyı avını karşılar."
+  },
+  "yumusak-yem": {
+   "kisa": "Silikon balık, kurt ve benzeri yumuşak yemler ile ağırlıkları.",
+   "giris": "Silikon yemin üstünlüğü dokusudur, balık ağzına aldığında hemen bırakmaz ve vurmak için size zaman kalır. Kürek kuyruklu model düz çekişte bile titreşir, yeni başlayan için kolaydır. İnce kuyruklu ya da kurt biçimli olan hareketi sizden bekler, durgun ve soğuk suda iyi sonuç verir. Ağırlığı kafaya takılan jig başlığı sağlar, derinlik ve akıntı arttıkça ağırlaştırın. İğnenin ucu sırtın ortasından, yemi bükmeden çıkmalıdır. Farklı renk ve malzemeleri aynı kutuya koymayın, silikonlar birbirini eritebilir. Kopan yemi denize atmayın."
+  }
+ }
+}

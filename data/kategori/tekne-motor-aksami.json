@@ -1,0 +1,200 @@
+{
+ "h1": "Tekne Motor Aksamı ve Bakım Parçaları",
+ "title": "Tekne Motor Aksamı: Pervane, Tutya, Yağ, Impeller",
+ "description": "Pervane, tutya, impeller, egzoz, motor yağı ve şaft parçalarını karşılaştırın. Suya ve motora göre doğru parçayı seçmek için tablolu rehber.",
+ "giris": [
+  "Motorun kendisi kadar çevresindeki parçalar da yolda bırakır. Eriyip biten bir tutya kuyruğu yedirir, sertleşen impeller hararet yaptırır, yanlış pervane yakıtı artırır. İyi haber şu: bunların hepsi ölçülebilir, takvime bağlanabilir işlerdir.",
+  "Kategori içten takma ve dıştan takma motorların ortak ihtiyaçlarını toplar: soğutma suyu tarafı, egzoz, yağlama, ateşleme, pervane ve şaft, montaj ve ses yalıtımı. Aşağıdaki tablolar en çok yanlış seçilen üç konuya ayrıldı: tutya alaşımı, pervane malzemesi ve yağ."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Hangi suda hangi tutya?",
+   "aciklama": "Tutya, korunan metalden önce eriyerek görev yapar. Suyun tuzluluğu yanlış alaşımı işlevsiz bırakır ya da çok çabuk tüketir.",
+   "sutunlar": ["Alaşım", "Deniz suyu", "Acı su, nehir ağzı", "Tatlı su", "Not"],
+   "satirlar": [
+    ["Çinko", "Uygun", "Yüzeyi kabuk bağlayıp etkisi azalabilir", "Uygun değil", "En alışılmış tip"],
+    ["Alüminyum", "Uygun", "Uygun", "Kısmen, üretici bilgisine bakın", "Denizle nehir arasında gidip gelenler için"],
+    ["Magnezyum", "Uygun değil, çok hızlı erir", "Uygun değil", "Uygun", "Göl tekneleri için"]
+   ],
+   "not": "Aynı teknede farklı alaşımları karıştırmayın. Tutyayı boyamayın. Çinkoda yarıya inmiş parça değişim zamanı gelmiş sayılır."
+  },
+  {
+   "baslik": "Alüminyum mu, paslanmaz çelik pervane mi?",
+   "aciklama": "Pervane bir sarf malzemesi değildir ama dibe değdiği gün ilk feda olan parçadır.",
+   "sutunlar": ["Ölçüt", "Alüminyum", "Paslanmaz çelik", "Kompozit"],
+   "satirlar": [
+    ["Darbede", "Eğilir, şanzımanı kısmen korur", "Zor eğilir, darbe mile geçebilir", "Kırılır, bazılarında tek kanat değişir"],
+    ["Verim", "Günlük kullanım için yeterli", "İnce kanatla yüksek hızda daha iyi", "Düşük ve orta güçte yeterli"],
+    ["Tamir", "Çoğu düzeltilebilir", "Uzman işi", "Genellikle değiştirilir"],
+    ["Uygun kullanım", "Sığ su, balıkçılık, genel kullanım", "Hızlı ve yüklü tekne", "Yedek pervane"]
+   ]
+  },
+  {
+   "baslik": "Hangi yağ nereye?",
+   "aciklama": "Kutular yan yana durduğunda karışması kolaydır, sonucu ise pahalıdır.",
+   "sutunlar": ["Yağ", "Nerede kullanılır", "Etikette aranacak", "Yanlış kullanımın sonucu"],
+   "satirlar": [
+    ["2 zamanlı deniz tipi", "Yakıta karışan 2 zamanlı dıştan takma", "TC-W3", "Kurum, sıkışmış segman"],
+    ["4 zamanlı deniz tipi", "4 zamanlı dıştan takma karteri", "Kılavuzdaki viskozite ve sınıf", "Aşınma, garanti sorunu"],
+    ["Marin dizel yağı", "İçten takma dizel", "Kılavuzdaki sınıf", "Turbo ve yatak aşınması"],
+    ["Şanzıman, kuyruk yağı", "Dıştan takma kuyruğu, şanzıman", "Üreticinin istediği tip, örneğin 80W90", "Dişli aşınması"],
+    ["Marin gres", "Pervane mili, mafsal, dümen", "Suya dayanıklı", "Kaynayan pervane, sıkışan mafsal"]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Pervane ölçüsü nasıl okunur?",
+   "paragraflar": [
+    "Pervanenin üzerinde iki sayı yazar, ilki çap, ikincisi hatvedir. Hatve, pervanenin bir turda kuramsal olarak aldığı yoldur. Büyük hatve bisiklette ağır vitese benzer: üst hız için iyi, yükle kalkış için ağırdır.",
+    "Doğru pervane, dolu teknede tam gazda motoru üreticinin verdiği devir aralığına çıkarır. Devir düşük kalıyorsa hatveyi küçültün, sınırı aşıyorsa büyütün. Bir inç hatve değişimi devri kabaca 150-200 dev/dk oynatır."
+   ]
+  },
+  {
+   "baslik": "Soğutma suyunun yolu",
+   "paragraflar": [
+    "Deniz suyu önce teknedeki filtreli girişten, sonra deniz suyu filtresinden geçer, impeller onu motora basar ve su egzozla birlikte dışarı çıkar. Hararet yapan motorda bu yolu baştan sona izleyin, çoğu arıza ilk iki durakta bulunur.",
+    "Motorun su enjeksiyon noktası su hattının altında ya da ona çok yakınsa antisifon gerekir. Olmazsa motor durduğunda deniz suyu hortumdan silindire yürüyebilir."
+   ]
+  },
+  {
+   "baslik": "Titreşim nereden gelir?",
+   "paragraflar": [
+    "Önce pervaneye bakın: eğik kanat ya da dolanmış misina en sık nedendir. Sonra motor takozlarına, kaplin ayarına ve şaft yatağına geçin. Yeni takoz tek başına ayarı düzeltmez, motor hizası takoz değişiminden sonra yeniden yapılmalıdır."
+   ]
+  },
+  {
+   "baslik": "Sezonluk kontrol listesi",
+   "paragraflar": [
+    "Tekne kızaktayken bir öğleden sonraya sığan işler bunlar."
+   ],
+   "liste": [
+    "Tutyaların kalan miktarı ve metal teması",
+    "Impeller kanatları ve kapak contası",
+    "Egzoz hortumunda yumuşama, kelepçelerde pas",
+    "Kuyruk yağının rengi, süt gibiyse su karışmıştır",
+    "Bujilerin rengi ve tırnak aralığı",
+    "Şaft ile yatak arasındaki boşluk"
+   ]
+  },
+  {
+   "baslik": "Sık yapılan hatalar",
+   "paragraflar": [
+    "Parça doğru olsa da montajı yanlışsa sonuç değişmez."
+   ],
+   "liste": [
+    "Tutyayı boyalı ya da paslı yüzeye bağlamak, akım geçmez.",
+    "Egzoz hattında tek kelepçe kullanmak.",
+    "Pervane miline gres sürmeden pervane takmak.",
+    "Alüminyum kuyruğa bakır içerikli zehirli boya sürmek.",
+    "Ses izolasyonunu egzoza ve sıcak yüzeye değdirmek."
+   ]
+  }
+ ],
+ "sss": [
+  {"s": "Tutyam hiç erimiyor, iyi mi?", "c": "Genellikle değildir. Metal teması olmayabilir, boyanmış olabilir ya da alaşımı suya uymuyordur. Bağlantı yüzeyini temizleyip iletkenliği ölçün."},
+  {"s": "Impelleri kendim değiştirebilir miyim?", "c": "İçten takma motorların çoğunda kapak vidaları sökülerek değişir. Önce deniz suyu vanasını kapatın. Dıştan takmada kuyruk söküldüğü için servise bırakmak daha güvenlidir."},
+  {"s": "Bujiyi motor markasına göre mi seçmeliyim?", "c": "Motorun modeline göre. Kılavuzdaki buji kodu diş boyunu ve ısı değerini belirler. Benzer görünen farklı kod motora zarar verebilir."},
+  {"s": "Dizel motorun yağını nasıl boşaltırım?", "c": "Tekne motorlarında karter tapasına çoğu zaman ulaşılmaz. Yağ çubuğu borusundan ince hortumla çeken boşaltma pompası kullanılır. Motor ılıkken yağ daha kolay akar."},
+  {"s": "Trim tab hangi teknede işe yarar?", "c": "Kayarak giden, burnu geç inen ya da yan yatan motorlu teknede. Yavaş giden deplasman gövdede etkisi sınırlıdır."},
+  {"s": "Esnek kaplin hizasızlığı düzeltir mi?", "c": "Titreşimi ve küçük kaçıklığı yutar, bozuk hizayı gidermez. Önce motor ile şaftı hizalayın, sonra kaplini bağlayın."}
+ ],
+ "altlar": {
+  "antisifon": {
+   "kisa": "Motor durunca deniz suyunun hortumdan içeri yürümesini kesen hava alma parçası. Motoru su hattına yakın olanlar için.",
+   "giris": "Antisifon, soğutma suyu hortumunun su hattından yüksekte kalan tepe noktasına takılır. Motor sustuğunda hortuma hava girer, sifon kırılır ve su egzoza dolmaz. İki tip vardır: valfli olan içerideki küçük klapeyle çalışır ve temiz kalmalıdır, borulu olan sürekli az su akıtır ve bakım derdi azdır. Hangisini seçerseniz seçin hortum çapını ölçün ve parçayı tekne yattığında bile suyun üstünde kalacak yere koyun. Valfli tipte tuz kristali klapeyi açık ya da kapalı bırakabilir, sezon başında söküp yıkayın."
+  },
+  "buji": {
+   "kisa": "Benzinli dıştan takma ve içten takma motorlar için bujiler ve buji anahtarı.",
+   "giris": "Bujide marka tartışmasından önce kod gelir. Harf ve rakamlar diş çapını, diş boyunu, ısı değerini ve direnç bulunup bulunmadığını anlatır. Uzun dişli buji piston tepesine değebilir, ısı değeri yanlış olan ya kurum tutar ya aşırı ısınır. Eski bujideki kodu motor kılavuzuyla karşılaştırıp takım halinde değiştirin. Kahverengiye çalan kuru uç sağlıklı yanmayı, siyah ıslak uç zengin karışımı ya da az çalışan silindiri gösterir. Denizde yanınızda bir takım yedek ve doğru anahtar bulundurmak küçük motorda çok yolculuğu kurtarır."
+  },
+  "deniz-suyu-filtresi": {
+   "kisa": "Soğutma suyundaki yosun, poşet parçası ve kumu motora varmadan tutan sepetli filtreler.",
+   "giris": "Filtreyi seçerken iki ölçü önemlidir: hortum çapı ve dakikada geçirebildiği su. Motorun istediği debinin altında kalan filtre temizken bile hararet yaptırır. Şeffaf kapaklı plastik gövde içini görmenizi sağlar ve hafiftir, bronz gövde darbeye ve makine dairesi sıcağına daha dayanıklıdır, fiyatı ve ağırlığı da ona göredir. Su hattının üstünde, kolay ulaşılan bir yere takın ki sepeti temizlerken tekneye su dolmasın. Otlu koyda demirlediyseniz her çalıştırmadan önce bakın, kapak contasını ince silikon gresle yumuşak tutun."
+  },
+  "distan-takma-motor-arabasi": {
+   "kisa": "Sökülen dıştan takma motoru dik taşıyan ve saklayan tekerlekli sehpa. Motorunu kışın indirenler için.",
+   "giris": "Motoru yere yatırmak yakıt kaçağına, dört zamanlıda yağın silindire yürümesine yol açabilir. Araba motoru kelepçesinden asar ve dik tutar, bakım sırasında da sehpa görevi görür. Alırken ilk bakılacak değer taşıma kapasitesidir, motorun kuru ağırlığına yağ ve kalan yakıtı ekleyin. Kumsaldan geçecekseniz geniş ve havalı tekerlek, garajda duracaksa küçük tekerlek yeter. Kısa ve uzun şaftın yere değmemesi için askı yüksekliğini ölçün. Merdivenli bir yerde ağır motoru arabayla tek başınıza indirmeye kalkmayın."
+  },
+  "egzoz-sistemi": {
+   "kisa": "Islak egzoz için hortum, su kilidi, kuğu boynu, döner bağlantı ve kelepçeler.",
+   "giris": "Islak egzozda gaz, soğutma suyuyla karışıp soğur ve hortumdan dışarı çıkar. Hattın üç kritik parçası vardır: duran motora su dönmesini engelleyen su kilidi, dalganın kıçtan girmesini önleyen kuğu boynu ve ısıya dayanıklı hortum. Çap seçiminde motor üreticisinin verdiği değer esastır, dar hat geri basınç yapar ve gücü düşürür. Kuru sıcak bölümde silikon hortum, su karıştıktan sonra telli egzoz hortumu kullanılır. Her uca iki paslanmaz kelepçe koyun ve hattı motordan sonra sürekli aşağı eğimle su kilidine indirin."
+  },
+  "filtreli-su-girisi": {
+   "kisa": "Gövde altına takılan, ızgarasıyla iri parçaları dışarıda tutan deniz suyu girişleri.",
+   "giris": "Bu parça gövdenin dışında durur ve su yolunun ilk süzgecidir. Motor, klima ya da livar pompası için ayrı ayrı kullanılır. Seyirde su basıncından yararlanacaksa ızgara yarıkları gidiş yönüne bakacak biçimde takılır, yelkenlide ise üreticinin önerdiği yön izlenir. Bronz gövde su altı metalleriyle iyi geçinir ve uzun ömürlüdür, plastik model alüminyum gövdede galvanik sorunu azaltır. Bağlantı diş ölçüsünü vana ile birlikte seçin. Izgaranın sökülebilir olması büyük kolaylıktır, çünkü midye en çok burada tutunur ve kızakta içeriden görünmez."
+  },
+  "gosterge": {
+   "kisa": "Devir, hararet, yağ basıncı, voltaj, amper ve sürat göstergeleri. Konsolunu yenileyenler için.",
+   "giris": "Bir göstergenin doğru okuması için arkasındaki göndericiyle aynı dili konuşması gerekir. Avrupa ve Amerika tipi göndericilerin direnç aralıkları farklıdır, yanlış eşleşmede ibre ters ya da eksik gösterir. Önce teknedeki göndericiyi belirleyin, sonra kadranı alın. Ayrıca pano deliği çapını, 12 ya da 24 V beslemeyi ve gece aydınlatmasını kontrol edin. Yalnız bir gösterge ekleyecekseniz hararet ve yağ basıncı, ampermetreden önce gelir. Aynı seriden seçmek konsolun düzenini korur, ileride eklenecek parçayı bulmak da kolaylaşır."
+  },
+  "hortum": {
+   "kisa": "Motor soğutma suyu, silikon ve sintine hortumları. Sertleşen ya da çatlayan hattı yenileyenler için.",
+   "giris": "Her hortum her işe uymaz. Emiş tarafında vakumla yassılmayan telli hortum, motor üzerindeki sıcak dönüşlerde silikon hortum kullanılır. Silikon ısıya çok dayanır ama yakıt ve yağla teması sevmez. Çapı dıştan değil içten ölçün, metal boğazın dış çapıyla karşılaştırın. Eski hortumu elinizle sıkın: sertleşmiş, çıtırdıyor ya da kelepçe altında çatlamışsa bekletmeyin. Su hattının altında kalan bağlantılarda çift kelepçe kullanın. Metre hesabı yaparken dönüşlerin yumuşak kalması için biraz pay bırakın, keskin kıvrım suyu keser."
+  },
+  "impeller": {
+   "kisa": "Deniz suyu pompasının lastik çarkı. Motoru soğutan ve en sık yenilenen küçük parça.",
+   "giris": "Impeller seçimi tamamen ölçü işidir: dış çap, genişlik, mil çapı, kanat sayısı ve mil bağlantı biçimi birlikte uymalıdır. En kısa yol, pompanın ya da eski parçanın üzerindeki numarayı okumaktır. Neopren tip deniz suyu pompalarında yaygındır, yakıt ve yağ karışan sularda nitril tercih edilir. Kanatların ucu yuvarlanmış, kökü çatlamış ya da tek yöne yatıp kalmışsa parça bitmiştir. Birkaç saniyelik susuz çalışma bile yakabilir. Yedeğini contası ve küçük bir tüp gliserinle birlikte teknede tutun."
+  },
+  "kaplin": {
+   "kisa": "Şanzımanla pervane şaftını birleştiren, esnek ya da sabit bağlantı parçaları.",
+   "giris": "Sabit kaplin gücü doğrudan aktarır ama en küçük hiza hatasını titreşim olarak geri verir. Esnek kaplin araya bir yastık koyar, vites darbesini yumuşatır ve sesi azaltır. Esnek takozlu motorda esnek kaplin genellikle daha rahat bir seyir sağlar. Seçimde şaft çapı, milimetre ya da inç ölçüsü, şanzıman flanşı ve aktarılacak tork birlikte değerlendirilir. Yalnız çapa bakmak yetmez. Bazı esnek kaplinler elektriği de yalıtır, bu durumda şaft tutyasının motorla ilişkisini yeniden düşünmek gerekir. Montajdan sonra kısa bir seyir yapıp cıvataları tekrar kontrol edin."
+  },
+  "motor-boyasi": {
+   "kisa": "Motor markalarının renklerinde sprey boyalar. Çizik kapatmak ve pası durdurmak isteyenler için.",
+   "giris": "Boya süs değil, tuzla metal arasındaki son kattır. Rengi motorun markasına ve yılına göre seçin, aynı markanın eski ve yeni tonları ayrı olabilir. Uygulamanın kalitesi yüzey hazırlığından gelir: tuzu tatlı suyla yıkayın, yağı alın, gevşek pası zımparalayın, alüminyuma uygun astar atın. Bir kalın kat yerine birkaç ince kat hem akmaz hem daha sağlam tutar. Bujileri, kayışları ve tutyaları bantla kapatın. Kuyruğa sürülecek zehirli boya ayrı bir üründür, alüminyumla uyumlu olduğunu ambalajından okuyun."
+  },
+  "motor-braketi": {
+   "kisa": "Yardımcı motoru taşıyan ya da ana motorun yüksekliğini ayarlayan braketler ve ayna plakaları.",
+   "giris": "İki farklı ihtiyaç aynı adı taşır. Yardımcı motor braketi, küçük motoru kıçta yukarıda tutar, gerektiğinde suya indirir. Kaldırma plakası ise ana motorun yüksekliğini milimetre milimetre değiştirir, sığ suda ve hız ayarında işe yarar. Manuel modeller daha hafif ve ucuzdur, hidrolik olanlar seyirde düğmeyle hareket eder. Her ikisinde de taşıma sınırını motorun ağırlığı ve gücüyle karşılaştırın. Motoru geriye alan plakanın denge üzerindeki etkisini unutmayın. Ayna plakaları ise basıncı yayar, zayıf ya da ezilmiş aynada mutlaka kullanın."
+  },
+  "motor-calistirma-ipi": {
+   "kisa": "İpli dıştan takma motorların çekme ipi. Yıpranan ipi yenilemek ve yedek taşımak için.",
+   "giris": "İp genellikle makaranın çıkış ağzında, hep aynı yerden tüylenir. Orada incelme gördüğünüzde beklemeyin, çünkü koptuğu yer çoğu zaman kıyıdan uzaktır. Yenisini alırken eskisinin çapını ve boyunu ölçün. Kalın ip makaraya tam sarılmaz, kısa ip motoru çevirmeye yetmez. Değişim sırasında makara yayı gergindir, kapağı açmadan önce kılavuzdaki sırayı izleyin ve göz koruması takın. Uçları yakarak sabitleyin, düğümü sıkı oturtun. Teknede yedek ip ile birlikte kapağı sökecek anahtarı da bulundurun."
+  },
+  "motor-kol-uzatma-aparati": {
+   "kisa": "Yekeli motorun gaz kolunu uzatan boru. Kıçta oturmak istemeyen ve ağırlığı ortaya alan tekneciler için.",
+   "giris": "Tek kişi küçük botta kıça oturduğunda burun havaya kalkar, tekne dalgaya vurur. Uzatma kolu sizi ortaya alır, denge düzelir ve önünüzü daha iyi görürsünüz. Sabit boylu model daha rijittir, teleskopik olan farklı oturma yerlerine uyar ama kilidi iyi olmalıdır. Kolun iç çapını motorun gaz tutamağıyla karşılaştırın. Uzadıkça küçük el hareketi büyük dümen açısına dönüşür, ilk denemeyi yavaş yapın. Acil durdurma kordonunun yeni oturma yerinizden motora yettiğini mutlaka kontrol edin, yetmiyorsa kısa kordonla idare etmeyin."
+  },
+  "motor-takozu": {
+   "kisa": "İçten takma motorun titreşimini gövdeden ayıran esnek takozlar.",
+   "giris": "Takoz ne kadar yumuşaksa titreşimi o kadar iyi yutar, ama motor o kadar çok oynar. Bu yüzden sertlik, motorun ağırlığına ve silindir sayısına göre seçilir. Bir ya da iki silindirli dizel daha çok sallanır, buna uygun takoz ister. Pervane itişi takoza biniyorsa ileri geri yükü taşıyabilen tip gerekir, itme yatağı olan sistemde daha yumuşak takoz kullanılabilir. Takozları takım halinde değiştirin, tek yenisi yükü bozar. Lastikte çatlak, yağdan şişme ya da çökme gördüğünüzde vakti gelmiştir. Ardından motor hizasını yeniden yapın."
+  },
+  "motor-yagi": {
+   "kisa": "2 zamanlı, 4 zamanlı ve marin dizel motorlar için deniz koşullarına uygun yağlar.",
+   "giris": "Deniz motoru nemli havada, çoğu zaman uzun süre yük altında çalışır, bu yüzden yağında paslanmaya karşı ek koruma aranır. Seçimi üç satırda bitirebilirsiniz: motor kaç zamanlı, kılavuz hangi viskoziteyi istiyor, hangi sınıf yazıyor. İki zamanlıda TC-W3, dört zamanlıda kılavuzdaki sınıf, dizelde ise dizel için üretilmiş yağ gerekir. Sentetik yağ soğukta kolay akar ve ısıya dayanır, mineral yağ çoğu eski motorda yeterlidir. Yağı sezon sonunda değiştirmek kirli yağın bütün kış motorda beklemesini önler. Miktarı kapasiteden biraz fazla alın."
+  },
+  "pervane": {
+   "kisa": "Dıştan takma ve kuyruklu motorlar için pervane, göbek, koruyucu ve halat kesiciler.",
+   "giris": "Pervaneyi üç bilgiyle arayın: motor modeli, mildeki kama sayısı, mevcut çap ve hatve. Elinizdeki pervane motoru doğru devre çıkarıyorsa aynı ölçüyle devam edin. Üç kanat hız ve genel kullanım için dengelidir, dört kanat yükle kalkışta ve dalgada suyu daha iyi tutar, üst hızdan biraz alır. Değiştirilebilir göbekli sistemlerde pervane ve göbek ayrı satılır, ikisinin de motora uygun olduğunu kontrol edin. Pervane koruyucu yüzenlerin yakınında çalışan bot için düşünülebilir ama verimi düşürür. Halat kesici ise şaftlı teknelerde ağ ve ip riskini azaltır."
+  },
+  "ses-izolasyon-malzemesi": {
+   "kisa": "Makine dairesi için ses izolasyon süngeri, yapıştırıcı, bant ve montaj pulları.",
+   "giris": "Ses iki yoldan gelir: havadan ve gövdeden. Sünger havadan geleni yutar, gövdeden gelen titreşimi ise takoz ve kaplin çözer. Bu yüzden yalnız kalın sünger yapıştırmak her zaman beklenen sonucu vermez. İçinde ağır ara tabaka bulunan levhalar dizelin kalın sesine karşı düz süngerden iyidir. Makine dairesinde yangına dayanımı belirtilmiş, yüzeyi yağ ve su tutmayan malzeme seçin. Kenarları bantlayın, tavanda yapıştırıcıya ek olarak montaj pulu kullanın. Hava girişini kapatmayın, boğulan motor hem ısınır hem güç kaybeder."
+  },
+  "saft-sistemi": {
+   "kisa": "Pervane şaftı, kovan, iç yatak ve su giriş kiti. Şaftlı içten takma motorlar için.",
+   "giris": "Şaft sistemini parça parça değil, bir bütün olarak düşünün: şaft çapı, kovan iç çapı, yatak ve salmastra birbirine bağlıdır. Çap, motorun gücü, devri ve şanzıman oranıyla belirlenir, eskisi bozulmadıysa aynı çapta kalmak en kolayıdır. Boyu iki kez ölçün, pervane ile gövde arasında bırakılacak payı ekleyin. Bronz kovan klasik ve sağlamdır, sert gövdeye laminasyonla ya da flanşla bağlanır. Su yağlamalı düzende hızlı teknelerde kovana su veren kit gerekebilir. Aşınma genellikle yatağın oturduğu yerde başlar, tırnağınız takılıyorsa şaftı tornacıya gösterin."
+  },
+  "saft-yataklari": {
+   "kisa": "Pervane şaftını taşıyan, suyla yağlanan lastik yataklar.",
+   "giris": "Bu yatakların içindeki kanallardan deniz suyu akar, hem soğutur hem yağlar. Kum da aynı kanaldan geçtiği için sığ ve kumlu yerde çalışan tekneler yatağı daha çabuk bitirir. Kontrol için tekne karadayken pervaneyi yukarı aşağı oynatın, belirgin boşluk varsa değişim zamanı gelmiştir. Sipariş için üç ölçü gerekir: şaft çapı, yatağın dış çapı ve boyu. Metrik ve inç ölçüler birbirine yakın durur ama yer değiştirmez. Montajda yağ ya da gres değil, sabunlu su kullanın, petrol ürünleri lastiği şişirir."
+  },
+  "trim-tab": {
+   "kisa": "Kıç aynaya takılan flaplarla teknenin burnunu indiren ve yan yatmasını düzelten sistemler.",
+   "giris": "Burnu havada giden tekne önünü göremez, dalgaya sert vurur ve yakıt harcar. Trim tab kıça kaldırma vererek burnu indirir, iki yan ayrı çalıştığı için rüzgârdan gelen yatmayı da düzeltir. Elektromekanik sistem sadedir ve hidrolik yağ istemez, hidrolik sistem büyük teknelerde alışılmış güçlü çözümdür. Flap eni teknenin boyuna göre seçilir, yer varsa geniş ve kısa flap genellikle dar ve uzun olandan verimlidir. Otomatik kontrol, ayarı sizin yerinize yapar. Arkadan gelen dalgada flapları yukarı alın, burnu gömülen tekneyi dümende tutmak zorlaşır."
+  },
+  "tutya": {
+   "kisa": "Gövde, şaft, pervane, dümen ve kondanser için koruyucu anotlar.",
+   "giris": "Tutya seçerken önce suya, sonra yere bakılır. Sürekli denizde olan tekne için çinko ya da alüminyum, tatlı suda duran için magnezyum uygundur. Gövde tutyası oval ya da ufo biçiminde geniş yüzeyi, şaft ve pervane tutyası kendi yakınındaki parçayı korur. Her biri yalnız metal bağıyla ulaşabildiği yeri savunur, gövdedeki tutya motorun içini korumaz. Bu nedenle kondanser tutyasını da unutmayın. Bağlantı aralığını ve cıvata ölçüsünü eskisinden alın. Marinada komşu tekneler ve sahil elektriği erimeyi hızlandırabilir, birkaç ayda bitiyorsa kaçak akım araştırın."
+  },
+  "yag": {
+   "kisa": "Şanzıman ve kuyruk yağı, marin gres ve koruyucu spreyler.",
+   "giris": "Motor yağı dışında kalan yağlama işleri burada toplanır. Kuyruk yağı değişiminde alttaki tapadan doldurmak havayı yukarıdan atar, üst tapadan taşınca iş tamamdır. Tapa pullarını her defasında yenileyin, kuyruğa su çoğunlukla oradan girer. Gres seçerken suyla yıkanmayan marin tipi alın, pervane mili ve dümen mafsalı için ortak kullanılabilir. Kışlama spreyi silindir içini, koruyucu sprey ise motorun dışını ve elektrik bağlantılarını nemden korur. Şanzıman yağında tek kural vardır: üreticinin istediği tip. Bazı şanzımanlar dişli yağı yerine ATF tipi yağla çalışır."
+  },
+  "yag-bosaltma-pompasi": {
+   "kisa": "Kirli motor yağını çubuk borusundan çeken elektrikli ve elle çalışan pompalar.",
+   "giris": "İçten takma motorun altı çoğu teknede sintineye bakar, tapa açmak mümkün olmaz. Boşaltma pompası ince bir sondayla yağı yukarıdan çeker, etrafı kirletmez. Yılda bir değişim yapan tek motorlu tekne için el pompası yeterlidir. Birkaç motor ya da jeneratör bakan biri için elektrikli pompa zaman kazandırır, voltajını teknenize göre seçin. Motoru birkaç dakika çalıştırıp yağı ılıtın, akış hızlanır. Aynı pompayı yakıt için kullanmayın, benzinle çalışan yanlış pompa kıvılcım tehlikesi yaratır. Atık yağı kapalı bidonda toplayıp marinanın kabul noktasına bırakın."
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "h1": "Denizci Hediyeleri ve Küçük Aksesuarlar",
+ "title": "Denizci Hediyelikleri: Anahtarlık, Kılıf, Dekor",
+ "description": "Teknesi olana ne alınır? Batmaz anahtarlık, su geçirmez telefon kılıfı, tekne figürlü dekor ve tornavida seti: kullanım yerine göre hediye seçimi.",
+ "giris": [
+  "Teknesi olan birine hediye almak zordur; çoğu şeyi vardır, olmayanın da yeri yoktur. İyi hediye ya her gün elde dolaşır ya da denize düştüğünde kurtarılır.",
+  "Bu bölümde iki tür ürün bulunur: teknede gerçekten iş gören küçükler ve evde, ofiste denizi hatırlatan süs eşyaları. Hangisinin alacağınız kişiye uyduğunu aşağıdaki tablodan görebilirsiniz."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Kime ne uygun?",
+   "aciklama": "Hediyenin teknede mi, evde mi yaşayacağına karar vermek işin yarısıdır.",
+   "sutunlar": [
+    "Ürün",
+    "Teknede kullanım",
+    "Kime uygun",
+    "Alırken bakılacak"
+   ],
+   "satirlar": [
+    [
+     "Batmaz anahtarlık",
+     "Her gün",
+     "Her tekne sahibi",
+     "Kaldırdığı anahtar ağırlığı"
+    ],
+    [
+     "Su geçirmez kılıf",
+     "Bot, plaj, kano",
+     "Telefonu yanından ayırmayan",
+     "Cihaz ölçüsü ve kapanma biçimi"
+    ],
+    [
+     "Tornavida seti",
+     "Bakımda",
+     "Kendi işini gören",
+     "Malzeme ve saklama kutusu"
+    ],
+    [
+     "Dekoratif ahşap ürün",
+     "Genellikle evde",
+     "Deniz seven, teknesi olmayan da olur",
+     "Boyut ve ayakta durma dengesi"
+    ]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Batmaz sözü ne anlama gelir?",
+   "paragraflar": [
+    "Yüzen anahtarlık belirli bir ağırlığı suyun üstünde tutar. Tek kontak anahtarını kaldıran model, ev ve araba anahtarları eklenince batabilir. Almadan önce demeti tartın, tekneye çıkınca da bir kova suda deneyin."
+   ]
+  },
+  {
+   "baslik": "Su geçirmez kılıfı ilk kez kullanırken",
+   "paragraflar": [
+    "Telefonu koymadan önce kılıfa peçete yerleştirip birkaç dakika suya batırın. Peçete kuruysa kılıf görevini yapıyordur. Kapatma ağzındaki tek kum tanesi sızdırmaya yeter; her açışta silin ve dalış için üretilmediği belirtilmişse derine indirmeyin."
+   ],
+   "liste": [
+    "Dokunmatik kullanım için ince film",
+    "Boyun askısı",
+    "Kılıfın kendi başına yüzüp yüzmediği"
+   ]
+  },
+  {
+   "baslik": "Hediyeyi kişiselleştirme",
+   "paragraflar": [
+    "Yelkenciyle motorcu, balıkçıyla dalgıç aynı şeyi sevmez. Sahibinin teknesine bakmak yeter: güvertesi boş ve düzenliyse süs değil küçük bir alet, kamarası kitap ve fotoğraf doluysa ahşap bir kitap tutucu daha çok gülümsetir."
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Dekoratif ürünler teknede kullanılabilir mi?",
+   "c": "Kullanılır, ancak dalgada devrilmemesi için sabitlemek gerekir. Ahşap ve metal kaplamalı süsleri nemli, açık alanda bırakmayın."
+  },
+  {
+   "s": "Teknesi olmayan bir denizsevere ne alınır?",
+   "c": "Ahşap kalemlik, kitap tutucu ya da denizci temalı anahtarlık uygundur. Yelken kursuna gidiyorsa su geçirmez kılıf daha çok işine yarar."
+  },
+  {
+   "s": "Su geçirmez kılıfla fotoğraf çekilir mi?",
+   "c": "Saydam penceresi olan modellerle çekilir. Pencerenin temiz ve merceğe yakın durması görüntüyü netleştirir; tuz damlası kaldıysa silin."
+  }
+ ],
+ "altlar": {
+  "anahtarlik": {
+   "kisa": "Suya düştüğünde yüzen ve karabinalı modellerle tekne anahtarını güvende tutan küçük bir önlem.",
+   "giris": "Yüzer anahtarlıkta tek gerçek ölçüt taşıma kapasitesidir. Köpük ya da şişkin gövdeli model büyüktür ama daha çok anahtar kaldırır; küçük PVC olan cepte rahat eder, yalnız bir iki anahtarla çalışır. Parlak renk, dalgalı suda bulmayı kolaylaştırır. Yaylı kilitli paslanmaz anahtarlık yüzmez, buna karşılık kemere ya da çantaya sağlam bağlanır ve düşmeyi baştan önler. Kontak anahtarını evdekilerden ayırıp yüzene, yedeğini teknede sabit bir yere koymak iki riski birden azaltır. İpliği yıpranınca yenileyin."
+  },
+  "dekoratif-urunler": {
+   "kisa": "Tekne, makara ve vinç figürlü ahşap kitap tutucu, kalemlik gibi masa üstü ürünleri. Ev, ofis ve kamara için.",
+   "giris": "Masada kullanılacaksa taban genişliğine, rafta duracaksa derinliğe bakın; kitap tutucu hafifse kalın ciltleri devirir. Saatli ve termometreli modeller süsün yanında küçük bir işlev de katar. Ahşabın yüzeyi cilalıysa silmesi kolaydır, ham ahşap neme karşı daha duyarlıdır ve kamarada renk değiştirebilir. Teknede kullanacaksanız altına kaymaz ped koyun ya da rafı kenarlıklı seçin. Hediye paketi yaparken kırılacak çıkıntılı parçaları ayrıca sarın. Koyu ahşap klasik mobilyayla, açık tonlar beyaz ağırlıklı odalarla daha iyi anlaşır."
+  },
+  "el-aletleri": {
+   "kisa": "Paslanmaz uçlu, suda batmayan tornavida takımı gibi güverte işine uygun el aletleri. Pratik ve çok kullanılan bir hediye.",
+   "giris": "Atölyedeki tornavida ile güvertedeki arasındaki fark, ilk elden kaymada ortaya çıkar: batmayan saplı olan suyun üstünde bekler. Düz ve yıldız uçların farklı boylarını içeren takım, tekne vidalarının çoğunu karşılar. Paslanmaz uç karbon çeliğe göre daha yumuşak olabilir; sıkışmış vidada zorlayıp ucunu yuvarlamak yerine pas sökücü kullanın. Kuru bir kutuda, sintineden uzak saklayın. Ana takım çantanızın yerine geçmez, ama vardavela kilidinden tente vidasına kadar her gün elinizin altında durması asıl değeridir."
+  },
+  "su-gecirmez-canta": {
+   "kisa": "Telefon, kamera, anahtar ve tablet için sızdırmaz kılıf ve küçük çantalar. Bot, kano ve plajda eşyayı kuru tutar.",
+   "giris": "Cihazın ölçüsünü kılıfın dış ölçüsüyle değil kullanılabilir iç ölçüsüyle karşılaştırın; koruyucu kapakla birlikte sığmayabilir. Yumuşak kılıf dokunmatik ekranı kullandırır ve az yer kaplar, sert kutu ise darbeden de korur. Kamera kılıfında mercek için ayrı pencere olup olmadığı görüntü kalitesini belirler. Kilit mekanizması elinizde ıslakken açılmayacak kadar güvenli, kuruyken zorlamadan kapanacak kadar basit olmalı. Belirtilen derinlik ve süre sınırını aşmayın. Güneşte bırakılan sızdırmaz kılıfın içi hızla ısınır; elektroniği gölgede taşıyın."
+  },
+  "telefon-tablet-kilifi": {
+   "kisa": "Tekne ve plajda telefonu ya da navigasyon için kullanılan tableti su, kum ve darbeden koruyan kılıflar.",
+   "giris": "Tableti harita ekranı olarak kullanıyorsanız darbe dayanımı, telefonu yanınızda taşıyorsanız suya dayanım öne çıkar. Sert kılıflar belirli bir cihaz modeline göre kalıplanır; model adını ve yılını ürün başlığıyla tek tek karşılaştırın. Esnek kılıf ise ölçü aralığına göre seçilir, telefon değiştirince de işe yarar. Güneşte ekran parlaklığı artar ve cihaz ısınır; kapalı kılıfta bu daha çabuk olur, ara verin. Dümende kullanılacaksa sabitleme ayağıyla uyumuna bakın. Kılıf içindeyken şarj girişine erişip erişemediğinizi de sorun."
+  }
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "h1": "Denizci Giyimi ve Yelken Kıyafetleri",
+ "title": "Denizci Giyimi: Mont, Yelken Elbisesi, Ayakkabı",
+ "description": "Kıyı ve açık deniz kıyafetinin farkı, katmanlı giyinme, güverte ayakkabısı ile çizme, eldiven seçimi. Suda ve karada giyilecek denizci giysileri.",
+ "giris": [
+  "Nisan güneşinde iskelede tişörtle durursunuz, yarım mil açıkta dişleriniz birbirine vurur. Denizde üşüten soğuktan çok, rüzgârın ıslak kumaştan aldığı ısıdır. Doğru giyinmek bu yüzden kalın değil, kuru kalmak demektir.",
+  "Raflarımızda iki ayrı dünya var: güvertede iş gören teknik giysiler ile marinada, kulüpte ve şehirde giyilen denizci tarzı parçalar. İkisini karıştırmamak gerekir; keten pantolon akşam yemeğine, salopet ise ön güvertede yelken değiştirmeye yakışır.",
+  "Aşağıda seyir türüne göre ne giyileceğini, hangi parçanın nerede yetersiz kaldığını bulacaksınız."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Seyir türüne göre dış katman",
+   "aciklama": "Etiketteki kullanım sınıfı kumaşın dayanımını, yaka ve manşet yapısını birlikte anlatır.",
+   "sutunlar": [
+    "Sınıf",
+    "Tipik kullanım",
+    "Yapısı",
+    "Fazla ya da eksik kaldığı durum"
+   ],
+   "satirlar": [
+    [
+     "Dingi, sprey giysisi",
+     "Kısa parkur, sık ıslanma",
+     "Hafif, esnek, dar kesim",
+     "Uzun beklemede sıcak tutmaz"
+    ],
+    [
+     "Kıyı (inshore)",
+     "Günübirlik seyir, koy arası geçiş",
+     "Hafif su geçirmez mont, kısa yaka",
+     "Sürekli serpinti ve gece vardiyasında yetersizdir"
+    ],
+    [
+     "Açık deniz (offshore)",
+     "Gece seyri, uzun geçiş, sert hava",
+     "Yüksek yaka, çift manşet, takviyeli diz ve oturak, salopet",
+     "Yaz günü ağır ve sıcak gelir"
+    ],
+    [
+     "Softshell",
+     "Kuru ve rüzgârlı hava",
+     "Esnek, rüzgâr kesen, çabuk kuruyan",
+     "Yağmurda dış katman yerine geçmez"
+    ]
+   ]
+  },
+  {
+   "baslik": "Kumaş karşılaştırması",
+   "aciklama": "İçlik ve ara katmanda karar verdiren özellik, ıslandığında ne olduğudur.",
+   "sutunlar": [
+    "Kumaş",
+    "Islanınca",
+    "Kuruma",
+    "Yeri"
+   ],
+   "satirlar": [
+    [
+     "Pamuk",
+     "Suyu tutar, üşütür",
+     "Yavaş",
+     "Karada, sakin yaz gününde"
+    ],
+    [
+     "Polyester ve teknik örgü",
+     "Teri dışarı taşır",
+     "Hızlı",
+     "Ten katmanı, sıcak havada tişört"
+    ],
+    [
+     "Yün",
+     "Nemliyken de ısı verir",
+     "Orta",
+     "Serin havada kazak"
+    ],
+    [
+     "Polar",
+     "Az su tutar, hacimlidir",
+     "Hızlı",
+     "Mont altı ara katman"
+    ],
+    [
+     "Keten",
+     "Serin tutar, kırışır",
+     "Orta",
+     "Kıyı, akşam giyimi"
+    ]
+   ]
+  },
+  {
+   "baslik": "Ayakta ne olsun?",
+   "aciklama": "Güvertede iz bırakmayan ve ıslakta tutan taban, model isminden önce gelir.",
+   "sutunlar": [
+    "Tür",
+    "Artısı",
+    "Eksisi",
+    "Ne zaman"
+   ],
+   "satirlar": [
+    [
+     "Güverte ayakkabısı",
+     "Rahat, tabanı iz bırakmaz",
+     "Su alır",
+     "Yaz seyri, marina"
+    ],
+    [
+     "Sandalet",
+     "Havadar, çabuk kurur",
+     "Parmağı donanımdan az korur",
+     "Yüzme molası, bot"
+    ],
+    [
+     "Çizme",
+     "Kuru ve sıcak tutar",
+     "Kabinde hantal kalır",
+     "Yağmur, gece vardiyası, soğuk mevsim"
+    ]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Üç kat kuralı",
+   "paragraflar": [
+    "Tene değen kat teri alır, ortadaki hava tutar, dıştaki rüzgâr ve suyu keser. Katmanı güneş çıktıkça tek tek azaltmak, tek kalın montla terleyip soymaktan iyidir. En sık yapılan yanlış, pahalı bir montun altına pamuk tişört giymektir; dışarıdan su girmez, içeride ter kalır."
+   ]
+  },
+  {
+   "baslik": "Beden nasıl seçilir?",
+   "paragraflar": [
+    "Dış katmanı, altına giyeceğiniz polarla birlikte ölçün. Kolu yukarı kaldırıp vinç çevirir gibi yaptığınızda bel açılmamalı, manşet dirseğe kaçmamalıdır. Salopette çömelme payı bırakın.",
+    "Yelken eldiveni ise tersine tam oturmalıdır. Bol eldiven halatla birlikte kayar, avuçta katlanan deri su toplatır."
+   ]
+  },
+  {
+   "baslik": "Teknik giysinin bakımı",
+   "paragraflar": [
+    "Su geçirmez kumaşın ömrü yıkamayla kısalmaz, tuzla kısalır. Kristalleşen tuz zarı ve dikiş bandını yıpratır."
+   ],
+   "liste": [
+    "Seyirden sonra tatlı suyla durulayın, gölgede asarak kurutun",
+    "Yumuşatıcı kullanmayın; nefes alan yapıyı tıkar",
+    "Su artık boncuklanmıyorsa itici özelliği uygun spreyle yenileyin",
+    "Cırt bandı kapalı, fermuarı yağlanmış saklayın"
+   ]
+  },
+  {
+   "baslik": "Can yeleğiyle uyum",
+   "paragraflar": [
+    "Mont üzerine takılan yeleğin kayışı yaka ve kapüşonu sıkıştırmamalıdır. Yeleğinizi montla birlikte deneyin ve kasık kayışını buna göre ayarlayın. Açık renk ve reflektörlü kapüşon, denize düşen birini bulmayı kolaylaştırır; lacivert mont ise karada şık, suda neredeyse görünmezdir."
+   ]
+  },
+  {
+   "baslik": "Sık yapılan seçim hataları",
+   "paragraflar": [
+    "Alırken hoş görünen, seyirde pişman eden tercihler genellikle şunlardır."
+   ],
+   "liste": [
+    "Güvertede siyah tabanlı spor ayakkabı giymek",
+    "Yazlık geziye yalnız kısa kollu çıkıp gece çiyine yakalanmak",
+    "Kısa parmaklı eldivenle zincir ya da çıpa kaldırmak",
+    "Şapkayı emniyet klipsi olmadan takmak",
+    "Sallanan ip ve metal tokası bol olan kıyafetle vinç başında durmak"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Yazın yağmurluğa gerek var mı?",
+   "c": "Var. Ege yazında yağmur az olsa da akşam serpintisi ve gece çiyi insanı ıslatır. Hafif bir kıyı montu çantada az yer tutar."
+  },
+  {
+   "s": "Nefes alan kumaş gerçekten terletmez mi?",
+   "c": "Teri azaltır, sıfırlamaz. Alttaki katman pamuk ise nem zaten dışarı çıkamaz. Yüksek tempoda boyun ve manşeti açarak havalandırmak yine gerekir."
+  },
+  {
+   "s": "Uzun parmaklı mı, kısa parmaklı mı eldiven?",
+   "c": "İnce donanımla uğraşacaksanız başparmak ve işaret parmağı açık model iş görür. Soğukta, çıpada ve kalın halatta tüm parmağı kapalı olan daha koruyucudur."
+  },
+  {
+   "s": "Çocuk için yetişkin eldiveninin küçüğü olur mu?",
+   "c": "Çocuk eline göre kesilmiş model daha iyi oturur. Bol eldiven dümen yekesinde ve ıskotada tutuşu zayıflatır."
+  },
+  {
+   "s": "Güverte ayakkabısıyla şehirde yürümek tabanını bozar mı?",
+   "c": "Asfalt ince yarıkları aşındırır, taş parçacığı da güverteyi çizer. Teknede giydiğiniz çifti karaya çıkarmamak iki sorunu da çözer."
+  }
+ ],
+ "altlar": {
+  "ayakkabi": {
+   "kisa": "Islak güvertede tutan, iz bırakmayan tabanlı ayakkabı ve sandaletler. Yaz seyri ve marina yürüyüşü için.",
+   "giris": "Tabanı ters çevirip bakın: ince ve sık yarıklar suyu dışarı iter, iri dişli taban ıslak jelkotta kayar. Açık renk ya da iz bırakmayan kauçuk güverteyi lekelemez. Kapalı model parmağınızı koç boynuzuna, kilide ve ıskota arabasına karşı korur; sandalet bot ve yüzme molasında daha çabuk kurur. Deri olan zamanla ayağa oturur ama tuz sonrası durulama ister, tekstil olan bakımda kolaydır. Uzun gün ayakta kalıyorsanız topuk desteğine önem verin ve bedeni ince çorapla deneyin."
+  },
+  "canta": {
+   "kisa": "Tekneye eşya taşımak için yumuşak gövdeli denizci çantası. Boşalınca katlanır, dolapta yer kaplamaz.",
+   "giris": "Tekneye tekerlekli sert valizle gelmek, kamarada valizle uyumak demektir. Yumuşak çanta boşaldığında rulo olup yatağın altına girer. Geniş ağızlı model içindekini gösterir, dar ağızlı torba biçimi ise daha düzgün taşınır. Omuz askısının dikiş yerine ve taban kumaşına bakın; ıslak iskeleye en çok orası değer. Çanta su itiyor olsa bile içindekileri kuru tutacağını varsaymayın, elektronik ve evrak için ayrıca su geçirmez kılıf kullanın. Hafta sonu için küçük, bir haftalık mürettebatlık için orta hacim yeterlidir."
+  },
+  "cizme": {
+   "kisa": "Yağmurda ve serpintide ayağı kuru tutan, tabanı güverteye uygun çizmeler. Soğuk mevsimde ve gece seyrinde rahatlatır.",
+   "giris": "Bahçe çizmesiyle denizci çizmesini ayıran tabandır: yarıklı, yumuşak ve iz bırakmayan kauçuk aranır. Kısa boy giyip çıkarması kolaydır, uzun boy salopet paçasıyla birlikte suyu daha iyi keser. İçine kalın çorap girecek kadar pay bırakın, ama topuk yürürken kalkmasın. Suya düşme durumunda ayaktan çıkarılabilmesi önemlidir, bu nedenle çok sıkı model almayın. Kauçuk güneşte sertleşir; tatlı suyla yıkayıp gölgede, içi açık biçimde kurutun. Yaz başında kaldırırken nem alması için içine kâğıt koyun."
+  },
+  "eldiven": {
+   "kisa": "Halat yanığına ve ıslak elin soyulmasına karşı avuç içi takviyeli yelken eldivenleri; çocuk ölçüleri de bulunur.",
+   "giris": "Avuç takviyesinin nereye dikildiği, kumaşın markasından önemlidir: halat başparmak ile işaret parmağı arasından geçer, koruma orada olmalıdır. Açık parmaklı eldiven kilit, düğüm ve telefon için pratiktir; kapalı parmaklı olan demir kaldırırken ve serin havada iyi durur. Bilek cırtı manşetin altına giriyorsa halata takılmaz. Beden seçerken yumruk yapın, avuçta kat kalmasın. Tuzlu bırakılan sentetik deri kuruyunca sertleşir; her kullanımdan sonra tatlı suda çalkalayıp gölgede kurutmak ömrünü belirgin uzatır."
+  },
+  "gomlek": {
+   "kisa": "Kulüp yemeği, marina ve şehir için oxford ve klasik kesim denizci gömlekleri. Güverte işine değil kıyıya dönük parçalar.",
+   "giris": "Oxford dokuma sık yıkamaya dayanır, ütüsüz de derli toplu durur; tekne dolabında askıdan inen gömlek için bu iyi bir özelliktir. Uzun kollu model güneşte ön kolu korur, akşam serinliğinde de ayrıca hırka aratmaz. İnce kumaş sıcakta rahattır, buna karşılık daha çabuk kırışır. Mürettebat için takım oluşturuyorsanız kadın ve erkek kalıbının ayrı olduğuna, aynı renkten yeterli beden bulunduğuna bakın. Lacivert ve beyaz, tuz lekesini farklı gösterir: koyu renkte beyaz iz belirgin olur, bu yüzden seyirde değil karada giymek yerindedir."
+  },
+  "kazak": {
+   "kisa": "Serin akşam ve mevsim geçişi için denizci örgüsü kazaklar. Mont altında ara katman olarak da iş görür.",
+   "giris": "Örgünün sıklığına bakın: sık örgü rüzgârı biraz keser, gevşek ve saç örgülü model daha yumuşak ama rüzgâra açıktır. Yün karışımlı kazak nemlendiğinde bile sıcaklığını kısmen korur; pamuklu olan ciltte rahattır, ıslanınca ağırlaşır ve geç kurur. Bisiklet yaka mont altında boyna düzgün oturur. Güvertede giyecekseniz bol kol ve sarkan etekten kaçının, vinç koluna takılır. Yıkama etiketini okuyun; teknede kurutma makinesiyle küçülen yün geri gelmez. Yatay sererek kurutmak biçimini korur."
+  },
+  "kravat": {
+   "kisa": "Denizcilik desenli kravatlar. Kulüp daveti, tören ve mürettebat üniforması için küçük bir tamamlayıcı.",
+   "giris": "Desen ölçeği belirleyicidir: küçük tekrarlı çıpa, düğüm ya da flama motifi resmî ortamda ağırbaşlı durur, iri desen daha gündeliktir. Lacivert zemin blazer ile, açık zemin yazlık takımla uyumludur. Mürettebat için alıyorsanız aynı partiden yedek bulundurun; sonradan ton farkı çıkabilir. Kumaş ipekse suyla silmeyin, leke yerine kuru temizleme isteyin. Dolapta katlamak yerine rulo yapmak iz bırakmaz ve tekne çekmecesinde az yer tutar. Hediye olarak düşünülüyorsa kol düğmesi ve denizci temalı anahtarlıkla güzel bir takım oluşturur."
+  },
+  "mont": {
+   "kisa": "Rüzgâr kesen softshell, yelek, blouson ve parka çeşitleri. Kıyıda ve ılıman seyirde üşümeden hareket etmek için.",
+   "giris": "Softshell esner ve terletmez, buna karşılık uzun yağmurda su geçirir; güneşli ve rüzgârlı gün için biçilmiş kaftandır. Parka daha uzun ve sıcaktır, marinada kış yürüyüşünde rahat ettirir ama vinç başında hareketi kısıtlar. Yelek gövdeyi ısıtırken kolları serbest bırakır. Karar verirken su geçirmez ile su itici sözlerini ayırın: ilki dikişleri bantlı kumaşı, ikincisi yalnız yüzey işlemini anlatır. Ağır serpinti altında çalışacaksanız bu rafta değil, yelken elbisesi bölümünde aramalısınız."
+  },
+  "pantolon-sort": {
+   "kisa": "Güvertede çabuk kuruyan teknik modeller ile karada giyilen keten ve pamuk pantolon, şort seçenekleri.",
+   "giris": "Önce nerede giyileceğini ayırın. Teknik şort ve pantolonda takviyeli oturak, çabuk kuruyan kumaş ve kapaklı cep aranır; kaymaz güverte üstünde oturmak ince pamuğu bir sezonda yer. Keten ve twill pantolon ise karadaki akşam içindir, ıslanınca yapışır. Dizüstü şort serinletir, uzun pantolon güneşte ve halat arasında bacağı korur. Bel bölgesinde sert toka varsa oturduğunuzda ve can yeleğinin altında batabilir. Cepte telefon taşıyorsanız fermuarlı modeli seçin; açık cep, küpeşteden eğilince boşalır."
+  },
+  "sweat-shirt": {
+   "kisa": "Akşam esintisi için hafif, rahat üstler. Tişörtle mont arasındaki boşluğu doldurur.",
+   "giris": "Pamuk oranı yüksek sweatshirt karada en konforlu parçalardandır, ancak seyirde ıslanırsa gün boyu nemli kalır. Güvertede giymek istiyorsanız polyester karışımı daha çabuk kurur. Kapüşonlu model enseyi esintiden korur, mont altında ise hacim yapar; ikisini birlikte kullanacaksanız düz yaka daha düzgün oturur. Çizgili ve lacivert tonlar hafif lekeleri saklar. Manşet ve bel lastiğinin toparlayıcı olması hem rüzgârı keser hem kolu halattan uzak tutar. Beden seçiminde içine tişört payı bırakın ve ilk yıkamadaki çekme olasılığını hesaba katın."
+  },
+  "sapka": {
+   "kisa": "Güneşten korunmak için siperlikli şapka ve vizörler. Denizde yansıyan ışık, gölgede bile yakar.",
+   "giris": "Kapalı şapka saç derisini korur, vizör başı serin bırakır ama tepeyi güneşe açar; seyrek saçlıysanız ilki daha doğrudur. Siperin altının koyu renk olması su yüzeyinden gelen parıltıyı azaltır. Çabuk kuruyan kumaş, ter ve serpintiden sonra başta ağırlık yapmaz. Arkadan ayarlanan bant rüzgârda sıkmaya olanak verir; yine de klipsli bir ip kullanın, denize uçan şapkaya dönmek çoğu zaman gereksiz bir manevradır. Yelkende bumbaya bakarken görüşü kapatmaması için uzun siperden kaçınanlar da vardır. Açık renk yazın belirgin biçimde serin tutar."
+  },
+  "tisort": {
+   "kisa": "Teknik ve pamuklu tişörtler, polo yaka, uzun kollu güneş üstleri ve bluzlar. Seyirde ve karada en çok giyilen parça.",
+   "giris": "Uzun saat güneşte kalacaksanız uzun kollu ve yüksek yakalı teknik üst, defalarca sürülen kremden daha güvenilirdir; UPF değeri belirtilmişse kıyaslaması kolay olur. Polyester kumaş teri dışarı verir ve ipte yarım saatte kurur, pamuk ise karada daha yumuşak gelir. Polo yaka marinada derli toplu durur ve enseyi biraz örter. Can yeleği altında giyecekseniz omuz dikişinin yumuşak olmasına dikkat edin, sürtünme gün sonunda belli olur. Açık renk serin tutar, ıslanınca saydamlaşabileceğini de unutmayın."
+  },
+  "yelken-elbisesi": {
+   "kisa": "Tulum, salopet, yağmurluk ve teknik ceketler. Serpinti, yağmur ve soğuk altında çalışan mürettebat için asıl koruma.",
+   "giris": "Salopet ile ceket takımı en esnek çözümdür: hava düzelince ceket çıkar, bel yine kuru kalır. Tek parça tulum su girecek ağız bırakmaz, dingi ve yarış için uygundur, ama giyip çıkarmak zahmetlidir. Kıyı sınıfı hafif ve yazın kullanışlıdır; geceye kalan ya da açık geçiş yapan ekip yüksek yakalı, çift manşetli açık deniz sınıfına bakmalıdır. Diz ve oturakta takviye, bantlanmış dikiş, dışarıdan ayarlanan kapüşon arayın. Denerken altınıza polar giyin ve çömelin. Kullanım sonrası tatlı su, bu pahalı kumaşın en ucuz sigortasıdır."
+  }
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "h1": "Tekne Römorku ve Römork Ekipmanı",
+ "title": "Tekne Römorku Seçimi: Makaralı, Traversli, Galvaniz",
+ "description": "Tekne römorkunda taşıma kapasitesi, makaralı ve kızaklı yataklama, dingil tipi, denge ve bakım. Bot, jet ski ve küçük tekne için seçim rehberi.",
+ "giris": [
+  "Tekne römorkunun işi yalnız taşımak değildir; tekneyi suya indirir, sudan alır ve çoğu zaman kış boyu altında yatak olur. Üçünde de yükü doğru noktadan tutması gerekir.",
+  "Buradaki römorklar bot, jet ski ve küçük tekne sahiplerine yöneliktir; yanında lamba kiti, fiş, priz, destek tekerleği ve gergi kayışı gibi yol için gerekenler bulunur. Karar vermeden önce teknenin kuru ağırlığını değil, yola çıkarkenki gerçek ağırlığını bilmeniz gerekir."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Tekneyi ne taşıyor: makara mı kızak mı?",
+   "aciklama": "Kullandığınız rampa bu kararı markadan çok etkiler.",
+   "sutunlar": [
+    "Ölçüt",
+    "Makaralı (roller)",
+    "Kızaklı (halı kaplı)"
+   ],
+   "satirlar": [
+    [
+     "Suya indirme",
+     "Sığ rampada kolay kayar",
+     "Römork daha derine girmeli"
+    ],
+    [
+     "Gövdeye yük",
+     "Noktasal; makara ayarı önemli",
+     "Geniş alana yayılır"
+    ],
+    [
+     "Tek kişiyle kullanım",
+     "Vinçle rahat, denetimli olmalı",
+     "Yanaşma daha sakin, iterek zor"
+    ],
+    [
+     "Bakım",
+     "Makara ve pimler yağlanır, yenilenir",
+     "Halı ve ahşap değişir"
+    ],
+    [
+     "Dikkat",
+     "Kanca erken çözülürse tekne kayar",
+     "Tuz halıda kalır"
+    ]
+   ]
+  },
+  {
+   "baslik": "Dingil ve yaylanma",
+   "aciklama": "Asfaltta fark azdır, bozuk iskele yolunda büyür.",
+   "sutunlar": [
+    "Tip",
+    "Yapısı",
+    "Artısı",
+    "Sınırı"
+   ],
+   "satirlar": [
+    [
+     "Torsiyon dingil",
+     "Tüp içinde kauçuk elemanlar",
+     "Alçak, sessiz, paslanacak yay yaprağı yok",
+     "Kauçuk yaşlanınca dingil değişir"
+    ],
+    [
+     "Yaprak yay",
+     "Çelik yay katları",
+     "Tamiri kolay, dayanıklı",
+     "Tuzda paslanır, bakım ister"
+    ],
+    [
+     "Tek dingil",
+     "İki teker",
+     "Hafif, elle döner",
+     "Patlakta denge zor, kapasite sınırlı"
+    ],
+    [
+     "Çift dingil",
+     "Dört teker",
+     "Yolda dengeli, yüksek kapasite",
+     "Ağır, dar yerde elle dönmez"
+    ]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Doğru kapasite nasıl hesaplanır?",
+   "paragraflar": [
+    "Teknenin kuru ağırlığına motoru, yakıtı, suyu, aküyü, çıpayı ve içindeki eşyayı ekleyin. Bulduğunuz sayı römorkun taşıma kapasitesinin sınırına dayanıyorsa bir üst modele geçin; tuz ve yaş dayanımı zaten azaltır.",
+    "Azami yüklü ağırlık ayrı bir kavramdır: römorkun kendisi ile yükünün toplamıdır ve ruhsatta, ehliyette ve aracın çekme sınırında bu sayı kullanılır."
+   ],
+   "liste": [
+    "Yakıt: benzin yaklaşık 0,75 kg/L",
+    "Su: 1 kg/L",
+    "Motorun ağırlığını kullanım kılavuzundan alın"
+   ]
+  },
+  {
+   "baslik": "Yolda denge",
+   "paragraflar": [
+    "Ağırlık hafifçe önde olmalıdır. Kaplin üzerinde çok az yük varsa römork savrulur, çok fazlası çeken aracın önünü kaldırır. Aracınızın ve çeki kancanızın izin verdiği dikey yükü belgesinden okuyup tekneyi öne ya da arkaya kaydırarak ayarlayın. Savrulma başlarsa fren yerine gazı yavaşça kesin."
+   ]
+  },
+  {
+   "baslik": "Tescil ve ehliyet",
+   "paragraflar": [
+    "Karayolları Trafik Yönetmeliği, azami yüklü ağırlığı 0,75 tonu geçmeyen römorku hafif römork sayar. 750 kg üzerindeki römorklar trafik tescil kuruluşlarınca tescil edilir. B sınıfı belgeyle hafif römork çekilebilir; daha ağır römorkta belge sınıfı ve toplam ağırlık koşulları devreye girer.",
+    "Muayene, sigorta ve plaka uygulamaları değişebildiği için satın almadan önce güncel durumu noter ve trafik birimlerinden doğrulayın."
+   ]
+  },
+  {
+   "baslik": "Tuzlu suya girip çıkan römorkun bakımı",
+   "paragraflar": [
+    "Galvaniz pasın gelişini geciktirir, sonsuza dek durdurmaz. Rampadan çıkınca tatlı suyla, özellikle profil içlerini ve fren çevresini yıkayın."
+   ],
+   "liste": [
+    "Sıcak göbeği suya sokmayın, rampada soğumasını bekleyin",
+    "Göbeğe suya dayanıklı gres basın, keçeyi yıl aşırı gözden geçirin",
+    "Fişi suya girmeden önce sökün",
+    "Lastiği yaşına ve basıncına göre değerlendirin, diş derinliği yanıltır",
+    "Vinç kayışında kesik ve sertleşme arayın"
+   ]
+  },
+  {
+   "baslik": "Yola çıkış öncesi iki dakika",
+   "paragraflar": [
+    "Yolda tekne kaybedenlerin çoğu tek bir kontrolü atlamıştır. Kaplin kilitli mi, emniyet zinciri bağlı mı, lambalar yanıyor mu, baş vincinin yanında ayrı bir bağ var mı, kıç kayışları gergin mi? Motoru desteğe alın, tahliye tapasını sökün ama kontağın yanına asın; indirme öncesi tekrar takılacak."
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Kaç kg’lık römork almalıyım?",
+   "c": "Teknenin dolu ağırlığının üstünde, pay bırakacak kapasitede. Ayrıca römorkun kendi ağırlığı da eklendiğinde aracınızın çekme sınırını aşmamalı."
+  },
+  {
+   "s": "Jet ski için tekne römorku kullanılabilir mi?",
+   "c": "Yatak aralığı ayarlanabiliyorsa kullanılabilir. Dar gövdeli jet skide kızakların, üreticinin gösterdiği destek hattına oturması gerekir."
+  },
+  {
+   "s": "Galvaniz römork paslanır mı?",
+   "c": "Zamanla paslanabilir, özellikle kesilen ve delinen yerlerde. Her kullanımdan sonra yıkamak ve çizilen noktaya çinko içerikli boya sürmek ömrünü uzatır."
+  },
+  {
+   "s": "Tekneyi kışın römorkta bırakmak doğru mu?",
+   "c": "Destekler gövdeye doğru dağılmışsa evet. Tekerleri takozla yükten alın, tekneyi hafif kıça eğimli bırakıp tapayı sökün ve kayışları bütün kış çok gergin tutmayın."
+  },
+  {
+   "s": "Fişim aracınkine uymuyor, ne yapmalı?",
+   "c": "7 ve 13 kutuplu prizler arasında dönüştürücü kullanılır. Takınca bütün lambaları birisinin yardımıyla tek tek deneyin."
+  }
+ ],
+ "altlar": {
+  "romork": {
+   "kisa": "Galvanizli çelik traversli, tek dingilli ve torsiyon dingilli roller römorklar. Bot, jet ski ve küçük tekneler için.",
+   "giris": "Üç ölçüyle başlayın: teknenin yüklü ağırlığı, omurga uzunluğu ve en geniş yeri. Roller tip sığ rampada tekneyi kolay indirir, traversli model hafif bot ve jet ski için sade ve ekonomiktir. Torsiyon dingil yolda daha sessizdir ve römorkun altını alçak tutar. Kıç aynasının altında destek bulunmalı, çünkü motor ağırlığı oradadır; boşta kalan ayna zamanla gövdeyi eğer. Makara ve destek yerlerinin ayarlanabilmesi ileride tekne değişince işe yarar. Belgelerini, azami yüklü ağırlığını ve tescil durumunu almadan önce yazılı isteyin."
+  },
+  "romork-ekipmani": {
+   "kisa": "Lamba kiti, fiş ve priz, adaptör, ön destek tekerleği ve kayışlı gergi. Yola uygun ve güvenli çekiş için parçalar.",
+   "giris": "Lamba kitinde suya dayanıklı LED gövde, rampaya giren römorkta ampullüden uzun yaşar; yeterli kablo boyunu ve fişin kutup sayısını kontrol edin. Ön destek tekerleği boş römorku çevirmeyi mümkün kılar: kaldırma yükünü ve boru çapını kapline uygun alın, seyirde mutlaka yukarı kilitleyin. Gergide mandallı kayış geniş ve kısa olmalı, küpeşteye değdiği yerde ped bulunmalı. Üzerinde çalışma yükü yazmayan kayışı tekneyi değil örtüyü bağlamakta kullanın. Fiş ve prizin içine ince elektrik gresi sürmek yeşil küfü önler. Yedek lamba ve bir çift sigortayı torpido gözüne koyun."
+  }
+ }
+}

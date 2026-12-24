@@ -52,5 +52,5 @@ if (problem) {
 await query('UPDATE admins SET password_hash = $2 WHERE id = $1', [admin.id, await hashPassword(password)]);
 const closed = await query("DELETE FROM sessions WHERE kind = 'admin' AND subject_id = $1", [admin.id]);
 await query('DELETE FROM login_locks WHERE key LIKE $1', [`admin:${admin.id}:%`]);
-console.log(`Parola yenilendi: ${arg}. Kapatılan oturum: ${closed.rowCount}. https://pesinkaca.com/admin/giris adresinden yeni parolayla girin.`);
+console.log(`Parola yenilendi: ${arg}. Kapatılan oturum: ${closed.rowCount}. https://atalarmarine.com/admin/giris adresinden yeni parolayla girin.`);
 await done();

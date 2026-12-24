@@ -5,13 +5,13 @@ import { analyticsConfig } from '@/lib/analytics.js';
 
 export const metadata = {
   title: 'Çerez politikası',
-  description: 'pesinkaca.com\'da kullanılan çerezler ve tarayıcı kayıtları: oturum, sepet, karşılaştırma ve çerez tercihi. Analiz ve pazarlama çerezleri yalnız onayınızla kullanılır.',
+  description: 'atalarmarine.com\'da kullanılan çerezler ve tarayıcı kayıtları: oturum, sepet, karşılaştırma ve çerez tercihi. Analiz ve pazarlama çerezleri yalnız onayınızla kullanılır.',
   alternates: { canonical: '/cerez-politikasi' },
 };
 export const dynamic = 'force-dynamic';
 
 // Liste koddan çıkarılmıştır: lib/security.js (oturum çerezleri), lib/consent.js (izin çerezi),
-// components/Cart.js, components/Compare.js, components/Vitrin.js (localStorage). Yeni bir çerez/kayıt eklenirse burası da güncellenir.
+// components/Cart.js, components/Compare.js, components/Favorites.js (localStorage). Yeni bir çerez/kayıt eklenirse burası da güncellenir.
 const COOKIES = [
   ['__Host-pk_s', 'Zorunlu', 'Müşteri oturumu: giriş yaptığınızda hesabınızın açık kalmasını sağlar. Yalnız giriş yapan ziyaretçilere yazılır; içeriği rastgele bir oturum anahtarıdır.', 'En çok 30 gün (doğrulama adımında 10 dakika) ya da çıkış yapana kadar'],
   ['__Host-pk_a', 'Zorunlu', 'Yönetici oturumu: yalnız site yöneticilerinin paneline giriş için kullanılır; müşterilere yazılmaz.', 'En çok 12 saat; 30 dakika hareketsizlikte sona erer'],
@@ -20,7 +20,7 @@ const COOKIES = [
 const STORAGE = [
   ['pk_cart_v1', 'Sepetinizdeki ürünlerin kodları ve adetleri. Fiyat ve stok her seferinde sunucudan alınır.'],
   ['pk_compare_v1', 'Karşılaştırma listenize eklediğiniz ürünlerin adresleri.'],
-  ['pk_chips_open', 'Ana sayfadaki kategori düğmelerinin açık ya da kapalı görünme tercihi.'],
+  ['pk_fav_v1', 'Üye girişi yapmadan favorilere eklediğiniz ürünlerin kimlikleri. Giriş yaptığınızda hesabınıza taşınır.'],
   ['pk_remind_v1', 'Yalnız ödeme sayfasında sepet hatırlatması kutusunu işaretlediyseniz: rastgele bir belirteç ve kaydın tarihi (hatırlatma kaydınızı güncellemek ya da kutuyu kaldırınca silmek için). E-posta adresiniz burada tutulmaz.'],
 ];
 
@@ -37,7 +37,7 @@ export default function CookiePolicy() {
   return (
     <div className="pk-wrap pk-mid pk-legal pk-info">
       <h1>Çerez politikası</h1>
-      <p>Bu politika, {s.title || 'satıcı'} tarafından işletilen pesinkaca.com'da hangi çerezlerin ve tarayıcı kayıtlarının kullanıldığını açıklar. Kişisel verilerinizin işlenmesine ilişkin ayrıntılar için <a href="/kvkk">KVKK aydınlatma metnine</a> bakabilirsiniz.</p>
+      <p>Bu politika, {s.title || 'satıcı'} tarafından işletilen atalarmarine.com'da hangi çerezlerin ve tarayıcı kayıtlarının kullanıldığını açıklar. Kişisel verilerinizin işlenmesine ilişkin ayrıntılar için <a href="/kvkk">KVKK aydınlatma metnine</a> bakabilirsiniz.</p>
 
       <h2>Çerez nedir?</h2>
       <p>Çerezler, ziyaret ettiğiniz sitenin tarayıcınıza kaydettiği küçük metin dosyalarıdır. Bazı bilgiler ise çerez yerine tarayıcının yerel depolama alanında (localStorage) tutulur; bu kayıtlar sunucumuza gönderilmez, yalnız sizin tarayıcınızda kalır.</p>

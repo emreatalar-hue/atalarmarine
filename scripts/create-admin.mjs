@@ -34,5 +34,5 @@ if (problem) {
   process.exit(1);
 }
 const id = await createAdmin({ username, password });
-console.log(id ? `Yönetici oluşturuldu: ${username}. https://pesinkaca.com/admin/giris adresinden girin.` : 'Bu kullanıcı adı zaten var. Parolasını yenilemek için: node scripts/admin-password.mjs ' + username.toLowerCase());
+console.log(id ? `Yönetici oluşturuldu: ${username}. https://atalarmarine.com/admin/giris adresinden girin.` : 'Bu kullanıcı adı zaten var. Parolasını yenilemek için: node scripts/admin-password.mjs ' + username.toLowerCase());
 await pool().end();

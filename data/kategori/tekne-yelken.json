@@ -1,0 +1,248 @@
+{
+ "h1": "Yelken Donanımı",
+ "title": "Yelken Donanımı: Makara, Cem Kilit, Halat, Liftin",
+ "description": "Mandar ve ıskota halatı, makara yatakları, cem kilit, liftin, flok arabası ve vinç kolu karşılaştırması. Dingi ve yat için ölçü ve seçim bilgisi.",
+ "giris": [
+  "İyi donatılmış bir yelkenlide ıskotayı tek elle boşlar, tek elle doldurursunuz. Bunu sağlayan kol gücü değil, sürtünmesi düşük makaralar ile halatı bırakmayan ama istediğinizde hemen çözen kilitlerdir.",
+  "Yelken bölümünde iki ayrı yük dünyası var. Sabit arma, yani çarmık ve ıstralya, direği ayakta tutar: burada yalnız dayanım konuşulur. Hareketli armada ise mandar ve ıskota her gün elden geçer: sürtünme, tutuş ve esneme önem kazanır.",
+  "Değiştireceğiniz parçanın üstündeki seri numarasını ve halat çapını not ederek başlarsanız, aşağıdaki tablolar sizi doğru rafa götürür."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Halat: hangi işte hangi malzeme?",
+   "aciklama": "Az esneyen halat her yerde iyi değildir; ıskotada biraz esneme direğe gelen darbeyi yumuşatır.",
+   "sutunlar": [
+    "Malzeme",
+    "Esneme",
+    "Güçlü yanı",
+    "Zayıf yanı",
+    "Kullanım"
+   ],
+   "satirlar": [
+    [
+     "Örgü polyester",
+     "Orta",
+     "Ekonomik, elde rahat, kilitte iyi tutar",
+     "Mandarda yük altında uzar",
+     "Iskota, gezi teknesi mandarı"
+    ],
+    [
+     "Yüksek modüllü lif (Dyneema tipi)",
+     "Çok az",
+     "Hafif, çok güçlü",
+     "Isıya duyarlı, kaygan, pahalı",
+     "Mandar, camadan, yarış donanımı"
+    ],
+    [
+     "Yüksek lif iç, polyester kılıf",
+     "Az",
+     "Kilitte tutar, güneşten korunur",
+     "Kılıf aşınınca kayar",
+     "Yarış ve uzun yol mandarı"
+    ],
+    [
+     "Üç kollu polyester",
+     "Orta",
+     "Ucuz, kasa yapması kolay",
+     "Kilit ve makarada burulur",
+     "Bağlama, klasik tekne"
+    ]
+   ]
+  },
+  {
+   "baslik": "Makara yatakları",
+   "aciklama": "Makarada kopma yükünden önce, yük altındayken ne kadar kolay döndüğüne bakılır.",
+   "sutunlar": [
+    "Tip",
+    "Yük altında",
+    "Bakım",
+    "En uygun yer"
+   ],
+   "satirlar": [
+    [
+     "Düz burçlu",
+     "Yüksek sabit yükte sağlam, sürtünmesi daha fazla",
+     "Az",
+     "Mandar dönüşü, sabit hat"
+    ],
+    [
+     "Bilyalı",
+     "Düşük ve değişen yükte çok akıcı",
+     "Tatlı suyla yıkama ister",
+     "Iskota, palanga, dingi"
+    ],
+    [
+     "Bilyalı ve burçlu birleşik",
+     "İkisinin arası",
+     "Yıkama",
+     "Büyük yelken ve cenova"
+    ],
+    [
+     "Düşük sürtünmeli halka",
+     "Küçük açıda iyi, tam dönüşte sürtünür",
+     "Neredeyse yok",
+     "Barber, camadan, hafif yönlendirme"
+    ]
+   ]
+  },
+  {
+   "baslik": "Halatı tutmanın yolları",
+   "aciklama": "Kilit seçimini halatın ne kadar sık ayarlandığı belirler.",
+   "sutunlar": [
+    "Kilit",
+    "Çözme",
+    "Yük",
+    "Nerede"
+   ],
+   "satirlar": [
+    [
+     "Cem kilit",
+     "Yukarı çekerek anında",
+     "Düşük-orta",
+     "Dingi ıskotası, küçük palanga"
+    ],
+    [
+     "V kilit",
+     "Yandan çıkararak",
+     "Düşük",
+     "Kumanda ipleri, küçük tekne"
+    ],
+    [
+     "Kollu stoper",
+     "Kolu kaldırarak, yükü vince alıp",
+     "Yüksek",
+     "Mandar, camadan"
+    ],
+    [
+     "Vinç ve koç boynuzu",
+     "Tur açarak",
+     "Çok yüksek",
+     "Cenova ıskotası, bağlama"
+    ]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Çapı ve boyu belirleme",
+   "paragraflar": [
+    "Makaranın yanında yazan en büyük halat çapı, rahat dönmek için bir boy ince halatla daha iyi sonuç verir. Kilitlerin de çalışma aralığı vardır; aralığın altındaki halat kayar. Boy için eski halatı ölçün, yoksa mandar için direk boyunun iki katına kokpite kadar olan yolu ve birkaç metre payı ekleyin."
+   ]
+  },
+  {
+   "baslik": "Liftin ve sabit arma ayarı",
+   "paragraflar": [
+    "Liftin sağlı sollu iki dişle teli gerer. Her iki uçta da dişin gövdeye yeterince girmiş olması gerekir, pencereli gövdede bunu gözle görürsünüz. Ayardan sonra kopilya ya da tel ile dönmesini önleyin, uçlarını bantlayın.",
+    "Telin tek bir damarı bile kopmuş ise o çarmık yolun sonundadır. Pas izi, uç dibinde kabarma ve çatlak ayrıca aranır. Yaşını bilmediğiniz armayı uzun yola çıkmadan bir armacıya baktırın."
+   ]
+  },
+  {
+   "baslik": "Flok arabası nereye konur?",
+   "paragraflar": [
+    "Araba öne alınınca altta tor artar ve arka yaka gerilir, geriye çekilince üst taraf açılır. Yelkenin ön yakasındaki kurdeleler yukarıda ve aşağıda birlikte bozuluyorsa yer doğrudur. Rayın profilini, genişliğini ve delik aralığını ölçmeden araba almayın; 22 mm ve 25 mm rayların arabaları birbirine geçmez."
+   ]
+  },
+  {
+   "baslik": "Sürtünmeyi azaltmak",
+   "paragraflar": [
+    "Zor çekilen her halatın bir nedeni vardır ve çoğu zaman güçlü vinç gerekmez."
+   ],
+   "liste": [
+    "Halatı elinizle iki ucundan çekerek hangi noktada takıldığını bulun",
+    "Makarayı yükün geldiği yöne dönebilecek biçimde bağlayın",
+    "Bilyaları deterjanlı tatlı suyla yıkayın, yağlamayın",
+    "Sertleşen halatı ılık suda, yumuşatıcısız yıkayın"
+   ]
+  },
+  {
+   "baslik": "Vinç kolu ve güvenlik",
+   "paragraflar": [
+    "Uzun kol daha çok güç verir, dar kokpitte ise dönmez. Kilitli kol yuvadan fırlamaz, kilitsiz olan daha çabuk takılır. Vince halatı her zaman saat yönünde sarın, parmakları tamburdan uzak tutun. İşi biten kolu cebine koyun; güvertede bırakılan kol ya ayağa ya denize gider."
+   ]
+  },
+  {
+   "baslik": "Donanımda sık yapılan hatalar",
+   "paragraflar": [
+    "Bunların çoğu ilk sert havada fark edilir."
+   ],
+   "liste": [
+    "Kalın halat daha sağlamdır diye makaraya sıkışan çap seçmek",
+    "Dyneema halatı sıradan düğümle bağlayıp kaymasına şaşırmak; kasa dikişi yapın",
+    "Kilidi arkadan plaka koymadan ahşap vidasıyla takmak",
+    "Islak ve tuzlu makarayı torbada bir kış bırakmak"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Mandarım esniyor, hangi halata geçmeliyim?",
+   "c": "Yüksek modüllü çekirdeği ve polyester kılıfı olan halat gezi teknesinde dengeli bir yükseltmedir. Stoperinizin çap aralığına ve kasnağın halata uygunluğuna bakın."
+  },
+  {
+   "s": "Cem kilit kayıyor, yaylar mı bitti?",
+   "c": "Önce halat çapını ve çenelerdeki aşınmayı kontrol edin. Dişler yuvarlanmışsa kilit değişir, halat kilidin alt sınırından inceyse sorun kilitte değildir."
+  },
+  {
+   "s": "Vinç kolları her vince uyar mı?",
+   "c": "Çoğu çağdaş vinç sekiz köşeli standart yuva kullanır. Eski vinçlerde farklı ölçü olabilir, yuvayı ölçün. Boy olarak 200 ve 250 mm civarı en yaygın iki seçenektir."
+  },
+  {
+   "s": "1x19 tel ile 7x19 tel arasında ne fark var?",
+   "c": "1x19 az esner ve sabit arma içindir. 7x19 çok ince telden oluşur, esnektir ve makaradan dönen ya da kıvrılan yerde kullanılır."
+  },
+  {
+   "s": "Kaç yılda bir halat değişmeli?",
+   "c": "Takvimden çok duruma bakılır: kılıf açılması, sertleşme, parlayan yanık ve çap değişimi yenileme işaretidir. Mandarı baş aşağı çevirmek aşınan yeri değiştirir, ömrü uzatır."
+  },
+  {
+   "s": "Optimist parçası başka dingiye uyar mı?",
+   "c": "Bazı genel donanım uyar, sınıf kuralına bağlı parçalar uymaz. Yarışacaksanız güncel sınıf kuralını kulübünüzden ya da ulusal federasyondan doğrulayın."
+  }
+ ],
+ "altlar": {
+  "baglanti-ve-montaj-elemanlari": {
+   "kisa": "Kilit, mapa, tel uçları ve 1x19 paslanmaz halat gibi arma bağlantıları. Direği ve yelkeni gövdeye bağlayan küçük parçalar.",
+   "giris": "Zincirin kuralı burada da geçerlidir: en zayıf halka bütün armanın dayanımıdır. Tel çapını, ucun kendisinden çıkan pim çapını ve pim yuvasını üç ayrı ölçü olarak not edin. Burgulu kilit burulmuş bağlantıyı düzeltir, omega biçimli olan yana açılan yüke yer bırakır, uzun kilit derin mapaya yetişir. Tel ucu sıkma ve pres işiyse uygun makine ister; elle kurulan uçta üreticinin sırasını izleyin. Pimleri mutlaka kopilyayla emniyete alın. Kopma yükü ile çalışma yükünü ayırt etmeden parçaları karşılaştırmayın, markalar farklı değeri öne çıkarabilir."
+  },
+  "cem-kilit": {
+   "kisa": "Yaylı iki çene arasında halatı tutan, yukarı çekince bırakan kilitler; açılı taban ve yönlendirici aksesuarlarıyla.",
+   "giris": "Bilyalı çene yük altında daha kolay açılır ve sürekli ayarlanan ıskotaya yakışır; sade burçlu olan küçük kumanda iplerinde yeter. Vida aralığı 27 ve 38 mm gibi ölçülerde standartlaşmıştır, eski delikleri kullanmak istiyorsanız önce bunu ölçün. Halat kilide yukarıdan ya da aşağıdan geliyorsa açılı taban takın, düz bakan çene yarı tutar. Üst köprü halatın kaçmasını önler ama hızlı çözmeyi biraz geciktirir. Kompozit çene hafif ve ucuzdur, metal çene kumlu halatta daha uzun dayanır. Yönlendirici göz, halatı her açıdan kilide sokar."
+  },
+  "dumen-donanimlari": {
+   "kisa": "Dingi ve küçük yelkenli için dümen iğnecikleri, yeke uzatmaları, mafsal ve dümen stoperi.",
+   "giris": "Dümen palasını taşıyan erkek ve dişi iğneciklerde pim çapı ile taban genişliği birlikte uymalıdır; biri kalın olursa dümen sıkışır, ince olursa titrer. Alt ve üst takım arasındaki mesafeyi teknenin aynasından ölçün. Stoper, tekne devrildiğinde dümenin yuvasından çıkıp gitmesini önler; ucuz ve unutulan bir parçadır. Yeke uzatmasında boy oturma yerinize, tutma yüzeyi ise ıslak eldivene göre seçilir. Kauçuk mafsal sessiz ve esnektir, metal mafsal daha kesin his verir. Teleskopik uzatma farklı boydaki ekibe uyar. Mafsalda ince çatlak görürseniz denize çıkmadan değiştirin."
+  },
+  "flok-arabalari": {
+   "kisa": "Ön yelken ıskotasının açısını ayarlayan raylı arabalar ve raylar; kayıcı ve bilyalı seçenekler.",
+   "giris": "Var olan rayınız belirleyicidir: T ya da I kesit, genişlik ve pim deliği aralığı uymadan araba yerine oturmaz. Pimli kayıcı araba basit ve sağlamdır, ayar için yükü almak gerekir. Bilyalı araba kokpitten palangayla, yük altında kaydırılabilir; sık trim yapan ve yarışan tekne bunu hisseder. Kompozit gövde hafiftir ve küçük teknede yeter, metal gövde büyük cenovanın yukarı çeken yükünü karşılar. Ray uçlarına stoper takmadan arabayı bırakmayın. Bilyalı tipte arabayı raydan çıkarırken montaj parçasını kullanın, yoksa bilyalar güverteye dağılır."
+  },
+  "guverte-aksesuarlari": {
+   "kisa": "Balon gönderi başlıkları, düşük sürtünmeli halkalar, direk oturağı, ıskota koruyucu ve yelken dikiş ipi gibi tamamlayıcılar.",
+   "giris": "Bu raf yelkenli güvertesindeki boşlukları doldurur, seçim de işe göre yapılır. Gönder başlığında boru iç çapını ve pimin hangi yönden açıldığını kontrol edin; tek elle açılabilen model kavançada hız kazandırır. Düşük sürtünmeli halka, küçük açı değişiminde makaranın işini hafif ve bozulmadan görür, 180° dönüşte ise makara daha iyidir. Şok kordonu ipi toplar, yük taşımaz. Direk tırmanma oturağında emniyet noktası ve kenar kayışları olmalı, ikinci bir mandarla yedekleyin. İnce mumlu dikiş ipi halat ucunu piyanlamak ve küçük yelken söküğü için her teknede bulunmalıdır."
+  },
+  "halat": {
+   "kisa": "Mandar, ıskota ve kontrol için örgü polyester ile yüksek performanslı halatlar; dingi ve yat çapları.",
+   "giris": "Mandarda az esneme, ıskotada elde rahat tutuş ararsınız. Bu yüzden aynı makaradan her işe halat kesmek kötü bir tasarruftur. Tüylü yüzeyli ıskota ıslak elde kaymaz, düz kılıf ise makaradan daha hızlı geçer. Dyneema tipi çekirdek mandarda belirgin fark yaratır, ancak vinçte ısınmayı ve düğümde kaymayı hesaba katmak gerekir. Çapı kilit ile makara sınırları içinde, rengi ise görevine göre seçin: her hattın ayrı renkte olması gece doğru halatı bulmanın en kolay yoludur. Metreyi keserken iki ucu bantlayıp bandın ortasından kesin."
+  },
+  "liftin-ve-kilifi": {
+   "kisa": "Çarmık ve ıstralya gerginliğini ayarlayan paslanmaz liftinler, norsmen ve göz uçlar ile koruyucu kılıflar.",
+   "giris": "Dört bilgi toplamadan liftin seçilmez: tel çapı, pim çapı, diş yönü ve ölçüsü, iki uçtaki bağlantı tipi. Pencereli açık gövde diş boyunu gösterir ve kontrolü kolaylaştırır, kapalı boru gövde düzgün görünür. Çarmık tabanı tek doğrultuda serbestse araya mafsallı parça konması, telin uç dibinde yorulmasını azaltır. Presli uç fabrikada ya da armacıda sıkılır, norsmen tipi uç ise elle kurulup yeniden kullanılabilen iç parçalarla çalışır. Plastik kılıf yelkeni ve parmağı kopilyadan korur, içinde tuz birikmesin diye yılda bir açılmalıdır."
+  },
+  "makara": {
+   "kisa": "Tekli, ikili, fiddle ve ayaklı bilyalı makaralar; seriler kasnak çapına ve yüke göre sıralanır.",
+   "giris": "Seri adındaki sayı çoğunlukla kasnak çapını milimetre olarak anlatır: 20 serisi dingi kontrol ipine, 55 ve 75 civarı küçük ve orta teknenin ıskotasına, daha büyüğü yata gider. Büyük kasnak halatı daha az kırar ve daha az sürtünür, ağırlığı ve yeri artar. Palanga kurarken arpalıklı ve kilitli modelin hangi uçta duracağını kâğıda çizin. Döner baş halatın yönüne uyar, sabit baş burulmayı engeller; ayarlanabilir olan ikisini de yapar. Güverte ayağı olanı cıvatayla bağlayın. Taban yayı makarayı dik tutar, böylece boşta kalan halat güverteyi dövmez."
+  },
+  "optimist": {
+   "kisa": "Optimist sınıfı çocuk teknesi için yelken numarası, kürek ve küçük donanım parçaları.",
+   "giris": "Çocuğun teknesinde parça seçerken üç şey sorulur: sınıf kuralına uygun mu, küçük elle kullanılabiliyor mu, kaybolunca kolay yenileniyor mu? Yelken numarasında rakam boyu, aralığı ve yerleşimi yarış kuralıyla belirlenir; yapıştırmadan önce yelkeni düz ve kuru zemine serin, kurşun kalemle işaretleyin. Kürek hem güvenlik hem kontrol listesi malzemesidir, bir iple tekneye bağlanmalı. Antrenman için dayanıklı, yarış için hafif parça tercih edilir, iki takım tutmak ana donanımı korur. Kulüp antrenörünün önerdiği düzeni öğrenmek yanlış alışverişi baştan önler."
+  },
+  "stoper-ve-kilit": {
+   "kisa": "Halatı yük altında sabitleyen V kilitler ve stoperler. Mandar, camadan ve kontrol hatlarını vinci meşgul etmeden tutar.",
+   "giris": "V kilidin hareketli parçası yoktur: halat dişli yarığa bastırılınca sıkışır. Hafiftir, ucuzdur ve küçük teknede yıllarca sorunsuz çalışır, fakat ağır yükte halatı ezer. Kollu stoper büyük yükü tutar, çap aralığı dardır ve halat inceldiğinde kaymaya başlar. Halatı yük altında sık ayarlıyorsanız cem kilit daha uygundur. Montaj yönü önemlidir, üzerindeki ok yükün geldiği tarafı gösterir. Gönderme açısı düz olmalı, yandan gelen halat yalnız bir çeneyi yer. Kilidin altındaki güverteyi plaka ile destekleyin. Kaygan yeni halatta kısa süreli kayma, kılıf yerleşince azalabilir."
+  },
+  "vinc-kolu": {
+   "kisa": "Yelken vinçlerini çeviren kısa, uzun ve suda batmayan kollar ile cep ve tutucular.",
+   "giris": "Kısa kol dar kokpitte döner ve hızlıdır, uzun kol aynı yükü daha az kuvvetle doldurur. Çoğu gezi teknesinde birer tane bulundurmak en pratik düzendir. Kilitli uç kolun yuvadan çıkmasını engeller, direk dibinde ve yatık seyirde bunu isteyin. Batmaz model denize düşünce kurtarılır, dövme alüminyum ya da paslanmaz olan ise ağır yükte daha az esner. Çift tutamaklı sap iki elle güç vermeye yarar. Bilyalı tutamak avuç yanmasını azaltır. Cebi, dümencinin eğilmeden uzandığı ama ıskotanın takılmadığı bir yere takın; dibindeki su deliği tıkanmasın."
+  }
+ }
+}

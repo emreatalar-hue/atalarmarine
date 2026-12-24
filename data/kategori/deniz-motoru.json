@@ -1,0 +1,144 @@
+{
+ "h1": "Deniz Motorları: Benzinli, Elektrikli ve Trolling",
+ "title": "Deniz Motoru Seçimi: Benzinli, Elektrikli, Trolling",
+ "description": "Dıştan takma deniz motorlarını güç, ağırlık, şaft boyu ve bakım ihtiyacıyla karşılaştırın. Teknenize uyan benzinli ya da elektrikli motoru bulun.",
+ "giris": [
+  "Aynı tekneye takılan iki motordan biri keyif, öteki dert olabilir. Fark çoğu zaman markada değil; ayna yüksekliğine uymayan şaftta, teknenin taşıyamadığı ağırlıkta ya da hiç kullanılmayacak beygirdedir.",
+  "Burada botla demir yerinden kıyıya çıkanın 2-3 beygirlik motoru da var, konsollu teknenin yüzlerce beygirlik motoru da. Yanlarında sessiz seyir isteyenler için elektrikli motorlar, balığın üstünde kıpırdamadan durmak isteyenler için trolling motorlar yer alıyor.",
+  "Honda, Yamaha, Tohatsu, Parsun ve Suzuki dıştan takma motorlarda fiyat, teklif üzerinden verilir. Ürün sayfasından teklif isterken teknenizin boyunu, ayna yüksekliğini ve uygunluk plakasındaki azami gücü yazarsanız doğru modele daha çabuk varırız."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Benzinli, elektrikli, trolling ve içten takma dizel",
+   "aciklama": "Dört tip de tekneyi yürütür ama güçlü oldukları yer ayrıdır.",
+   "sutunlar": ["Tip", "En iyi olduğu iş", "Menzil", "Ses ve koku", "Bakım"],
+   "satirlar": [
+    ["Benzinli dıştan takma", "Hız, yük, uzun yol", "Depo kadar, yakıtı her yerde bulunur", "Ses, egzoz ve yakıt kokusu vardır", "Yağ, filtre, buji, impeller, tutya"],
+    ["Elektrikli dıştan takma", "Botla kıyı ulaşımı, sakin koy, göl", "Batarya ve hıza bağlı, hızlandıkça çabuk düşer", "Çok sessiz, egzozsuz", "Tutya, pervane, bağlantı temizliği"],
+    ["Trolling motor", "Balık avında yavaş ilerleme ve yer tutma", "Akü kapasitesi kadar", "Çok sessiz", "Pervane mili, bağlantılar, akü bakımı"],
+    ["İçten takma dizel", "Yelkenli ve gezi teknesinde uzun çalışma", "Uzun, yakıt tüketimi düşük devirde ölçülü", "Makine dairesinde izolasyon ister", "Yağ, filtreler, impeller, şaft ve takozlar"]
+   ],
+   "not": "Trolling motorun gücü beygirle değil itme kuvvetiyle (lb) verilir, bu yüzden beygir değerleriyle doğrudan kıyaslanmaz."
+  },
+  {
+   "baslik": "Güç arttıkça ağırlık nasıl değişir?",
+   "aciklama": "Kuru ağırlıklar mağazamızdaki model verilerinden derlenmiştir. Kıçta taşınacak yükü ve motoru elle söküp takıp takamayacağınızı buradan okuyabilirsiniz.",
+   "sutunlar": ["Güç", "4 zamanlı", "2 zamanlı", "Tipik kullanım"],
+   "satirlar": [
+    ["2-3,5 hp", "13-19 kg", "12-13 kg", "Küçük servis botu, elde taşınır"],
+    ["4-6 hp", "23-37 kg", "20 kg dolayı", "3 metreye yakın bot, küçük sandal"],
+    ["8-10 hp", "37-48 kg", "26-41 kg", "Yüklü bot, balıkçı kayığı"],
+    ["15-20 hp", "43-61 kg", "41 kg dolayı", "Kayma isteyen bot, iki kişiyle taşınır"],
+    ["25-30 hp", "56-106 kg", "51 kg dolayı", "Açık tekne, sabit montaj"],
+    ["40-60 hp", "91-117 kg", "72 kg dolayı", "Konsollu küçük tekne"],
+    ["70-100 hp", "119-185 kg", "Seçeneklerde yok", "5-6 metre sınıfı fiber tekne"]
+   ],
+   "not": "Aralıklar şaft boyu, marş ve trim donanımına göre değişir. Yağ, yakıt ve akü ağırlığı dahil değildir. Uygun güç için teknenin üretici sınırı esastır."
+  },
+  {
+   "baslik": "Kısa şaft mı, uzun şaft mı?",
+   "aciklama": "Şaftı teknenin boyu değil, motorun asıldığı aynanın yüksekliği belirler. Mezurayı aynanın üst kenarından, orta hatta, gövdenin altına dik indirin.",
+   "sutunlar": ["Şaft sınıfı", "Yaklaşık ayna yüksekliği", "Sık görüldüğü yer", "Yanlış seçilirse"],
+   "satirlar": [
+    ["Kısa (S)", "38 cm, 15 inç", "Şişme bot, alçak aynalı sandal", "Yüksek aynada pervane hava alır, motor boşa döner"],
+    ["Uzun (L)", "51 cm, 20 inç", "Çoğu fiber tekne", "Alçak aynada kuyruk derine iner, sürtünme ve serpinti artar"],
+    ["Ekstra uzun (X)", "64 cm, 25 inç", "Yüksek aynalı ve büyük tekneler", "Uygun olmayan yükseklikte yol tutuş bozulur"],
+    ["Ultra uzun (XX)", "76 cm, 30 inç", "Derin gövdeli, çok motorlu tekneler", "Seçim tekne üreticisinin değerine göre yapılmalıdır"]
+   ],
+   "not": "Benzinli motorda şaft, bağlantı yerinden antikavitasyon plakasına kadar ölçülür. Bazı elektrikli motorlarda ölçü pervane merkezine kadar verilir, iki rakamı doğrudan karşılaştırmayın."
+  },
+  {
+   "baslik": "2 zamanlı ile 4 zamanlı motor arasındaki fark",
+   "aciklama": "İki tip de mağazada bulunuyor. Karar, motoru ne kadar çok çalıştıracağınıza bağlıdır.",
+   "sutunlar": ["Ölçüt", "2 zamanlı", "4 zamanlı"],
+   "satirlar": [
+    ["Ağırlık", "Aynı güçte genellikle daha hafif", "Daha ağır"],
+    ["Yağ", "Yakıta karışır, sürekli eksilir", "Karterde durur, belirli aralıkla değişir"],
+    ["Yakıt tüketimi", "Daha yüksek", "Daha düşük"],
+    ["Ses ve egzoz", "Daha gürültülü, dumanlı olabilir", "Daha sessiz ve temiz"],
+    ["Taşırken yatırma", "Daha az kısıtlı", "Yağ kaçmaması için kılavuzdaki yöne uyulur"]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Kaç beygir gerekir?",
+   "paragraflar": [
+    "Başlangıç noktası teknenin uygunluk plakasıdır. Orada yazan azami güç bir hedef değil, sınırdır. Çoğu tekne bu sınırın biraz altında dengeli çalışır, çok düşük güç ise motoru sürekli tam gazda tutar.",
+    "Yalnızca yol alacaksanız düşük güç yeter. Tekneyi yüküyle birlikte kaymaya kaldırmak istiyorsanız güç ihtiyacı birden artar. Ailece ve dolu depoyla çıkıyorsanız hesabı boş tekneye göre yapmayın."
+   ]
+  },
+  {
+   "baslik": "Elektrikli motorda süre nasıl hesaplanır?",
+   "paragraflar": [
+    "Basit bir bölme işlemi yeter: bataryanın watt saat değeri, o anda çekilen watt değerine bölünür. 1.200 Wh batarya 400 W çekişte yaklaşık 3 saat, 1.000 W çekişte yaklaşık 1 saat 10 dakika verir.",
+    "Gazı kısmak menzili şaşırtıcı biçimde uzatır, çünkü su direnci hızla birlikte dik yükselir. Rüzgârlı bir dönüş için kapasitenin en az üçte birini ayırın."
+   ]
+  },
+  {
+   "baslik": "Yekeli mi, uzaktan kumandalı mı?",
+   "paragraflar": [
+    "Yekeli motorda dümen ve gaz aynı koldadır. Bot ve küçük sandal için sade, hafif ve ucuz çözümdür. Konsollu teknede direksiyon sistemi, kumanda kolu ve telleri gerekir, bunların uyumunu motorla birlikte planlayın.",
+    "İpli çalıştırma küçük motorda akü derdini ortadan kaldırır. Güç büyüdükçe marşlı seçenek hem kolaylık hem güvenlik sağlar."
+   ]
+  },
+  {
+   "baslik": "Montaj ve ilk çalıştırma",
+   "paragraflar": [
+    "Motor aynanın ortasına oturmalı, antikavitasyon plakası gövde altıyla yaklaşık aynı hizada olmalıdır. V gövdelerde biraz yukarısı daha iyi sonuç verebilir, ancak soğutma suyu akışı hiçbir yükseklikte zayıflamamalıdır."
+   ],
+   "liste": [
+    "Mengeneli küçük motorda kelebekleri sıktıktan sonra emniyet halatını mutlaka bağlayın.",
+    "Rodaj devrini ve süresini motorun kılavuzundan uygulayın.",
+    "Tam gazda ulaşılan devir, üreticinin verdiği aralıkta değilse pervane hatvesini gözden geçirin.",
+    "Acil durdurma kordonunu her seyirde takın."
+   ]
+  },
+  {
+   "baslik": "Bakım takvimi",
+   "paragraflar": [
+    "Tuzlu sudan sonra soğutma devresini tatlı suyla yıkamak en ucuz bakımdır. Süreler motordan motora değişir, aşağıdakileri kılavuzdaki saatlerle eşleştirin."
+   ],
+   "liste": [
+    "Her çıkıştan sonra: tatlı su yıkaması, pervanede misina kontrolü.",
+    "Sezon içinde: tutya, yakıt filtresi ve şanzıman yağının rengi.",
+    "Yılda bir: motor yağı ve filtresi, buji, impeller kontrolü.",
+    "Kışa girerken: yakıt sisteminin korunması, akünün sökülüp şarjda tutulması."
+   ]
+  },
+  {
+   "baslik": "Belge ve kayıt konusunda kısa not",
+   "paragraflar": [
+    "Yürürlükteki yönetmeliğe göre makine gücü on beygirden düşük özel tekneleri kullananlardan amatör denizci belgesi istenmez. On beygir ve üzerinde, teknenin boyuna göre ADB 10 ya da ADB 24 aranır.",
+    "Kayıt yükümlülüğü ve istisnaları ayrı bir konudur. Kurallar değişebildiği için motoru almadan önce bağlı olduğunuz liman başkanlığından güncel bilgiyi alın."
+   ]
+  }
+ ],
+ "sss": [
+  {"s": "Benzinli motorlarda neden fiyat görünmüyor?", "c": "Honda, Yamaha, Tohatsu, Parsun ve Suzuki dıştan takma motorlar teklifle satılır. Ürün sayfasındaki teklif düğmesinden, WhatsApp'tan ya da telefonla güncel fiyatı ve teslim bilgisini alabilirsiniz."},
+  {"s": "Uzun şaft motoru alçak aynalı bota takabilir miyim?", "c": "Önerilmez. Kuyruk gereğinden derine iner, sürtünme artar, sığ suda dibe vurma riski büyür. Yükseltici braket bazı durumlarda çözüm olur ama ağırlığı da yukarı taşır."},
+  {"s": "Elektrikli motorun gücünü beygire nasıl çeviririm?", "c": "1 kW yaklaşık 1,36 beygirdir. Üreticiler ayrıca elektrikli motorun düşük hızdaki itişini küçük benzinli motorlarla kıyaslar. Bu kıyas yavaş seyir içindir, aynı son hızı vereceği anlamına gelmez."},
+  {"s": "Trolling motor teknenin tek motoru olabilir mi?", "c": "Küçük sandalda, göl gibi korunaklı suda olabilir. Akıntılı ve rüzgâra açık denizde ana motorun yanında yardımcı olarak düşünülmelidir."},
+  {"s": "İki zamanlı motorda yağ oranı kaçtır?", "c": "Tek bir oran yoktur. Motorun kılavuzundaki oranı ve TC-W3 sınıfı deniz tipi iki zamanlı yağı kullanın. Rodaj döneminde oran farklı olabilir."},
+  {"s": "Motoru yatırarak taşıyabilir miyim?", "c": "Küçük motorların çoğu yatırılabilir ama dört zamanlılarda hangi yanın altta kalacağı önemlidir. Kılavuzda gösterilen yönü izleyin, önce soğutma suyunun boşalmasını bekleyin."},
+  {"s": "Teklif isterken hangi bilgiyi vermeliyim?", "c": "Tekne tipi ve boyu, ayna yüksekliği, plakadaki azami güç, kumandanın yeke mi konsol mu olacağı ve varsa eski motorun modeli yeterlidir."}
+ ],
+ "altlar": {
+  "trolling": {
+   "kisa": "Balık avında tekneyi sessizce yürüten ve yerinde tutan akülü motorlar. Kıyı ve göl balıkçıları için.",
+   "giris": "Trolling motorda ölçü itme kuvvetidir. Minn Kota'nın önerisi, dolu teknenin her 100 lb ağırlığına en az 2 lb itiş düşmesidir. Bu, 900 kiloluk tekne için yaklaşık 40 lb eder. Rüzgâr ve akıntı varsa bir üst sınıfa geçmek gerekir. Kıçtan yekeli modeller sandal ve bota kolay takılır, pruvaya monte edilenler tekneyi iterek değil çekerek yürütür ve yönü daha iyi tutar. Tuzlu suda deniz kullanımına uygun seriyi seçin. Şaft boyu, pervaneyi dalgada bile suyun altında tutacak kadar uzun olmalıdır."
+  },
+  "batarya-aksesuar": {
+   "kisa": "Elektrikli motorlar için batarya, şarj cihazı, yeke ve gaz kolu ile taşıma çantaları.",
+   "giris": "Elektrikli motorun aksesuarı marka ve seriye bağlıdır, bu yüzden önce motorun tam model adını bulun. Yedek batarya menzili ikiye katlar ama yanında taşınacak bir ağırlık daha demektir. Şarj cihazlarında üç yol vardır: marinada şebekeden standart ya da hızlı şarj, teknede 12 V sistemden şarj ve güneş panelinden şarj. Teknede sık geceleyen için ikinci ve üçüncü yol, günübirlik çıkan için standart cihaz mantıklıdır. Yeke ve gaz kolu ise kumandanın nereden yapılacağına göre seçilir, konsollu düzende uzaktan gaz kolu gerekir."
+  },
+  "elektrikli": {
+   "kisa": "Sessiz ve egzozsuz dıştan takma motorlar. Servis botu, göl teknesi ve küçük yelkenli sahipleri için.",
+   "giris": "Bataryası motorun üstünde gelen modeller parça parça taşınır, bot sahibi için en pratik düzen budur. Harici bataryayla çalışan modellerde kapasiteyi siz belirlersiniz ama kablo, sigorta ve sabitleme işi doğar. Güç sınıfını seçerken botun boyunu ve en sık yaptığınız mesafeyi düşünün: kıyıya gidip gelmek için küçük bir motor bol bol yeter, rüzgâra karşı uzun yol için kapasite güçten daha değerlidir. Bazı modeller yelken altında pervaneden bataryayı doldurabilir. Şaft boyunu benzinli motor ölçüsüyle karıştırmayın, üreticinin ayna yüksekliği tablosuna bakın."
+  },
+  "benzinli": {
+   "kisa": "2 beygirden yüzlerce beygire kadar benzinli dıştan takma motorlar ve dizel seçenekler. Hız, yük ve menzil isteyenler için.",
+   "giris": "Yakıtını her limanda bulabildiğiniz, yükle ve mesafeyle başa çıkan motorlar bu grupta. Elle taşınacaksa 6 beygire kadar olan ipli ve yekeli modellere bakın. 8-20 beygir arası, yüklü botu ve balıkçı kayığını rahat yürütür ama ağırlığı nedeniyle söküp takmak iki kişi ister. Daha yukarısı sabit montaj, akü, harici depo ve çoğunlukla direksiyon sistemi demektir. İki model arasında kaldığınızda aynı bloktan üretilen farklı güçlerin ağırlığını karşılaştırın, ağırlık aynıysa üst güç tekneyi daha düşük devirde yürütür. Üst sınır her zaman teknenin plakasıdır."
+  }
+ }
+}

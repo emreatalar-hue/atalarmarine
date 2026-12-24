@@ -1,0 +1,129 @@
+{
+ "h1": "Su Altı Scooter ve Yüzme Destekleyiciler",
+ "title": "Su Altı Scooter Modelleri ve Karşılaştırma Rehberi",
+ "description": "Elde tutulan su altı scooter, elektrikli yüzme tahtası ve dalış tipi modelleri hız, derinlik, ağırlık ve batarya üzerinden karşılaştırın.",
+ "giris": [
+  "Palet vurmadan bir koyun öbür ucuna geçmek ya da şnorkelle resif boyunca yorulmadan gezmek için küçük bir pervane yeter. Su altı scooter tam olarak bunu yapar: bataryadan beslenen motor pervaneyi çevirir, siz tutamaklardan yön verirsiniz.",
+  "Bu sayfada üç ayrı iş için üretilmiş cihazlar bir arada duruyor. Birkaç kiloluk elde tutulan modeller tatil çantasına girer. Elektrikli yüzme tahtaları su üstünde kalır, çocukların ve yüzmede zorlananların işini kolaylaştırır. Alüminyum gövdeli dalış scooterları ise tüplü dalgıç içindir ve bataryasıyla birlikte 20 kilonun üzerine çıkabilir.",
+  "Hangisinin size uyduğunu en yüksek hız değil, nerede ve kiminle kullanacağınız belirler. Aşağıdaki tablolar bu ayrımı netleştirmek için hazırlandı."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Hangi tip kime uygun?",
+   "aciklama": "Üç ana tip arasındaki fark yalnız güç değil; suda durdukları yer ve istedikleri deneyim de farklıdır.",
+   "sutunlar": ["Tip", "Nerede çalışır", "Taşıma", "Kime uygun", "Zayıf yanı"],
+   "satirlar": [
+    ["Elektrikli yüzme tahtası", "Su yüzeyi, havuz ve sakin koy", "Tek elle taşınır", "Yüzmeyi destekleyecek bir araç arayanlar, aileler", "Dalmak için yapılmamıştır"],
+    ["Elde tutulan, giriş sınıfı", "Yüzey ve sığ su", "3-4 kg dolayında, sırt çantasına girer", "Şnorkelle gezenler, ilk kez deneyenler", "Akıntıda gücü çabuk tükenir"],
+    ["Elde tutulan, güçlü sınıf", "Yüzeyden, modelin izin verdiği derinliğe kadar", "Çantayla kolay taşınır", "Serbest dalış, su altı çekimi, sık kullanım", "Yüksek hızda batarya hızlı boşalır"],
+    ["Dalış scooterı", "Tüplü dalış, uzun mesafe", "Bataryayla 20-25 kg, taşıması iş ister", "Eğitimli dalgıçlar", "Yüzme ve tatil kullanımı için gereğinden büyük"]
+   ],
+   "not": "Derinlik sınırı her modelde ayrıdır. Ürün sayfasındaki değeri aşmayın."
+  },
+  {
+   "baslik": "Hız değerleri suda ne anlama gelir?",
+   "aciklama": "Üreticiler hızı çoğunlukla saniyede metre olarak yazar. Tablo, 500 metrelik yolun durgun suda ve karşıdan saniyede 0,5 metre akıntı varken kaç dakika süreceğini gösterir.",
+   "sutunlar": ["Cihaz hızı", "Saatte", "500 m, durgun su", "500 m, karşı akıntı"],
+   "satirlar": [
+    ["1,0 m/s", "3,6 km", "Yaklaşık 8,5 dakika", "Yaklaşık 17 dakika"],
+    ["1,5 m/s", "5,4 km", "Yaklaşık 5,5 dakika", "Yaklaşık 8,5 dakika"],
+    ["2,0 m/s", "7,2 km", "Yaklaşık 4 dakika", "Yaklaşık 5,5 dakika"],
+    ["2,5 m/s", "9,0 km", "Yaklaşık 3,5 dakika", "Yaklaşık 4 dakika"]
+   ],
+   "not": "Süreler hesapla bulunmuştur. Giysi, takılı kamera, vücut duruşu ve dalga gerçek hızı düşürür."
+  },
+  {
+   "baslik": "Batarya kapasitesi ve uçak yolculuğu",
+   "aciklama": "Cihazı tatile götürecekseniz kapasite, süre kadar taşıma kuralı için de önemlidir. Watt saat (Wh) değeri bataryanın üzerinde yazar.",
+   "sutunlar": ["Batarya", "Pratikteki karşılığı", "Uçakta genel kural"],
+   "satirlar": [
+    ["100 Wh ve altı", "Hafif cihaz, kısa seanslar", "Yolcu beraberinde kabul edilir, yedek batarya kabinde taşınır"],
+    ["100-160 Wh arası", "Daha uzun kullanım, orta ve üst sınıf", "Havayolunun önceden onayı gerekir"],
+    ["160 Wh üzeri", "Dalış scooterı sınıfı", "Yolcu bagajında taşınmaz, kargo koşulları geçerlidir"]
+   ],
+   "not": "Son söz havayolunundur. Bilet almadan önce batarya etiketinin fotoğrafıyla teyit isteyin."
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Su altı scooter ne işe yarar?",
+   "paragraflar": [
+    "En büyük kazancı nefestir. Bacakları çalıştırmayan bir yüzücü daha az oksijen harcar, daha sakin kalır ve çevresine daha çok bakar. Aynı süre içinde daha geniş bir alan gezilir, dönüş yolu da gözde büyümez.",
+    "Bir can kurtarma aracı ya da can yeleği değildir. Batarya bittiğinde kıyıya yüzerek dönebileceğiniz mesafede kalmanız gerekir."
+   ]
+  },
+  {
+   "baslik": "Nasıl çalışır, neden iki pervaneli olanlar var?",
+   "paragraflar": [
+    "Suya dayanıklı gövdenin içindeki elektrik motoru, koruma kafesinin arkasındaki pervaneyi döndürür. Tetiği bırakınca motor durur. Çoğu modelde yanlışlıkla çalışmayı önlemek için çift tuş ya da kilit bulunur.",
+    "Tek pervaneli gövde dar olur ve suyu gövdenizin altına doğru iter. Çift pervaneli gövde daha geniştir, iki elle tutulur ve itişi iki yana dağıttığı için düz gitmesi kolaydır. Kamera bağlayacaksanız geniş gövde daha rahat bir platform sunar."
+   ]
+  },
+  {
+   "baslik": "Seçerken sırayla neye bakılır?",
+   "paragraflar": [
+    "Önce kullanım yerini, sonra süreyi, en son hızı düşünün. Ters sırayla seçilen cihaz genellikle ya fazla ağır ya da fazla kısa ömürlü çıkar."
+   ],
+   "liste": [
+    "Derinlik: Yalnız yüzeyde yüzecekseniz derinlik için para ödemeyin. Serbest dalış yapıyorsanız kendi sınırınızın üzerinde pay bırakın.",
+    "Süre: Kutudaki en uzun süre düşük kademe ve aralıklı kullanım içindir. Sürekli yüksek hız değerini ayrıca kontrol edin.",
+    "Batarya yapısı: Çıkarılabilen batarya, yedek alıp günü uzatmanızı sağlar. Gömülü bataryada şarj süresini beklersiniz.",
+    "Yüzerlik: Elden kaçan cihazın yüzeye çıkması mı, asılı kalması mı istendiğine karar verin.",
+    "Kullanıcı yaşı: Üreticinin yaş ve gözetim koşulunu ürün sayfasından okuyun."
+   ]
+  },
+  {
+   "baslik": "Güvenli kullanım",
+   "paragraflar": [
+    "Scooter sizi yukarı da hızlı çeker. Tüplü dalışta kontrolsüz yükselme ciddi yaralanmaya yol açabilir, bu yüzden cihazı ilk kez sığ suda ve eğitmenle deneyin. Serbest dalışta da hız, kulak eşitlemenizden önde gitmemelidir."
+   ],
+   "liste": [
+    "Bataryanın yarısı bitmeden dönüşe geçin, akıntı varsa daha erken dönün.",
+    "Uzun saç, ip ve sarkan kordonları pervaneden uzak tutun.",
+    "Yüzeyde bir şamandıra çekin, tekne trafiği olan yere girmeyin.",
+    "Yalnız çıkmayın, çocukları kol mesafesinde izleyin."
+   ]
+  },
+  {
+   "baslik": "Bakım ve saklama",
+   "paragraflar": [
+    "Her deniz kullanımından sonra cihazı tatlı suya batırıp birkaç saniye düşük kademede çalıştırın, sonra gölgede kurutun. Pervaneye sarılmış misina ya da yosun varsa bataryayı ayırmadan elinizi uzatmayın.",
+    "Batarya yuvasının contasını her takışta silin. Tek bir kum tanesi su almaya yeter. Kış için bataryayı boş ya da tam dolu değil, yarı dolu ve serin yerde bekletin, birkaç ayda bir kontrol edin."
+   ]
+  },
+  {
+   "baslik": "Sık yapılan hatalar",
+   "paragraflar": [
+    "İade ve arıza konuşmalarının çoğu aynı birkaç alışkanlığa dayanır."
+   ],
+   "liste": [
+    "Tuzlu cihazı çantada bırakmak: Şarj uçları kısa sürede oksitlenir.",
+    "Islak yuvaya batarya takmak ya da ıslak bataryayı şarja koymak.",
+    "Çocuk için en hızlı modeli almak: Kontrol edilemeyen itiş eğlenceyi korkuya çevirir.",
+    "Güneş altındaki araçta batarya unutmak."
+   ]
+  }
+ ],
+ "sss": [
+  {"s": "Yüzme bilmeyen biri su altı scooter kullanabilir mi?", "c": "Kullanmamalıdır. Cihaz yüzmeyi kolaylaştırır ama kişiyi su üstünde tutma garantisi vermez. Yüzmesi zayıf olanlar boyunu aşmayan suda, uygun can yeleği ve gözetimle yüzme tahtası tipini deneyebilir."},
+  {"s": "Kutuda yazan süreye neden ulaşamıyorum?", "c": "Azami süre düşük hız kademesinde ve dur kalk kullanımda ölçülür. Akıntıya karşı, yüksek kademede ya da soğuk suda süre belirgin biçimde kısalır."},
+  {"s": "Tüplü dalışta elde tutulan küçük model yeterli olur mu?", "c": "Derinlik sınırına uyulduğu sürece kısa dalışlarda iş görür. Tüp ve ekipman direnci arttırdığı için hız düşer. Uzun mesafe ve akıntılı bölge için dalış scooterı daha doğru seçimdir."},
+  {"s": "Yedek batarya almak mantıklı mı?", "c": "Tekneyle günü birlik çıkıyor ya da cihazı birkaç kişi paylaşıyorsanız evet. Bataryanın cihazdan çıkarılabildiğini ve yedeğin model adıyla birebir uyduğunu kontrol edin."},
+  {"s": "Havuzda kullanmak zarar verir mi?", "c": "Üretici havuz kullanımına izin veriyorsa sorun olmaz. Klorlu sudan sonra da tatlı suyla durulayın ve contaları kurulayın."},
+  {"s": "Aksiyon kamerası takılabilir mi?", "c": "Birçok elde tutulan modelde kamera yuvası ya da ayrı satılan bir platform vardır. Ürün sayfasında bağlantının kutuya dahil olup olmadığını kontrol edin."}
+ ],
+ "altlar": {
+  "batarya-aksesuar": {
+   "kisa": "Su altı scooterlar için yedek batarya, çanta ve taşıma aksesuarları. Günü tek şarjla sınırlamak istemeyenler için.",
+   "giris": "Yedek batarya alırken kapasiteden önce uyuma bakılır: yuva, uç ve yazılım modele özeldir, aynı markanın iki cihazı bile birbirinin bataryasını kabul etmeyebilir. Bu nedenle cihazın etiketindeki model adını ürün adıyla karşılaştırın. Tek kullanıcı için bir yedek çoğu gün yeter, cihazı ailece paylaşıyorsanız ikinci bir şarj aleti beklemeyi azaltır. Taşıma çantası bataryayı darbeden korur ama kurutma yerine geçmez, cihazı çantaya kuru koyun. Uçağa binecekseniz yedeğin watt saat değerini önceden havayoluna sorun."
+  },
+  "yuzme-destekleyici": {
+   "kisa": "Yüzeyde kalan elektrikli yüzme tahtaları. Havuzda ve sakin koyda yorulmadan yüzmek isteyenler ile aileler için.",
+   "giris": "Yüzme tahtası, göğüs ya da kol altına alınan ve sizi su yüzeyinde ileri iten hafif bir araçtır. Su altı scooterdan farkı yüzerliğidir: dalmanıza değil, üstte kalmanıza yardım eder. Bu yüzden derinlik değeri yerine itme gücüne, kademe sayısına ve sürekli çalışma süresine bakılır. Çocuk kullanacaksa en düşük kademenin yumuşak olması, yetişkin kullanacaksa itişin vücut ağırlığını taşıyacak kadar güçlü olması önemlidir. Dalgalı denizde tutması zorlaşır, asıl yeri havuz ve korunaklı koydur. Can yeleği yerine geçmez."
+  },
+  "scooter": {
+   "kisa": "Şnorkelle gezintiden tüplü dalışa kadar pervaneli su altı scooterları. Hem yüzeyde hem su altında ilerlemek isteyenler için.",
+   "giris": "Bu gruptaki cihazları ayıran ilk çizgi derinliktir. Giriş sınıfı sığ suda ve şnorkelle gezerken rahattır, güçlü elde tutulan modeller serbest dalış ve çekim için daha fazla hız kademesi sunar. Dalış scooterı ise gövdesi ve bataryasıyla ayrı bir sınıftır, dalgıç onu tutmaz, kayışla arkasına bağlanır. Seçim yaparken en çok gideceğiniz derinliği, tek seferde suda kalacağınız süreyi ve cihazı kıyıya kaç metre taşıyacağınızı yazın. Bu üç satır çoğu zaman seçeneği bire ya da ikiye indirir."
+  }
+ }
+}

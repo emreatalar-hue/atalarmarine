@@ -1,0 +1,130 @@
+{
+ "h1": "Şişme Botlar ve Bot Ekipmanı",
+ "title": "Şişme Bot Seçimi: Ahşap, Alüminyum, Şişme Taban",
+ "description": "Şişme botlarda taban tipi, boy, kumaş ve motor gücünü tablolarla karşılaştırın. Servis botu ya da balık için doğru botu ve ekipmanını seçin.",
+ "giris": [
+  "Botun karakteri tabanında gizlidir. İki botun hortumu, boyu, rengi aynı olabilir; biri dalgada kaskatı durur, öteki ayağınızın altında esner. Bu yüzden seçime renkten ya da boydan değil, tabandan başlamak gerekir.",
+  "İkinci soru botun nerede duracağıdır. Güvertede söndürülüp ambara girecekse hafif ve katlanan bir taban işinizi görür. Mataforada asılı duracak ya da her gün motorla yol yapacaksa sert taban ağırlığını hak eder.",
+  "Aşağıda taban tiplerini, boya göre taşıma ve motor sınırlarını, son olarak da iki yaygın kumaşı yan yana koyduk. Pompa, kürek, tamir seti ve taşıma tekerleği gibi ekipman da aynı sayfadan seçilebilir."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Ahşap, alüminyum, şişme ve katlanır taban",
+   "aciklama": "Sertlik arttıkça yol tutuş iyileşir, ama ağırlık ve kurulum süresi de artar.",
+   "sutunlar": ["Taban", "Suda davranışı", "Ağırlık ve kurulum", "Bakım", "En uygun kullanım"],
+   "satirlar": [
+    ["Katlanır, çıtalı", "Esner, motorla yavaş yol alır", "En hafiflerden, rulo olup kaldırılır", "Çıta aralarındaki kum temizlenir", "Yelkenlide kıyıya çıkış, kürek"],
+    ["Şişme taban", "İyi şişirildiğinde sert, yük ve hız artınca esner", "Hafif, birkaç dakikada hazır", "Basınç takibi ve delinmeye dikkat", "Sık sökülüp takılan servis botu"],
+    ["Ahşap", "Sert ve dolu hissettirir", "Ağır, parçalar sırayla oturtulur", "Vernik ve kenarlar kontrol edilir, ıslak saklanmaz", "Balık avı, bütçesi sınırlı sabit kullanım"],
+    ["Parçalı alüminyum döşeme", "Sert, yük taşır", "Ahşaba göre neme dayanıklı, kurulumu zaman alır", "Kilit profilleri ve tuz temizliği", "Motorla sık kullanım, dalış ekipmanı"],
+    ["Tek parça alüminyum gövde", "V kesitli, dalgayı keser, yönünü tutar", "Taban katlanmaz, hortumlar söner", "Boya çizikleri ve tutya durumu", "Matafora, günlük motorlu ulaşım"]
+   ],
+   "not": "Alüminyum tabanlı adı iki ayrı yapı için kullanılır. Güvertede katlayıp saklayacaksanız ürünün parçalı döşeme mi, tek parça gövde mi olduğunu ürün sayfasından okuyun."
+  },
+  {
+   "baslik": "Boya göre taşıma ve motor sınırı",
+   "aciklama": "Değerler mağazamızdaki tek parça alüminyum gövdeli botların kaynak verilerinden alınmıştır ve sınıflar arasında fikir verir.",
+   "sutunlar": ["Bot boyu", "Boş ağırlık", "Kişi", "Azami yük", "Azami motor"],
+   "satirlar": [
+    ["2,2-2,4 m", "30-33 kg", "3", "296 kg", "5-6 hp"],
+    ["2,6 m", "31 kg", "3", "340 kg", "6 hp"],
+    ["2,9 m", "39 kg", "4", "375 kg", "10 hp"],
+    ["3,1 m", "50 kg", "5+1", "585 kg", "15 hp"]
+   ],
+   "not": "Ahşap, şişme ve katlanır tabanlı botlarda sınırlar farklıdır. Botun kendi plakasındaki kişi, yük ve güç değeri her tablodan önce gelir."
+  },
+  {
+   "baslik": "PVC mi, Hypalon mu?",
+   "aciklama": "Kumaş, botun kaç sezon yaşayacağını taban kadar etkiler. Türkiye güneşinde fark daha çabuk görünür.",
+   "sutunlar": ["Ölçüt", "PVC", "Hypalon (CSM)"],
+   "satirlar": [
+    ["Güneşe dayanım", "Örtüyle korunmazsa zamanla sertleşir, yapışkanlaşabilir", "Sürekli güneşte belirgin biçimde daha dayanıklı"],
+    ["Yakıt teması", "Dökülen benzin hemen silinmelidir", "Yağ ve yakıta daha dirençli"],
+    ["Birleştirme", "Kaynaklı ya da yapıştırma", "Yapıştırma"],
+    ["Tamir", "PVC yapıştırıcısı ve PVC yama ister", "Hypalon yapıştırıcısı ve yaması ister"],
+    ["Fiyat düzeyi", "Daha ulaşılabilir", "Daha yüksek"],
+    ["Kime uygun", "Mevsimlik kullanan ve örten", "Botu yaz boyu suda bırakan"]
+   ],
+   "not": "Yama ile kumaş aynı cins olmalıdır. PVC için üretilen yapıştırıcı Hypalon'da tutmaz."
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Boy seçerken iç ölçüye bakın",
+   "paragraflar": [
+    "Bir botun dış boyu 2,9 metre yazabilir, ama hortumların arasında oturulan alan bunun epey altındadır. Kaç kişinin dizini karnına çekmeden oturacağını iç uzunluk ve iç genişlik söyler.",
+    "Botu tekneye asacaksanız iki mataforanın arasını ve kıç genişliğini ölçün. Güvertede taşıyacaksanız katlanmış ölçüyü ambarla karşılaştırın."
+   ]
+  },
+  {
+   "baslik": "Motor ve şaft uyumu",
+   "paragraflar": [
+    "Şişme botların aynası alçaktır, çoğuna kısa şaft motor gider. Yine de ayna yüksekliğini mezurayla ölçmek beş dakikalık iştir ve pahalı bir hatayı önler.",
+    "Azami güçteki motor her zaman en iyi motor değildir. Ağır motor botun kıçını çökertir, tek kişiyle çıkıldığında burun havaya kalkar. Önerilen güç varsa onu esas alın."
+   ]
+  },
+  {
+   "baslik": "Kurulum sırası",
+   "paragraflar": [
+    "Sert tabanlı botta parçalar, hortumlar yarım şişkinken yerine oturtulur. Önce tam şişirip sonra döşemeyi zorlamak hem kumaşı hem parmakları yıpratır."
+   ],
+   "liste": [
+    "Botu taşsız bir zemine ya da örtüye serin.",
+    "Hortumları şekil alacak kadar şişirin, tabanı yerleştirip kilitleyin.",
+    "Odaları sırayla ve azar azar tamamlayın, birini tam doldurup ötekini boş bırakmayın.",
+    "Salma odası varsa en son şişirin.",
+    "Basıncı üreticinin değerine getirin, güneşte ısınınca biraz hava alın."
+   ]
+  },
+  {
+   "baslik": "Ömrünü uzatan bakım",
+   "paragraflar": [
+    "Tuz ve kum birlikte zımpara gibi çalışır. Her haftanın sonunda tatlı suyla yıkayın, taban ile hortum arasındaki kumu akıtın, kurumadan katlamayın.",
+    "Örtü, bot bakımının en az konuşulan ama en etkili parçasıdır. Uzun süre suda kalacak botta yosun için uygun boya konusunu kumaş cinsine göre sorun, her boya PVC'ye uymaz."
+   ]
+  },
+  {
+   "baslik": "Sık yapılan hatalar",
+   "paragraflar": [
+    "Botların çoğu denizde değil, kıyıda ve depoda yıpranır."
+   ],
+   "liste": [
+    "Çakıllı sahilde çekerek taşımak. Taşıma tekerleği ya da ikinci bir el kullanın.",
+    "Yarım basınçla motora yüklenmek. Taban esner, dikiş ve yapışma yerleri zorlanır.",
+    "Yüksek basınçlı kompresörle ölçüsüz şişirmek.",
+    "Yamayı nemli yüzeye yapıştırmak ve kuruma süresini beklememek.",
+    "Küreği ve can yeleklerini yakın yol diye teknede bırakmak."
+   ]
+  }
+ ],
+ "sss": [
+  {"s": "Yelkenlide servis botu olarak hangi taban daha mantıklı?", "c": "Her demirlemede söküp kaldırıyorsanız şişme ya da katlanır taban rahat eder. Bot mataforada duruyorsa tek parça alüminyum gövde daha kuru ve düzgün bir yol sunar."},
+  {"s": "Şişme taban ahşap kadar sert olur mu?", "c": "Doğru basınçta küçük botlarda ona yaklaşır. Bot boyu, yük ve hız arttıkça sert tabanın farkı ortaya çıkar."},
+  {"s": "Bot her gün biraz hava kaybediyor, normal mi?", "c": "Akşam serinliğinde basıncın düşmesi olağandır. Aynı sıcaklıkta da iniyorsa valf ve birleşim yerlerine sabunlu su sürüp kabarcık arayın."},
+  {"s": "Motor botla birlikte geliyor mu?", "c": "Ürün adında ya da içeriğinde set olduğu yazmıyorsa motor ayrı satılır. Pompa, kürek ve oturak gibi parçaların hangilerinin dahil olduğu ürün sayfasında belirtilir."},
+  {"s": "Kaç hava odası olmalı?", "c": "Birden fazla bağımsız oda, biri sönse de botun yüzmeye devam etmesini sağlar. Oda sayısını ürün özelliklerinden kontrol edin, tek odalı oyuncak botları deniz aracı yerine koymayın."},
+  {"s": "Can yeleği botta da gerekir mi?", "c": "Kıyıya kısa bir geçiş bile olsa herkesin üzerinde uygun beden bir can yeleği olmalıdır. Zorunlu donanım teknenin türüne ve motor gücüne göre değiştiğinden güncel listeyi liman başkanlığından öğrenin."}
+ ],
+ "altlar": {
+  "ekipman": {
+   "kisa": "Pompa, kürek, tamir seti, valf, oturak, tekerlek ve örtü. Botu olan herkesin er geç ihtiyaç duyduğu parçalar.",
+   "giris": "Botla birlikte alınması gereken ilk üç şey pompa, kürek ve tamir setidir. Pompada iki değere bakın: hacim, botu ne kadar çabuk şekle sokacağınızı; ulaşabildiği basınç ise şişme tabanı sertleştirip sertleştiremeyeceğinizi belirler. Tamir setinde yamanın kumaşla aynı cins olması şarttır. Taşıma tekerleği, motoru kıçta bırakıp kumsaldan geçen için büyük kolaylıktır, aynaya bağlandığı için delik ölçülerini kontrol edin. Valf ve kapak alırken eski parçayı sökün, çapını ve diş tipini karşılaştırın. Örtü ise botu kullanmadığınız her gün çalışan tek aksesuardır."
+  },
+  "aluminyum": {
+   "kisa": "Dalgada sert duran, motorla rahat yol alan botlar. Sık kullanan ve ağırlıkta ölçülü kalmak isteyenler için.",
+   "giris": "Alüminyum taban, ahşabın sertliğini nem derdi olmadan verir. Tek parça V gövdeli olanlar suyu yararak ilerler, yönünü iyi tutar ve sahile çekilirken gövdeyi korur. Karşılığında taban katlanmaz, saklarken botun boyu kadar yer ister. Parçalı döşemeli olanlar ise söküp kaldırılabilir ama kurulumu zaman alır. Boy seçerken boş ağırlığı mutlaka karşılaştırın: 2,2 metre sınıfı 30 kilo dolayındayken 3 metreyi geçince 50 kiloya yaklaşır. Tek başınıza kaldıracaksanız bu fark, yarım metrelik ek boydan daha önemli olabilir."
+  },
+  "ahsap": {
+   "kisa": "Sert tabanlı, ayakta durmaya elverişli klasik botlar. Balıkçılar ve botu kurulu bırakanlar için.",
+   "giris": "Kontrplak döşemeli bot ayağınızın altında yere basar gibidir, bu yüzden oltayla ayakta duranlar tarafından sevilir. Şişme tabana göre ağırdır ve parçaları yerine oturtmak alışkanlık ister. Alüminyuma göre ise genellikle daha ulaşılabilir fiyatlıdır, zayıf noktası nemdir. Kenarlarda vernik kalktığında su içeri yürür, tabaka açılır. Sezon sonunda döşemeyi söküp kurutmak ve çizilen yerleri verniklemek ömrünü belirgin uzatır. Botu her hafta söküp araca koyacaksanız ağırlığı hesaba katın, yaz boyu kurulu kalacaksa ahşap taban makul bir tercihtir."
+  },
+  "sisme-taban": {
+   "kisa": "Tabanı da hava ile sertleşen hafif botlar. Karavan, araç bagajı ve yelkenli ambarı için.",
+   "giris": "Yüksek basınçlı taban, iki yüzeyi binlerce iplikle birbirine bağlı bir hava yatağıdır ve şiştiğinde düz bir döşemeye dönüşür. En büyük üstünlüğü tek parça halinde rulo olmasıdır: parça kaybolmaz, kurulum çabuk biter. Ahşap ve alüminyuma göre dizleri de daha az yorar. Yük ağırlaştıkça ve motor büyüdükçe esneme hissedilir, bu nedenle küçük ve orta boy botlarda anlamlıdır. İğne, zıpkın ve bıçağı açıkta bırakmayın. Pompanızın üreticinin istediği taban basıncına ulaşabildiğini almadan önce kontrol edin, hortumu şişiren her pompa tabanı şişiremez."
+  },
+  "katlanir": {
+   "kisa": "Enine çıtalı, rulo yapılıp kaldırılan en sade botlar. Yer sorunu olan tekneler ve kürekle kısa yol için.",
+   "giris": "Çıtalı tabanda sert döşeme yerine enine uzanan latalar vardır. Bot söndüğünde çıtalar yerinde kalır, hepsi birlikte sarılır. Ambarı dar yelkenlide ve küçük araç bagajında bu düzen çok iş görür. Bedeli sertliktir: taban dalgayla birlikte hareket eder, ayakta durmak zorlaşır, motorla kaymaya kalkmak beklenmez. Küçük bir motor ya da kürek ile demir yerinden sahile gitmek için uygundur. Şişme tabanla arasında kaldıysanız şunu sorun: kurulum hızı ve hafiflik mi, yoksa sert zemin mi önemli. İlki için çıtalı, ikincisi için şişme taban daha doğrudur."
+  }
+ }
+}

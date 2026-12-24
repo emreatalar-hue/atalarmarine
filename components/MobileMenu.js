@@ -3,7 +3,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { FavCount } from './Favorites.js';
 
 /**
- * Mobil kategori menüsü (≤ 760 px; masaüstünde CSS ile gizlidir, orada DeptMenu kullanılır).
+ * Mobil kategori menüsü (< 1100 px; masaüstünde CSS ile gizlidir, orada DeptMenu kullanılır).
  * Temel: <details>/<summary>. JavaScript yoksa "☰ Kategoriler" başlığın altında açılan bir liste olarak çalışır
  * (bölümler de iç içe <details> akordeondur); tüm bağlantılar sunucuda HTML'e yazılır.
  * JavaScript varsa soldan kayan tam boy çekmeceye dönüşür: role=dialog, odak içeri alınır ve içeride tutulur,
@@ -69,7 +69,7 @@ export default function MobileMenu({ depts }) {
       }
     };
     // Masaüstü genişliğine geçilirse çekmece kapanır (orada gizlidir).
-    const mq = window.matchMedia?.('(min-width: 761px)');
+    const mq = window.matchMedia?.('(min-width: 1100px)');
     const onMq = (e) => e.matches && close(false);
     document.addEventListener('keydown', onKey);
     mq?.addEventListener?.('change', onMq);
@@ -108,7 +108,7 @@ export default function MobileMenu({ depts }) {
         }}
       >
         <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" fill="none" /></svg>
-        <span>Kategoriler</span>
+        <span>Menü</span>
       </summary>
       {js && <div className="pk-mnav-backdrop" aria-hidden="true" onClick={() => close()} />}
       <div
@@ -129,8 +129,8 @@ export default function MobileMenu({ depts }) {
           )}
         </div>
         <div className="pk-mnav-body">
-          <a className="pk-mnav-all" href="/">Tüm ürünler</a>
-          {depts.map((d) => {
+                    {depts.map((d) => {
+            if (d.items.length === 1) return <a key={d.key} className="pk-mnav-all" href={`/kategori/${d.items[0].slug}`}>{d.name}</a>;
             const total = d.items.reduce((s, c) => s + (Number(c.n) || 0), 0);
             return (
               <details key={d.key} className="pk-mnav-dept" name="pk-mnav-dept">
@@ -152,9 +152,11 @@ export default function MobileMenu({ depts }) {
             );
           })}
           <ul className="pk-mnav-extra" aria-label="Hesap ve sipariş">
+            <li><a href="/#sabah">Deniz günü</a></li>
             <li><a href="/siparis-takip">Sipariş takibi</a></li>
             <li><a href="/favoriler"><span>Favoriler</span><FavCount /></a></li>
             <li><a href="/hesap">Hesabım</a></li>
+            <li><a href="/iletisim">İletişim</a></li>
           </ul>
         </div>
       </div>

@@ -17,20 +17,22 @@ export default {
       { source: '/:path*', headers: securityHeaders },
       // public/ altındaki sabit görseller (varsayılan max-age=0): KBK fotoğrafları, banka / kargo logoları, site logosu ve simgeler bir
       // hafta önbellekte kalır. Ad değiştirmeden güncellenebildikleri için immutable değildir; en geç bir haftada tazelenir.
-      { source: '/:dir(kbk|banka|kargo)/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800' }] },
+      { source: '/:dir(kbk|banka|kargo|marka|ana)/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800' }] },
       { source: '/:file(logo\\.png|icon-192\\.png|icon-512\\.png|icon-maskable-512\\.png)', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800' }] },
+      // Yazı tipleri (adı değişmeden içeriği değişmez).
+      { source: '/yazi/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
+      // Kategori görselleri (public/kategori/<slug>.webp).
+      { source: '/kategori/:file([a-z0-9-]+\\.webp)', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800' }] },
       { source: '/:section(admin|hesap|giris|kayit|sepet|odeme|siparis|bildirim)/:path*', headers: [{ key: 'Cache-Control', value: 'no-store' }] },
       // API yanıtları önbelleklenmez; yazarken öneri (/api/oneri) kendi kısa önbellek başlığını verir (hata yanıtları no-store).
       { source: '/api/:path((?!oneri$).*)', headers: [{ key: 'Cache-Control', value: 'no-store' }] },
     ];
   },
-  // Kalıcı yönlendirmeler (308). Otomotiv parçaları 2026-12-14'te Yedek Parça > Otomotiv alt kategorisinden kendi ana kategorisine
-  // (Otomotiv Yedek Parça, "Yedek Parça ve Hırdavat" başlığı altında) taşındı; eski adres yeni kategoriye gider (sorgu dizesi korunur).
+  // Kalıcı yönlendirmeler (308).
   async redirects() {
     return [
-      // www.pesinkaca.com → pesinkaca.com (kalıcı): Google'da tek adres, oturum ve sepet tek alan adında kalır. Sorgu dizesi korunur.
-      { source: '/:path*', has: [{ type: 'host', value: 'www.pesinkaca.com' }], destination: 'https://pesinkaca.com/:path*', permanent: true },
-      { source: '/kategori/yedek-parca/otomotiv', destination: '/kategori/otomotiv-yedek-parca', permanent: true },
+      // www.atalarmarine.com → atalarmarine.com (kalıcı): Google'da tek adres, oturum ve sepet tek alan adında kalır. Sorgu dizesi korunur.
+      { source: '/:path*', has: [{ type: 'host', value: 'www.atalarmarine.com' }], destination: 'https://atalarmarine.com/:path*', permanent: true },
     ];
   },
   // Kargo eşiği ve ücreti (lib/shipping.js) derleme anında hem sunucu hem tarayıcı paketine yazılır: ürün kartında,

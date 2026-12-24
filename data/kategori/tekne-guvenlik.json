@@ -1,0 +1,141 @@
+{
+ "h1": "Tekne Güvenlik Ekipmanı",
+ "title": "Tekne Güvenlik Ekipmanı: Can Yeleği, Sal, Yangın",
+ "description": "Can yeleği sınıfları, can salı, can simidi, yangın söndürücü ve gaz alarmı seçimi. Özel tekneler için zorunlu teçhizatın özetiyle birlikte.",
+ "giris": [
+  "Bu sayfadaki ürünlerin en iyisi, hiç kullanmadan eskittiğinizdir. Yine de hepsinin elinizin altında, çalışır durumda ve teknedeki herkesin bildiği yerde olması gerekir.",
+  "Güvenlik donanımını iki soruyla kurun. Birincisi, yönetmelik teknenizden ne istiyor? İkincisi, gittiğiniz suda size ne gerekiyor? Liste alt sınırdır, gece seyri ve açık deniz çoğu zaman daha fazlasını ister.",
+  "Can yeleğinden can salına, gaz alarmından radar reflektörüne kadar ürünleri aşağıda karşılaştırdık. Özel teknelerin zorunlu teçhizatı için 3 Temmuz 2026 tarihli Resmî Gazete'de yayımlanan güncel liste esas alındı."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Can yeleği sınıfları: 50N, 100N, 150N, 275N",
+   "aciklama": "N harfi Newton'dur ve kaldırma kuvvetini gösterir. Sayı büyüdükçe yelek daha çok kaldırır, ama hacmi de artar.",
+   "sutunlar": ["Sınıf", "Bilinci kapalı kişiyi çevirir mi", "Nerede kullanılır", "Kime uygun"],
+   "satirlar": [
+    ["50N", "Hayır, yüzdürme yardımcısıdır", "Kıyıya yakın su sporları", "Yüzebilen ve kendini kurtarabilen"],
+    ["100N", "Sakin suda yardımcı olur", "Korunaklı su, yardımın yakın olduğu yer", "Kıyı seyri, çocuklar"],
+    ["150N", "Çevirmek üzere tasarlanmıştır", "Kıyı ötesi ve açık deniz", "Yelkenli ve gezi teknesi"],
+    ["275N", "Ağır giysiyle bile en yüksek kaldırma", "Sert açık deniz koşulları", "Ağır kıyafet ve ekipman taşıyan"]
+   ],
+   "not": "Ağır ve içinde hava tutan giysi çevirme yeteneğini azaltabilir. Beden ve kilo aralığı yanlışsa sınıfın önemi kalmaz."
+  },
+  {
+   "baslik": "Köpüklü mü, şişen can yeleği mi?",
+   "aciklama": "İyi yelek, giyilen yelektir. Rahatlık bu yüzden bir güvenlik ölçütüdür.",
+   "sutunlar": ["Ölçüt", "Köpüklü", "Elle şişen", "Kendiliğinden şişen"],
+   "satirlar": [
+    ["Suya düşünce", "Hemen kaldırır", "Kolu çekmek gerekir", "Birkaç saniyede şişer"],
+    ["Rahatlık", "Hacimli, sıcak tutar", "İnce", "İnce"],
+    ["Bakım", "Çok az", "Tüp ve gövde kontrolü", "Tüp, tetik ve gövde kontrolü"],
+    ["Zayıf yanı", "Teknede giymesi zor", "Bilinci kapalı kişide çalışmaz", "Yedek tüp ve tetik ister"],
+    ["Uygun kişi", "Çocuk, yüzme bilmeyen, konuk", "Bilinçli, deneyimli kullanıcı", "Yalnız ya da gece seyreden"]
+   ]
+  },
+  {
+   "baslik": "Özel teknelerde zorunlu teçhizat özeti",
+   "aciklama": "Yönetmeliğin EK-2 listesinden kısaltılmıştır. Makine gücü 10 beygirden düşük tekneler ile kano gibi amatör denizci belgesi aranmayan araçlar bu listenin dışındadır.",
+   "sutunlar": ["Donanım", "Tüm özel tekneler", "Tam boyu 10 metreyi geçenler"],
+   "satirlar": [
+    ["Can yeleği", "Seyirdeki kişi sayısı kadar, çocuk için çocuk boyu", "Aynı"],
+    ["Can simidi", "1 adet at nalı tipi", "Ayrıca ışıklı ve 20 m salvolu 1 adet"],
+    ["Yangın", "İçten takma makine başına, her kamarada ve kuzine yanında 2 kg söndürücü, kuzinede yangın battaniyesi", "Kapalı mahalli teknede ayrıca 6 kg söndürücü ve yangın baltası"],
+    ["İşaret ve gözlem", "En az 8 kat dürbün, ayna, düdük, fener", "Aynı"],
+    ["Konum ve seyir", "GPS konumu veren cihaz ya da telefon", "Liman sefer bölgesi dışına çıkana pusula ve harita ya da elektronik harita"],
+    ["İlk yardım", "Su geçirmez kapta, tarihi geçmemiş set", "Aynı"]
+   ],
+   "not": "15 metreyi geçen tekneler için VHF ve kişisel konum belirleyici (PLB) ayrıca ve süreye bağlı olarak istenir. Ticari teknelerin kuralları farklıdır. Kesin bilgi için liman başkanlığına danışın."
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Can yeleğini denemeden teknede tutmayın",
+   "paragraflar": [
+    "Yeleği giyin, bütün tokaları kapatın ve birinden omuzlardan yukarı çekmesini isteyin. Çenenizi ve kulaklarınızı geçiyorsa büyüktür. Kasık kayışı bu kaymayı önler, şişen yeleklerde mutlaka bağlayın.",
+    "Çocuk yeleğini her sezon yeniden deneyin. Konuklara yeleğin yerini ve bağlanışını kıyıdan ayrılmadan gösterin."
+   ]
+  },
+  {
+   "baslik": "Yangın hangi köşede çıkar?",
+   "paragraflar": [
+    "Teknede üç riskli yer vardır: makine dairesi, kuzine ve elektrik panosu. Kuru kimyevi tozlu söndürücü üçünde de kullanılabilir ama tozu motora ve elektroniğe girer. Makine dairesi için sabit otomatik söndürücü, kapağı açmadan müdahaleye izin verir.",
+    "Yangın portu, küçük bir kapaktan söndürücü ucunu içeri sokmanızı sağlar. Makine dairesi kapağını açmak aleve hava vermektir."
+   ]
+  },
+  {
+   "baslik": "Gaz ve karbonmonoksit",
+   "paragraflar": [
+    "Tüp gazı ve benzin buharı havadan ağırdır, sintinede birikir. Dedektör sensörünü bu yüzden alçağa, suyun değmeyeceği bir noktaya koyun. Karbonmonoksit ise havayla karışır, onun alarmı uyuma yerlerine ve üreticinin gösterdiği yüksekliğe takılır. Biri ötekinin yerini tutmaz."
+   ]
+  },
+  {
+   "baslik": "Yıllık kontrol",
+   "paragraflar": [
+    "Sezon başında bir saat ayırıp hepsini güverteye dizin."
+   ],
+   "liste": [
+    "Şişen yeleğin tüpü sıkı mı, tetik parçasının tarihi geçmiş mi?",
+    "Söndürücünün ibresi yeşilde mi, bakım etiketi güncel mi?",
+    "Can salının servis tarihi ne zaman?",
+    "İlk yardım setindeki ürünlerin son kullanma tarihi",
+    "Can simidinin ışığı yanıyor mu, salvosu çürümüş mü?",
+    "Gaz alarmının test düğmesi çalışıyor mu?"
+   ]
+  },
+  {
+   "baslik": "Sık görülen yanlışlar",
+   "paragraflar": [
+    "Donanım eksikliğinden çok, donanıma ulaşamamak sorun olur."
+   ],
+   "liste": [
+    "Yelekleri naylon ambalajında ve ambarın dibinde tutmak.",
+    "Can simidini sökülemeyecek biçimde bağlamak.",
+    "Söndürücüyü ocağın hemen arkasına asmak. Alevin arkasında kalır.",
+    "Can salını servis görmeden yıllarca güvertede bırakmak."
+   ]
+  }
+ ],
+ "sss": [
+  {"s": "Teknede kaç can yeleği olmalı?", "c": "Seyirde bulunan kişi sayısı kadar. Çocuk ve bebek varsa onların bedenine uygun yelek ayrıca bulunur. Birkaç yedek, beklenmeyen konuk için iyi olur."},
+  {"s": "Can yeleğinde hangi onay aranıyor?", "c": "Özel tekneler için güncel liste, can yeleklerinde IMO, TSE ya da dümen işareti (wheel mark) istiyor. Bu işaretin ürün üzerinde bulunduğunu almadan önce kontrol edin."},
+  {"s": "Can salı zorunlu mu?", "c": "Özel tekneler listesinde zorunlu değil, önerilen donanım arasında sayılıyor. Kıyıdan uzağa ve geceye çıkıyorsanız listede yazmasa da ciddi biçimde düşünün."},
+  {"s": "10 beygirin altındaki botta yelek gerekmez mi?", "c": "Bu tekneler zorunlu listenin dışında tutulsa da risk aynıdır. Küçük bot kolay devrilir, yeleği üzerinizde taşıyın."},
+  {"s": "Şişen yelek uçağa alınır mı?", "c": "Tüp nedeniyle havayolunun onayı gerekir. Kurallar şirkete göre değiştiğinden bilet almadan önce sorun."},
+  {"s": "Radar reflektörü gerçekten işe yarar mı?", "c": "Fiber ve ahşap tekne radarda zayıf görünür. Reflektör görülme olasılığını arttırır ama garanti etmez, gözcülüğün yerine geçmez."},
+  {"s": "Yangın söndürücüyü kim kontrol etmeli?", "c": "İbreyi ve pimi siz her ay görebilirsiniz. Dolum ve periyodik bakım yetkili firmanın işidir, tarihi etikette yazar."}
+ ],
+ "altlar": {
+  "acil-durum-ekipmanlari": {
+   "kisa": "Yangın battaniyesi, sinyal aynası, sis kornası, işaret küresi, tapa kiti ve ışıklı şamandıra.",
+   "giris": "Acil durum çantasını senaryoya göre doldurun. Su alma için konik tapa kiti gerekir, her gövde deliğinin yanına kendi çapında bir tapa asmak en doğrusudur. Kuzinede yağ alevine su dökülmez, battaniye üzerine örtülür ve bekletilir. Görülmek için sinyal aynası gündüz şaşırtıcı uzaklıktan parlar, ışıklı şamandıra ise gece suya düşen kişinin yerini gösterir. Sprey kornanın yedeği, pompalı olanın ise havası bitmez. Siyah küre demirlediğinizi, koni yelkenle birlikte motor kullandığınızı gösteren gündüz işaretidir. Hepsini tek yerde ve etiketli tutun."
+  },
+  "can-sali": {
+   "kisa": "Tekneyi terk etmek zorunda kalanlar için kendiliğinden şişen sallar, braket ve hidrostatik kilit.",
+   "giris": "Salı teknenin yatak sayısına göre değil, seyirde bulunacak en çok kişiye göre seçin. Kişi sayısından büyük alınan sal az yükle hafif kalır ve dalgada zorlanabilir. Sonraki soru, ne kadar uzağa gittiğinizdir. ISO 9650-1 açık deniz kullanımı içindir, 24 saatten uzun paket içeren sürüm yardımın geç geleceği rotalara uygundur. Sert kutu güvertede braket üzerinde durur, çanta tipi kuru ambar ister. Hidrostatik kilit, tekne batarken salı kendiliğinden bırakır. Servis aralığını ve en yakın yetkili istasyonu almadan önce öğrenin."
+  },
+  "can-simidi": {
+   "kisa": "Halka ve at nalı can simitleri, ışıklı şamandıra, ip ve braketler.",
+   "giris": "Suya düşene ilk ulaşan şey can simididir, bu yüzden dümenden tek hamlede alınabilmelidir. At nalı tipi kollarının altına kolay girer ve özel tekne listesinde istenen biçimdir. Halka tipi sağlam ve klasiktir, 10 metreyi geçen tekneler için ayrıca ışıklı ve 20 metre salvolu bir simit gerekir. Braketi vardavela çapına göre alın, simidi bağlayıp düğümlemeyin. Yüzen ip seçin, batan ip pervaneye dolaşır. Işıklı şamandırayı simide bağlayın ve pilini sezon başında deneyin. Atma talimini sakin havada bir kez yapmak çok şey öğretir."
+  },
+  "can-yelegi": {
+   "kisa": "100N, 150N ve üzeri can yelekleri, şişen modeller, yelek ışığı ve emniyet kemerleri.",
+   "giris": "Kıyıya yakın ve sakin suda 100N köpüklü yelek yeterli olabilir, konuklar için de en anlaşılır seçenektir. Yelkenlide ya da kıyıdan uzakta 150N sınıfı şişen yelek ince durduğu için gün boyu üzerinizde kalır. Emniyet kemeri bağlantısı olan model sizi tekneye bağlar, düşmeyi baştan önler. IMO onaylı yelekler hacimlidir, terk durumunda kullanılmak üzere saklanır. Alırken kilo aralığını, onay işaretini, düdüğü ve ışığı kontrol edin. Şişen yelekte yedek tüp ve tetik takımını birlikte sipariş edin, bir kez şişen yelek yenilenmeden kullanılamaz."
+  },
+  "gaz-alarmi": {
+   "kisa": "Tüp gazı, propan ve benzin buharı için dedektörler. Ocaklı ve benzinli tekneler için.",
+   "giris": "Önce hangi gazı arayacağınızı belirleyin. Ocakta tüp gazı varsa LPG ve propan dedektörü, benzinli içten takma motorda benzin buharı dedektörü gerekir. İki risk birden varsa iki sensör kullanın. Sensör alçakta, ama sintine suyunun ulaşmayacağı yükseklikte durmalıdır. Uyarı ünitesini uyurken duyacağınız bir yere koyun. Solenoid vanayı kapatabilen modeller kaçakta gazı kendiliğinden keser. Silikon mastik ve temizlik spreyi sensörü köreltebilir, bakım sırasında üzerini örtün. Sensörün ömrü sınırlıdır, üreticinin değiştirme tarihini üzerine yazın. Alarm çaldığında elektrik düğmesine dokunmayın, havalandırın."
+  },
+  "ilk-yardim-kiti": {
+   "kisa": "Farklı büyüklükte denizci ilk yardım çantaları. Günübirlik çıkıştan uzun seyre kadar.",
+   "giris": "Parça sayısı tek başına iyi set demek değildir, içindekilerin işe yarayıp yaramadığına bakın. Özel tekneler için istenen asgari içerik yara bandı, steril gazlı bez, elastik bandaj, üçgen sargı, antiseptik, yanık örtüsü ya da jeli, makas ve tek kullanımlık eldivendir. Küçük set koy gezisine yeter, uzun seyir için geniş olanı alın ve kendi ilaçlarınızı ekleyin. Kutunun su geçirmez olması şarttır. Son kullanma tarihlerini kapağın içine yazın. Deniz tutması, güneş yanığı ve olta iğnesi yaralanması teknede en sık karşılaşılanlardır, hazırlığı buna göre tamamlayın."
+  },
+  "radar-reflektoru": {
+   "kisa": "Küçük tekneleri radarda daha görünür kılan pasif yansıtıcılar ve montaj kitleri.",
+   "giris": "Büyük gemi sizi gözle değil, çoğu zaman radarla arar. Fiber gövde bu ekranda zayıf bir nokta bırakır, reflektör ise gelen dalgayı kaynağına geri yansıtır. Yüzeyi büyük olan genellikle daha güçlü yansıtır, kompakt boru tipi ise rüzgâr yükünü ve ağırlığı azaltır ama etkisi daha sınırlıdır. Yükseğe takmak menzili arttırır. Yelkenlide direğe ya da gurcata altına, motoryatta üst yapıya uygun kit seçin. Yatma açısında yansımanın nasıl değiştiği ürün bilgisinde yazar, yelkenli için bu veriye bakın. Katlanır acil durum modeli yedek olarak ambarda durabilir."
+  },
+  "yangin-sondurucu-ve-yuvasi": {
+   "kisa": "Kuru tozlu ve otomatik söndürücüler, yuvalar ve yangın portları.",
+   "giris": "Söndürücüde önce ağırlığa bakın, 2 kiloluk tip kamara ve kuzine için listede istenen ölçüdür, kapalı mahalli ve 10 metreyi geçen teknelerde ayrıca 6 kiloluk istenir. Elle kullanılan kuru tozlu tip çok amaçlıdır. Otomatik olan makine dairesine takılır ve ısı yükselince sizi beklemeden çalışır, hacmini bölmenin ölçüsüne göre seçin. Kapaklı yuva cihazı darbeden ve tuzdan korur, şeffaf kapak ibreyi göstermeye yarar. Yerini çıkış yolunun yanında belirleyin. Tozlu tipi arada ters çevirip sallayın, dipte sıkışan toz gerektiğinde çıkmayabilir."
+  }
+ }
+}

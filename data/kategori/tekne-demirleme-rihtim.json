@@ -1,0 +1,256 @@
+{
+ "h1": "Demirleme ve Rıhtım Donanımı",
+ "title": "Çıpa, Zincir, Irgat ve Halat Seçim Rehberi",
+ "description": "Çıpa tipleri ve zemin uyumu, galvaniz ile paslanmaz zincir, halat örgüleri ve ırgat seçimi: demirde ve iskelede güvenli kalmak için karşılaştırmalar.",
+ "giris": [
+  "Gece üçte dönen rüzgârda sizi yerinizde tutan şey çıpanın ağırlığı kadar, zemine uygun tipi ve suya verdiğiniz kalomadır. Zincirin en zayıf halkası da çoğu zaman zincirin kendisi değil, ucundaki ucuz kilittir. Bu yüzden demir takımını tek tek parçalar olarak değil, baştan sona bir hat olarak düşünün.",
+  "Burada çıpa, zincir, ırgat, baş makarası, halat, esnetici ve şamandıra bir arada bulunur. Her parça bir sonrakiyle ölçü birliği ister: ırgatın kavaletası (zinciri kavrayan dişli tambur) zincire, baş makarası çıpanın bedenine, kilit zincirin baklasına oturmalıdır.",
+  "Tablolar Ege ve Akdeniz koylarında karşınıza çıkacak zeminler düşünülerek hazırlandı: kum, çamur, erişte ve taş."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Çıpa tipi ve zemin",
+   "aciklama": "Her zeminde birinci olan çıpa yoktur. Yılın çoğunu nerede demirlediğinize göre asıl çıpanızı, eksik kalan zemin için de yedeğinizi seçin.",
+   "sutunlar": [
+    "Tip",
+    "Kum",
+    "Çamur",
+    "Ot, erişte",
+    "Taşlık"
+   ],
+   "satirlar": [
+    [
+     "Danforth (yassı tırnaklı)",
+     "Çok iyi",
+     "Çok iyi",
+     "Zayıf",
+     "Zayıf"
+    ],
+    [
+     "Delta (pulluk)",
+     "İyi",
+     "İyi",
+     "Orta",
+     "Orta"
+    ],
+    [
+     "Bruce benzeri (pençe)",
+     "Orta",
+     "Yumuşak çamurda iyi",
+     "Zayıf",
+     "Orta"
+    ],
+    [
+     "Kaşık tırnaklı yeni nesil",
+     "Çok iyi",
+     "İyi",
+     "Orta, çoğu tipten iyi",
+     "Orta"
+    ],
+    [
+     "Katlanır (dört tırnaklı)",
+     "Zayıf",
+     "Zayıf",
+     "Orta",
+     "Takılarak tutar"
+    ]
+   ],
+   "not": "Değerlendirme genel deneyimi özetler; aynı tipin farklı üreticileri arasında da fark vardır. Danforth düz çekişte güçlüdür, rüzgâr yön değiştirince sökülebilir."
+  },
+  {
+   "baslik": "Galvaniz mi, paslanmaz mı?",
+   "aciklama": "Zincir ve çıpada görüntü ile kullanım ömrü aynı şey değildir.",
+   "sutunlar": [
+    "Ölçüt",
+    "Sıcak daldırma galvaniz",
+    "AISI 316 paslanmaz"
+   ],
+   "satirlar": [
+    [
+     "Yük altında uyarı",
+     "Pas gözle görülür, zamanında değiştirilir",
+     "Kılcal çatlak gizli kalabilir"
+    ],
+    [
+     "Zincirlikte yığılma",
+     "Pürüzlüdür, tepe yapabilir",
+     "Kaygandır, düzgün dağılır"
+    ],
+    [
+     "Sürekli suda ya da çamurda",
+     "Uzun süreli demirlemeye uygundur",
+     "Oksijensiz çamurda aralık korozyonu riski taşır"
+    ],
+    [
+     "Bakım",
+     "Aşınınca yeniden galvanizlenebilir",
+     "Tatlı suyla yıkama ve parlatma ister"
+    ],
+    [
+     "Kime uygun",
+     "Çok demirleyen, işine bakan tekne",
+     "Kısa kalan, görünümü öne alan tekne"
+    ]
+   ]
+  },
+  {
+   "baslik": "Üç kollu ve örgü halat",
+   "aciklama": "Malzeme esnemeyi, örgü ise elde kullanımı ve aşınmayı belirler.",
+   "sutunlar": [
+    "Halat",
+    "Esneme",
+    "Elde ve babada davranışı",
+    "En uygun iş"
+   ],
+   "satirlar": [
+    [
+     "Üç kollu polyester",
+     "Az",
+     "Dikişi (kasa) kolay, burulabilir",
+     "Sabit bağlama halatı"
+    ],
+    [
+     "Sekiz kollu örgü polyester",
+     "Az-orta",
+     "Yumuşak, burulmaz, az yer kaplar",
+     "Bağlama halatı, sık elleçlenen hat"
+    ],
+    [
+     "Üç kollu veya örgü naylon",
+     "Yüksek",
+     "Darbeyi emer, suya batar",
+     "Çıpa halatı, kamçı (snubber)"
+    ],
+    [
+     "Polipropilen",
+     "Orta",
+     "Yüzer, güneşte çabuk yıpranır",
+     "Can simidi ipi, bot çekme"
+    ]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Demir hattı nasıl çalışır?",
+   "paragraflar": [
+    "Çıpa yatay çekilince gömülür, yukarı çekilince sökülür. Zincirin ağırlığı bu yatay açıyı korur, dalgada da yay görevi görür. Hava sertleşip zincir gerildiğinde ağırlığın katkısı azalır; o anda işi kaloma ile esneyen kamçı halatı görür.",
+    "Kaloma, baş makarası yüksekliği dahil su derinliğine göre hesaplanır. Yaygın denizcilik önerisi sakin ve kısa duruşta en az 5 kat, geceleme ve rüzgârda 7 kat, fırtınada yer varsa 10 kata kadar çıkmaktır."
+   ]
+  },
+  {
+   "baslik": "Çıpa ağırlığını belirleme",
+   "paragraflar": [
+    "Üreticinin tablosu başlangıç noktasıdır; tabloda tekne boyu yanında deplasman ve rüzgâr alan yüzey de aranmalıdır. Yüksek bordalı motoryat, katamaran ya da iki ölçü arasında kalan tekne büyük olanı almalıdır. Hafif alüminyum çıpayı kilosuna bakıp elemeyin, ama çelik çıpayla aynı tabloda da kıyaslamayın; o yüzey alanıyla tutar."
+   ]
+  },
+  {
+   "baslik": "Irgat gücü ve zincir uyumu",
+   "paragraflar": [
+    "Suya sarkan bütün takımı toplayın: çıpa, zincir, kilitler. Irgatın çekme gücü bu ağırlığın en az üç dört katı olmalıdır. Katalogdaki en yüksek çekiş ile sürekli çalışma yükü farklıdır; ikincisini esas alın.",
+    "Kavaleta zincirin hem çapına hem bakla boyuna göre işlenir. 8 mm iki zincir farklı standartta üretildiyse biri atlar. Bilinmeyen zinciri birkaç bakla numuneyle karşılaştırmadan ırgat almayın."
+   ],
+   "liste": [
+    "Yatay ırgat: motor güvertede, kısa zincir düşüşüyle yetinir",
+    "Dikey ırgat: güvertede az yer kaplar, altta derin zincirlik ister",
+    "Tamburlu model: halat ve kıçtankara için ek kolaylık sağlar"
+   ]
+  },
+  {
+   "baslik": "Bağlamada yükü dağıtma",
+   "paragraflar": [
+    "İskelede en büyük düşman darbedir. Halat boyunu mümkün olduğunca uzun tutun, dalga alan yerde kauçuk ya da yaylı esnetici ekleyin, halatın kurtağzından geçtiği noktayı sürtünmeye karşı sarın. Baş, kıç ve çapraz açmaz halatları ayrı görev yapar; bir halata iki iş yüklemek, koptuğunda iki korumayı birden götürür."
+   ]
+  },
+  {
+   "baslik": "Bakım takvimi",
+   "paragraflar": [
+    "Demir takımı sudan çıktığında tatlı suyla yıkanır, zincirlik kuru bırakılır. Yılda bir kez zincirin tamamını iskeleye serip bakın."
+   ],
+   "liste": [
+    "En çok aşınan ilk metreleri uç değiştirerek kullanın",
+    "Kilit pimlerini telle emniyete alın",
+    "Baklalarda incelme ve yassılmayı kumpasla ölçün",
+    "Irgatın yağını, sigortasını ve kablo uçlarını kontrol edin",
+    "Halatta sertleşme, tüylenme ve erimiş nokta arayın"
+   ]
+  },
+  {
+   "baslik": "Demirde sık yapılan yanlışlar",
+   "paragraflar": [
+    "Çoğu tarama olayı donanım eksikliğinden değil, aceleden çıkar."
+   ],
+   "liste": [
+    "Tekneyi ırgatla çıpanın üstüne çekmek; motorla yaklaşıp ırgata yalnız boşluğu aldırın",
+    "Yükü gece boyu ırgatta bırakmak; stoper ya da kamçı kullanın",
+    "Zinciri çıpanın üstüne yığmak",
+    "Gömüldüğünü tornistanla ve kerterizle doğrulamamak",
+    "Deniz çayırı üstüne demirlemek; hem kötü tutar hem korunması gereken bir habitattır"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Kaç metre zincir gerekir?",
+   "c": "Demirlediğiniz en derin yeri ve rüzgârda kullanacağınız kalomayı çarpın. 8 m derinlikte, baş makarası sudan 1 m yüksekteyse 7 kat kaloma 63 m eder. Tamamı zincir olmayacaksa en azından bir tekne boyu zincir, gerisi naylon halat düşünülür."
+  },
+  {
+   "s": "İkinci çıpa şart mı?",
+   "c": "Sığınacak yer uzaksa evet. Farklı tipte seçin: asıl çıpanız pulluk ya da kaşık tipiyse yedeğin yassı tırnaklı olması hem kumda güçlüdür hem düz yatarak saklanır."
+  },
+  {
+   "s": "Paslanmaz çıpa galvanizden daha mı güçlü tutar?",
+   "c": "Hayır, tutuş biçim ve ölçüden gelir. Paslanmaz daha şık ve temiz kalır; galvaniz ise aynı bütçeyle daha büyük ölçü almanıza olanak verir."
+  },
+  {
+   "s": "Fırdöndü takmalı mıyım?",
+   "c": "Zincirin burulmasını azaltır ama hatta bir parça daha ekler. Kullanacaksanız çalışma yükü zincirden düşük olmasın ve yandan yük binmeyecek biçimde takılsın."
+  },
+  {
+   "s": "Bağlama halatı naylon mu polyester mi olmalı?",
+   "c": "Dalga ve gemi sarkıntısı alan iskelede naylonun esnemesi rahatlatır. Korunaklı marinada polyester daha az esner, aşınmaya iyi dayanır. Polyester halata esnetici eklemek ikisinin arasını bulur."
+  },
+  {
+   "s": "Elektrikli ırgatı akü kaldırır mı?",
+   "c": "Irgat kısa süre yüksek akım çeker. Motor çalışırken kullanın, kablo kesitini üreticinin tablosundan seçin ve kendi otomatik sigortasını mutlaka takın."
+  }
+ ],
+ "altlar": {
+  "bas-makarasi": {
+   "kisa": "Zincirin güverteyi yemeden inip çıkmasını, çıpanın başta sabit durmasını sağlar. Irgatlı teknede vazgeçilmezdir.",
+   "giris": "Seçime çıpadan başlayın: bedeninin kalınlığı, tırnak genişliği ve makaraya oturduğunda bordaya değip değmediği önemlidir. Bazı üreticiler belirli çıpa modelleriyle uyumu belirtir; belirtilmemişse karton şablonla deneyin. Paslanmaz gövde yük altında daha güven verir, alüminyum hafiftir ve küçük teknede yeter. Uzayabilen modeller çıpayı baş bodoslamadan uzaklaştırır, dik burunlu teknede çizik derdini azaltır. Makara tekerinin zincir oluklu olması baklayı düzgün taşır. Montajda güverte altına geniş karşılık plakası koyun; yan yükü vida değil plaka karşılar."
+  },
+  "cipa": {
+   "kisa": "Teknenin yerini koruyan ana donanım; katlanır, yassı tırnaklı, pulluk ve alüminyum seçenekleriyle. Tipi zemine, ölçüsü tekneye göre belirlenir.",
+   "giris": "Katlanır küçük çıpa şişme bot, kano ve kısa mola içindir; geceyi ona emanet etmeyin. Danforth tipi kum ve çamurda ağırlığına göre çok güçlü tutar, ancak rüzgâr dönerse söküp yeniden gömülmesi zaman alabilir. Delta tipi baş makarasında kendiliğinden iner, karışık zeminde dengeli sonuç verir ve ırgatla iyi geçinir. Fortress gibi alüminyum modeller hafifliğiyle kıç demiri ve yedek olarak öne çıkar. Üretici tablosunda iki ölçü arasında kaldıysanız büyüğünü alın; rüzgâra açık duran tekne için bu fark hissedilir."
+  },
+  "halat": {
+   "kisa": "Çıpa, bağlama ve usturmaça için hazır ya da metreyle halatlar. Malzeme esnemeyi, örgü tutuşu belirler.",
+   "giris": "Çıpa halatında aranan özellik darbeyi yutmasıdır; naylon bunu polyesterden iyi yapar. İskele halatında ise güneş ve sürtünme dayanımı öne geçer, polyester burada rahattır. Üç kollu örgü kasa yapmaya elverişli ve ekonomiktir, sekiz kollu örgü kıvrılıp dolaşmaz, ele yumuşak gelir. Çapı seçerken kopma yüküne değil, koç boynuzunuza iki tur sığıp sığmadığına da bakın. Zincire bağlanacak uçta radansa bulunsun. Koyu renkli halat kiri saklar, açık renkli ise aşınmayı erkenden gösterir."
+  },
+  "irgat": {
+   "kisa": "Çıpa ve zinciri elektrikle indirip kaldıran makine. Yatay ve dikey gövde, tamburlu ve tambursuz seçenekleri vardır.",
+   "giris": "Üç ölçüyü yazmadan ırgat seçmeyin: zincir çapı ve standardı, demir takımının toplam ağırlığı, zincirliğin derinliği. Çekiş gücü toplam ağırlığın birkaç katı olmalı; sınırda alınan motor ilk sert havada ısınır. Derin zincirlik varsa dikey model güverteyi boş bırakır, sığsa yatay model daha az düşüşle çalışır. Kıçtankara bağlanıyorsanız halat alan tambur işinizi kolaylaştırır; yalnız zincir kullanıyorsanız tambursuz gövde alçak kalır. Teknenizin 12 V mu 24 V mu olduğunu ve elle acil kullanım olanağını da kontrol edin."
+  },
+  "irgat-ekipmani": {
+   "kisa": "Ayak şalteri, kumanda, zincir sayacı, sigorta ve röle. Irgatı güvenli ve ölçülü kullanmayı sağlayan parçalar.",
+   "giris": "Sigorta ilk parçadır; kablonun ve motorun değerine göre seçilir, ırgatın kendi hattında durur. Kumandada ayak şalteri iki eli boş bırakır, kablolu el kumandası zinciri görerek çalışmaya uygundur, kablosuz çözüm dümenden kumanda olanağı verir. Yine de baştan zinciri izleyen biri olmadan uzaktan çalıştırmayın. Zincir sayacı kaç metre verdiğinizi gösterir ve kalomayı tahminden çıkarır; ırgatınızla uyumunu, mıknatıslı algılayıcının takılıp takılmadığını ve kavaleta ölçüsünün girilebildiğini sorun. Kapaklı şalter, güvertede kazara basılmayı önler."
+  },
+  "iskele-halati-esnetici": {
+   "kisa": "Bağlama halatına eklenen kauçuk ya da yaylı sönümleyici. Soluğan alan iskelede koç boynuzuna gelen darbeyi yumuşatır.",
+   "giris": "Kauçuk esnetici sessizdir ve halata sarılarak takılır; hafif ve orta tekneler için pratiktir. Çelik yaylı model daha ağır yükte çalışır, paslanmaz olanı görünümünü korur, galvanizlisi ekonomik kalır. Seçimde belirleyici olan üreticinin verdiği halat çapı ve tekne ağırlığı aralığıdır: fazla sert ürün hiç uzamaz, fazla yumuşak olan sonuna kadar açılıp işlevini yitirir. Her halata bir tane takmak gerekmez; soluğanın geldiği yöndeki iki halat çoğu zaman yeter. Yaylı tipte, yay kırılırsa halatın yükü taşımaya devam ettiğinden emin olun."
+  },
+  "rihtim-ekipmani": {
+   "kisa": "Şamandıraya halat geçiren kanca, bağlama kamçısı, halat makarası ve su altı dürbünü gibi yanaşma yardımcıları.",
+   "giris": "İhtiyacı yaşadığınız zorluk belirler. Tonoza tek başına yanaşıyorsanız halat geçirme kancalı kakıç eğilmeden şamandırayı bağlamanızı sağlar. Kıçtankara için makaraya sarılı yassı halat, güvertede yer tutmadan karaya hızlıca açılır. Demirleme kamçısı, esnek direkleriyle küçük tekneyi iskeleden açıkta tutar; sabit seviyeli ve korunaklı yerlerde işe yarar, sert havada tek başına yeterli sayılmaz. Su altı dürbünü ise suya girmeden zinciri, çıpayı ya da pervaneye dolanan ipi görmek içindir. Montajlı ürünlerde iskelenin izin kurallarını önceden sorun."
+  },
+  "tonoz-samandirasi": {
+   "kisa": "Sabit tonoz hattını su üstünde tutan ve yerini gösteren yüzer gövde. Kendi yerine bağlanan küçük ve orta tekneler için.",
+   "giris": "Şamandıranın kaldırma gücü, altında asılı kalan zincirin sudaki ağırlığından belirgin biçimde fazla olmalıdır; sınırda kalan ürün dalgada batar ve pervaneye görünmez tuzak olur. Sert plastik gövde darbeye dayanır, içi köpük dolu modeller delinse de yüzer. Halkanın gövdeye nasıl bağlandığını inceleyin: içinden geçen çubuk yükü zincire aktarır, yalnız gövdeye tutturulmuş halka koparabilir. Fırdöndü zincirin burulmasını önler. Tonoz atmak izne bağlı olabilir; yer belirlemeden liman başkanlığına danışın ve düzeneği her yıl dalarak kontrol ettirin."
+  },
+  "zincir-ve-ekipmani": {
+   "kisa": "Zincir, ek baklası, bosa kancası, loça ve hazır zincir-halat takımları. Çıpa ile tekne arasındaki bütün bağlantılar.",
+   "giris": "Irgat kullanıyorsanız kalibre zincir şarttır, çünkü bakla boyundaki küçük sapma kavaletada atlamaya yol açar. Çapı mevcut kavaletanıza göre doğrulayın; ölçü tutuyorsa standart da tutuyor diye varsaymayın. Zincir-halat birleşik takımlar baştaki ağırlığı azaltır, hafif teknede akıllıca bir orta yoldur. Ek baklası onarım içindir, tutma gücünün zincirden düşük olup olmadığını sorun. Bosa kancası gece yükünü ırgattan koç boynuzuna aktarır. Loçada zincirin geçtiği kenarın yuvarlak ve geniş olması hem gürültüyü hem galvaniz aşınmasını azaltır."
+  }
+ }
+}

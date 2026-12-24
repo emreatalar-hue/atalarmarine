@@ -1,0 +1,105 @@
+{
+ "h1": "Marin Jeneratörler",
+ "title": "Marin Jeneratör Seçimi: Vetus ve Whisper Power",
+ "description": "Tekneniz için kaç kVA jeneratör gerekir? Tüketici tablosu, 1.500 ve 3.000 devir karşılaştırması, montaj ve bakım notlarıyla seçim rehberi.",
+ "giris": [
+  "Marinadan ayrıldığınız anda klima, ocak, su ısıtıcı ve şarj cihazının tek kaynağı teknenin kendisidir. Marin jeneratör, bu yükü deniz suyuyla soğutulan ve ses kabini içinde çalışan bir dizel motorla karşılar.",
+  "Seçimde büyük olanı almak güvenli görünür ama dizel motor boşta çalışmayı sevmez. Az yükte uzun süre dönen jeneratör kurumlanır. Doğru güç, aynı anda çalışan cihazların toplamından çıkar.",
+  "Vetus ve Whisper Power jeneratörler ile kumanda paneli, montaj tabanı, yakıt kiti ve yedek parça setleri bu kategoride. Büyük cihazların bir bölümü teklif üzerinden sunulur."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Aynı anda ne çalışacak?",
+   "aciklama": "Tablodaki güçler ev ve tekne cihazlarında sık rastlanan yaklaşık değerlerdir. Kendi hesabınızda cihaz etiketini kullanın.",
+   "sutunlar": ["Cihaz", "Yaklaşık çalışma gücü", "Kalkışta", "Not"],
+   "satirlar": [
+    ["Klima, küçük kabin", "0,5-1,5 kW", "Kısa süre birkaç katına çıkabilir", "Soğutma suyu pompasını ekleyin"],
+    ["Su ısıtıcı ya da kahve makinesi", "1-2 kW", "Değişmez", "Kısa sürer, sıraya konabilir"],
+    ["Elektrikli ocak gözü", "1-2 kW", "Değişmez", "Birden fazla göz toplamı büyütür"],
+    ["Boyler", "0,8-1,2 kW", "Değişmez", "Klimayla aynı anda çalışmayabilir"],
+    ["Akü şarj cihazı", "0,5-1,5 kW", "Değişmez", "Aküler boşken en yüksek"],
+    ["Su yapıcı", "Modele göre çok değişir", "Pompa kalkışı yüksektir", "Etiketi mutlaka okuyun"]
+   ],
+   "not": "Toplamı bulun, en büyük motorlu cihazın kalkış payını ekleyin, bunun üzerine küçük bir yedek bırakın."
+  },
+  {
+   "baslik": "1.500 devir mi, 3.000 devir mi?",
+   "aciklama": "50 Hz elektrik üreten sabit devirli jeneratörler bu iki devirden birinde döner. Değişken devirli sistemlerde frekansı elektronik bölüm sabit tutar.",
+   "sutunlar": ["Ölçüt", "1.500 dev/dk", "3.000 dev/dk", "Değişken devir, invertörlü"],
+   "satirlar": [
+    ["Boyut ve ağırlık", "Büyük, ağır", "Küçük, hafif", "Kompakt"],
+    ["Ses karakteri", "Tok, düşük", "Daha tiz", "Yüke göre değişir"],
+    ["Uzun süreli çalışma", "En rahat olduğu alan", "Aralıklı kullanım için uygun", "Değişken yük için uygun"],
+    ["Elektronik parça", "Az", "Az", "Daha fazla"],
+    ["Uygun tekne", "Sürekli klima çalıştıran yat", "Yeri dar, günde birkaç saat kullanan", "Yükü gün içinde çok değişen"]
+   ]
+  },
+  {
+   "baslik": "Jeneratör, invertör ve sahil beslemesi",
+   "aciklama": "Üçü birbirinin rakibi değil, çoğu teknede tamamlayıcısıdır.",
+   "sutunlar": ["Kaynak", "Güçlü olduğu yer", "Sınırı"],
+   "satirlar": [
+    ["Jeneratör", "Demirde uzun süre yüksek yük", "Ses, yakıt, bakım"],
+    ["Akü ve invertör", "Gece sessizliği, küçük ve kısa yükler", "Akü kapasitesi"],
+    ["Sahil beslemesi", "Limanda sınırsız süre", "Yalnız iskelede, sigorta gücü kadar"]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "kVA ile kW aynı şey mi?",
+   "paragraflar": [
+    "Değil. kVA görünür gücü, kW işe dönüşen gücü anlatır. Aradaki oran güç faktörüdür. 0,8 güç faktörü verilen 10 kVA jeneratör 8 kW iş yapar. Teklifleri karşılaştırırken bütün değerleri aynı birime çevirin."
+   ]
+  },
+  {
+   "baslik": "Yer ve montaj",
+   "paragraflar": [
+    "Jeneratör sağlam bir yatağa, titreşimi alan takozlarla oturur. Servis kapaklarının açılacağı taraf boş kalmalıdır, yoksa impeller değişimi bile söküm işine döner.",
+    "Su kilidi ve egzoz hattı yanlış yükseklikte kurulursa motor deniz suyu alabilir. Su hattına yakın ya da altında kalan montajda sifon kırıcı gerekir. Bu işi deneyimli bir servise bırakın."
+   ],
+   "liste": [
+    "Ayrı deniz suyu girişi ve filtresi",
+    "Ses kabini içine taze hava yolu",
+    "Yakıtta su ayırıcı filtre",
+    "Sahil elektriği ile jeneratörün aynı anda devreye girmesini önleyen seçici şalter"
+   ]
+  },
+  {
+   "baslik": "Bakım",
+   "paragraflar": [
+    "Çalışma saatini not edin, ilk yağ değişimi çoğu motorda erkendir. Sonraki aralıklar kılavuzdadır. Kontrol listesinin başında yağ, yağ ve yakıt filtreleri, impeller, kayış ve tutya bulunur.",
+    "Kullanmadığınız aylarda da ayda bir kez yük altında çalıştırmak hem motoru hem elektrik tarafını canlı tutar."
+   ]
+  },
+  {
+   "baslik": "Karbonmonoksit uyarısı",
+   "paragraflar": [
+    "Egzoz gazı kokusuz olabilir ve kabine dolabilir. Kamaraya karbonmonoksit alarmı koyun, egzoz hattını her sezon gözden geçirin. Taşınabilir benzinli jeneratörü kapalı alanda, güverte altında ya da havuzlukta çalıştırmayın."
+   ]
+  },
+  {
+   "baslik": "Güç seçerken düşülen tuzaklar",
+   "paragraflar": [
+    "Bütün cihazların etiketini toplayıp en büyüğe gitmek, sonra yılın çoğunu yüzde yirmi yükte geçirmek sık görülür. Tersi de vardır: klimanın kalkış akımı hesaba katılmaz, jeneratör her devreye girişte boğulur. Yumuşak kalkış aygıtı bazı klimalarda bu farkı azaltır."
+   ]
+  }
+ ],
+ "sss": [
+  {"s": "Jeneratörü bütün gece çalıştırabilir miyim?", "c": "Marin tip cihazlar uzun çalışmaya göre üretilir, yine de kılavuzdaki sürekli güç değerini aşmayın. Kamarada çalışan karbonmonoksit alarmı olmadan geceye girmeyin ve komşu tekneleri düşünün."},
+  {"s": "Egzozdan su gelmesi normal mi?", "c": "Islak egzozlu marin jeneratörde evet, soğutma suyu egzozla birlikte atılır. Suyun azalması ya da kesilmesi impeller ve deniz suyu filtresini kontrol etmeniz gerektiğini gösterir."},
+  {"s": "Yedek parça seti almak gerekir mi?", "c": "Uzun seyre çıkıyorsanız yararlıdır. Filtre, impeller ve kayış gibi parçaların aynı kutuda ve doğru modelde olması limanda parça arama derdini kaldırır."},
+  {"s": "Uzaktan kumanda paneli standart mı?", "c": "Modele göre değişir. Bazı jeneratörlerde panel, montaj tabanı ve yakıt kiti ayrı satılır. Ürün içeriğini siparişten önce kontrol edin."},
+  {"s": "Fiyatı neden göremiyorum?", "c": "Bazı jeneratörler tekneye göre donanımla sunulduğu için teklif istenir. Gücü, tekne tipini ve montaj yerinin ölçülerini yazmanız yeterlidir."}
+ ],
+ "altlar": {
+  "vetus-jenerator": {
+   "kisa": "Vetus marin dizel jeneratörler. Teknesinde Vetus ekipmanı kullanan ve yüksek güç arayan yat sahipleri için.",
+   "giris": "Vetus, motor, egzoz, yakıt ve baş pervanesi tarafında da ürün veren bir marka olduğu için jeneratörün su kilidi, hortum ve filtre gibi çevre parçalarını aynı katalogdan tamamlamak kolaydır. Güçlü modeller klima ve ocak gibi yükleri birlikte taşıyan orta ve büyük tekneler içindir. Karar vermeden önce makine dairesinde cihazın dış ölçüsüne servis payı ekleyin ve yatağın taşıyacağı ağırlığı kontrol edin. Teklif isterken aynı anda çalışacak cihazların listesini göndermeniz, kVA değerini tahminle seçmekten çok daha iyi sonuç verir."
+  },
+  "whisper-power-jenerator": {
+   "kisa": "Whisper Power marin jeneratörler, kumanda panelleri, montaj kitleri ve yedek parça setleri.",
+   "giris": "Bu grupta kompakt seri ile daha büyük seri yan yana durur. Küçük teknede belirleyici olan genellikle yer ve ağırlıktır, büyük teknede ise sürekli yükte sessiz çalışma öne geçer. Jeneratörün yanında uzaktan panel, montaj tabanı, yakıt kiti ve motordan güç alma kiti gibi parçalar ayrı listelenir, bu yüzden iki teklifi karşılaştırırken içeriğin aynı olduğundan emin olun. Yedek parça setleri modele göre hazırlanır. Sipariş verirken jeneratörün etiketindeki tip adını ve varsa çalışma saatini yazarsanız doğru seti ayırabiliriz."
+  }
+ }
+}

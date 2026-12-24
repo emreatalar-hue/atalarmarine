@@ -1,11 +1,12 @@
 import { sellerInfo } from '@/lib/shop.js';
 import { sellerLines } from '@/lib/legal.js';
 import { mapsHref, telHref, waHref } from '@/lib/contact.js';
+import { SITE_EMAIL } from '@/lib/brand.js';
 import { SHIP_WITHIN } from '@/lib/policy.js';
 
 export const metadata = {
   title: 'İletişim',
-  description: 'peşin kaça? müşteri hizmetleri: WhatsApp, telefon, e-posta, adres ve çalışma saatleri; şirket ve vergi bilgileri.',
+  description: 'Atalar Marine müşteri hizmetleri: WhatsApp, telefon, e-posta, adres ve çalışma saatleri; şirket ve vergi bilgileri.',
   alternates: { canonical: '/iletisim' },
 };
 export const dynamic = 'force-dynamic';
@@ -22,7 +23,7 @@ export default function ContactPage() {
       <div className="pk-contact-btns">
         {s.mobile && <a className="pk-btn" href={waHref(s.mobile, 'Merhaba, bilgi almak istiyorum.')} target="_blank" rel="noopener noreferrer">WhatsApp'tan yazın</a>}
         {s.phone && <a className="pk-btn is-ghost" href={telHref(s.phone)}>Arayın: {s.phone}</a>}
-        {s.email && <a className="pk-btn is-ghost" href={`mailto:${s.email}`}>E-posta gönderin</a>}
+        <a className="pk-btn is-ghost" href={`mailto:${SITE_EMAIL}`}>E-posta gönderin</a>
       </div>
 
       <h2>İletişim bilgileri</h2>
@@ -30,7 +31,7 @@ export default function ContactPage() {
         <tbody>
           {s.mobile && <tr><th scope="row">Mobil / WhatsApp</th><td><a href={waHref(s.mobile)} target="_blank" rel="noopener noreferrer">{s.mobile}</a></td></tr>}
           {s.phone && <tr><th scope="row">Telefon</th><td><a href={telHref(s.phone)}>{s.phone}</a></td></tr>}
-          {s.email && <tr><th scope="row">E-posta</th><td><a href={`mailto:${s.email}`}>{s.email}</a></td></tr>}
+          <tr><th scope="row">E-posta</th><td><a href={`mailto:${SITE_EMAIL}`}>{SITE_EMAIL}</a></td></tr>
           {s.hours && <tr><th scope="row">Çalışma saatleri</th><td>{s.hours}</td></tr>}
           {s.address && (
             <tr>
@@ -46,8 +47,8 @@ export default function ContactPage() {
 
       <h2>Sık sorulan konular</h2>
       <ul>
-        <li><strong>Siparişim ne zaman kargoya verilir?</strong> Siparişler, ödemeniz hesabımıza geçtikten sonra {SHIP_WITHIN} içinde kargoya verilir. Üye iseniz siparişlerinizi <a href="/hesap">hesabınızdan</a> izleyebilirsiniz.</li>
-        <li><strong>Ödeme nasıl yapılır?</strong> Ödeme yalnızca havale / EFT ile alınır; banka bilgileri sipariş oluşturulduktan sonra gösterilir. Açıklamaya sipariş numaranızı yazmayı unutmayın.</li>
+        <li><strong>Siparişim ne zaman kargoya verilir?</strong> Siparişler, ödemeniz onaylandıktan sonra <span className="am-nowrap">{SHIP_WITHIN}</span> içinde kargoya verilir. Üye iseniz siparişlerinizi <a href="/hesap">hesabınızdan</a> izleyebilirsiniz.</li>
+        <li><strong>Ödeme nasıl yapılır?</strong> Kredi kartı ya da havale / EFT ile ödeyebilirsiniz. Havalede banka bilgileri sipariş oluşturulduktan sonra gösterilir; açıklamaya sipariş numaranızı yazmayı unutmayın.</li>
         <li><strong>İade ve cayma:</strong> Koşullar ve cayma formu için <a href="/iade-ve-cayma">İade ve cayma hakkı</a> sayfasına bakın.</li>
         <li><strong>Kurumsal / toplu alım:</strong> Firmanız için teklif almak isterseniz <a href="/teklif">teklif formunu</a> doldurun.</li>
       </ul>

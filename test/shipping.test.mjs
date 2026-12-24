@@ -189,7 +189,7 @@ test('kaynak kontrolleri: sunucu hesabı, sepet, ürün sayfası, kartlar aynı 
   assert.match(shop, /shippingAuto: ship\.auto/);
   assert.match(read('app/api/shop/[action]/route.js'), /shippingAuto: q\.shippingAuto/);
   assert.match(read('components/Cart.js'), /AUTO_SHIP_LABEL/);
-  assert.match(read('app/urun/[slug]/page.js'), /isAutoShippingExtra\(price\)/);
+  assert.match(read('app/urun/[slug]/page.js'), /isShippingExtra\(price\)/);
   assert.match(read('components/Vitrin.js'), /priceNote\(p\.price, \{ auto: p\.auto === true \}\)/);
   assert.match(read('lib/catalog.js'), /price_label, source, quote_only'/);
   assert.match(read('lib/search.js'), /price_label, source, quote_only FROM products/);

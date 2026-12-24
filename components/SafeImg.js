@@ -4,7 +4,7 @@ import { responsive } from '@/lib/img-src.js';
 // Fotoğraf yüklenemezse (kaynak adres bozuksa) kırık simge yerine sade bir yer tutucu gösterilir.
 export const NO_PHOTO =
   "data:image/svg+xml;charset=utf-8," +
-  encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><rect width="400" height="300" fill="#ECEEE8"/><text x="200" y="158" font-family="sans-serif" font-size="20" fill="#8A8F85" text-anchor="middle">Fotoğraf hazırlanıyor</text></svg>');
+  encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><rect width="400" height="300" fill="#E6F0F8"/><text x="200" y="158" font-family="sans-serif" font-size="20" fill="#48596C" text-anchor="middle">Fotoğraf hazırlanıyor</text></svg>');
 
 // Hata zinciri: küçültülmüş varyant yüklenemezse asıl adres denenir, o da olmazsa yer tutucu gösterilir.
 function recover(img, original) {

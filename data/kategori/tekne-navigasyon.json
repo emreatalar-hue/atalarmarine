@@ -1,0 +1,108 @@
+{
+ "h1": "Pusula, Dürbün ve Navigasyon Ekipmanı",
+ "title": "Tekne Pusulası, Dürbün ve Seyir Aletleri Rehberi",
+ "description": "Tekne pusulası, marin dürbün ve harita aletleri nasıl seçilir? Montaj tipi, büyütme ve rota hatası tablolarıyla açık bir karşılaştırma.",
+ "giris": [
+  "Pil biter, ekran kararır, pusula dönmeye devam eder. Elektronik haritanın olduğu teknede bile iyi okunan bir pusula ve temiz bir dürbün hâlâ dümenin yanında durur.",
+  "Burada Ritchie ve Osculati pusulalar, Vetus marin dürbünler ile harita üzerinde çalışmak için iletki, pergel, rota cetveli ve sekstant bulunuyor. Üç grubun seçim ölçütü ayrıdır: pusulada montaj yeri, dürbünde ışık ve titreme, harita aletlerinde alışkanlık."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Pusula montaj tipleri",
+   "aciklama": "Aynı pusula yanlış yerde kötü bir pusulaya dönüşür. Önce konsolunuza bakın.",
+   "sutunlar": ["Tip", "Montaj", "Artısı", "Eksisi", "Uygun tekne"],
+   "satirlar": [
+    ["Gömme", "Konsola delik açılır", "Alçak durur, sağlamdır", "Yeri sonradan değişmez", "Konsollu motorlu tekne"],
+    ["Yüzeye oturan", "Düz yüzeye vidalanır", "Kesim işi azdır", "Görüş hattında yer kaplar", "Sürat teknesi, küçük konsol"],
+    ["Braketli", "Ayaklı bağlantı", "Açısı ayarlanır, sökülebilir", "Çıkıntılı durur", "Eğimli konsol, kiralık tekne"],
+    ["Bölme pusulası", "Kabin duvarına", "Havuzluktan görünür", "Duvar kesimi ister", "Yelkenli"],
+    ["Mini ve taşınabilir", "Yapıştırma ya da elde", "Bot ve kanoya uygun", "Küçük kadran zor okunur", "Bot, kano, yedek"]
+   ]
+  },
+  {
+   "baslik": "Dürbünde büyütme ve ışık",
+   "aciklama": "İlk sayı büyütmeyi, ikincisi mercek çapını verir. İkisini bölünce göze ulaşan ışık demetinin çapı çıkar, büyük değer alacakaranlıkta daha parlak görüntü demektir.",
+   "sutunlar": ["Ölçü", "Işık demeti", "Dalgada titreme", "En uygun iş"],
+   "satirlar": [
+    ["7x50", "7,1 mm", "Az", "Gece seyri, sallanan tekne"],
+    ["8x42", "5,3 mm", "Az, orta", "Gündüz genel kullanım"],
+    ["8x25", "3,1 mm", "Az, orta", "Cepte taşınan yedek"],
+    ["10x50", "5,0 mm", "Belirgin", "Sakin denizde ve karadan bakmak"]
+   ],
+   "not": "Özel teknelerin zorunlu teçhizat listesinde en az 8 kat büyüten bir dürbün aranıyor. Listeye tabi bir tekneniz varsa 7x50 dürbün tek başına bu şartı karşılamaz."
+  },
+  {
+   "baslik": "Pusuladaki küçük hata nereye götürür?",
+   "aciklama": "Dümen hatasını ya da sapmayı birkaç derece deyip geçmeyin. Tablo, rotadan ne kadar yana düşeceğinizi gösterir.",
+   "sutunlar": ["Hata", "1 milde", "5 milde", "10 milde"],
+   "satirlar": [
+    ["1°", "32 m", "160 m", "320 m"],
+    ["3°", "97 m", "485 m", "970 m"],
+    ["5°", "160 m", "810 m", "1.620 m"]
+   ],
+   "not": "Akıntı ve rüzgâr düşmesi bu hesabın dışındadır."
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Sapma nedir, nasıl azaltılır?",
+   "paragraflar": [
+    "Pusula dünyanın manyetik alanını okur ama yakınındaki hoparlör, motor, telefon ve demir de aynı alana karışır. Bu etkiye yapay sapma denir ve teknenin baktığı yöne göre değişir.",
+    "Montajdan önce pusulayı bantla geçici olarak tutturun, telsizi, sileceği ve ışıkları tek tek açın. İbre oynuyorsa yer yanlıştır. Kalan hatayı gövdedeki ayar vidalarıyla düzeltin, büyük teknelerde bu işi pusula ayarcısı yapar."
+   ]
+  },
+  {
+   "baslik": "Kadran okuma biçimi",
+   "paragraflar": [
+    "Düz kadranda yukarıdan bakar, rotayı ön çizgide okursunuz. Önden okunan kadranda ise size bakan yüzde rota yazar. Dümenin üstünde, göz hizasının altında duracak pusula için ilki, yüksekte duracak için ikincisi rahattır.",
+    "Yelkenlide yatma açısını da hesaba katın. Kadranın yatıkken serbest dönebilmesi gerekir."
+   ]
+  },
+  {
+   "baslik": "Dürbünü denemeden önce sorulacaklar",
+   "paragraflar": [
+    "Denizde büyütmeden çok, görüntünün sabit kalması önemlidir."
+   ],
+   "liste": [
+    "Su geçirmez ve içi gazla dolu mu? Buğulanmayı bu özellik önler.",
+    "Gözlükle bakacaksanız göz mesafesi yeterli mi?",
+    "Dahili pusulası var mı? Kerteriz almayı tek hamlede bitirir.",
+    "Lastik gövdesi ıslak elde kayıyor mu, askısı sağlam mı?"
+   ]
+  },
+  {
+   "baslik": "Kâğıt haritayla çalışmak",
+   "paragraflar": [
+    "Pergel mesafeyi enlem kenarından alır. Paralel cetvel ya da rota cetveli yönü pusula gülünden rotaya taşır, iletki aynı işi kaydırmadan yapar. Bir kez öğrenildiğinde ekran bozulduğunda paniğe yer kalmaz.",
+    "Alışmak için bildiğiniz bir koya rotayı önce kâğıtta çizin, sonra ekrandakiyle karşılaştırın."
+   ]
+  },
+  {
+   "baslik": "Bakım",
+   "paragraflar": [
+    "Pusulayı kullanmadığınızda kapağını takın, güneş sıvıyı soldurur ve küreyi matlaştırır. İçinde kabarcık oluştuysa sıvı eksilmiştir, servis ister. Dürbün camını kuru bezle silmeyin, önce tuzu tatlı suyla akıtın."
+   ]
+  }
+ ],
+ "sss": [
+  {"s": "GPS varken pusulaya gerek var mı?", "c": "Evet. GPS dururken yön göstermez ve elektriğe bağlıdır. Pusula ise her zaman pruvanın baktığı yönü verir."},
+  {"s": "Pusulayı hoparlörden ne kadar uzağa koymalıyım?", "c": "Üreticinin verdiği güvenli mesafeye uyun. Bilinmiyorsa geçici takıp cihazı açıp kapatın, ibre kıpırdamıyorsa mesafe yeterlidir."},
+  {"s": "7x50 mi, 8x42 mi almalıyım?", "c": "Gece ve dalgalı denizde 7x50 daha rahattır. Zorunlu donanım listesindeki en az 8 kat şartını tek dürbünle karşılamak istiyorsanız 8x modeli seçin."},
+  {"s": "Ritchie kapakları her modele uyar mı?", "c": "Hayır, kapaklar seriye göre yapılır. Pusulanızın altındaki ya da yanındaki model kodunu kapak adıyla eşleştirin."},
+  {"s": "Kâğıt harita bulundurmak zorunlu mu?", "c": "Tam boyu 10 metreyi geçen ve liman sefer bölgesinin dışına çıkan özel teknelerde manyetik pusula, harita ve çizim aletleri ya da elektronik harita bulunan bir cihaz istenir. Güncel metni liman başkanlığından doğrulayın."}
+ ],
+ "altlar": {
+  "durbun": {
+   "kisa": "Dalgada titremeyen, su geçirmez marin dürbünler. Gece seyri, şamandıra ve tekne adı okumak için.",
+   "giris": "Denizde elde tutulan dürbünde büyütme arttıkça görüntü de titrer. Bu yüzden 7x50 klasik denizci ölçüsüdür: alacakaranlıkta parlak, sallantıda sakindir. 8 kat büyüten model bir adım daha yaklaştırır ve zorunlu teçhizat listesindeki en az 8 kat şartını karşılar. Su geçirmez olan güvertede, sade model kapalı köprüüstünde kullanılabilir. Fark birkaç sezon sonra içeride oluşan buğuda görülür. Ağırlığı mutlaka hesaba katın, bir kiloya yakın dürbünü uzun süre tutmak yorar. Netlik ayarını kendi gözünüze göre yapıp yerini aklınızda tutun."
+  },
+  "navigasyon-ekipmani": {
+   "kisa": "Pergel, iletki, rota cetveli, gönye ve sekstant. Kâğıt haritada çalışanlar ve öğrenenler için.",
+   "giris": "Harita masasını kurmak için üç alet yeterlidir: pergel, iletki ya da rota cetveli ve yumuşak uçlu kalem. Tek kollu iletki tekne sallanırken kaymadan açı aldırır, küçük masaya uygundur. Rota cetveli alışana kadar biraz sabır ister ama uzun rotada hızlıdır. Pergelde uçların gevşek olmaması, tek elle açılabilmesi önemlidir. Sekstant ve yapay ufuk, gök cisimlerinden konum bulmayı öğrenmek isteyenler içindir ve günlük kıyı seyrinde gerekmez. Amatör denizci sınavına hazırlanıyorsanız kursta kullanılan tipi sorun, elinizin alıştığı aletle çalışmak hız kazandırır."
+  },
+  "pusula": {
+   "kisa": "Gömme, yüzeye oturan, braketli ve mini tekne pusulaları ile koruyucu kapaklar.",
+   "giris": "Kadran çapı büyüdükçe pusula sakinleşir ve uzaktan okunur, bu nedenle konsolun izin verdiği en büyük boyu seçin. Hızlı ve dalgada zıplayan teknede titreşime göre sönümlenmiş kadran, yelkenlide yatmaya izin veren gövde gerekir. Gömme model temiz görünür ama deliği geri alamazsınız, braketli model yer denemeyi kolaylaştırır. Gece aydınlatmasının 12 V hattını ve kablosunu burulu çekin, akım taşıyan düz kablo ibreyi etkiler. Küçük bot ve kanoda mini pusula yeterlidir. Tekneniz çelikse standart pusula yanıltır, ayarcıya danışmadan karar vermeyin."
+  }
+ }
+}

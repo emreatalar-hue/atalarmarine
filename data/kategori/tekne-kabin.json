@@ -1,0 +1,281 @@
+{
+ "h1": "Kabin, Mutfak ve Konfor Donanımı",
+ "title": "Tekne Buzdolabı, Ocak, Isıtıcı ve Kabin Donanımı",
+ "description": "12 V tekne buzdolabı, buzluk, gazlı ocak, dizel ısıtıcı ve kabin donanımı karşılaştırması: akü tüketimi, gaz güvenliği ve ölçü alma rehberi.",
+ "giris": [
+  "Bir teknenin kaç gün demirde kalabildiğini yelkeni ya da motoru değil, buzdolabı belirler. Aküyü en çok o yorar, sabah kahvesi de ocağın çalışmasına bakar. Kabin donanımında doğru seçim, önce enerji hesabı yapmaktır.",
+  "Soğutma, pişirme, ısıtma, eviye, koltuk ve servis gereçleri burada toplanır. Ev tipi ürünlerden farkları büyüktür: yatık çalışmaya, tuza, titreşime ve 12 V beslemeye göre yapılırlar. Karavan ürünü de her zaman tekneye uymaz.",
+  "Alttaki karşılaştırmalar marka değil çalışma ilkesi üzerinden gider; böylece modellerin arasındaki farkı kendiniz okuyabilirsiniz."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Soğutma yöntemleri",
+   "aciklama": "Demirde geçirdiğiniz gün sayısı arttıkça kompresörlü sistemin üstünlüğü belirginleşir.",
+   "sutunlar": [
+    "Yöntem",
+    "Enerji",
+    "Yatık teknede",
+    "Sıcak havada",
+    "Uygun kullanım"
+   ],
+   "satirlar": [
+    [
+     "Kompresörlü dolap",
+     "Düşük-orta, termostatla durur",
+     "Sorunsuz (üretici sınırına bakın)",
+     "Güçlü",
+     "Hafta sonu ve uzun gezi"
+    ],
+    [
+     "Termoelektrik kutu",
+     "Küçük olmasına göre yüksek",
+     "Sorunsuz",
+     "Dış sıcaklığa bağlı, zayıf",
+     "Yolda taşıma, kısa gün"
+    ],
+    [
+     "Absorbsiyonlu dolap",
+     "12 V ile çok yüksek, gazla ekonomik",
+     "Düz durmak ister",
+     "Orta",
+     "Karavan; tekne için genellikle uygun değil"
+    ],
+    [
+     "Buzluk (buz ile)",
+     "Yok",
+     "Sorunsuz",
+     "Yalıtıma ve buza bağlı",
+     "Günübirlik ve yedek hacim"
+    ]
+   ]
+  },
+  {
+   "baslik": "Pişirme seçenekleri",
+   "aciklama": "Yakıtın nerede saklandığı ve kapalı alanda ne ürettiği, alev gücünden önce düşünülmelidir.",
+   "sutunlar": [
+    "Tip",
+    "Artısı",
+    "Dikkat isteyen yanı",
+    "Kime uygun"
+   ],
+   "satirlar": [
+    [
+     "Gazlı ocak",
+     "Hızlı, alışılmış, elektrik istemez",
+     "LPG çöker; dolap, tahliye ve alev emniyeti şart",
+     "Çoğu yelkenli ve motoryat"
+    ],
+    [
+     "Gazlı fırın + ocak",
+     "Tam mutfak, yalpalık ile düz kalır",
+     "Yer ve yalpa payı ister",
+     "Uzun süre teknede yaşayan"
+    ],
+    [
+     "Elektrikli barbekü, ocak",
+     "Alevsiz",
+     "Kara elektriği ya da jeneratör gerekir",
+     "Marinada kalan, büyük tekne"
+    ],
+    [
+     "Vardavelaya asılan ızgara",
+     "Kokuyu ve ısıyı dışarıda bırakır",
+     "Rüzgâr altı ve branda mesafesi",
+     "Demirde yemek yapan"
+    ]
+   ]
+  },
+  {
+   "baslik": "Kabini ısıtma",
+   "aciklama": "Kapalı kamarada yanma havasını dışarıdan almayan hiçbir cihazla uyunmaz.",
+   "sutunlar": [
+    "Isıtıcı",
+    "Kaynağı",
+    "Güçlü yanı",
+    "Sınırı"
+   ],
+   "satirlar": [
+    [
+     "Dizel hava ısıtıcısı",
+     "Yakıt deposu ve az elektrik",
+     "Demirde bütün gece kuru ısı",
+     "Egzoz ve hava kanalı montajı uzmanlık ister"
+    ],
+    [
+     "Motor suyuyla kalorifer",
+     "Çalışan motor",
+     "Seyirde bedava ısı",
+     "Motor durunca soğur"
+    ],
+    [
+     "Elektrikli ısıtıcı",
+     "220 V",
+     "Kurulumu yok, sessiz",
+     "Yalnız iskelede; gözetimsiz bırakılmaz"
+    ]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Buzdolabı aküden ne ister?",
+   "paragraflar": [
+    "Kompresör sürekli çalışmaz; termostat açıp kapatır. Günlük tüketimi bulmak için akımı günde gerçekten çalıştığı saatle çarpın. Örneğin 4 A çeken dolap sıcak bir günde 12 saat çalışırsa 48 Ah harcar.",
+    "Kurşun asit akünün yarısından fazlasını boşaltmamak ömrünü korur; yani bu dolap tek başına yaklaşık 100 Ah akünün güvenli payını bir günde bitirir. Güneş paneli, lityum akü ya da daha iyi yalıtım hesabı değiştirir."
+   ]
+  },
+  {
+   "baslik": "Dolabın soğutamamasının asıl nedeni",
+   "paragraflar": [
+    "Yeni kompresör almadan önce havalandırmaya bakın. Arkasından sıcak hava çıkamıyorsa dolap durmadan çalışır."
+   ],
+   "liste": [
+    "Alt girişte ve üst çıkışta hava yolu açın",
+    "Kapı contasını kâğıt sıkıştırarak sınayın",
+    "İçeceği tekneye soğutulmuş getirin",
+    "Buz tuttukça çözdürün",
+    "Kablo kesitini üreticinin çizelgesinden seçin; düşük voltaj kompresörü durdurur"
+   ]
+  },
+  {
+   "baslik": "LPG güvenliğinin değişmeyen kuralları",
+   "paragraflar": [
+    "Tüpgaz havadan ağırdır, sızarsa sintineye iner ve kokusu ayak hizasında kalır. Tüp, kamaraya açılmayan sızdırmaz bir dolapta, tabandan dışarı tahliyesi olacak biçimde durur.",
+    "Ocakta alev kesilince gazı kapatan emniyet, tüpte regülatör ve hortumda üretim tarihi aranır. Ocağı kullandıktan sonra tüpten de kapatmak en iyi alışkanlıktır. Gaz dedektörü sintineye yakın, karbonmonoksit dedektörü yatılan yere takılır. Tesisatı yetkili kişiye yaptırın."
+   ]
+  },
+  {
+   "baslik": "Ölçü alırken gözden kaçanlar",
+   "paragraflar": [
+    "Dolap ve fırının kendisi yerine girer, ama kamara kapağından sığmayabilir. Giriş açıklığını, kapının açılacağı yönü ve menteşe tarafını önce ölçün. Yalpalıklı fırında ön ve arkada salınım payı bırakın. Eviyede gider yüksekliği su kesiminin altında kalıyorsa vana ve yükseltilmiş hat gerekir, yoksa tekne yatınca su geri gelir."
+   ]
+  },
+  {
+   "baslik": "Seyirde yerinde kalan bir kabin",
+   "paragraflar": [
+    "Dalgada açılan tek çekmece, içindekilerle birlikte salonu dağıtır. Basmalı kilit, kapı stoperi ve kaymaz paspas ucuz ama etkili üçlüdür. Kırılmayan bardak ve üst üste geçen tabak hem gürültüyü hem kırık tehlikesini azaltır."
+   ]
+  },
+  {
+   "baslik": "Kabinde sık yapılan hatalar",
+   "paragraflar": [
+    "Konfor uğruna yapılan bu tercihler genellikle ilk uzun gezide belli olur."
+   ],
+   "liste": [
+    "Ev tipi mini buzdolabını invertörle çalıştırmak",
+    "Ocağı kabini ısıtmak için yakmak",
+    "Paspas altına nem hapsetmek ve kaldırıp kurutmamak",
+    "Mangalı branda ya da bot yakıtının yanına kurmak",
+    "Menteşe yönünü sormadan dolap sipariş etmek"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Kaç litre buzdolabı gerekir?",
+   "c": "Kişi sayısından çok, iki alışveriş arasında kaç gün geçtiği belirler. Evde bir gezi için aldığınız yiyeceği kutulara koyup hacmini ölçün, üzerine içecek payı ekleyin. Akü kapasiteniz küçükse küçük dolap ile iyi bir buzluk daha dengelidir."
+  },
+  {
+   "s": "Buzdolabı ile dondurucu aynı kompresörde olur mu?",
+   "c": "Kombine modellerde olur ve yer kazandırır. Ayrı kompresörlü ya da ayrı bölmeli sistem ise sıcaklığı bağımsız ayarlamanıza izin verir."
+  },
+  {
+   "s": "12 V dolap 230 V ile de çalışır mı?",
+   "c": "Bir kısmı iki beslemeyi de kabul eder, bir kısmı ayrı adaptör ister. Ürün başlığındaki ve açıklamasındaki voltaj bilgisine bakın."
+  },
+  {
+   "s": "Ocağın altındaki yalpalık şart mı?",
+   "c": "Yelkenlide neredeyse şarttır, yatık seyirde tencereyi düz tutar. Motoryatta sabit ocak, tencere tutucuyla birlikte çoğu kez yeterlidir."
+  },
+  {
+   "s": "Isıtıcıyla uyumak güvenli mi?",
+   "c": "Yanma havasını dışarıdan alan ve egzozunu dışarı veren, doğru monte edilmiş cihaz bu iş için üretilir. Yine de çalışan bir karbonmonoksit dedektörü bulundurun. Açık alevli cihazla asla uyumayın."
+  },
+  {
+   "s": "Teknede mangal yakılır mı?",
+   "c": "Marina ve koruma alanı kuralları farklıdır, önce sorun. İzin varsa rüzgâr altında, vardavela dışına sarkan ve gazlı bir ızgara kömüre göre daha denetimlidir."
+  }
+ ],
+ "altlar": {
+  "buz-yapici": {
+   "kisa": "Bölmeye gömülen, suyu bağlandıkça küp buz üreten makineler. Misafiri bol, uzun gezen tekneler için.",
+   "giris": "Bu makineler ev ağı voltajıyla çalışır; 115 ve 230 V modeller ayrı olduğundan jeneratörünüzün ve kara bağlantınızın değerini önce doğrulayın. Yalnız 12 V sistemi olan küçük teknede buz kalıbı ya da iyi bir buzluk daha mantıklıdır. Günlük üretim miktarını kişi sayısıyla kıyaslayın, depolama haznesi dolunca cihaz durur. Tatlı su bağlantısı, süzgeç ve gider gerekir; gider çoğu yerde duş boşaltma kutusuna verilir. Çevresinde hava boşluğu bırakmazsanız sıcak günde verim düşer. Kullanmayacağınız dönemde suyunu boşaltıp kapağını aralık tutun."
+  },
+  "buzdolabi": {
+   "kisa": "12/24 V ile çalışan, yatık ve titreşimli kullanıma göre yapılmış kompresörlü dolaplar; dolap ve çekmece tipleri.",
+   "giris": "Çekmece tipi soğuk havayı içeride tutar ve seyirde kapak açılınca içindekiler dökülmez; kapaklı tip ise aynı genişlikte daha düzenli raf verir. Litreyi seçtikten sonra dış ölçüye, kapı yönüne, ardından da çektiği akıma bakın. Kompresörün ayrılabildiği modeller motor dairesinden uzak, serin bir yere takılarak verim kazandırır. Kapı panelinin mobilyanıza göre değiştirilebilmesi görünümü toparlar. Havalandırma ızgarası için arkada pay bırakmayı unutmayın. Aynı litrede iki model arasında kaldıysanız kalın yalıtımlı olan aküye daha az yük bindirir."
+  },
+  "buzluk": {
+   "kisa": "Elektrik istemeyen yalıtımlı taşıma kapları. Günübirlik gezi, bot ve ana dolabın yanında içecek için.",
+   "giris": "Buzlukta litreyi, içine girecek buzla birlikte hesaplayın; iyi soğuyan bir kapta hacmin üçte biri buza gider. Kalın duvar ve sıkı kapanan kapak, marka adından daha çok saat kazandırır. Kalıp buz geç erir, küp buz ise içeceği çabuk soğutur; ikisini karıştırmak dengelidir. Kapağın üstüne oturulabilmesi küçük teknede ek koltuk demektir. Tahliye tapası, kabı devirmeden boşaltmanızı sağlar. Beyaz ve açık renkli gövde güneşte daha az ısınır. Seyirde kaymaması için altına kaymaz ped koyup kayışla bağlayın."
+  },
+  "dondurucu": {
+   "kisa": "Donmuş gıda saklayabilen dolap ya da birleşik soğutucular ve taşınabilir modeller. Uzun geçiş yapan tekneler için.",
+   "giris": "Dondurucu, aynı hacimdeki buzdolabından belirgin biçimde fazla enerji ister, bu yüzden önce akü ve şarj kaynağınızı hesaplayın. Kombine dolap mutfakta tek kesimle iki işi görür. Taşınabilir model eve götürülebilir ve dolu gelir, seyirde ise sağlam bağlanmalıdır. Bölmeler ayrı termostatlıysa ihtiyaç olmayınca dondurucuyu buzdolabına çevirmek mümkündür; bunun açıklamada yazdığını doğrulayın. Dolu dondurucu soğuğu daha iyi korur, boş kalan yeri su şişesiyle doldurabilirsiniz. Eti ince ve düz paketleyin, hem çabuk donar hem yer kazandırır."
+  },
+  "firin": {
+   "kisa": "Ocaklı, ızgaralı ve gömme gazlı fırınlar ile yedek düğme gibi parçaları. Uzun süre teknede kalanların tam mutfağı.",
+   "giris": "Yelkenlide yalpalıklı ayaklı fırın alın; pim yuvaları ve salınım boşluğu için iki yanda yer ayırın. Motoryatta gömme model mobilyayla bir hizada durur. Kaç gözlü ocak istediğinizi tencere çapınızla deneyin: iki büyük tencere, üç gözlü küçük ocağa sığmayabilir. Izgaralı fırın ekmek ve balıkta işe yarar, buna karşılık gaz tüketimi artar. Her bekte alev emniyeti olması, kapı kilidinin seyirde açılmaması vazgeçilmezdir. Eski modeli yenilerken düğme ve bek kapağı gibi parçaların model koduyla alındığını unutmayın. Montajı gaz tesisatını bilen birine bırakın."
+  },
+  "isitici": {
+   "kisa": "Dizel yakan, motor suyuyla çalışan ya da elektrikli kabin ısıtıcıları. Bahar ve sonbahar gezilerini uzatır.",
+   "giris": "Nerede uyuduğunuz cevabı verir. Marinada elektrikli ısıtıcı yeterli ve ucuzdur; demirde geceleyen tekne için dizel hava ısıtıcısı, az elektrikle kuru ısı sağlar. Motor suyundan beslenen kalorifer yolda çok iyidir, ama motor susunca ısı da biter. Gücü kamara hacmi, cam alanı ve yalıtıma göre seçin; gereğinden büyük dizel ısıtıcı kısıkta çalıştıkça kurum bağlar. Egzoz çıkışı su almayacak yükseklikte, açılan lomboz ve hatchlerden uzak olmalıdır. Montaj kitinin cihazla birlikte gelip gelmediğini sorun."
+  },
+  "izgara": {
+   "kisa": "Vardavelaya ya da tezgâha monte edilen gazlı ve elektrikli ızgaralar. Demirde yemeği dışarıda pişirmek için.",
+   "giris": "Kıça ya da bordaya asılan gazlı ızgara dumanı ve kokuyu kamaradan uzaklaştırır; bunun için boru çapınıza uygun braket gerekir. Gömme model sabit dış mutfağa yakışır. Tepsili düz yüzey balık ve sebzede yapışmayı önler, telli yüzey ette yağın akmasını sağlar. Elektrikli barbekü alevsizdir, fakat aküyle değil iskele elektriği ya da jeneratörle çalışır. Rüzgârda alevi koruyan kapak arayın. Yakarken bot yakıtını, brandayı ve ipleri uzaklaştırın, soğumadan kılıfını takmayın. Yağ tepsisini denize dökmek yerine kâğıtla silip çöpe atın."
+  },
+  "kesme-servis-tablasi": {
+   "kisa": "Vardavelaya, kamış yuvasına ya da güverteye takılan balık temizleme ve servis tablaları ile montaj kitleri.",
+   "giris": "İki parça alıyorsunuz: tabla ve onu taşıyan bağlantı. Kitin seçimi elinizdeki yere bağlıdır; kamış yuvasına giren ayak delik gerektirmez, vardavela kelepçesi köşede ve düz boruda farklıdır, güverte kiti ise en sağlam ama kalıcı olanıdır. Balık temizleyecekseniz kenarı yükseltilmiş, su gideri ve bıçak yuvası olan modeli seçin. Yalnız servis için küçük ve düz tabla kolay saklanır. Tablanın model kodu ile kitin uyum listesini karşılaştırın. Denize sarkan tablada bir yükseklik emniyeti olarak ince bir ip bağlamak, gevşeyen kelepçeyi affettirir."
+  },
+  "kilit": {
+   "kisa": "Dolap ve kapı için basmalı buton, gömme ve gergili kilitler ile karşılıkları. Seyirde kapakların açılmasını önler.",
+   "giris": "Kabinde basmalı butonlu kilit iki işi görür: içeri itilince düz durur, dışarı çıkınca kulp olur. Kapak kalınlığı kilidin gövde boyunu belirler, 16 mm panele göre yapılmış kilit ince kapakta boşta kalır. Aynı seriden devam etmek, kesim çapını ve karşılığı yeniden düşünmekten kurtarır. Kapı için içeriden her koşulda açılabilen mekanizma şarttır, tuvalette dışarıdan acil açma yuvası da arayın. Değerli eşya için silindirli model kullanın, asma kilidi dış kapaklara bırakın. Sesi rahatsız ediyorsa karşılığa ince keçe yapıştırmak gece tıkırtısını keser."
+  },
+  "koltuk-ve-aksesuari": {
+   "kisa": "Kaptan ve yolcu koltukları, ayak, kılıf ve minderler. Uzun seyirde belin kaderini belirler.",
+   "giris": "Koltuk ile ayağı aynı sistemden alın, çünkü vida deliği düzeni ve boru çapı üreticiye göre değişir. Sabit ayak ekonomiktir, yükseklik ayarlı olan farklı boydaki kaptanlara uyar, amortisörlü ayak ise hızlı teknede darbeyi azaltır. Plastik koltuk küçük ve açık teknede kolay yıkanır, döşemeli olan uzun yolda rahat ettirir. Dönen tabanın seyirde kilitlenebilmesine bakın. Oturduğunuzda gözünüz ön cam çerçevesine denk gelmemeli, ayağınız yere basmalıdır. Kılıf hem güneşi hem kuş pisliğini keser; ıslakken örterseniz küfe davetiye çıkarırsınız."
+  },
+  "kucuk-mutfak-aleti": {
+   "kisa": "Torba dağıtıcı ve çöp torbası braketi gibi küçük mutfak düzeni ürünleri. Uçuşan poşeti ve dolan tezgâhı toparlar.",
+   "giris": "Teknede çöp, evdekinden hızlı birikir ve rüzgârda denize gitmesi bir saniye sürer. Braketli torba tutucu kapak içine ya da vardavelaya takılır, yer kaplamadan ağzı açık durur. Kutulu dağıtıcı torba rulosunu nemden korur; yedek rulosunun bulunup bulunmadığını önceden kontrol edin. Seçimde vida mı yapışkan mı istediğinize ve torba ölçüsüne bakın. Organik atık ile ambalajı ayırmak kokuyu azaltır, marinadaki ayrı kaplara atmayı kolaylaştırır. Plastik, izmarit ve ambalaj hiçbir mesafede denize bırakılmaz; limana dönene kadar kapalı torbada saklayın."
+  },
+  "kulluk": {
+   "kisa": "Külü ve izmariti rüzgârdan koruyan kapaklı küllükler. Güverteyi yanık izinden, denizi izmaritten korur.",
+   "giris": "Açık küllük teknede iki dakikada boşalır. Rüzgâr geçirmez tipte kapak ya da iç hazne külü tutar, sönmemiş izmariti de havasız bırakır. Tabanı ağır ya da kaymaz olan model masada kalır, küçük olan bardaklığa sığar; kendi yuvanızın çapını ölçün. Metal gövde ısıya daha iyi dayanır, plastik olanın iç yüzeyinin ısıya dayanıklı olduğundan emin olun. Yakıt ikmali sırasında, gaz tüpü değiştirirken ve benzinli motor dairesi açıkken teknede sigara yakılmaz. Küllüğü denize değil ıslatılmış torbaya boşaltın. Seyirde dolabın içine kaldırın."
+  },
+  "lavabo-eviye": {
+   "kisa": "Paslanmaz eviye, köşe lavabo, ocaklı birleşik modeller ve giderler. Küçük tezgâhta bulaşığı mümkün kılar.",
+   "giris": "Teknede derin ve dar eviye, geniş ve sığ olandan iyidir; yatınca su taşmaz. Köşe modeli ölü alanı değerlendirir. Ocakla birleşik ve cam kapaklı takım kapanınca tezgâh olur, yer sıkıntısı çeken mutfak için biçilmiştir. Kesim ölçüsünü ve alttaki gider hortumunun çapını kontrol edin, musluk deliğinin eviyede mi tezgâhta mı olduğunu öğrenin. Gider su kesimine yakınsa vana koyun ve seyirde kapatın. Eviye mastiğinde küf dirençli ürün seçin, taşanı hemen silin. Paslanmazı tel süngerle değil yumuşak yüzeyle, damar yönünde temizleyin."
+  },
+  "mangal-aksesuari": {
+   "kisa": "Izgara montaj braketi, gaz vanası ve tüp adaptörleri gibi tamamlayıcı parçalar. Mevcut mangalı tekneye uydurur.",
+   "giris": "Gaz parçasında tahmine yer yoktur. Vananın çıkış basıncı, tüp diş tipi ve ızgaranın istediği gaz türü birbirini tutmalı, bu yüzden cihazın etiketini ve model kodunu yazıp karşılaştırın. Adaptör yalnız dişi uydurur, basıncı düzenlemez; regülatörün görevini ondan beklemeyin. Vardavela braketinde boru çapı ve ızgaranın alt bağlantı düzeni önemlidir. Bağlantıyı her takışınızda sabunlu suyla kaçak yönünden deneyin, alevle asla yoklamayın. Conta serttiyse değiştirin. Kullanmadığınızda küçük tüpü de kamara içinde değil havadar, güneş görmeyen bir dış bölmede saklayın."
+  },
+  "ocak": {
+   "kisa": "Bir, iki ve üç gözlü gömme gazlı ocaklar ile bek ve parça seçenekleri. Kahveden tam öğüne kadar.",
+   "giris": "Göz sayısından önce gözler arasındaki mesafeyi ölçün; küçük ocakta iki orta boy tencere yan yana durmaz. Tek gözlü model günübirlik tekne için yeterli ve yer dostudur, iki gözlü aile gezisinin alt sınırıdır. Tencere tutucusu olmayan ocak seyirde kullanılamaz. Her bekte alev kesilince gazı kapatan termokupl bulunmalı. Gömme kesim ölçüsünü ve altındaki boşluğu not edin, hemen altında ahşap çekmece varsa ısı kalkanı düşünün. Paslanmaz tabla kolay temizlenir. Yanmanın mavi ve düzgün olması iyiye işarettir; sarı alevde beki temizleyin, düzelmiyorsa uzman çağırın."
+  },
+  "paspas": {
+   "kisa": "Giriş ve kokpit için su geçirmez tabanlı, kısa havlı marin paspaslar. Tuzu ve kumu kamaradan önce durdurur.",
+   "giris": "Paspasın görevi süs değil elektir: ayakkabıdaki kum girişte kalmazsa parkeyi zımparalar. Kapalı hücreli taban suyu çekmez ve güvertede kaymaz, velur yüzey ise yumuşaktır ve nemi alır. Girişteki basamak genişliğini ölçüp kapının sürtmeyeceği kalınlıkta seçin. Dalgada kayan paspas tuzaktır, altını elinizle iterek deneyin. Açık renk kumu gösterir, koyu renk saklar; desenli olan ikisinin arasıdır. Altında nem kalmaması için haftada bir kaldırıp kurutun, tik üzerinde sürekli bırakılan paspas koyu iz yapar. Tatlı suyla çırparak yıkamak yeterlidir."
+  },
+  "servis-gerecleri": {
+   "kisa": "Kırılmaya dayanıklı bardak, sürahi, kase ve servis takımları. Sofrayı güverteye güvenle taşır.",
+   "giris": "Camın kırığı teknede yalınayak gezen herkes için sorundur; bu yüzden plastik ve akrilik takımlar burada estetikten önce güvenlik kararıdır. İç içe geçen kase ve bardak dolapta yarı yarıya yer kazandırır. Buz hazneli sürahi içeceği sulandırmadan soğutur. Bulaşık makinesi ve sıcak yemek için uygunluğunu ürün bilgisinden kontrol edin, her saydam plastik kaynar suya dayanmaz. Geniş tabanlı bardak dalgada daha az devrilir. Aşındırıcı süngerle ovulan akrilik matlaşır; yumuşak bez kullanın. Renkli takım, beyaz güvertede unutulanı görünür kılar."
+  },
+  "stoper": {
+   "kisa": "Kapıyı açık ya da kapalı konumda tutan mıknatıslı, yaylı ve kilitli tutucular. Seyirde çarpan kapıyı susturur.",
+   "giris": "Kapının ağırlığı ve sallantı miktarı tipi belirler. Mıknatıslı stoper hafif dolap ve iç kapıda sessiz çalışır, sert dalgada ağır kapıyı bırakabilir. Mekanik mandallı ya da kilitli model güverteye açılan kapıda daha güvenlidir. Duvara mı zemine mi bağlayacağınıza kapının tam açıldığı noktayı işaretleyerek karar verin; tutucu menteşeden uzak olursa daha az kuvvetle tutar. Pirinç klasik mobilyaya, paslanmaz nemli bölgeye yakışır. Mıknatısı pusulaya ve elektronik algılayıcılara yakın koymayın. Kaçış yolundaki kapıyı tek elle çözülebilen bir tutucuyla bağlayın."
+  },
+  "sarap-dolabi": {
+   "kisa": "Şişeyi yatay ve titreşimden uzak, ayarlı sıcaklıkta tutan soğutucular. Misafir ağırlayan büyük tekneler için.",
+   "giris": "Şarap dolabı buzdolabından farklı bir sıcaklık aralığında çalışır; beyaz ve kırmızıyı birlikte saklayacaksanız iki bölgeli olup olmadığına bakın. Şişe kapasitesi genellikle ince şişeye göre verilir, geniş tabanlı şişede bu sayı düşer. Rafın seyirde şişeyi tutan bir kenarı ve kapağın kilidi olmalı. Besleme voltajını kontrol edin, uzun süre demirde kalıyorsanız günlük tüketimini ana dolabınızın yanına ekleyin. Camlı kapağa doğrudan güneş gelmesin. Küçük teknede ayrı dolap yerine buzdolabının ılık rafı çoğu zaman yeter; bu ürün yer ve enerji bol olduğunda anlam kazanır."
+  },
+  "tekstil": {
+   "kisa": "Denizci desenli yastık gibi kamara tekstilleri. Salonu ve kokpiti sıcak bir köşeye çevirir.",
+   "giris": "Kamarada kumaşın düşmanı nemdir. Fermuarlı kılıfı çıkıp yıkanabilen yastık, bütün olanı yıkamaya çalışmaktan kurtarır. İç dolguda çabuk kuruyan elyaf, kuş tüyüne göre deniz havasına daha uygundur. Kokpitte kullanacaksanız güneş haslığı belirtilmiş dış mekân kumaşı arayın; iç mekân yastığı bir yazda solar. Kare küçük yastık bel desteği olarak iş görür, yatakta fazla yer tutmaz. Desende bir iki rengi teknenin döşemesinden seçmek bütünlük sağlar. Seyirden önce kokpitten toplayın. Kış aylarında havalandırılan bir dolapta, vakumlu torbada saklamak küf kokusunu önler."
+  }
+ }
+}

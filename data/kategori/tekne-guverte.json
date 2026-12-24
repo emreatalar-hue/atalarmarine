@@ -1,0 +1,360 @@
+{
+ "h1": "Güverte Donanımı ve Aksesuarları",
+ "title": "Tekne Güverte Donanımı: Usturmaça, Merdiven, Kilit",
+ "description": "Usturmaça ölçüsü, 304 ve 316 paslanmaz farkı, merdiven, matafora ve pasarella karşılaştırması; güverte donanımı seçimi ve sızdırmayan montaj.",
+ "giris": [
+  "Güvertede delinen her vida yuvası, ya doğru yalıtılmış bir bağlantıdır ya da ileride laminata su taşıyacak bir kanaldır. O nedenle burada satılan parçaların yarısı kadar önemli olan, onları nasıl bağladığınızdır.",
+  "Usturmaçadan merdivene, menteşeden tenteye bu bölüm teknenin elle tutulan bütün parçalarını kapsar. Ürün çok olduğu için yük taşıyanla taşımayanı ayırarak başlayın: koç boynuzu, matafora, tutamak ve merdiven can ve mal taşır; bardaklık, klips ve çıkartma ise kolaylık sağlar. İlk gruptan kısılmaz.",
+  "Aşağıdaki tablolar malzeme, usturmaça ölçüsü ve tekneye iniş çıkış donanımı için hızlı karar vermenize yardım eder."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Usturmaça ölçüsü ve sayısı",
+   "aciklama": "Değerler silindirik usturmaça için genel başlangıç ölçüleridir. Açık iskele, ağır tekne ya da yüksek borda varsa bir boy büyüğüne geçin.",
+   "sutunlar": [
+    "Tekne boyu",
+    "Silindirik çap",
+    "En az adet",
+    "Not"
+   ],
+   "satirlar": [
+    [
+     "6 m altı",
+     "13-15 cm",
+     "3",
+     "Bot ve küçük konsollu tekne"
+    ],
+    [
+     "6-7,5 m",
+     "15-17 cm",
+     "4",
+     "Kıça ayrıca küçük bir tane iyi olur"
+    ],
+    [
+     "7,5-10,5 m",
+     "20-22 cm",
+     "4",
+     "Baş omuzluğa balon eklenebilir"
+    ],
+    [
+     "10,5-15 m",
+     "27-30 cm",
+     "5",
+     "Bir gezici usturmaça elde tutulur"
+    ],
+    [
+     "15-18 m",
+     "30 cm ve üzeri",
+     "6",
+     "Üretici tablosuna göre kesinleştirin"
+    ]
+   ]
+  },
+  {
+   "baslik": "Güvertede malzeme seçimi",
+   "aciklama": "Aynı görünen iki menteşe, bir yaz sonra çok farklı görünebilir.",
+   "sutunlar": [
+    "Malzeme",
+    "Tuzlu suda",
+    "Dayanım",
+    "En uygun yer"
+   ],
+   "satirlar": [
+    [
+     "AISI 316 paslanmaz",
+     "Lekeye ve oyuklanmaya daha dirençli",
+     "Yüksek",
+     "Dış güverte, yük taşıyan bağlantı"
+    ],
+    [
+     "AISI 304 paslanmaz",
+     "Çay lekesi daha çabuk görünür",
+     "Yüksek",
+     "İç mekân, sık silinen yerler"
+    ],
+    [
+     "Kromajlı pirinç, bronz",
+     "Bronz çok dayanıklıdır, krom zamanla atabilir",
+     "Orta-yüksek",
+     "Klasik tekne, kilit ve kampana"
+    ],
+    [
+     "Eloksallı alüminyum",
+     "İyi; paslanmazla temasında yalıtım gerekir",
+     "Orta",
+     "Merdiven, T-Top, tente borusu"
+    ],
+    [
+     "ABS, naylon plastik",
+     "Paslanmaz, güneşte sertleşir",
+     "Düşük-orta",
+     "Kapak, yuva, hafif klips"
+    ]
+   ]
+  },
+  {
+   "baslik": "Tekneye iniş çıkış donanımı",
+   "aciklama": "Üçü de karşınıza \"çıkış\" olarak gelir, ama biri denize, biri iskeleye, biri de bota hizmet eder.",
+   "sutunlar": [
+    "Donanım",
+    "Görevi",
+    "Artısı",
+    "Dikkat edilecek"
+   ],
+   "satirlar": [
+    [
+     "Yüzme merdiveni",
+     "Sudan tekneye çıkış",
+     "Suya inen basamak yorgun kişiyi kurtarır",
+     "En az iki basamak su altında kalmalı"
+    ],
+    [
+     "Pasarella",
+     "Kıçtan iskeleye geçiş",
+     "Kıçtankarada güvenli adım",
+     "Boy, taşıma yükü, saklama yeri"
+    ],
+    [
+     "Matafora",
+     "Botu asma ve kaldırma",
+     "Bot sürüklenmez, yosun tutmaz",
+     "Bot ve motor ağırlığı birlikte hesaplanır"
+    ],
+    [
+     "Acil durum merdiveni",
+     "Suya düşenin kendi başına çıkışı",
+     "Sudan çekilerek açılır",
+     "Yeri sudan ulaşılabilir olmalı"
+    ]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Yük taşıyan donanım nasıl bağlanır?",
+   "paragraflar": [
+    "Koç boynuzu, tutamak ve merdiven sacdan vidayla değil, boydan boya geçen cıvata ve karşılık plakasıyla bağlanır. Plaka yükü yayar, böylece laminat ezilmez.",
+    "Sandviç güvertede bir adım daha vardır: deliği geniş açın, çevresindeki dolguyu biraz boşaltın, epoksiyle doldurun ve ölçüsünde yeniden delin. Dolguya su girerse güverte yumuşar ve onarımı parçanın kendisinden kat kat pahalıya gelir."
+   ]
+  },
+  {
+   "baslik": "Vida ve cıvatada küçük kurallar",
+   "paragraflar": [
+    "Paslanmaz paslanmaza sıkılırken dişler sarabilir; diş başına az miktarda gres ya da sıkışma önleyici sürün ve elle başlatın. Alüminyum gövdede paslanmaz vida kullanıyorsanız araya yalıtım bileşiği koymadan sıkmayın."
+   ],
+   "liste": [
+    "Dışarıda 316, kuru içeride 304 yeterlidir",
+    "Titreşim alan yerde fiberli somun kullanın",
+    "Pulun çapını deliğe göre değil yüzeyin yumuşaklığına göre büyütün",
+    "Mastik kuruduktan sonra taşanı kesin, çekip koparmayın"
+   ]
+  },
+  {
+   "baslik": "Usturmaçayı doğru yere asma",
+   "paragraflar": [
+    "İlk temas noktası teknenin en geniş yeridir; oraya iki tane, baş omuzluğa bir, kıça bir tane konur. Alçak iskelede usturmaça suya değecek kadar, yüksek iskelede ise küpeşteye yakın bağlanır. Vardavela teline değil, puntele dibine ya da koç boynuzuna asın; tel yan yük için tasarlanmamıştır. Aşırı şişirilmiş usturmaça sıçratır, bastırınca hafif esneyecek kadar hava bırakın."
+   ]
+  },
+  {
+   "baslik": "Kaymaz yüzey ve güvenli yürüyüş",
+   "paragraflar": [
+    "Bir insanın denize düşmesi çoğunlukla fırtınada değil, ıslak basamakta olur. Kapak üstü, merdiven başı ve pasarella girişi kaymaz bant ya da kaplama isteyen ilk yerlerdir. Bant kesip yapıştırılır ve sökülür; levha kaplama uzun ömürlüdür ve geniş alana yakışır. Köşeleri yuvarlatılmış parça daha geç kalkar."
+   ]
+  },
+  {
+   "baslik": "Paslanmazda çay lekesi",
+   "paragraflar": [
+    "Kahverengi ince lekeler genellikle metalin çürüdüğünü değil, yüzeyde tuz ve demir tozunun kaldığını gösterir. Tatlı suyla yıkayıp kurulamak ilk çaredir, ardından metal parlatıcı ve koruyucu film gelir. Havasız kalan dip ve cıvata altı farklıdır: orada gerçek korozyon ilerleyebilir, bu yüzden bağlantıları birkaç yılda bir söküp bakın."
+   ]
+  },
+  {
+   "baslik": "Sipariş öncesi ölçü listesi",
+   "paragraflar": [
+    "İade edilen parçaların çoğu yanlış ölçüden döner. Kumpas ve bir fotoğraf çoğu sorunu baştan çözer."
+   ],
+   "liste": [
+    "Boru dış çapı (22 mm ile 25 mm sık karıştırılır)",
+    "Vida delikleri arası merkez ölçüsü",
+    "Dolum ağzı ve firarda hortum iç çapı",
+    "Amortisörde açık ve kapalı boy ile newton değeri",
+    "Menteşede açılma yönü ve kapak kalınlığı"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "304 ile 316 paslanmazı gözle ayırabilir miyim?",
+   "c": "Hayır, mıknatıs da güvenilir sonuç vermez. Ürün üstündeki işarete ya da açıklamaya bakın. Kaynağı belirsiz parçayı yük taşıyan yerde kullanmayın."
+  },
+  {
+   "s": "Balon usturmaça silindirik olanın yerine geçer mi?",
+   "c": "Tamamen değil. Balon, omuzluk ve kıçta geniş mesafe sağlar; düz bordada ise yuvarlanır. İkisini birlikte kullanmak daha iyi sonuç verir."
+  },
+  {
+   "s": "Merdiven için kaç basamak gerekir?",
+   "c": "Su kesiminden en az iki basamak aşağı inecek uzunlukta olması rahat çıkış sağlar. Boyu seçerken platformdan suya kadar olan mesafeye bu payı ekleyin."
+  },
+  {
+   "s": "Güverteye deliği kendim açabilir miyim?",
+   "c": "Alt tarafı görüyorsanız ve dolguyu epoksiyle yalıtmayı biliyorsanız evet. Kablo, hortum ya da yakıt deposu olabilecek yerde kör delik açmayın."
+  },
+  {
+   "s": "Amortisör zayıflarsa doldurulur mu?",
+   "c": "Genellikle doldurulmaz, eşdeğer boy ve newton değerinde yenisiyle değiştirilir. Çift taşıyan kapakta ikisini birlikte yenileyin."
+  },
+  {
+   "s": "Tik görünümlü kaplama gerçek tikten nasıl ayrılır?",
+   "c": "Sentetik kaplama yağ, zımpara ve derz bakımı istemez. Buna karşılık koyu renkleri güneşte belirgin ısınabilir; gerçek tik ise bakım ister ama ayağa daha doğal gelir."
+  }
+ ],
+ "altlar": {
+  "aksesuar": {
+   "kisa": "Askı, kauçuk kelepçe, cihaz kutusu ve bıçak yuvası gibi güverteyi toplu tutan küçük parçalar.",
+   "giris": "Bu rafta aranan şey güzellik değil, dalgada yerinde kalmasıdır. Kauçuk kelepçe farklı çaplardaki sapı sıkıca tutar, sert klips ise tek ölçüde çalışır. Bıçak ve pense taşıyıcı oltacı için elin uzandığı yere konur, çocuklu teknede kapağa yakın yer tercih edilmez. Elektronik kutularında kapak contasına bakın; serpintiye dayanan her kutu suya batmaya dayanmaz. Yapıştırmalı montaj güverteyi delmekten kurtarır, ağır eşyada ise vida ister. Almadan önce taşıyacağı eşyanın çapını ve ağırlığını yazın."
+  },
+  "ayna": {
+   "kisa": "Kayakçıyı ya da çekilen simidi dümenden izlemek için geniş açılı tekne aynaları.",
+   "giris": "Dışbükey ayna geniş alanı gösterir ama uzaktakini küçültür; mesafe tahmini için ona güvenmeyin. Ön cama ya da çerçeveye bağlanan modeller farklı ayaklarla gelir, bu yüzden cam kalınlığını ve çerçeve biçimini ölçün. Titreşimi az olan rijit kol, hızda görüntünün bulanmasını önler. Ayna, tekne kullanırken arkaya bakma gereğini azaltır; suda biri varken gözcünün yerini tutmaz. Kayak çekerken mevzuatın istediği gözcü ve can yeleği koşullarını ayrıca kontrol edin. Tuz lekesini kuru bezle değil tatlı suyla alın, yüzey çizilirse netliği geri gelmez."
+  },
+  "bardaklik": {
+   "kisa": "Gömme, katlanır ve ışıklı bardak tutucular. Dalgada içeceği ve küçük eşyayı yerinde tutar.",
+   "giris": "Gömme model en temiz görünümü verir, fakat altında kesim derinliği kadar boşluk ve suyu atacak bir tahliye ister. Katlanır bardaklık vidayla yüzeye bağlanır, kullanılmadığında yatar; dar kokpitte dize takılmaz. Paslanmaz gömme sıcak ve soğuğa dayanır, plastik olan sessizdir ve kupayı çizmez. İç çapı kendi termosunuza göre ölçün, kutu içecek için yapılmış yuva geniş matara almaz. Işıklı modelde kablo geçişini ve sigortayı baştan planlayın. Yerini seçerken oturan kişinin elinin yetiştiği, ama basılmayan bir kenar arayın."
+  },
+  "bayrak-ve-bayrak-diregi": {
+   "kisa": "Türk bayrağı, ülke ve işaret bayrakları ile paslanmaz ya da tik direk ve soketleri.",
+   "giris": "Bayrağın boyu tekneyle orantılı olmalı; küçük kalan okunmaz, büyük olan denize değer ve uçları erken sökülür. Kıçta taşınan millî bayrak için kıç pasarella ve dümen görüşünü kapatmayan bir direk boyu seçin. Tik direk klasik teknede şıktır ve vernik ister, paslanmaz olan bakımda kolaydır. Soketin açısını kontrol edin: eğimli soket bayrağı küpeşteden uzak tutar. Dikişi çift olan ve dış kenarı sağlamlaştırılmış kumaş rüzgârda uzun dayanır. Yabancı sulara giderken nezaket bayrağını ve asılacağı yeri önceden hazırlayın."
+  },
+  "cikartma": {
+   "kisa": "Tekne ismi, uyarı ve süsleme için dış mekâna uygun çıkartmalar. Boya yapmadan görünüm yenilemenin kolay yolu.",
+   "giris": "Denizde çıkartmayı söken şey su değil, kenarından giren kirdir. Dökme (cast) vinil eğri yüzeye daha iyi uyar, kalender vinil düz alanda yeterlidir. Jelkotu alkol ve bezle yağdan arındırın, cila kalıntısı varsa yapışkan tutmaz. Sabunlu su püskürtmek büyük parçayı kaydırarak yerleştirmenizi sağlar, sonra ortadan kenara doğru sıyırarak suyu atarsınız. Yeni boyanmış yüzeyde üreticinin verdiği bekleme süresine uyun. Tekne adı ve bağlama limanının ölçü ve yerini belirlemeden önce liman başkanlığının istediği koşullara bakın."
+  },
+  "dolum-agzi": {
+   "kisa": "Yakıt, su ve pis su için güverteye takılan kapaklı ağızlar. Kapaktaki yazı ve anahtar tipi güvenliğin parçasıdır.",
+   "giris": "En pahalı hata su deposuna mazot basmaktır; bu yüzden kapağı ayrı işaretli ve mümkünse ayrı renkli olan ağzı seçin. Hortum çapını hortumun iç çapından okuyun, sık görülen ölçüler 38 ve 50 mm çevresindedir. Benzin için üretilmemiş ağzı benzin hattında kullanmayın; yakıt ağzının topraklaması ayrıca gerekir. Paslanmaz gövde darbeye dayanır, plastik olan elektrolizden uzak durur. Kapağın zincirle bağlı olması denize düşmesini engeller, contası ise yağmur suyunu depodan uzak tutar. Güverte eğimine göre açılı boyunlu modeller hortumu kırmadan döner."
+  },
+  "dosemelik": {
+   "kisa": "Oturma minderleri için marin vinil ve güverte için tik görünümlü ya da kaymaz kaplamalar.",
+   "giris": "Marin vinili ev döşemesinden ayıran üç özellik vardır: güneşe karşı renk tutması, küfe karşı işlem görmesi ve tuzlu terden sertleşmemesi. Kumaşın arkasındaki örgü ne kadar sıkıysa dikiş o kadar az yırtılır; dikişte de polyester ya da daha dayanıklı dış mekân ipliği kullandırın. Koyu renk yazın oturmayı zorlaştırır. Güverte kaplaması seçerken yapıştırıcının ürünle birlikte belirtilip belirtilmediğine bakın ve fazladan pay hesaplayın; dönen köşelerde fire çıkar. Minderlerin altına su akıtan file ya da delikli taban koymak sünger ömrünü uzatır."
+  },
+  "fleto-bandi": {
+   "kisa": "Bordadaki renk çizgisini çeken kendinden yapışkanlı şerit. Boyasız, tek kişiyle uygulanabilir.",
+   "giris": "Şeridin genişliğini tekne boyuna göre düşünün: küçük teknede ince çizgi zarif durur, 50 mm gibi geniş bant uzun bordaya yakışır. Eski bandı ısıtarak dar açıyla kaldırın, altındaki yapışkanı uygun çözücüyle alın ve yüzeyi parlatın; solmuş jelkotta yeni bant eski izin rengini belli eder. Bandı germeyin, gerilen vinil sıcakta geri çekilir ve uçları açılır. Önce uzun kısmı ince bir maskeleme bandıyla hizalayın, sonra tek seferde serin. Uçları yuvarlak keserseniz yıkama fırçası kaldıramaz."
+  },
+  "halat": {
+   "kisa": "Bağlama, usturmaça ve genel güverte işleri için polyester ve elastik halatlar. Kontrol halatı isteyen dingi için de seçenek vardır.",
+   "giris": "İşe göre ayırın: tekneyi tutan halatta kopma yükü ve aşınma dayanımı, eşya bağlayan elastik halatta ise kancasının kaplaması ve lastiğin geri toplaması önemlidir. Elastik halatla asla tekne ya da insan bağlanmaz. Üç kollu polyester kolay kasa yapılır; örgü halat elde yumuşaktır ve kendi üstüne dolanmaz. Usturmaça için 8-10 mm aralığı elde rahat eder. Kesilen ucu eritmek geçici çözümdür, ıslak elde keser; ipekle piyan yapmak daha düzgün durur. Metreyle alırken bir babadan diğerine olan mesafeye bol pay ekleyin."
+  },
+  "kakic": {
+   "kisa": "Şamandıra halatını almak, iskeleden itmek ve denize düşen eşyayı toplamak için uzun saplı kanca.",
+   "giris": "Teleskopik kakıç dolaba sığar, kilidi ise zayıf noktasıdır: tuzla sıkışmaması için duruladıktan sonra uzatılmış hâlde kurutun. Sabit saplı model itme yükünde daha güven verir. Boyunu bordanızın yüksekliğine göre seçin; güverteden eğilmeden suya değebilmelidir. Plastik uç iskeleyi ve boyayı çizmez, bronz uç uzun ömürlü ve ağırdır. Yüzen model elden kaçtığında kurtarılır. Kakıçla birkaç tonluk tekneyi durdurmaya çalışmayın; işi usturmaçaya bırakın ve sapı karnınıza dayamayın. Güvertede klipsiyle sabitlenirse gerektiği an elinizde olur."
+  },
+  "kamis-yuvasi": {
+   "kisa": "Oltayı seyirde ve sırtıda sabit tutan gömme ya da borulu yuvalar; ışıklı taban ve yedek kapakları da bulunur.",
+   "giris": "Açı önce gelir: 30° sırtı oltasını bordadan uzaklaştırır, 15° ve dik yuva taşımaya ya da kıça yakındır. Döküm paslanmaz yuva büyük balıkta kamışın yanal yükünü karşılar, plastik olan hafif takım içindir. İç çapı kamış sapıyla, taban pimini de makaranızın kertiğiyle karşılaştırın; pimsiz yuvada kamış döner. Gömme modelin altına mutlaka su tahliyesi bağlayın, yoksa bordanın içine su verir. Güverte altında karşılık plakası için yer var mı bakın. Kauçuk iç kılıf kamışı sessiz tutar ve ezmez."
+  },
+  "kampana": {
+   "kisa": "Sis işareti ve gelenek için pirinç ya da kromajlı gemi çanları. Küçük teknede sesli işaret aracı olarak da yararlıdır.",
+   "giris": "Çanın sesi çapından ve dökümünden gelir; ağız çapı büyüdükçe ton kalınlaşır ve daha uzaktan duyulur. Yalnız süs için küçük model yeter, sis işareti için kullanacaksanız tekne boyunuza uygun çapı COLREG kurallarından kontrol edin. Pirinç zamanla koyulaşır, bazıları bunu sever, bazıları düzenli parlatır; koruyucu vernikli olan ise parlatıcı istemez. Asma braketinin titreşimde kendi kendine çalmaması için tokmağa ince bir ip bağlayın. Yer seçerken pusuladan uzak durmaya gerek yoktur, pirinç manyetik değildir; braket vidalarının malzemesine yine de bakın."
+  },
+  "kanca": {
+   "kisa": "Giysi, halat, tente ve anahtar asmak için krom ya da paslanmaz kancalar.",
+   "giris": "İçeride giysi için geniş ve yuvarlak uçlu kanca kumaşı delmez; güvertede ise halatın kaçmaması için derin ağızlı model gerekir. Kromajlı parça iç mekânda uzun süre güzel kalır, dışarıda sürekli tuz alan yerde paslanmaz tercih edilir. Vida aralığını ve başın gövdeye gömülüp gömülmediğini kontrol edin, çıkıntılı vida ıslak mont yırtar. Dalgada sallanan eşya düşünülerek kancayı kapının açılma yoluna koymayın. Yük kaldırmak, bot asmak ya da insan bağlamak için askı kancası kullanılmaz; bu işin çalışma yükü belirtilmiş ürünleri paslanmaz malzeme rafındadır."
+  },
+  "kaymaz-malzeme": {
+   "kisa": "Basamak plakası, kaymaz bant ve levha kaplamalar. Islak güvertede düşmeyi önlemenin en ucuz yolu.",
+   "giris": "Bant küçük alan ve basamak içindir, bir saatte biter; levha kaplama tüm güverteye uygundur, iyi yapıştırılırsa yıllarca kalır. Kaba doku ayakkabıyla çok iyi tutar, çıplak ayakta ve dizde rahatsız eder; güneşlenilen yere yumuşak dokulu ped koyun. Saydam ya da beyaz bant görünümü bozmaz ama kiri belli eder. Uygulamadan önce cilayı tamamen sökün, 10 derecenin altındaki soğuk yüzeye yapıştırmaktan kaçının. Kenarları yuvarlatın, köşeler arasında su kanalı bırakın. Eskiyen bandı tek köşesi kalktığı anda değiştirin; yarı kalkmış bant çıplak zeminden daha tehlikelidir."
+  },
+  "kilit": {
+   "kisa": "Kapak, dolap ve kapı kilitleri, gergili mandallar, karşılıklar ve asma kilit. Dalgada kapalı kalması beklenen her yer için.",
+   "giris": "Dolapta basmalı butonlu kilit düz yüzey bırakır ve dizin çarpmasını önler; dış kapakta gergili mandal contayı bastırarak suyu keser. Seçerken panel kalınlığını, kesim çapını ve karşılığın yerini ölçün, kilidin kendisi uysa da dili karşılığa yetişmeyebilir. Güvertede asma kilit kullanacaksanız gövdesi pirinç ya da paslanmaz, sürgüsü kapaklı olanı deniz için uygundur. Kaçış yolu üzerindeki kapağı içeriden anahtar gerektiren kilitle kapatmayın. Silindire yağ yerine kuru yağlayıcı verin; yağ toz tutar ve yazın yapışır."
+  },
+  "klips": {
+   "kisa": "Kakıç, kamış, merdiven ve sap gibi uzun eşyaları yerinde tutan yaylı ve kauçuk tutucular.",
+   "giris": "Klips ne kadar sıkıysa o kadar iyi değildir: elinizle tek hareketle çekebilmeli, dalgada ise kendiliğinden bırakmamalıdır. Çapı kumpasla ölçüp klipsin aralığının ortasına denk getirin. Paslanmaz yay uzun ömürlüdür, metal sapı çizebilir; plastik kaplı ya da esnek model sessiz çalışır. Uzun kakıç için iki klips koyun ve aralarını sapın üçte biri kadar içeriden başlatın. Yan yüzeye monte edilen klipste eşyanın kayıp düşmemesi için altına bir dayama bırakın. Ağır çıpa ve tüp gibi yüklerde klips değil kayışlı yuva gerekir."
+  },
+  "koc-boynuzu-ve-kurtagzi": {
+   "kisa": "Bağlama halatının tutunduğu koç boynuzu ile halatı yönlendiren kurtağzı ve babalar. Teknede en çok yük alan güverte parçaları.",
+   "giris": "Boyu halata göre seçin: yaygın pratik, her 1 mm halat çapı için yaklaşık 15-16 mm boy düşünmektir; 12 mm halata 200 mm civarı rahat gelir. Açılır ve gömme modeller ayağa takılmaz, su tahliyesi olmayan gömme yuvada ise pas birikir. İki yerine dört cıvatayla bağlanan taban yükü daha iyi yayar. Kurtağzının iç kenarı yuvarlak ve parlak olmalı, yoksa halatı bir mevsimde törpüler. Hepsini arkadan plakayla destekleyin. Bir koç boynuzunun dayanımı, altındaki güvertenin dayanımından fazla olamaz."
+  },
+  "kulp-ve-tutamak": {
+   "kisa": "Güvertede tutunmak için sabit tutamaklar, kapak ve dolap için gömme ya da kilitli kulplar.",
+   "giris": "Tutamak ile kulp farklı işlerdir. Tutamak bütün vücut ağırlığını dalgada karşılar, bu yüzden boydan geçen cıvata, geniş ayak ve kaygan olmayan kesit arayın; parmaklar için gövdeyle arasında rahat boşluk bulunsun. Dolap kulpu ise gömme olmalı ki geçerken kemere takılmasın. Kilitli kulplar kapağı hem çeker hem sabitler; panel kalınlığı aralığı mutlaka uymalıdır. Merdiven başı, tuvalet ve basamak yanı tutamak isteyen ilk üç noktadır. Yeri belirlerken kısa boylu birinin de yetişebildiğini deneyin; kâğıt üstünde doğru görünen yükseklik dalgada işe yaramayabilir."
+  },
+  "kupeste-fitili": {
+   "kisa": "Bordanın iskeleye sürten kenarını koruyan PVC ya da kauçuk profil ve uç parçaları.",
+   "giris": "Fitil iki parçalı olabilir: taşıyıcı taban ile içine oturan yumru. Bu durumda ikisinin de aynı seriden olması gerekir, benzer görünen farklı profil yuvaya oturmaz. Eskisinden bir parça kesip kesitini ölçün; genişlik, yükseklik ve vida yerini not edin. Çevreyi ölçerken köşe payı bırakın ve ek yerini kıça getirin. PVC profil sıcak suda ya da güneşte yumuşatılınca dönüşlere daha kolay oturur. Fitil usturmaçanın yerine geçmez, yalnız hafif temasları karşılar. Uç kapaklarını atlamayın; açık uçtan giren su vida deliklerine kadar yürür."
+  },
+  "kurek-iskarmoz": {
+   "kisa": "Bot, kano ve sandal için ahşap, alüminyum ve sentetik kürekler ile iskarmoz takımları. Motor sustuğunda eve dönüş yolu.",
+   "giris": "Kürek boyu botun genişliğiyle birlikte belirlenir; çok kısa kürek suya boşa çarpar, çok uzunu iskarmozda dengesizleşir. Yaygın pratik ölçü, toplam boyun iki iskarmoz arası mesafenin yaklaşık iki katı olmasıdır. Ahşap esnektir ve elde sıcak durur, vernik ister. Alüminyum saplı ve plastik palalı kürek bakım istemez, sökülebilen modeli bota sığar. Kano küreğinde ölçü, oturduğunuzda omuz ve çene hizasına bakılarak alınır. Iskarmoz pimi ile yuvasının çapını eşleştirin, sapa kaydırmaz bilezik ekleyin. Motorlu botta da kürekleri evde bırakmayın."
+  },
+  "lift-ve-amortisor": {
+   "kisa": "Hatch, motor kapağı ve dolap kapağını açık tutan gazlı amortisör, yay ve elektrikli kaldırıcılar.",
+   "giris": "Gazlı amortisör üç sayıyla alınır: tam açık boy, kapalı boy ve newton cinsinden itme gücü. Kapağı yarı açıkken kaldıran kuvveti bir bagaj terazisiyle ölçmek göz kararından iyidir; fazla güçlü amortisör ince kapağı eğer, zayıfı başınıza indirir. Uç bağlantısının bilyeli mi gözlü mü olduğunu kontrol edin. Çubuk aşağı bakacak biçimde takılırsa keçe yağlı kalır ve daha uzun yaşar. Yaylı sabit tutucu küçük kapaklarda bakım istemeden çalışır. Ağır motor kapağında elektrikli kaldırıcı rahatlık sağlar; akü bittiğinde nasıl açılacağını baştan öğrenin."
+  },
+  "masa-ve-sandalye": {
+   "kisa": "Kokpit ve salon için masa ayakları, sehpa, katlanır koltuk ve güverte sandalyeleri.",
+   "giris": "Masada karar tablaya değil ayağa bağlıdır. Sabit ayak en sağlamıdır; teleskopik ya da elektrikli ayak masayı indirip yatağa çevirmenize izin verir. Tabla genişse tek ayak dalgada esner, iki ayak ya da yan duvar desteği gerekir. Zemin yuvasının gömme olması, masa kalkınca takılacak çıkıntı bırakmaz. Sandalyede katlanma mekanizmasını ıslak elle deneyin; parmak sıkıştıran modelden uzak durun. Ayak uçlarının tik ve jelkota iz bırakmayan plastikle kaplı olması önemlidir. Güverte sandalyesi seyirde değil demirde kullanılır; motorlu teknede hareket hâlinde sabitlenmemiş koltuğa oturulmaz."
+  },
+  "matafora": {
+   "kisa": "Servis botunu kıçta asılı taşıyan kollar; sabit ve teleskopik modeller. Botu çekmekten ve güverteye almaktan kurtarır.",
+   "giris": "Taşıma kapasitesine botu, motoru, yakıt deposunu ve içinde birikebilecek yağmur suyunu birlikte koyun; tahliye tapasını asılıyken açık bırakın. Kol açıklığı bot genişliğinin yarısından fazla olmalı ki tüp kıça sürtmesin. Teleskopik model farklı botlara uyar ve toplanır, sabit kol daha rijittir. Kıç aynasının arkasını mutlaka plakayla güçlendirin; dalgadaki sarsıntı statik ağırlığı defalarca aşar. Askıya alınan botu iki yandan gerdirerek sallanmasını önleyin. Açık denizde ağır motoru mataforada bırakmak yerine kıç vardavelasına ya da güverteye alıp yükü azaltın."
+  },
+  "mentese": {
+   "kisa": "Kapak, masa, dolap ve hatch için sabit, frenli ve ayarlanabilir menteşeler.",
+   "giris": "Kapağın istediğiniz açıda kalmasını istiyorsanız frenli ya da konumlandırma menteşesi ayrıca destek çubuğu taşımaktan kurtarır; kapak ağırlığına göre tork değeri seçilir. Masa menteşesi tabla ile aynı düzlemde kapanmalıdır, yoksa bardak devrilir. Dışarıda 316 döküm gövde presten daha dayanıklıdır. Eskisini değiştirirken kanat genişliği, vida deliği yerleri ve pimin yüzeyden yüksekliğini ölçün; bu üçüncüsü sık unutulur ve kapak sonra kapanmaz. Uzun kapakta üçüncü menteşe eğilmeyi önler. Vidaları tam sıkmadan önce kapağı birkaç kez açıp kapayarak hizayı bulun."
+  },
+  "merdiven": {
+   "kisa": "Sudan tekneye çıkış için katlanır, teleskopik, ahşap basamaklı ve acil durum merdivenleri.",
+   "giris": "Yüzme platformuna sabit ya da gömme teleskopik model en rahat olanıdır; platformu olmayan küçük tekneye kancalı katlanır merdiven yeter. Suya en az iki basamak inmeyen merdivende çıkış kol gücüne kalır, bu da yorgun yüzücü için tehlikelidir. Geniş ve düz basamak çıplak ayağı acıtmaz. Tutamaklı olanı son adımda büyük kolaylık sağlar. Acil durum merdiveni bunun yerine geçmez: suya düşen kişinin aşağıdan çekerek açtığı, küçük bir kutuda bekleyen güvenlik parçasıdır. Tek başına seyredenler ikisini de bulundurmalıdır. Merdiven suda iken makine çalıştırmayın."
+  },
+  "pasarella": {
+   "kisa": "Kıçtankara bağlı tekneden iskeleye geçişi sağlayan köprü; elle kurulan, şişme ve hidrolik seçenekleriyle.",
+   "giris": "Boyunu iskeleye ne kadar yaklaşabildiğinize göre belirleyin; su alçaldığında da ucu iskelede kalacak pay bırakın. Karbon ve alüminyum gövde hafiftir, tek kişi kurar; ahşap kaplamalı olan ayağa sıcak gelir ama ağırdır. Şişme model sönünce dolaba girer ve bot, plaj, yan yana bağlama gibi durumlara da uyar. Hidrolik pasarella büyük tekneye konfor getirir; elektrik kesildiğinde elle toplanabildiğini sorun. Taşıma yükünü tek kişiye göre değil, bavullu birine göre alın. Tekerleği iskelede serbest dönmeli, gece toplanmalı ve askı halatı düzenli kontrol edilmelidir."
+  },
+  "paslanmaz-malzeme": {
+   "kisa": "Mapa, kilit, fırdöndü, terminal ve klemens gibi AISI 304 ve 316 bağlantı parçaları.",
+   "giris": "Yük taşıyan parçada görünüş değil, üzerinde yazan çalışma yükü konuşur; yazmıyorsa kopma yüküyle karıştırmadan tedarikçiye sorun. Kuş gözü mapada halkanın düzlemi çekişle aynı doğrultuda olmalı, yandan çekilen mapa eğilir. Fırdöndü burulmayı alır, ama yandan yüke gelmez. Dişli parçayı metrik ve parmak ölçüsüyle karıştırmayın; birkaç tur tutup sonra saran diş çoğu zaman yanlış standarttır. Dış mekân ve denizle temasta 316 kullanın, 304 klemensi kuru ve kolay denetlenen yerlere ayırın. Kilit pimini tel ile emniyete almak, düşen bir pimin götüreceği her şeyden ucuzdur."
+  },
+  "percin-ve-vida-kapagi": {
+   "kisa": "İnce sac ve profilde kullanılan pop perçin ile vida başını örten plastik kapaklar.",
+   "giris": "Perçin yalnız bir taraftan ulaşabildiğiniz yerde işe yarar; direk, tente profili ve ince alüminyum sac bunun tipik örneğidir. Boyunu birleştirdiğiniz toplam kalınlığa göre seçin: kısa perçin tutmaz, uzunu tam şişmez. Alüminyum profile paslanmaz perçin daha güçlüdür, ama araya yalıtım bileşiği ister. Sürekli titreşim ve ağır yükte perçin yerine cıvata kullanın. Vida kapağı ise başı gizler, tuzu ve bacağı çizen keskin kenarı örter; tabanı vidayla birlikte sıkılan iki parçalı model kolay düşmez. Rengini yüzeye, ölçüsünü vida numarasına göre alın."
+  },
+  "plastik-kapak-dolap-yuva": {
+   "kisa": "Kontrol kapakları, gömme eşya yuvaları, tüp dolabı ve hazır plastik dolaplar. Boş hacmi kullanılabilir hâle getirir.",
+   "giris": "Kontrol kapağında soru şudur: arkasında ne var ve elinizi sokabilecek misiniz? Vana için geniş, kablo için küçük çap yeterlidir. Güvertedekinde O-ring contalı, dişli model suyu daha iyi keser. Gömme dolap alırken kesim ölçüsü kadar arkadaki derinliği de ölçün, yakıt hortumuna dayanmasın. Tüpgaz dolabı ayrı bir iştir: gaz havadan ağır olduğu için dolap sızdırmaz olmalı ve tabandaki tahliyesi doğrudan dışarıya, su üstüne açılmalıdır. Fitilli kapaklarda fitil kesitini saklayın; zamanla değişecek ilk parça odur."
+  },
+  "ruzgar-yon-gostergesi": {
+   "kisa": "Direk başına takılan mekanik yelkovan; rüzgâr açısını elektrik gerektirmeden gösterir. Windex tipi ürünler ve aydınlatması.",
+   "giris": "Direk boyunu ve bakış mesafesini düşünün: uzun direkte küçük yelkovan görünmez, küçük dingide büyük olan gereksiz ağırlıktır. Ayarlanabilir işaret kolları, teknenizin orsa açısını görsel olarak sınırlar ve dümene yeni geçen kişiye çok yardımcı olur. Mekanik gösterge akü bitse de çalışır, elektronik aletin yedeği sayılır. Montaj ayağının direk başındaki VHF anteni ve lambayla çakışmamasına bakın. Gece seyri yapıyorsanız aydınlatma ekleyin. Kuş konması yelkovanı eğer; bazı modellerin kuş kovucu iğnesi vardır. Takarken kolları teknenin eksenine göre hizalamayı unutmayın."
+  },
+  "semsiye": {
+   "kisa": "Kokpit ve platformda gölge için tekneye bağlanabilen şemsiyeler. Tente kurmak istemeyen küçük tekneye uygundur.",
+   "giris": "Teknede şemsiye, plajdakinden farklı olarak sabit bir yuvaya bağlanır; elinizdeki boru çapı ve kamış yuvasıyla uyup uymadığını önce kontrol edin. Eğilen sap gölgeyi güneşle birlikte çevirir, öğleden sonra yeni yer aramazsınız. Kumaşta güneş dayanımı, telde ise esneklik arayın; cam elyaf tel ani esintide çelikten daha iyi toparlar. Seyirde şemsiye kapatılıp yerinden alınır, demirde de rüzgâr serpmeye başlayınca toplanır. Geniş ve kalıcı gölge istiyorsanız tente daha doğru yatırımdır; şemsiye birkaç kişilik, hızlı kurulan çözümdür."
+  },
+  "t-top": {
+   "kisa": "Orta konsollu tekneye sabit gölgelik sağlayan alüminyum iskelet. Üzerine anten, lamba ve kamış yuvası da taşır.",
+   "giris": "Ölçü almadan önce konsolun genişliğini, zemindeki sağlam noktaları ve ayakta duran en uzun kişinin boyunu yazın. Boru çapı ve et kalınlığı hızda titreşimi belirler; anten ve radar takacaksanız profesyonel tipteki daha güçlü iskelete yönelin. Ayakların yalnız konsola değil güverteye de basması yükü dağıtır, her ayağın altında karşılık plakası olmalı. Kumaş üst hafiftir ve sökülür, sert tavan daha uzun yaşar fakat ağırlık merkezini yükseltir. Köprü altından geçen ya da römorkla taşınan teknede toplam yüksekliği hesaba katın. Paslanmaz cıvata ile alüminyum arasına yalıtım koyun."
+  },
+  "tahliye-borusu-firar-ve-micoz": {
+   "kisa": "Güvertedeki ve sintinedeki suyu dışarı veren firar, dirsek, miçoz ve tapalar. Gövdedeki her deliğin kapağı burada başlar.",
+   "giris": "Su kesimine göre karar verin. Su altında ya da yakınında kalan geçişte bronz veya bu iş için üretilmiş güçlendirilmiş plastik ve mutlaka vana kullanılır; belirgin biçimde su üstünde kalan sintine çıkışında plastik ya da paslanmaz firar yeterlidir. Paslanmaz, sürekli su altında ve havasız kaldığında oyuklanabilir. Hortum çapını ve flanş kalınlığını ölçün, boyu gövdeden geçip somunu taşıyacak kadar olsun. Miçoz kapaklı ya da çek valfli tipte, seyirde suyun kokpite geri dönmesini azaltır. Yedek tapayı kontağın yanında tutmak alışkanlık olmalı."
+  },
+  "tente-doseme-malzemesi": {
+   "kisa": "Fermuar, cırt bant, kayış, ray, mafsal ve çıtçıt gibi tente ve döşeme yapımında kullanılan parçalar.",
+   "giris": "Tente onarımında kumaştan önce boru çapını belirleyin: mafsal, göz ve kelepçeler 22 ya da 25 mm gibi ölçülere göre ayrılır ve biri diğerine oturmaz. Paslanmaz parça uzun ömürlüdür, plastik olan ekonomik ve hafiftir, ama güneşte gevrekleşir. Cırt bant hızlı açılıp kapanan perde için uygundur, rüzgâr yükü alan kenarda ray ve fitil çok daha sağlam tutar. Kapalı alanda yapışkanlı bant yeterlidir, dışarıda mutlaka dikilmelidir. Emniyet telli pim, mafsalın yolda kendiliğinden açılmasını engeller. Her tipten birkaç yedeği teknede saklayın, eksik tek pim bütün tenteyi yatırır."
+  },
+  "usturmaca-ve-ekipmani": {
+   "kisa": "Silindirik, balon ve düz usturmaçalar, kılıflar, tutucular ve askı halatı. İskeleyle borda arasındaki tek yastık.",
+   "giris": "Silindirik model bordada her işi görür; iki gözlü olanı yatay da bağlanabilir. Balon, eğimi fazla olan omuzluk ve kıçta mesafe açar. Düz usturmaça dar yere sığar, yan yana bağlanırken kaymaz, ama kalınlığı sınırlıdır. Ölçü için yukarıdaki tekne boyu tablosundan başlayın ve arada kaldıysanız büyük olanı alın. Kılıf, koyu bordada PVC sürtme izini ve gıcırtıyı azaltır; kumlandığında kendisi zımpara gibi çalıştığından yıkanmalıdır. Hızlı bağlanan tutucular boy ayarını kolaylaştırır. Usturmaçayı seyirde içeri almak hem görgü hem kayıp önleme meselesidir."
+  },
+  "vardavela-parcasi": {
+   "kisa": "Paslanmaz boru, taban, dirsek, T ve ara bağlantı parçaları. Vardavelayı kaynaksız kurmaya ya da onarmaya yarar.",
+   "giris": "Mevcut borunuzun dış çapını kumpasla ölçmeden sipariş vermeyin; 22 mm ile 25 mm göze aynı görünür. Tabanın açısı güvertenin eğimini karşılamalıdır, 60° ve 90° parçalar bunun için ayrılır. Setuskurlu birleşim kesip takarak kurulur ve sökülebilir, kaynaklı köşe ise daha rijit ve temizdir. Setuskur, sıkıldığı noktada boruya küçük bir çukurla oturtulursa kaymaz. İnsan ağırlığı alan dikme tabanlarını mutlaka cıvata ve arka plakayla bağlayın. Kesilen boru ucundaki çapağı alın; demir testeresinden kalan toz paslanmazda birkaç günde kahverengi leke yapar."
+  },
+  "vida-ve-civata": {
+   "kisa": "Metrik cıvata, somun, pul ve kopilyalar; çoğu AISI 304 ve 316 paslanmaz. Montajın en küçük ama belirleyici parçası.",
+   "giris": "Paket almadan önce üç bilgiyi not edin: çap, boy ve baş tipi. Cıvata boyunda, sıkılan kalınlığa pul ve somunu ekleyip birkaç diş taşma payı bırakın. DIN 933 boydan boya diş açılmış altı köşe cıvatadır; DIN 985 fiberli somun titreşimde gevşemez, DIN 1587 kör somun ise diş ucunu kapatarak bacağı ve halatı korur. Sürekli tuz gören yerde 316, içeride 304 kullanın. Fiberli somun birkaç kez söküldükten sonra tutuşunu yitirir, yenileyin. Paslanmaz somun sıkışırsa zorlamayın, geri alın; ısınan diş kaynar ve cıvatayı kesmek zorunda kalırsınız."
+  }
+ }
+}

@@ -1,15 +1,15 @@
-import { thresholdText } from '@/lib/shipping.js';
+import { HOME_DESCRIPTION, SITE_NAME } from '@/lib/brand.js';
 
 // Web uygulaması bildirimi: telefona "Ana ekrana ekle" yapıldığında ad, simge ve renkler.
 export default function manifest() {
   return {
-    name: 'peşin kaça? · KDV dahil peşin fiyatlar',
-    short_name: 'peşin kaça?',
-    description: `Gördüğünüz fiyat KDV dahil peşin fiyattır; ${thresholdText()} ve üzeri ürünlerde kargo da dahildir.`,
+    name: `${SITE_NAME}, motor, bot ve tekne malzemeleri`,
+    short_name: SITE_NAME,
+    description: HOME_DESCRIPTION,
     start_url: '/',
     display: 'standalone',
-    background_color: '#F4F5F1',
-    theme_color: '#14181A',
+    background_color: '#FFFFFF',
+    theme_color: '#0B2545',
     lang: 'tr',
     icons: [
       { src: '/icon-192.png', sizes: '192x192', type: 'image/png' },

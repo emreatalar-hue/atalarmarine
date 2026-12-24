@@ -1,15 +1,17 @@
-import Vitrin from '@/components/Vitrin.js';
-import { feeText, thresholdText } from '@/lib/ui-money.js';
-import Rails from '@/components/Rails.js';
-import { homeProducts, homeRails, groupLabels, menuGroups } from '@/lib/catalog.js';
-import { FIRST_ROWS } from '@/lib/rows.js';
 import { headers } from 'next/headers';
+import ProductTile from '@/components/ProductTile.js';
+import RouteMap from '@/components/RouteMap.js';
+import Tabs from '@/components/Tabs.js';
+import { menuGroups } from '@/lib/catalog.js';
+import { waHref, telHref } from '@/lib/contact.js';
 import { toDepartments } from '@/lib/departments.js';
-import { SITE_NAME, HOME_TITLE, HOME_DESCRIPTION, websiteJsonLd } from '@/lib/brand.js';
+import { homeData } from '@/lib/home.js';
+import { sellerInfo } from '@/lib/shop.js';
+import { SITE_NAME, SITE_EMAIL, HOME_TITLE, HOME_DESCRIPTION, websiteJsonLd } from '@/lib/brand.js';
 
-export const dynamic = 'force-dynamic'; // ürünler her açılışta karışık sırada gelir
-// Ana sayfa kendi adresini canonical gösterir (izleme parametreli adresler tek adrese toplanır). Başlık/açıklama lib/brand.js'ten.
-// openGraph kök düzendekinin yerine geçtiği için site bilgileri burada yeniden verilir.
+export const dynamic = 'force-dynamic';
+// Ana sayfa kendi adresini canonical gösterir. Başlık/açıklama lib/brand.js'ten. openGraph kök düzendekinin yerine geçtiği için site
+// bilgileri burada yeniden verilir.
 export const metadata = {
   title: { absolute: HOME_TITLE },
   description: HOME_DESCRIPTION,
@@ -17,47 +19,202 @@ export const metadata = {
   openGraph: { type: 'website', siteName: SITE_NAME, locale: 'tr_TR', url: '/', title: HOME_TITLE, description: HOME_DESCRIPTION },
 };
 
-export default async function HomePage() {
-  // Vitrinler okunamazsa (ör. veritabanı hatası) ana sayfa tüm ürün listesiyle yine açılır.
-  const [rows, rails, menu] = await Promise.all([homeProducts(), homeRails().catch(() => []), menuGroups().catch(() => [])]);
-  const stockTotal = menu.reduce((t, g) => t + g.n, 0) || rows.length;
-  const groupCounts = rows.reduce((a, r) => ((a[r.group] = (a[r.group] || 0) + 1), a), {});
-  const nf = new Intl.NumberFormat('tr-TR');
-  // Mobil kategori kısayolları: üst menüdeki ana gruplar sırasıyla, stokta ürünü olan kategoriler (yalnız ≤ 760 px'te görünür).
-  const shortcuts = toDepartments(menu).flatMap((d) => d.items);
-  const nonce = (await headers()).get('x-nonce') || undefined;
-  const siteLd = websiteJsonLd(process.env.APP_URL || 'https://pesinkaca.com');
+const DAY = [
+  ['sabah', 'Sabah balığa'],
+  ['oglen', 'Öğlen koya'],
+  ['sualti', 'Suyun altına'],
+  ['yankoy', 'Yan koya, sessizce'],
+  ['aksam', 'Akşam güverteye'],
+];
+// Yuvarlak kısayollar: [görsel, ad, adres, gereken kategori]. Kategoride stokta ürün yoksa kısayol gösterilmez.
+const BALLOONS = [
+  ['benzinli', 'Benzinli motor', '/kategori/deniz-motoru/benzinli', 'deniz-motoru'],
+  ['elektrikli', 'Elektrikli motor', '/kategori/deniz-motoru/elektrikli', 'deniz-motoru'],
+  ['bot', 'Şişme bot', '/kategori/sisme-bot', 'sisme-bot'],
+  ['ringo', 'Ringo', '/kategori/tekne-su-sporu/ringo', 'tekne-su-sporu'],
+  ['sup', 'Kürek sörfü', '/kategori/tekne-su-sporu/kurek-sorfu', 'tekne-su-sporu'],
+  ['scooter', 'Su altı scooterı', '/kategori/su-alti-scooter', 'su-alti-scooter'],
+];
+const LOGOS = ['mercury', 'tohatsu', 'tomking', 'epropulsion', 'torqeedo', 'highfield', 'joker', 'x-cape', 'humminbird', 'vitrifrigo', 'connelly', 'sublue'];
+
+/** Fotoğraf: [dosya, genişlikler, en, boy]; dosyalar public/ana altındadır. */
+function Photo({ f, w, width, height, alt, sizes = '100vw', className, eager = false }) {
+  const url = (n) => `/ana/${f}-${n}.webp`;
   return (
-    <>
-      <script type="application/ld+json" nonce={nonce} dangerouslySetInnerHTML={{ __html: JSON.stringify(siteLd).replace(/</g, '\\u003c') }} />
-      <section className="pk-wrap pk-hero pk-hero-home">
-        <div className="pk-hero-text">
-          <h1>KDV dahil peşin fiyatlar, tek sayfada.</h1>
-          <p className="pk-hero-long">Fiyat sormaya gerek yok: gördüğünüz fiyat KDV dahil güncel peşin fiyattır. {thresholdText()} ve üzeri ürünlerde kargo da dahildir; {thresholdText()} altındaki ürünlerde ürün başına {feeText()} kargo ücreti sepette ayrıca gösterilir.</p>
-          {/* Mobilde (≤ 760 px) uzun metin yerine tek satır. */}
-          <p className="pk-hero-short">Fiyat sormaya gerek yok, gördüğünüz fiyat KDV dahil.</p>
+    <img className={className} src={url(w.at(-1))} srcSet={w.length > 1 ? w.map((n) => `${url(n)} ${n}w`).join(', ') : undefined} sizes={w.length > 1 ? sizes : undefined} width={width} height={height} alt={alt} loading={eager ? 'eager' : 'lazy'} fetchPriority={eager && alt ? 'high' : undefined} decoding={eager ? undefined : 'async'} />
+  );
+}
+const Tiles = ({ items }) => (items?.length ? <ul className="am-tiles">{items.map((p) => <ProductTile key={p.id} p={p} />)}</ul> : null);
+
+export default async function HomePage() {
+  // Ürünler okunamazsa (ör. veritabanı hatası) sayfa ürünsüz de açılır.
+  const [data, menu] = await Promise.all([homeData().catch(() => ({ sections: {}, tabs: [], brands: [] })), menuGroups().catch(() => [])]);
+  const depts = toDepartments(menu);
+  const names = Object.fromEntries(menu.map((c) => [c.slug, c.name]));
+  const seller = sellerInfo();
+  const nonce = (await headers()).get('x-nonce') || undefined;
+  const siteLd = websiteJsonLd(process.env.APP_URL || 'https://atalarmarine.com');
+  // Bağlantı: listedeki ilk stoklu kategori ([slug, metin, alt adres]).
+  const more = (...opts) => {
+    const o = opts.find(([slug]) => names[slug]);
+    return o ? <a className="am-more" href={`/kategori/${o[0]}${o[2] || ''}`}>{o[1]}</a> : null;
+  };
+  const balloons = BALLOONS.filter(([, , , need]) => names[need]);
+  const brandKeys = new Set(data.brands.map((b) => b.key));
+  const spot = data.brands.find((b) => b.key === 'torqeedo');
+  // Marka vitrini: logosu olan satıştaki markalar, ardından en çok ürünü olan diğer markalar (yazıyla), toplam en çok 18.
+  const nameOf = (k) => data.brands.find((b) => b.key === k)?.name || k;
+  const logos = LOGOS.filter((k) => brandKeys.has(k)).map((k) => ({ key: k, name: nameOf(k), logo: true }));
+  const words = data.brands.filter((b) => !LOGOS.includes(b.key) && b.name.length <= 18).slice(0, Math.max(0, 18 - logos.length));
+  const { sabah, oglen, sualti, yankoy, aksam } = data.sections;
+  return (
+    <div className="am-home">
+      <script type="application/ld+json" suppressHydrationWarning nonce={nonce} dangerouslySetInnerHTML={{ __html: JSON.stringify(siteLd).replace(/</g, '\\u003c') }} />
+      <section className="pk-wrap" aria-labelledby="kapak-b">
+        <div className="am-cover-box">
+          <div className="am-cover">
+            <Photo f="kapak" w={[960, 1920]} width="1920" height="1200" sizes="(max-width: 760px) 190vw, 100vw" alt="Turkuaz bir koyda demirli şişme bot ve yanında yüzen dalgıç, havadan görünüm" eager />
+            <h1 id="kapak-b"><span>Deniz günü</span><span className="pk-sr">: motor, bot ve tekne malzemeleri</span></h1>
+            <Photo f="kapak-bot" w={[960, 1920]} width="1920" height="1200" sizes="(max-width: 760px) 190vw, 100vw" alt="" eager />
+          </div>
+          <ul className="am-cover-days">{DAY.map(([id, t]) => <li key={id}><a href={`#${id}`}>{t}</a></li>)}</ul>
         </div>
-        <ul className="pk-stats" aria-label="Mağaza özeti">
-          <li><strong>{nf.format(stockTotal)}</strong><span>ürün stokta</span></li>
-          <li><strong>{Object.keys(groupLabels).filter((g) => groupCounts[g]).length}</strong><span>kategori</span></li>
-          <li><strong>Günde 3 kez</strong><span><span className="pk-stat-more">fiyat ve stok </span>güncelleme</span></li>
-        </ul>
+        <div className="am-cover-note">
+          <p>Motor, bot, su altı scooterı ve tekne malzemesi. Günün hangi saatindeyseniz oradan başlayın ya da doğrudan mağazaya geçin.</p>
+          <a className="am-btn" href="#magaza">Mağazaya geçin</a>
+        </div>
       </section>
-      {shortcuts.length > 0 && (
-        <nav className="pk-wrap pk-homecats" aria-label="Kategori kısayolları">
+
+      {balloons.length > 0 && (
+        <nav className="am-balloons pk-wrap" aria-label="Ürün türleri">
           <ul>
-            {shortcuts.map((c) => <li key={c.slug}><a href={`/kategori/${c.slug}`}>{c.name}</a></li>)}
+            {balloons.map(([img, t, href]) => (
+              <li key={img}><a href={href}><img src={`/ana/balon-${img}-320.webp`} width="320" height="320" alt="" loading="lazy" decoding="async" /><span>{t}</span></a></li>
+            ))}
           </ul>
         </nav>
       )}
-      <Rails rails={rails} />
-      <Vitrin
-        rows={rows.slice(0, FIRST_ROWS)}
-        moreUrl={rows.length > FIRST_ROWS ? '/api/shop/list?k=home' : null}
-        total={rows.length}
-        groupCounts={groupCounts}
-        labels={groupLabels}
-        eager={rails.length ? 0 : 4} />
-    </>
+
+      <section className="am-day" id="sabah"><div className="pk-wrap am-12">
+        <figure className="am-wide"><Photo f="sabah" w={[900, 2000]} width="2000" height="800" alt="Gün doğarken teknenin iki ucunda olta atan iki balıkçı" /><figcaption>Kıçtaki motor Tohatsu.</figcaption></figure>
+        <div className="am-txt">
+          <h2>Sabah balığa</h2>
+          <p>Güneş çıkarken su genelde düzdür. Küçük bir tekneye uygun güçte bir motor ve dibi gösteren bir ekran yeter: balığın hangi derinlikte durduğunu görür, oltayı oraya indirirsiniz.</p>
+          {more(['tekne-elektronik', 'Bütün elektronik'], ['tekne-balikcilik', 'Olta ve balıkçılık'], ['deniz-motoru', 'Bütün deniz motorları'])}
+        </div>
+        <Tiles items={sabah} />
+      </div></section>
+
+      <section className="am-day" id="oglen"><div className="pk-wrap am-12">
+        <figure className="am-big"><Photo f="oglen" w={[800, 1700]} width="1700" height="1134" sizes="(max-width: 760px) 100vw, 66vw" alt="Teknenin çektiği ringoda oturup gülen üç kişi" /></figure>
+        <div className="am-txt">
+          <h2>Öğlen koya</h2>
+          <p>Sıcak bastırınca ringoyu şişirin, ipi tekneye bağlayın. Kişi sayısına uygun modeli seçin; çekilen herkesin yeleği üstünde olsun, teknede bir kişi de hep arkaya baksın.</p>
+          {more(['tekne-su-sporu', 'Bütün su sporu ürünleri'], ['su-alti-scooter', 'Yüzme tahtaları', '/yuzme-destekleyici'])}
+        </div>
+        <figure className="am-small-photo"><Photo f="oglen-2" w={[1000]} width="1000" height="634" alt="Mavi Connelly ringoda yüzüstü yatan dört kişi" /><figcaption>Fotoğraftaki ringo Connelly.</figcaption></figure>
+        <Tiles items={oglen} />
+      </div></section>
+
+      <section className="am-day" id="sualti"><div className="pk-wrap am-12">
+        <figure className="am-big"><Photo f="sualti" w={[800, 1500]} width="1500" height="1500" sizes="(max-width: 760px) 100vw, 56vw" alt="Sublue Navbow su altı scooterıyla dalan maskeli yüzücü" /><figcaption>Fotoğraftaki scooter Sublue Navbow.</figcaption></figure>
+        <div className="am-txt">
+          <h2>Suyun altına</h2>
+          <p>Scooterı öne uzatın, sizi o çeksin. Palet çırpmadan ilerlersiniz. Ürün sayfasındaki derinlik cihazın sınırıdır; siz eğitiminizin izin verdiği derinlikte kalın.</p>
+          {more(['su-alti-scooter', 'Bütün su altı scooterları'])}
+        </div>
+        <figure className="am-small-photo"><Photo f="sualti-2" w={[1100]} width="1100" height="825" alt="Kayalık dibin üstünde scooter kullanan iki dalgıç" /></figure>
+        <Tiles items={sualti} />
+      </div></section>
+
+      <section className="am-day" id="yankoy"><div className="pk-wrap am-12">
+        <div className="am-txt">
+          <h2>Yan koya, sessizce</h2>
+          <div>
+            <p>Elektrikli motorda benzin kokusu olmaz, sesi de çok azdır; sohbet yarıda kalmaz. Bataryası üzerinde olan modellerde ayrı kutu da taşımazsınız.</p>
+            {more(['deniz-motoru', 'Elektrikli motorlar', '/elektrikli'], ['sisme-bot', 'Şişme botlar'])}
+          </div>
+        </div>
+        <figure className="am-spot">
+          <Photo f="yankoy" w={[800, 1494]} width="1494" height="747" sizes="(max-width: 1180px) 100vw, 66vw" alt="Torqeedo elektrikli motorla ilerleyen beyaz şişme botta iki kişi" />
+          {spot ? (
+            <details>
+              <summary aria-label="Fotoğraftaki motoru göster"><svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" strokeWidth="2.6" aria-hidden="true"><path d="M9 1v16M1 9h16" /></svg></summary>
+              <p><b>Fotoğraftaki motor Torqeedo</b><a className="am-more" href="/ara?q=Torqeedo">Torqeedo ürünleri</a></p>
+            </details>
+          ) : <figcaption>Fotoğraftaki motor Torqeedo.</figcaption>}
+        </figure>
+        {yankoy?.length > 0 && <ul className="am-rows">{yankoy.map((p) => <ProductTile key={p.id} p={p} row />)}</ul>}
+      </div></section>
+
+      <section className="am-day" id="aksam"><div className="pk-wrap am-12">
+        <figure className="am-wide"><Photo f="aksam" w={[1000]} width="1000" height="667" alt="Gün batımında demirli Highfield botta oturan arkadaşlar" /></figure>
+        <figure className="am-tall"><Photo f="aksam-2" w={[800, 1700]} width="1700" height="1133" sizes="(max-width: 760px) 125vw, 60vw" alt="Yan yana demirli iki bot ve önlerinde kürek sörfü tahtasında oturan kadın" /></figure>
+        <div className="am-txt">
+          <h2>Akşam güverteye</h2>
+          <p>Demir atıldı, rüzgâr düştü. İçecekler soğuksa kimse dönmek istemez. Hava kararmadan botla koyu bir kez daha dolaşın.</p>
+          {more(['tekne-kabin', 'Kabin ve mutfak'], ['sisme-bot', 'Bütün şişme botlar'])}
+        </div>
+        <Tiles items={aksam} />
+      </div></section>
+
+      <section className="pk-wrap am-sec" id="rota"><RouteMap names={names} /></section>
+
+      {data.tabs.length > 0 && (
+        <section className="pk-wrap am-sec" id="magaza">
+          <h2>Mağaza</h2>
+          <Tabs tabs={data.tabs.map(({ key, title }) => ({ key, title }))} label="Ürün grupları">
+            {data.tabs.map((t) => (
+              <div key={t.key}>
+                <ul className="am-tiles is-four">{t.items.map((p) => <ProductTile key={p.id} p={p} sizes="(max-width: 760px) 45vw, 340px" />)}</ul>
+                <a className="am-more" href={t.href}>{t.all}</a>
+              </div>
+            ))}
+          </Tabs>
+        </section>
+      )}
+
+      {depts.length > 0 && (
+        <section className="pk-wrap am-sec" id="kategoriler">
+          <h2>Kategoriler</h2>
+          <div className="am-cats">
+            {depts.map((d) => (
+              <div key={d.key}>
+                <h3>{d.items.length === 1 ? <a href={`/kategori/${d.items[0].slug}`}>{d.name}</a> : d.name}</h3>
+                <ul>{d.items.map((c) => <li key={c.slug}><a href={`/kategori/${c.slug}`}>{c.name}</a></li>)}</ul>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {logos.length + words.length > 0 && (
+        <section className="pk-wrap am-sec am-brands" id="markalar">
+          <h2>Markalar</h2>
+          <ul>
+            {logos.map((b) => <li key={b.key}><a href={`/ara?q=${encodeURIComponent(b.name)}`}><img src={`/ana/marka/${b.key}.webp`} width="220" height="100" alt={b.name} loading="lazy" decoding="async" /></a></li>)}
+            {words.map((b) => <li key={b.key}><a href={`/ara?q=${encodeURIComponent(b.name)}`}>{b.name}</a></li>)}
+          </ul>
+        </section>
+      )}
+
+      <section className="am-help"><div className="pk-wrap">
+        <div>
+          <h2>Hangi motor, hangi bot?</h2>
+          <p>Teknenizin boyunu ve ağırlığını yazın, uygun motoru birlikte seçelim.</p>
+          {seller.mobile && <a className="am-btn" href={waHref(seller.mobile, 'Merhaba, tekneme uygun motor için yardım almak istiyorum.')} target="_blank" rel="noopener noreferrer">WhatsApp'tan yazın</a>}
+        </div>
+        <div>
+          <h2>Yerinde görün</h2>
+          <p>Bayraklı, İzmir'deyiz. Gelmeden önce arayın, görmek istediğiniz ürünü teyit edelim.</p>
+          {seller.phone && <a className="am-more" href={telHref(seller.phone)}>{seller.phone}</a>}
+        </div>
+        <div>
+          <h2>Parçayı bulamadınız mı?</h2>
+          <p>Eski parçanın fotoğrafını ya da üstündeki kodu gönderin, karşılığını birlikte arayalım.</p>
+          <a className="am-more" href={`mailto:${SITE_EMAIL}`}>{SITE_EMAIL}</a>
+        </div>
+      </div></section>
+    </div>
   );
 }

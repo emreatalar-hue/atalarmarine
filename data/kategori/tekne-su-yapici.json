@@ -1,0 +1,144 @@
+{
+ "h1": "Su Yapıcı Bakım Ürünleri ve Seçim Rehberi",
+ "title": "Tekne Su Yapıcı: Membran Bakımı ve Seçim Rehberi",
+ "description": "Su yapıcı nasıl çalışır, enerji geri kazanımlı ve yüksek basınçlı sistem farkı, membran temizliği, koruyucu uygulama ve sezon sonu bakımı.",
+ "giris": [
+  "Deniz suyundan içme suyu çıkarmak, basit bir ilkeye ama titiz bir bakıma dayanır. Cihazın kalbi olan membran, kullanılmadığı günlerde çalıştığı günlerden daha çok yıpranır.",
+  "Bu bölümde su yapıcı sistemler için bakım kimyasalları bulunur: membrandaki yağlı kiri çözen alkali temizleyici (Safha 1), kireci alan asitli temizleyici (Safha 2) ve sezon arasında bakteri oluşumunu önleyen koruyucu. Hangisini ne zaman kullanacağınızı ve yeni sistem düşünüyorsanız neye bakacağınızı aşağıda topladık."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Bakım kimyasalları: hangisi ne zaman?",
+   "aciklama": "Üretim azaldığında ya da su tuzlu gelmeye başladığında önce nedeni ayırın.",
+   "sutunlar": [
+    "Ürün",
+    "Neyi çözer",
+    "Ne zaman",
+    "Dikkat"
+   ],
+   "satirlar": [
+    [
+     "Safha 1, alkali",
+     "Yağlı ve organik kir",
+     "Verim düştüğünde ilk adım",
+     "Tek başına kireci çözmez"
+    ],
+    [
+     "Safha 2, asitli",
+     "Kireç, mineral tortu",
+     "Safha 1 uygulamasının ardından",
+     "İkisi aynı kapta karıştırılmaz"
+    ],
+    [
+     "Safha 3, koruyucu",
+     "Bakteri oluşumunu önler",
+     "Uzun süre kapatmadan önce",
+     "Yeniden açılışta tamamen yıkanır"
+    ],
+    [
+     "Tatlı su yıkaması",
+     "Hatta kalan tuzlu suyu",
+     "Her kullanım sonrası ya da kısa arada",
+     "Klorsuz olmalı, klorlu su karbon filtreden geçer"
+    ]
+   ]
+  },
+  {
+   "baslik": "Su yapıcı sistemleri",
+   "aciklama": "Seçimi günlük litre ihtiyacından çok, elinizdeki enerji belirler.",
+   "sutunlar": [
+    "Sistem",
+    "Enerji",
+    "Üretim",
+    "Uygun tekne"
+   ],
+   "satirlar": [
+    [
+     "Enerji geri kazanımlı 12/24 V",
+     "Litre başına düşük",
+     "Yavaş, genellikle saatte onlarca litre",
+     "Yelkenli, güneş panelli uzun yol teknesi"
+    ],
+    [
+     "Yüksek basınçlı 230 V",
+     "Yüksek, jeneratör ister",
+     "Hızlı, saatte 60 L ve üzeri modeller yaygın",
+     "Jeneratörlü motoryat"
+    ],
+    [
+     "Motordan kayışla",
+     "Ana motor çalışırken",
+     "Yüksek",
+     "Her gün motor seyri yapan"
+    ],
+    [
+     "Elle çalışan",
+     "Kol gücü",
+     "Çok az",
+     "Yalnız acil durum"
+    ]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Ters ozmos nasıl çalışır?",
+   "paragraflar": [
+    "Deniz suyu önce filtrelerden geçer, ardından yüksek basınçla membrana itilir. Su molekülleri geçer, tuz ve kirleticilerin büyük kısmı kalan tuzlu suyla denize döner. Bu yüzden cihaz aldığı suyun yalnız bir bölümünü içme suyuna çevirir. Üretim suyun sıcaklığına ve tuzluluğuna göre değişir; soğuk suda aynı cihaz daha az verir."
+   ]
+  },
+  {
+   "baslik": "Nerede çalıştırmamalı?",
+   "paragraflar": [
+    "Liman içi, yakıt filmi olan koy, nehir ağzındaki bulanık su ve kalabalık demir yeri membranı ve ön filtreyi yorar. Petrol, membran için kalıcı hasar nedenidir. Temiz, akıntılı ve açık suda çalıştırmak hem filtre hem su kalitesi için kazançtır. İlk dakikalarda çıkan suyu depoya vermeyin; tuzluluk ölçümü uygun olunca hattı çevirin."
+   ]
+  },
+  {
+   "baslik": "Bekletme planı",
+   "paragraflar": [
+    "Süreler üreticiye göre değişir, kendi kılavuzunuz önceliklidir. Genel düzen şöyledir."
+   ],
+   "liste": [
+    "Birkaç gün ara: klorsuz tatlı suyla yıkama",
+    "Haftalar: düzenli aralıkla yeniden yıkama",
+    "Bir sezon: koruyucu çözelti ile kapatma",
+    "Don ihtimali: üreticinin izin verdiği antifriz koruması ve boşaltma"
+   ]
+  },
+  {
+   "baslik": "Verim düşünce izlenecek sıra",
+   "paragraflar": [
+    "Hemen kimyasala uzanmayın. Önce ön filtreyi değiştirin, besleme pompasını ve voltajı ölçün, su sıcaklığını not edin. Bunlar normal ise önce Safha 1, ardından Safha 2 uygulayın ve bol suyla durulayın. Kimyasal çözeltiyi cihazın izin verdiği düşük basınçta dolaştırın, yüksek basınçla membrandan geçirmeyin. Temizlik de sonuç vermiyorsa membranın ömrü dolmuş olabilir."
+   ]
+  },
+  {
+   "baslik": "Kimyasalla güvenli çalışma",
+   "paragraflar": [
+    "Alkali ve asitli ürün birbirine karışırsa ısı ve gaz çıkarabilir. Eldiven ve gözlük takın, kabini havalandırın, ürünün verdiği sıra ve durulama talimatından çıkmayın. Bakımdan sonra üretilen ilk suyu içmeyin; koku ve tat tamamen kaybolana kadar dışarı verin. Kullanılmış çözeltiyi etiketteki yönergeye göre uzaklaştırın."
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Kitler her marka su yapıcıya uyar mı?",
+   "c": "Çoğu ters ozmos membranı benzer temizlik ilkesiyle bakılır, ancak derişim ve süre üreticiye göre değişir. Cihazınızın kılavuzunda izin verilen kimyasalı kontrol edin."
+  },
+  {
+   "s": "Çeşme suyuyla membran yıkanır mı?",
+   "c": "Klor membrana kalıcı zarar verir. Şebeke suyu kullanacaksanız aktif karbon filtreden geçirin."
+  },
+  {
+   "s": "Safha 1 ile Safha 2’yi tek seferde kullanabilir miyim?",
+   "c": "Aynı kapta karıştırmayın, sırayla uygulayın ve sonunda bol suyla durulayın. Önce yağlı kiri almak, ardından gelen asidin kirece ulaşmasını kolaylaştırır."
+  },
+  {
+   "s": "Günde kaç litre gerekir?",
+   "c": "En güvenilir sayı kendi deponuzdan çıkar: dolu tankın kaç günde bittiğini not edip günlere bölün. Uzun duş ve güverte yıkama bu sayıyı katlar, cihazı ona göre değil tutumlu güne göre seçin."
+  },
+  {
+   "s": "Üretilen su doğrudan içilir mi?",
+   "c": "Tuzluluğu ölçülen, bakımı yapılmış cihazdan gelen su içme amaçlıdır. Depo ve hat kirliyse aynı temizlikte musluğa ulaşmaz, tank bakımını da ihmal etmeyin."
+  }
+ ],
+ "altlar": {}
+}

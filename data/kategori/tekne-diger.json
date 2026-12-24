@@ -1,0 +1,93 @@
+{
+ "h1": "Diğer Tekne Malzemeleri",
+ "title": "Diğer Tekne Malzemeleri ve Doğru Parçayı Bulma",
+ "description": "Kategorisi belirli olmayan tekne malzemeleri: parça numarası, ölçü ve malzeme bilgisiyle doğru ürünü bulmanın, uyumu sınamanın pratik yolu.",
+ "giris": [
+  "Her teknede, adını bilmediğiniz ama yokluğunu ilk gün fark ettiğiniz bir parça vardır. Başka rafa girmeyen ya da yeni eklenen ürünler bu bölümde toplanır.",
+  "Bu nedenle burada gezinmek yerine aramak daha hızlıdır. Elinizde parça numarası varsa arama kutusuna yazın; yoksa aşağıdaki tablo hangi bilgiyi toplamanız gerektiğini söyler."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Parçayı tanımlayan bilgi",
+   "aciklama": "Fotoğraf iyi başlangıçtır ama tek başına ölçü vermez.",
+   "sutunlar": [
+    "Parça türü",
+    "Mutlaka gereken",
+    "Yardımcı bilgi",
+    "En sık karışan"
+   ],
+   "satirlar": [
+    [
+     "Motor ve pompa yedeği",
+     "Model ve parça numarası",
+     "Seri numarası, üretim yılı",
+     "Aynı serinin farklı yılı"
+    ],
+    [
+     "Boru ve hortum bağlantısı",
+     "Diş standardı, hortum iç çapı",
+     "Erkek ya da dişi uç",
+     "BSP ile NPT diş"
+    ],
+    [
+     "Elektrikli parça",
+     "Voltaj ve akım",
+     "Bağlantı tipi",
+     "12 V ile 24 V"
+    ],
+    [
+     "Güverte donanımı",
+     "Vida delik aralığı, boru çapı",
+     "Malzeme, açı",
+     "22 mm ile 25 mm boru"
+    ],
+    [
+     "Conta ve fitil",
+     "Kesit ölçüsü, kalınlık",
+     "Kısa bir örnek parça",
+     "Ezilmiş parçadan alınan ölçü"
+    ]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Doğru ölçü almanın kısa yolu",
+   "paragraflar": [
+    "Bir kumpas, bir cetvel ve telefon yeter. Parçayı cetvelle yan yana, tam karşıdan çekin; ardından etiketi ve bağlandığı yeri ayrı fotoğraflayın. Aşınmış kenardan değil, yük almamış kısımdan ölçün."
+   ]
+  },
+  {
+   "baslik": "Muadil parça seçerken",
+   "paragraflar": [
+    "Biçimi tutan her parça aynı işi yapmaz. Çalışma basıncı, akım, malzeme ve onay bilgisi eskisinin altında kalmamalıdır."
+   ],
+   "liste": [
+    "Su altında ve yakıt hattında tahminle parça kullanmayın",
+    "Farklı metalleri yan yana getirmeden önce yalıtımı düşünün",
+    "Eski parçayı yenisi takılıp denenene kadar atmayın"
+   ]
+  },
+  {
+   "baslik": "Bulamadığınızda",
+   "paragraflar": [
+    "Önce boya ve bakım, güverte, tatlı su ya da motor bölümlerine göz atın; birçok parça orada ayrı alt başlıktadır. Yine bulamazsanız ölçü ve fotoğraflarla bize yazın, uyumu birlikte kontrol edelim."
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Parça numarası silinmişse ne yapmalıyım?",
+   "c": "Bağlı olduğu cihazın model etiketini bulun, üreticinin patlatılmış çiziminden numarayı çıkarın. Etiket de yoksa ölçü ve fotoğrafla ilerlenir."
+  },
+  {
+   "s": "Bu bölümdeki ürün başka kategoriye taşınabilir mi?",
+   "c": "Evet. Yeni gelen ürün uygun rafı belli olunca oraya alınabilir. Aramayı ürün adı ya da koduyla yaparsanız yerini değiştirse de bulursunuz."
+  },
+  {
+   "s": "Otomobil ya da ev parçası teknede kullanılır mı?",
+   "c": "Bazı bağlantı elemanları kullanılabilir, ancak benzinli motor bölmesi, su altı ve yakıt hattında denizcilik için üretilmiş parça gerekir. Tuz ve tutuşma riski ev ürününde hesaba katılmaz."
+  }
+ ],
+ "altlar": {}
+}

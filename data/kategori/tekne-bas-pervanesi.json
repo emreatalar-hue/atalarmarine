@@ -1,0 +1,110 @@
+{
+ "h1": "Baş Pervanesi ve Manevra Sistemleri",
+ "title": "Baş Pervanesi Seçimi: Vetus ve Quick Modelleri",
+ "description": "Baş pervanesinde itme gücü, tünel çapı ve kontrol tipini karşılaştırın. Rüzgâr hesabı, montaj ölçüleri ve bakım bilgileriyle seçim rehberi.",
+ "giris": [
+  "Yan rüzgârda bir yatı dar yere sokarken teknenin kıçı motor ve dümenle bir ölçüde söz dinler, başı ise rüzgârla gider. Baş pervanesi teknenin burnuna enine yerleşen, elektrikle dönen bir pervanedir ve başı sancağa ya da iskeleye iter.",
+  "Vetus ve Quick manevra pervaneleri; tünelleri, kumanda panelleri, kablosuz kumandaları, sigortaları ve yedek pervaneleriyle birlikte bu sayfada. Seçimi teknenin boyundan çok, rüzgâra gösterdiği yan yüzey belirler."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Rüzgâr teknenin yanına ne kadar yük bindirir?",
+   "aciklama": "Su üstünde kalan her metrekare yan yüzeye, dik gelen rüzgârın bindirdiği yaklaşık yük şöyledir. Rüzgâr iki katına çıkınca yük dört katına çıkar.",
+   "sutunlar": ["Rüzgâr", "Hissedilen sertlik", "1 m² yüzey için", "20 m² yan yüzeyde toplam"],
+   "satirlar": [
+    ["10 knot", "Hafif", "1,7 kgf", "33 kgf dolayı"],
+    ["15 knot", "Orta", "3,7 kgf", "74 kgf dolayı"],
+    ["20 knot", "Sert", "6,6 kgf", "132 kgf dolayı"],
+    ["25 knot", "Çok sert", "10,3 kgf", "207 kgf dolayı"]
+   ],
+   "not": "Sabit hava basıncı hesabıdır, gövde biçimi sonucu değiştirir. Baştaki pervane tekneyi döndürerek çalıştığından toplam yükün tamamını değil, konumuna göre bir bölümünü karşılar. Kesin seçim için üretici tablosunu kullanın."
+  },
+  {
+   "baslik": "Açma kapama mı, oransal kontrol mü?",
+   "aciklama": "Aynı itme gücündeki iki sistem, kontrol biçimi yüzünden çok farklı hissettirebilir.",
+   "sutunlar": ["Ölçüt", "Açma kapama", "Oransal kontrol"],
+   "satirlar": [
+    ["Kullanım", "Tuşa basınca tam güç", "Kolun açısı kadar güç"],
+    ["Ses", "Her basışta yüksek", "Düşük güçte belirgin biçimde az"],
+    ["Hassas yanaşma", "Kısa kısa basmak gerekir", "Tekne rüzgâra karşı sabit tutulabilir"],
+    ["Maliyet", "Daha düşük", "Daha yüksek"],
+    ["Uygun tekne", "Ara sıra yanaşan, basit sistem isteyen", "Sık manevra yapan, kalabalık liman kullanan"]
+   ]
+  },
+  {
+   "baslik": "Tünelli, dıştan montajlı ve kıç pervanesi",
+   "aciklama": "Gövde biçimi bazen kararı sizin yerinize verir.",
+   "sutunlar": ["Tip", "Montaj", "Artısı", "Eksisi"],
+   "satirlar": [
+    ["Tünelli baş pervanesi", "Gövdeye enine tünel laminasyonu", "Korunaklı, kalıcı çözüm", "Kızakta ciddi gövde işi"],
+    ["Dıştan montajlı", "Gövdeye küçük delik", "Tünele uygun olmayan gövdeye takılır", "Su altında çıkıntı, sürtünme"],
+    ["Kıç pervanesi", "Aynaya montaj kiti ya da tünel", "Başla birlikte kullanınca tekne yan gider", "Trim tab ve merdivenle yer paylaşır"]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Tünelin yeri neden bu kadar önemli?",
+   "paragraflar": [
+    "Pervane ne kadar öndeyse kaldıraç kolu o kadar uzundur, aynı motor daha çok iş yapar. Tünel yüzeye yakın kalırsa pervane hava emer, ses artar, itiş düşer.",
+    "Vetus kılavuzunda tünelin üstünde en az çapının yarısı kadar mesafe istenir, tünel boyu için de çapın 2 ile 4 katı arası önerilir. Örneğin 185 mm tünelde boy yaklaşık 37 ile 74 cm arasında kalır. Daha derin montaj, gövde izin veriyorsa daha iyidir."
+   ]
+  },
+  {
+   "baslik": "Elektrik tarafı",
+   "paragraflar": [
+    "Baş pervanesi kısa süre çalışır ama çok yüksek akım çeker. 12 V sistemde yük altında motora çoğu zaman 10,5 V dolayı ulaşır. İki ürünün itme gücünü karşılaştırırken değerin hangi voltajda verildiğine bakın.",
+    "Pervaneye yakın ayrı bir akü, uzun ve kalın kablo ihtiyacını azaltır. Ana sigorta ve akü şalteri projenin parçasıdır, sonradan eklenecek süs değildir."
+   ]
+  },
+  {
+   "baslik": "Seçim sırası",
+   "paragraflar": [
+    "Beğendiğiniz modelden değil, tekneden başlayın."
+   ],
+   "liste": [
+    "Su üstünde kalan yan yüzeyi yaklaşık metrekare olarak hesaplayın, direk, tente ve üst yapıyı da ekleyin.",
+    "Karşılamak istediğiniz rüzgârı seçin. 20 knot dolayı yaygın bir hedeftir.",
+    "Gövdenin izin verdiği en büyük tünel çapını bulun.",
+    "Voltajı ve akünün duracağı yeri belirleyin.",
+    "Panel, joystick ve kablosuz kumanda ihtiyacını en son ekleyin."
+   ]
+  },
+  {
+   "baslik": "Bakım",
+   "paragraflar": [
+    "Tekne kızağa çıktığında tünelin içini temizleyin. Midye kaplı pervane itişi düşürür ve motoru zorlar. Tutyayı yenileyin, pervane somununu ve kuyruktaki pimi kontrol edin.",
+    "Tünel ve kanatlara zehirli boya sürülebilir, tutya boyanmaz. Kablo uçlarını yılda bir sıkıp oksitten arındırın."
+   ]
+  },
+  {
+   "baslik": "Kullanırken yapılan hatalar",
+   "paragraflar": [
+    "Baş pervanesi tekne neredeyse dururken en etkilidir, hız arttıkça etkisi azalır."
+   ],
+   "liste": [
+    "Tuşa uzun süre basılı tutmak. Isıl koruma tam gerektiği anda motoru keser.",
+    "Halat atılırken pervaneyi çalıştırmak. Halat tünele girer.",
+    "Yön değiştirirken beklemeden ters tuşa basmak.",
+    "Yakında yüzen varken kullanmak."
+   ]
+  }
+ ],
+ "sss": [
+  {"s": "Kaç metre tekneye kaç kgf gerekir?", "c": "Boy tek başına yetmez. Aynı boyda alçak bir sürat teknesi ile yüksek üst yapılı bir motoryat çok farklı itiş ister. Yan yüzey ve hedef rüzgârla hesaplayıp üretici tablosuyla doğrulayın."},
+  {"s": "Mevcut tekneye sonradan takılabilir mi?", "c": "Çoğu tekneye takılabilir. Tünelli sistem için tekne kızağa çıkar, gövde delinir ve laminasyon yapılır. Gövdenin baş kesiti uygun değilse dıştan montajlı tip değerlendirilir."},
+  {"s": "Elektrik kaynağı olarak servis aküsü yeter mi?", "c": "Yüksek akım verebilen, kapasitesi üretici değerini karşılayan bir akü gerekir. Çoğu teknede pervaneye ayrı akü koymak daha sağlıklı sonuç verir."},
+  {"s": "Yedek pervane ve tutya ortak mı?", "c": "Değil. Pervane ve tutya, modelin tünel çapına ve kuyruğuna göre değişir. Cihaz etiketindeki tipi ürün sayfasıyla karşılaştırın."},
+  {"s": "Kablosuz kumanda güvenli mi?", "c": "Tek başına manevra yapana güvertede dolaşma serbestliği verir. Sabit paneli yerinde bırakın, kumandanın pilini sezon başında değiştirin."}
+ ],
+ "altlar": {
+  "quick-bas-pervanesi": {
+   "kisa": "Quick baş manevra pervaneleri, tünelleri, kontrol panelleri ve kablosuz kumandaları.",
+   "giris": "Quick tarafında pervanenin yanında panel, alıcı, el kumandası, sigorta, yedek pervane ve tutya ayrı ayrı bulunur, böylece hem yeni kurulum hem eski sistemin yenilenmesi yapılabilir. Seçime itme gücünden önce tünel çapıyla başlayın: gövdeye sığan en büyük çap, aynı itişi daha düşük devirde ve daha sessiz verir. Vetus ile arasında kaldıysanız teknedeki mevcut parçalara bakın. Tünel zaten varsa iç çapı ve et kalınlığı, panel değişecekse fiş yapısı karar verdirir. Tünelsiz teknede ise servis yakınlığını da hesaba katın."
+  },
+  "vetus-bas-pervanesi": {
+   "kisa": "Vetus baş ve kıç manevra pervaneleri, oransal kontrollü modeller, tünel, panel ve montaj kitleri.",
+   "giris": "Vetus grubunda iki yol görürsünüz. Klasik modeller tuşa basınca tam güçle çalışır, sade ve daha hesaplıdır. Oransal kontrollü seride ise güç kolun hareketine göre artar, tekneyi rüzgâra karşı milim milim tutmak kolaylaşır. Ayda birkaç kez yanaşan için ilki yeterli olabilir, kalabalık marinada tek başına manevra yapan ikincisinin farkını ilk gün görür. Kıç montaj kiti, uygun modeli aynaya bağlayıp arkadan da itiş almanızı sağlar. Panel ve bağlantı kablosu alırken pervanenin hangi kontrol sistemini kullandığını etiketinden okuyun."
+  }
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "h1": "Tekne Arkası ve Kıyı İçin Su Sporu Ekipmanı",
+ "title": "Su Sporu Ekipmanı: Wakeboard, Kayak, Ringo, SUP",
+ "description": "Su kayağı, wakeboard, kneeboard, ringo, kürek sörfü ve yelken ekipmanını zorluk, tekne gücü ve kişi sayısına göre karşılaştırarak seçin.",
+ "giris": [
+  "Tekne arkasında ilk kez ayağa kalkmak kısa sürer, unutulması uzun. Doğru başlangıç ekipmanı bu anı kolaylaştırır, yanlış olanı ise hevesi daha ilk gün suya gömer.",
+  "Çekilen sporlar için ringo, banana, kneeboard, wakeboard, wakeskate ve su kayağı burada. Motor istemeyenler kürek sörfü, sportif yelkenli ve şnorkel takımına bakabilir. Seçim, kimin bineceğine ve teknenizin ne kadar çekebildiğine göre yapılır."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Çekilen sporlar arasında seçim",
+   "aciklama": "Hızlar yetişkinler için alışılmış yaklaşık aralıklardır. Çocukta ve yeni başlayanda alt sınırın da altından başlayın, ürünün üzerindeki azami hızı aşmayın.",
+   "sutunlar": ["Spor", "Öğrenmesi", "Yaklaşık hız", "Çeken tekneden beklenen", "Kime uygun"],
+   "satirlar": [
+    ["Ringo ve banana", "Hemen", "25-30 km/sa", "Kişi sayısı arttıkça güçlü motor", "Aile, kalabalık grup"],
+    ["Kneeboard", "Kolay", "25-30 km/sa", "Orta güç", "Dizde dengeyle başlamak isteyen"],
+    ["Wakeboard", "Orta", "28-37 km/sa", "Belirgin dalga izi, yavaş sabit hız", "Kaykay ve snowboard sevenler"],
+    ["Çift kayak", "Orta", "30-45 km/sa", "Çabuk kaymaya çıkan tekne", "Klasik kayağa başlayan"],
+    ["Slalom kayağı", "Zor", "45-55 km/sa", "Küçük iz, güçlü çekiş", "Deneyimli kayakçı"]
+   ]
+  },
+  {
+   "baslik": "Hangi ip hangi spora?",
+   "aciklama": "İpler dıştan benzer, esnemeleri ve dayanımları ayrıdır. Yanlış ip hem kontrolü bozar hem tehlikelidir.",
+   "sutunlar": ["İp", "Esneme", "Neden", "Başka işte kullanılırsa"],
+   "satirlar": [
+    ["Ringo ipi", "Biraz esner, dayanımı yüksek", "Dolu ringonun ani yükünü yumuşatır", "Wakeboardda tepkiyi geciktirir"],
+    ["Kayak ipi", "Az esner, bölümlü olabilir", "Virajdan çıkışta kontrollü çekiş", "Ringoda kopabilir"],
+    ["Wakeboard ipi", "Çok az esner", "Zıplamada sabit gerginlik", "Ringoda darbeyi yutmaz"]
+   ],
+   "not": "Ringo ipinde taşıyabileceği kişi sayısı yazar. Tüylenen ya da düğümlenen ipi çekme işinde kullanmayın."
+  },
+  {
+   "baslik": "Kürek sörfü boyu",
+   "aciklama": "Motorsuz seçeneklerin en çok sorulanı. Genişlik dengeyi, uzunluk ilerlemeyi etkiler.",
+   "sutunlar": ["Tahta tipi", "Genişlik", "Davranış", "Kime uygun"],
+   "satirlar": [
+    ["Genel kullanım", "Geniş", "Dengeli, yavaş", "Yeni başlayan, aile, yoga"],
+    ["Uzun yol", "Orta", "Düz gider, dalgaya karşı ilerler", "Kıyı boyunca gezenler"],
+    ["Dalga", "Dar ve kısa", "Çevik, dengesi zor", "Deneyimli kullanıcı"]
+   ],
+   "not": "Taşıma sınırını yükünüzle birlikte hesaplayın. Sınıra yakın tahta suya gömülür ve yavaşlar."
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Tekneniz çekmeye hazır mı?",
+   "paragraflar": [
+    "Çekilen sporlarda azami hızdan çok, yüklü tekneyi çabuk kaldıran güç gerekir. Halatı kıç koç boynuzuna bağlamak yükü bir yana bindirir. Çeki üçgeni ya da merkezî çeki demiri kuvveti iki noktaya dağıtır.",
+    "Geniş görüşlü ayna, sürücünün arkayı görmesini sağlar ama gözcünün yerine geçmez."
+   ]
+  },
+  {
+   "baslik": "Güvenli çekiş",
+   "paragraflar": [
+    "Yüzme alanı, demirli tekne ve kıyıdan uzak, dibi bilinen bir su seçin. Yerel çekme ve hız kurallarını liman başkanlığından öğrenin, ücret karşılığı çekme faaliyeti ayrıca izne bağlıdır."
+   ],
+   "liste": [
+    "Teknede sürücüden ayrı bir gözcü bulunsun.",
+    "Suya giren herkes spora uygun, bedenine oturan yüzdürme yardımcısı taksın.",
+    "Dur, hızlan, yavaşla ve iyiyim işaretlerini önceden konuşun.",
+    "Düşen kişiye yaklaşırken onu sürücü tarafında tutun, yanında motoru kapatın.",
+    "Halatı ele ya da kola dolamayın."
+   ]
+  },
+  {
+   "baslik": "Başlangıç için doğru boy",
+   "paragraflar": [
+    "Wakeboard ve kayak boyu öncelikle binicinin kilosuna göre seçilir. Uzun tahta suda daha kolay kalkar ve affeder, kısa tahta daha hareketlidir. İki kişi paylaşacaksa ağır olanın ölçüsünü alın.",
+    "Ayak bağlaması sıkı ama ağrısız olmalıdır. Düşüşte ayağın çıkabilmesi, sert düşüşte bileği korur."
+   ]
+  },
+  {
+   "baslik": "Bakım ve saklama",
+   "paragraflar": [
+    "Şişme ürünleri tatlı suyla yıkayın, gölgede kurutup hafif havalı saklayın. Güneşte bırakılan ringo ve SUP ısındıkça basınç kazanır, dikişlerini zorlar. Kayak ve wakeboard bağlamalarını kurutmadan torbaya koymayın, vidalarını her sezon sıkın."
+   ]
+  },
+  {
+   "baslik": "En sık yapılan hatalar",
+   "paragraflar": [
+    "Kazaların çoğu hızdan önce dikkatsizlikten doğar."
+   ],
+   "liste": [
+    "Ringoyu keskin dönüşle savurmak. Ringo tekneden çok daha hızlı gider.",
+    "Taşıma sayısından fazla kişi bindirmek.",
+    "Halat boşluğunu almadan gaz vermek.",
+    "Rüzgâr karadan eserken kürek sörfüyle açılmak."
+   ]
+  }
+ ],
+ "sss": [
+  {"s": "Çocuklar için hangisiyle başlamalı?", "c": "Düşük hızda küçük ringo ya da kneeboard en kolay adımdır. Yaş ve kilo sınırını ürün üzerinden okuyun, çocuğu bir yetişkinle eşleştirin ve bedenine uygun yelek giydirin."},
+  {"s": "Kaç beygir tekne wakeboard çeker?", "c": "Kesin sayı teknenin ağırlığına, pervanesine ve yüküne bağlıdır. Tekneniz dolu haldeyken birkaç saniyede kaymaya çıkabiliyorsa başlangıç için genellikle yeterlidir."},
+  {"s": "Wakeskate ile wakeboard farkı nedir?", "c": "Wakeboardda ayaklar tahtaya bağlıdır. Wakeskate bağlamasızdır, ayak yüzeyde serbest durur, düşüşte tahta sizden ayrılır."},
+  {"s": "Şişme SUP mu, sert tahta mı?", "c": "Şişme olan araç bagajına ve tekneye sığar, darbeye dayanır. Sert tahta suda daha çevik ve hızlıdır ama taşıması ve saklaması zordur."},
+  {"s": "Yüzdürme yardımcısı can yeleği yerine geçer mi?", "c": "Geçmez. Hareket özgürlüğü verir ve yüzmeye yardım eder, ama bilinci kapalı kişiyi sırtüstü çevirmesi beklenmez. Seyirde can yeleği ayrıca bulunmalıdır."}
+ ],
+ "altlar": {
+  "banana": {
+   "kisa": "Birden çok kişinin arka arkaya bindiği şişme çekme botu. Kalabalık aile ve gruplar için.",
+   "giris": "Banana, ringodan farklı olarak düz gider ve hep birlikte dengeyi tutmayı gerektirir. Kişi sayısı arttıkça çeken teknenin gücü de artmalıdır, dolu bir banana suda ciddi direnç yaratır. Yan basamakları olan model ayak bastırdığı için daha güvenlidir. Şişirmek için hacimli pompa gerekir, el pompasıyla iş uzar. Çekme halatının toplam kişi yüküne uygun olduğunu kontrol edin. Ağırı öne değil, ortaya oturtun ve dönüşleri geniş alın, devrilme çoğu zaman keskin dönüşte olur. Bindirmeden önce herkesin yüzebildiğini ve yeleğinin bağlı olduğunu görün."
+  },
+  "kneeboard": {
+   "kisa": "Diz üstünde binilen, öğrenmesi kolay tahtalar. Ayakta durmaya hazır olmayanlar için iyi bir ilk adım.",
+   "giris": "Ağırlık merkezi alçak olduğu için kneeboard çoğu kişiyi ilk denemede suyun üstünde tutar. Yumuşak diz yatağı ve geniş, ayarlı kayış konforu belirler. Kenarı yuvarlak model affedici, keskin kenarlı model daha çevik ama hataya kapalıdır. Önünde çekme kancası olan tahtada kalkış kolaydır, halatı elde tutmak yerine kancaya takar, dengeyi bulunca elinize alırsınız. Wakeboarda geçmeyi düşünen çocuk için iyi bir ara duraktır. Kayışı düştüğünüzde tek hamlede açabileceğiniz kadar sıkın ve bunu kıyıda deneyin."
+  },
+  "kurek-sorfu": {
+   "kisa": "Şişme ve sert SUP tahtaları, ayarlanabilir kürekler ve tutucu kitler.",
+   "giris": "Kürek sörfünde ilk ölçü sizin kilonuz ve yanınızda taşıyacaklarınızdır. Geniş ve kalın tahta daha dengeli durur, uzun ve dar olan her kürekte daha çok yol alır. Teknede saklayacaksanız şişme model rakipsizdir, sırt çantasına girer. Doğru sertlik için üreticinin verdiği basınca kadar şişirin, yumuşak tahta ortadan çöker. Kürek boyunu, ucu elinizi yukarı uzattığınızda bileğinize gelecek kadar ayarlayın, karbon kürek uzun yolda omuzu daha az yorar. Bilek bağını her zaman takın, düşünce tahta rüzgârla sizden hızlı uzaklaşır."
+  },
+  "ringo": {
+   "kisa": "Tekne arkasında çekilen şişme ringolar, çeki üçgeni ve ringo ipleri.",
+   "giris": "Ringo deneyim istemez, bu yüzden aile teknesinin ilk su oyuncağı genellikle odur. Oturarak binilen model küçükler ve temkinliler için, yüzüstü yatılan disk tipi heyecan arayanlar içindir. Kişi sayısını bugünkü değil, en kalabalık gününüze göre seçin ama motorunuzun dolu ringoyu kaldırabileceğinden emin olun. Kılıfı kumaş kaplı olan cildi daha az tahriş eder ve daha uzun dayanır. İpi mutlaka aynı kişi sayısı için üretilmiş ringo ipi olmalıdır. Hızı ringonun suya yapışıp zıplamaya başladığı noktanın altında tutun."
+  },
+  "sportif-yelkenli": {
+   "kisa": "ILCA ve benzeri tek kişilik yelkenliler ile yelken, direk, bumba, yeke gibi yedek parçaları.",
+   "giris": "ILCA, eski adıyla Laser, tek gövdeye farklı büyüklükte yelken takılabilen bir sınıftır. Yelkenci hafifse 4.7, orta kiloda radial, ağırsa standart donanım tercih edilir, böylece gençlikten yetişkinliğe aynı tekneyle devam edilir. Alt direk her donanımda farklıdır, yelken alırken direk parçalarını da kontrol edin. Yarışacaksanız parçaların sınıf kurallarına uygun olması gerekir, yalnız antrenman ve gezinti için eşdeğer parçalar yeterli olabilir. Karbon yeke ve uzatması elinize daha az esneme verir. Tekneyi arabasında, yelkeni rulo yapıp gölgede saklayın."
+  },
+  "su-kayagi": {
+   "kisa": "Kombo ve slalom kayakları, kayak ipi, çeki üçgeni ve ayna.",
+   "giris": "İlk takım çoğu zaman kombo kayaktır: iki geniş kayakla öğrenir, hazır olduğunuzda arka bağlaması olan tek kayağa geçersiniz. Slalom kayağı dar ve hızlıdır, kilonuza ve kayacağınız hıza göre boylandırılır. Geniş gövdeli slalom kayağı düşük hızda da su üstünde kalır, geçiş dönemini kolaylaştırır. Kalkışta kolları düz, dizleri göğse yakın tutun, tekneyi kendiniz çekmeyin. Yedek kanat ve bağlama vidalarını her sezon gözden geçirin. Çeki üçgeni halatı pervaneden uzaklaştırır ve yükü iki yana böler, kayak aynası ise sürücünün işini kolaylaştırır."
+  },
+  "tekne": {
+   "kisa": "Su sporu ve antrenman amacıyla kullanılan küçük tekneler.",
+   "giris": "Bu grup, su sporlarında çekici, eğitim ya da destek için kullanılacak küçük tekneleri kapsar. İhtiyacı netleştirmek için önce kaç kişi taşınacağını, ardından tekneyle bir şey çekilip çekilmeyeceğini belirleyin. Çekme yapılacaksa kıç yapısı ve izin verilen motor gücü, yalnız gezinti içinse ağırlık ve taşınabilirlik öne çıkar. Römorkla taşınacak tekne için yüklü ağırlığı aracınızın çekme sınırıyla karşılaştırın. Liste zaman zaman boş olabilir, benzer bir ihtiyaç için şişme bot kategorisine bakabilir ya da aradığınız ölçüyü bize yazabilirsiniz."
+  },
+  "wakeboard": {
+   "kisa": "Wakeboard tahtaları, ayak bağlamaları ve az esneyen ipler.",
+   "giris": "Tahtanın alt kavisi karakterini belirler. Sürekli kavisli model suda akıcı kayar ve öğrenirken kolaydır, üç parçalı kavisli model dalgadan daha dik fırlatır, inişi daha serttir. Boyu kilonuza göre seçin, arada kalırsanız uzun olan başlangıçta daha affedicidir. Bağlamada ayak numarasına ek olarak sertliğe bakın, yumuşak bağlama rahat ve öğretici, sert bağlama kontrollüdür. Açık burunlu olan aile içinde paylaşılabilir. Yanına wakeboard için az esneyen ip alın, ringo ipiyle zıplamaya çalışmak zamanlamayı bozar. Teknede ağırlığı kıça almak dalga izini büyütür."
+  },
+  "wakeskate": {
+   "kisa": "Ayak bağlaması olmayan, kaykay hissi veren tahtalar. Wakeboard deneyimi olanlar için.",
+   "giris": "Wakeskate, wakeboardun küçük ve bağlamasız kardeşidir. Ayaklarınız tahtanın pütürlü ya da köpük kaplı yüzeyinde serbest durur, bu yüzden denge ve ayak kontrolü öne çıkar. Kaplama pütürlü ise ince tabanlı ayakkabı gerekir, köpük kaplı olan çıplak ayakla kullanılabilir. Hız, wakeboarddan daha düşük tutulur, düşüşler de genellikle daha yumuşaktır çünkü tahta sizden ayrılır. Ahşap gövde canlı bir his verir ama kenarları darbeye karşı izlenmelidir, kompozit olan daha dayanıklıdır. Su alan kenarı kurutup onarmadan tekrar suya sokmayın."
+  },
+  "yuzdurme-yardimcisi": {
+   "kisa": "Spor yaparken harekete izin veren yüzdürme yelekleri ve kemerleri. Yüzme bilenler için.",
+   "giris": "Yüzdürme yardımcısı, suda aktif olan ve yardım uzakta olmayan kişi içindir. 50N sınıfındaki yelek omuzları serbest bırakır, kürekte, kayakta ve yelkende rahat eder. Bilinci kapalı kişiyi sırtüstü çevirmesi beklenmez, açık deniz ve kötü hava için 150N can yeleği gerekir. Beden seçimini kilo ve göğüs çevresine göre yapın, fermuarı kapatıp omuzlardan yukarı çektiğinizde çenenize dayanmamalıdır. Çekilen sporlarda darbeye uygun ve tokaları sağlam model arayın. Çocuk için büyüsün diye büyük almak tehlikelidir, yelek suda üzerinden kayar."
+  },
+  "yuzme-dalis-malzemesi": {
+   "kisa": "Maske ve şnorkel setleri ile su altı el fenerleri. Koyda dibi izlemek isteyenler için.",
+   "giris": "Maskeyi yüzünüze kayışsız dayayıp burnunuzdan hafifçe nefes çekin, bırakınca düşmüyorsa oturmuştur. Silikon etek plastikten daha iyi sızdırmazlık sağlar ve uzun süre yumuşak kalır. Şnorkelde altta boşaltma valfi olan model içeri giren suyu kolay attırır. Çocuk için ayrı boy alın, yetişkin maskesi küçük yüze oturmaz. Su altı fenerinde derinlik sınırını ve pil yuvasının contasını kontrol edin, sıradan su geçirmez fener yalnız sıçramaya dayanır. Kullanımdan sonra takımı tatlı suyla yıkayıp gölgede kurutun, güneş kremi silikonu sarartır."
+  }
+ }
+}

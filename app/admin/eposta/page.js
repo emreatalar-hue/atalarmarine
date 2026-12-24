@@ -63,7 +63,7 @@ export default async function AdminMailPage() {
             <tbody>
               <Check label="MX" r={dns.mx} hint="Posta kutusu sağlayıcınızın verdiği MX kayıtlarını ekleyin." />
               <Check label="SPF (TXT)" r={dns.spf} hint="Sağlayıcınızın verdiği satırı ekleyin, örnek: v=spf1 include:saglayici-adresi ~all" />
-              <Check label="DMARC (_dmarc TXT)" r={dns.dmarc} hint="Örnek: v=DMARC1; p=none; rua=mailto:destek@pesinkaca.com" />
+              <Check label="DMARC (_dmarc TXT)" r={dns.dmarc} hint="Örnek: v=DMARC1; p=none; rua=mailto:destek@atalarmarine.com" />
               {dns.dkim ? <Check label={`DKIM (${dns.selector}._domainkey)`} r={dns.dkim} hint="Sağlayıcınızın panelinde DKIM'i açıp verdiği TXT kaydını ekleyin." /> : (
                 <tr><td>DKIM</td><td>—</td><td>Denetlemek için <code>MAIL_DKIM_SELECTOR</code> değişkenine sağlayıcınızın seçicisini yazın.</td></tr>
               )}

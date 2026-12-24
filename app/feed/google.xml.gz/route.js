@@ -1,4 +1,4 @@
-// Merchant feed'in gzip'li dosyası: https://pesinkaca.com/feed/google.xml.gz (Merchant Center .gz dosyası olarak alabilir).
+// Merchant feed'in gzip'li dosyası: https://atalarmarine.com/feed/google.xml.gz (Merchant Center .gz dosyası olarak alabilir).
 // Gövde gzip dosyasının kendisidir (Content-Type: application/gzip); Content-Encoding verilmez, istemci dosyayı kendisi açar.
 // İçerik /feed/google.xml ile aynı önbellekten gelir (lib/feed-store.js).
 import { cachedFeed } from '@/lib/feed-store.js';

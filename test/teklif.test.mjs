@@ -240,7 +240,7 @@ test('teklif: fiyatsız ürün kuralları (WhatsApp, JSON-LD, feed, vitrin, sepe
   const vit = read('components/Vitrin.js');
   assert.match(vit, /p\.quote \? \(\s*<div className="pk-price pk-price-quote"><span>\{QUOTE_LABEL\}<\/span>/);
   const page = read('app/urun/[slug]/page.js');
-  const qb = page.slice(page.indexOf('{quote ? ('), page.indexOf(') : (\n          <div className="pk-pricebox" id="pk-pricebox">'));
+  const qb = page.slice(page.indexOf('{quote ? ('), page.indexOf('{priced && <div className="pk-price pk-price-lg">'));
   assert.ok(qb.length > 200);
   for (const banned of ['AddToCart', 'SafePay', 'shipBy', 'kargo', 'Carriers', 'feeText']) assert.ok(!qb.includes(banned), banned);
   assert.match(qb, /<QuoteActions slug=\{p\.slug\} wa=\{quoteWa\} tel=\{seller\.phone \? telHref\(seller\.phone\) : ''\}/);

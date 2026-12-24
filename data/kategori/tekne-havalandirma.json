@@ -1,0 +1,188 @@
+{
+ "h1": "Tekne Havalandırma: Hatch, Lomboz, Manika ve Blower",
+ "title": "Tekne Havalandırma: Hatch, Lomboz, Manika, Blower",
+ "description": "Kamara nemi, motor dairesi gazı ve sıcak hava için hangi havalandırma? Hatch, lomboz, manika, solar fan ve blower karşılaştırması, montaj ölçüleri.",
+ "giris": [
+  "Küflü yastık kokusu çoğu zaman temizlik değil hava akışı sorunudur. Hava bir yerden giriyor ama çıkacak yer bulamıyorsa kamarada nem yoğuşur, camlar terler, dolap içleri kararır. Çözüm daha büyük delik açmak değil, giriş ile çıkışı karşılıklı kurmaktır.",
+  "Motor dairesi ise ayrı bir konudur. Benzinli motorda blower konfor değil güvenlik donanımıdır; yakıt buharı havadan ağırdır ve sintineye çöker. Aşağıda iki işi ayrı ayrı ele alıyoruz: insanın nefes aldığı hacim ve makinenin çalıştığı hacim."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Hangi hava, hangi donanım?",
+   "aciklama": "Elektrik gereksinimi ve kapalı havada çalışıp çalışmaması seçimi hızla daraltır.",
+   "sutunlar": [
+    "Donanım",
+    "Elektrik",
+    "Yağmurda",
+    "En iyi olduğu yer"
+   ],
+   "satirlar": [
+    [
+     "Açılır hatch",
+     "Yok",
+     "Kapatılır",
+     "Kamara tavanı; ışık, hava ve kaçış yolu"
+    ],
+    [
+     "Lomboz",
+     "Yok",
+     "Açılan tipler çoğunlukla kapatılır",
+     "Yan duvar, çapraz esinti"
+    ],
+    [
+     "Manika",
+     "Yok",
+     "Su tutucu kutuyla açık kalabilir",
+     "Seyirde ve demirde sürekli değişim"
+    ],
+    [
+     "Solar havalandırma",
+     "Kendi paneli",
+     "Açık kalabilir",
+     "Bağlı ve boş duran tekne"
+    ],
+    [
+     "Vantilatör",
+     "12/24 V",
+     "Etkilenmez",
+     "Yatak başı, havayı içeride gezdirme"
+    ],
+    [
+     "Blower",
+     "12/24 V",
+     "Etkilenmez",
+     "Motor dairesi, tuvalet, mutfak tahliyesi"
+    ]
+   ]
+  },
+  {
+   "baslik": "Eksenel ve santrifüj (salyangoz) blower",
+   "aciklama": "Katalogdaki debi çoğunlukla hortumsuz ölçülür. Hortum uzadıkça iki tip arasındaki fark açılır.",
+   "sutunlar": [
+    "Ölçüt",
+    "Eksenel (düz)",
+    "Santrifüj (salyangoz)"
+   ],
+   "satirlar": [
+    [
+     "Hava yolu",
+     "Hortumla aynı doğrultuda",
+     "Girişe göre 90° döner"
+    ],
+    [
+     "Uzun ve kıvrımlı hortumda",
+     "Debisi çabuk düşer",
+     "Basıncı daha iyi korur"
+    ],
+    [
+     "Montaj",
+     "Hat arasına kolay girer",
+     "Yer ve sağlam taban ister"
+    ],
+    [
+     "Uygun kullanım",
+     "Kısa, düz hat",
+     "Uzun hat, ağır hizmet"
+    ]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Çapraz akış nasıl kurulur?",
+   "paragraflar": [
+    "Tekne demirdeyken burnunu rüzgâra verir, bu nedenle hava genellikle baştan girip kıçtan çıkar. Baştaki açıklık giriş, kıçtaki çıkış olarak düşünülür; manikanın ağzını buna göre çevirirsiniz. Tek delikli kamarada en güçlü fan bile aynı havayı döndürür."
+   ]
+  },
+  {
+   "baslik": "Motor dairesinde güvenlik",
+   "paragraflar": [
+    "Benzinli içten motorlu teknede blower, marştan önce en az dört dakika çalıştırılır; yakıt ikmalinden sonra da aynı kural geçerlidir. Blower çalıştı diye burnunuzu devre dışı bırakmayın, koku varsa marşa basmayın.",
+    "Emme hortumunun ucu sintinenin alt kesimine iner, ancak birikebilecek suyun üstünde kalır. Motor dairesinde kullanılacak blower tutuşma koruması belirtilmiş, denizcilik için üretilmiş model olmalıdır; otomobil fanı bu iş için uygun değildir."
+   ]
+  },
+  {
+   "baslik": "Ölçü alma ve kesim",
+   "paragraflar": [
+    "Hatch ve lombozda üç ölçü vardır: dış çerçeve, kesim ölçüsü ve köşe yarıçapı. Eskisini değiştiriyorsanız üçünü de not edin, güverte kalınlığını ve kamburluğunu ekleyin. Eğri yüzeye düz çerçeve sıkıştırmak camı gerer ve ilk yazda sızdırır."
+   ],
+   "liste": [
+    "Kesmeden önce kâğıt şablonla güverte altını kontrol edin",
+    "Sandviç güvertede kesim kenarındaki dolguyu epoksiyle kapatın",
+    "Mastiği akrilikle uyumlu olandan seçin",
+    "Vidaları çapraz sırayla ve kademeli sıkın"
+   ]
+  },
+  {
+   "baslik": "Akrilik cam ve conta bakımı",
+   "paragraflar": [
+    "Hatch camı çoğunlukla akriliktir ve ona en çok zarar veren temizlik dolabınızdaki cam spreyidir. Amonyak, alkol ve solvent ince çatlak ağı oluşturur. Sabunlu su, yumuşak bez ve plastik için yapılmış cila yeterlidir. Contayı tuzdan arındırın; ezilip geri gelmiyorsa zorlamak yerine yenileyin. Güneşlik ve kılıf hem camın hem contanın ömrünü uzatır."
+   ]
+  },
+  {
+   "baslik": "Sık görülen yanlışlar",
+   "paragraflar": [
+    "Aşağıdakiler hem rahatı hem güvenliği bozar."
+   ],
+   "liste": [
+    "Seyirde baş hatch açık bırakmak",
+    "Blower hortumunu sintine suyunun içine kadar indirmek",
+    "Tahliye çıkışını kamara girişinin yanına koymak",
+    "Yanmalı ısıtıcı ya da ocak çalışırken bütün havalandırmayı kapatmak",
+    "Kışlık branda altında tekneyi tamamen hava almaz hâle getirmek"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Tekne boş dururken neyi açık bırakmalı?",
+   "c": "Yağmur almayan sabit manika ya da solar havalandırma uygundur. Hatch aralığına güvenmeyin; hem su hem davetsiz misafir girer."
+  },
+  {
+   "s": "Solar fan bulutlu havada çalışır mı?",
+   "c": "Yalnız panelle çalışan model güneş kesilince yavaşlar ya da durur. Pilli modeller gündüz dolar, gece de çalışabilir; süreyi ürün sayfasındaki bilgiden kontrol edin."
+  },
+  {
+   "s": "Dizel motorda blower gerekir mi?",
+   "c": "Dizel buharı benzin kadar kolay tutuşmaz, bu yüzden amaç daha çok ısı ve koku atmaktır. Motorun yaktığı hava için yeterli giriş açıklığı ayrıca bulunmalıdır."
+  },
+  {
+   "s": "Lomboz mu hatch mi daha çok hava verir?",
+   "c": "Aynı ölçüde hatch genellikle daha çok hava alır, çünkü kapağı rüzgârı içeri yönlendirir. Lomboz ise yandan esintiyi tamamlar ve ikisi birlikte en iyi sonucu verir."
+  },
+  {
+   "s": "Hatch sızdırıyor, nereden başlamalıyım?",
+   "c": "Suyu hortumla önce contaya, sonra çerçeve dibine tutun. Contadan geliyorsa fitil, dipten geliyorsa mastik yenilenir. Cam ile çerçeve arasından geliyorsa cam sökülüp yeniden yapıştırılır."
+  }
+ ],
+ "altlar": {
+  "blower": {
+   "kisa": "Motor dairesi, tuvalet ve mutfaktaki havayı dışarı atan elektrikli fanlar. Benzinli içten motorda marş öncesi güvenlik donanımıdır.",
+   "giris": "Önce hortum çapını ölçün; blower ile hortum aynı çapta değilse debi baştan kaybolur. Hat kısa ve düzse eksenel model yeter, uzun ya da dirsekliyse santrifüj gövde basıncını daha iyi korur. Katalogdaki debi serbest havada verilir, montajdan sonra daha düşük olacağını hesaba katın. Voltajı ve çektiği akımı kontrol edip kendi sigortasıyla besleyin. Benzinli motor dairesinde yalnız tutuşma korumalı denizci tipi ürün kullanılır. Hortumu sarkıtmadan döşeyin; dip yapan yerde su birikir ve hava yolunu kapatır."
+  },
+  "hatch": {
+   "kisa": "Güverteye açılan, ışık ve hava veren kapaklar ile perde, sineklik, fitil ve kılıf gibi tamamlayıcıları.",
+   "giris": "Yeni hatch alırken bulunduğu yere uygun dayanım sınıfına bakın; baş güvertede üzerine basılan ve dalga alan kapak ile kamara üstündeki kapak aynı iş için yapılmaz. Kesim ölçüsü ve köşe yarıçapı eskisine uymuyorsa ya deliği büyütmek ya da karşı çerçeve kullanmak gerekir. Alçak profilli modeller ayağa takılmaz, yüksek çerçeve suyu daha iyi uzak tutar. Kamaradan çıkış yolu olarak sayılan kapağın içeriden kolayca açılması şarttır. Sineklik ve karartma perdesini aynı üreticiden seçmek ölçü derdini azaltır; yalnız sızıntı varsa önce fitili yenileyin."
+  },
+  "havalandirma": {
+   "kisa": "Sabit panjur, disk ve aspiratör tipi hava geçişleri. Dolap, kamara ve tuvaletin sessizce nefes almasını sağlar.",
+   "giris": "Plastik panjur hafif ve ekonomiktir, güneşte yıllar içinde kırılganlaşır; paslanmaz olanı uzun ömürlüdür ve güvertede dik basmaya dayanır. İç kapı ve dolap için alçak panjur yeterlidir, dış yüzeyde ise suyu geri çeviren kapaklı ya da siperli modele gidin. Havanın geçtiği net açıklığa bakın, dış ölçü aldatır; ince sinek teli de geçişi azaltır. Lambalı aspiratör tuvalette iki işi birden görür. Mutfak ve duşta üstten çıkış, zemine yakın noktada da hava girişi bırakırsanız buhar gerçekten dışarı çıkar."
+  },
+  "lomboz": {
+   "kisa": "Yan duvara takılan pencere ile perde, güneşlik ve sineklikleri. Yandan ışık ve esinti sağlar.",
+   "giris": "Sabit lomboz ışık verir, açılan lomboz havayı da getirir; bordaya yakın ve su kesimine alçak yerde açılan model dikkat ister, seyirde mutlaka kapalı tutulmalıdır. Çerçevede paslanmaz ve alüminyum uzun ömürlü, plastik hafif ve korozyondan uzaktır. Ölçü alırken duvar kalınlığını atlamayın: iç çerçevenin vidaları belirli bir aralığa göre gelir. Dışarıda suyu akıtan bir eğim ya da kanal olması çerçevede birikmeyi önler. Güneş alan taraf için katlanır perde, sinekli koylar için tel takılabilen modeller konforu ucuza artırır."
+  },
+  "manika": {
+   "kisa": "Rüzgârı yakalayıp kamaraya veren çevrilebilir baca ve su ayırıcı kutular. Elektriksiz, sürekli hava ister misiniz diye soran çözüm.",
+   "giris": "Manika ağzını rüzgâra çevirirseniz hava basar, ters çevirirseniz emer; bir çift hâlinde kullanıldığında kamara kendi kendine havalanır. PVC gövde esnektir, ıskota takılınca eğilip geri gelir ve ayağı acıtmaz. Paslanmaz model görünümü güçlendirir, çarpmaya karşı ise sert kalır. Su ayırıcı kutu (dorade) havayı geçirirken suyu güverteye geri akıtır; yağmurda ve serpintide açık bırakmak istiyorsanız aradığınız budur. Boru çapını yalnız delik ölçüsüne göre değil, kamaranın hacmine göre seçin. Ağır havada takılacak kapağın yanınızda olduğundan emin olun."
+  },
+  "solar-havalandirma": {
+   "kisa": "Güneşle çalışan, kablo istemeyen küçük fanlar. Marinada boş duran teknenin nemini azaltmak için uygundur.",
+   "giris": "İki noktaya bakın: havayı içeri mi basıyor yoksa dışarı mı atıyor, bir de pili var mı? Emme yapan model sıcak ve nemli havayı tavandan alır; basma yapan ise taze hava verir. Karşı tarafta bir açıklık yoksa ikisi de az iş görür. Yalnız güneşle çalışan ürün sadedir ve gündüz yeter, şarjlı pili olan gece neminde de döner. Panelin yelken, bumba ya da branda gölgesinde kalmayacağı yeri seçin. Küçük fan kamarayı soğutmaz; işi havayı durağan bırakmamaktır, klimayla kıyaslamayın."
+  },
+  "vantilator": {
+   "kisa": "Yatak başı, dümen ve mutfakta hava dolaştıran 12/24 V fanlar. Düşük tüketimle sıcak geceyi çekilir kılar.",
+   "giris": "Vantilatör sıcaklığı düşürmez, teri buharlaştırarak serinletir; az akım çektiği için demirde klimaya göre çok daha gerçekçi bir çözümdür. Yatak başında ses düzeyi hızdan önce gelir, bu yüzden kademeli ve kısık devirde sessiz çalışan modeli arayın. Başlığın iki eksende dönmesi, küçük kamarada tek fanla iki kişiye yetmesini sağlar. Kafes aralığı çocuk parmağına uygun mu bakın. Kabloyu aydınlatma hattına eklemeden önce sigorta payını hesaplayın. Sabit montaj ile katlanır ayak arasında karar verirken, perde ve saç gibi dolanabilecek şeyleri düşünün."
+  }
+ }
+}

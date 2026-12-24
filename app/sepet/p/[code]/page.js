@@ -21,7 +21,7 @@ export default async function SharedCartPage({ params }) {
   return (
     <div className="pk-wrap pk-mid">
       <h1>Paylaşılan sepet</h1>
-      <p className="pk-meta">Size bir sepet bağlantısı gönderildi. Fiyatlar şu anki güncel fiyatlardır (KDV dahil); kargo ücreti sepetinizde hesaplanır. Ödeme yalnızca havale / EFT ile alınır.</p>
+      <p className="pk-meta">Size bir sepet bağlantısı gönderildi. Fiyatlar şu anki güncel fiyatlardır (KDV dahil); kargo ücreti sepetinizde hesaplanır. Ödeme kredi kartı ya da havale / EFT ile yapılır.</p>
       {lines.length > 0 && (
         <ul className="pk-lines">
           {lines.map((l) => (

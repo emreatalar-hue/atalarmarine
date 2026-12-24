@@ -132,7 +132,7 @@ export default function SearchBox() {
         onFocus={() => setOpen(true)}
         onKeyDown={onKeyDown}
       />
-      <button type="submit">Ara</button>
+      <button type="submit" aria-label="Ara"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden="true"><circle cx="9" cy="9" r="7" /><path d="m14.5 14.5 6 6" /></svg></button>
       <div id={listId} role="listbox" aria-label="Arama önerileri" className="pk-sg" hidden={!shown} onMouseDown={(e) => e.preventDefault()}>
         {cats.length > 0 && (
           <div role="group" aria-labelledby={`${listId}-hc`}>

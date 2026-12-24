@@ -1,0 +1,180 @@
+{
+ "h1": "Tekne Elektrik Malzemeleri",
+ "title": "Tekne Elektrik: Kablo, Sigorta, Şarj, Aydınlatma",
+ "description": "Tekne elektriğinde kablo kesiti, sigorta, akü şarjı, invertör ve seyir feneri seçimi. 12 V için kesit tablosu ve karşılaştırmalarla açıklandı.",
+ "giris": [
+  "Teknede elektrik, evdekinden daha düşük voltajla ve daha yüksek akımla çalışır. Üstüne nem ve titreşim biner. Evde iş gören kablo ya da uç, burada iki sezonda yeşerir ve ısınır.",
+  "Kategori geniştir: akü şalterinden sahil besleme kablosuna, seyir fenerinden silecek motoruna kadar uzanır. Yolu kısaltmak için sistemi üç parçaya bölün. Üretim ve depolama (akü, şarj, sahil elektriği), dağıtım ve koruma (kablo, sigorta, panel), tüketim (aydınlatma, korna, silecek, klima).",
+  "Aşağıdaki kesit tablosu en sık sorulan soruya, hangi akım için ne kalınlıkta kablo gerektiğine yanıt verir."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "12 V sistemde kablo kesiti",
+   "aciklama": "Tablo, bakır kabloda gerilim düşümünü yaklaşık yüzde 3 düzeyinde tutmak için hesaplanmış kesitleri verir. Mesafe akü ile cihaz arası tek yöndür, dönüş hattı hesaba katılmıştır.",
+   "sutunlar": ["Akım", "3 metre", "5 metre", "10 metre"],
+   "satirlar": [
+    ["5 A", "1,5 mm²", "2,5 mm²", "6 mm²"],
+    ["10 A", "4 mm²", "6 mm²", "10 mm²"],
+    ["20 A", "6 mm²", "10 mm²", "25 mm²"]
+   ],
+   "not": "24 V sistemde aynı güç yarı akımla taşınır, kesit küçülür. Sıcak makine dairesi ve demet içindeki kablo için bir üst kesite geçin. Yangına karşı koruma ayrıca sigortayla sağlanır."
+  },
+  {
+   "baslik": "Sigorta, devre kesici ve akü şalteri",
+   "aciklama": "Üçü de devreyi keser ama farklı nedenlerle.",
+   "sutunlar": ["Parça", "Görevi", "Attığında", "Yeri"],
+   "satirlar": [
+    ["Bıçak tipi sigorta", "Küçük devreleri korur", "Yenisi takılır", "Sigorta paneli"],
+    ["Yüksek akım sigortası", "Akü, invertör, ırgat hattını korur", "Yenisi takılır", "Aküye olabildiğince yakın"],
+    ["Termal devre kesici", "Tekrar kurulabilen koruma", "Soğuyunca kurulur", "Panel ya da makine dairesi"],
+    ["Akü şalteri", "Sistemi elle ayırır, koruma yapmaz", "Kendiliğinden atmaz", "Kolay ulaşılan yer"]
+   ],
+   "not": "Sigorta cihazı değil, kabloyu korur. Değeri kablonun taşıyabildiği akımı aşmamalıdır."
+  },
+  {
+   "baslik": "Tam sinüs mü, modifiye sinüs mü?",
+   "aciklama": "İnvertör, akü elektriğini şebeke elektriğine çevirir. Dalga biçimi hangi cihazların rahat çalışacağını belirler.",
+   "sutunlar": ["Ölçüt", "Tam sinüs", "Modifiye sinüs"],
+   "satirlar": [
+    ["Televizyon, hassas elektronik", "Sorunsuz", "Çoğu çalışır, ses ve ısınma olabilir"],
+    ["Motorlu ve kompresörlü cihaz", "Uygun", "Isınır, bazıları kalkmaz"],
+    ["Isıtıcı, basit şarj aleti", "Uygun", "Genellikle uygun"],
+    ["Fiyat", "Daha yüksek", "Daha düşük"]
+   ]
+  },
+  {
+   "baslik": "Seyir feneri boya göre nasıl değişir?",
+   "aciklama": "Denizde Çatışmayı Önleme Kuralları'nda motorlu tekneler için verilen asgari görünürlük mesafeleri özetlenmiştir.",
+   "sutunlar": ["Fener", "12 m altı", "12-20 m arası", "Görünüş açısı"],
+   "satirlar": [
+    ["Silyon (beyaz, öne)", "2 mil", "3 mil", "225°"],
+    ["Borda (kırmızı, yeşil)", "1 mil", "2 mil", "Her biri 112,5°"],
+    ["Pupa (beyaz)", "2 mil", "2 mil", "135°"],
+    ["Demir feneri (beyaz)", "2 mil", "2 mil", "360°"]
+   ],
+   "not": "12 metreden kısa motorlu tekne, silyon ve pupa yerine çepeçevre görünen tek beyaz fener ile borda fenerlerini gösterebilir. Yelkenliler için düzen farklıdır."
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Neden kalaylı kablo?",
+   "paragraflar": [
+    "Deniz havası çıplak bakırın içine kılcal yolla yürür, kılıfın altında metrelerce karartır. Kalay kaplı çok telli kablo hem buna direnir hem titreşimde kırılmaz. Tek damarlı ev tesisatı kablosu teknede kullanılmaz.",
+    "Uçları lehim yerine doğru penseyle sıkılan, içi yapışkanlı makaronla kapatılan pabuçlarla bağlayın. Lehim, telin sertleştiği noktada kırılma yaratır."
+   ]
+  },
+  {
+   "baslik": "Akü şarj zinciri",
+   "paragraflar": [
+    "Akü dört kaynaktan dolabilir: motorun alternatörü, sahil elektriğine bağlı redresör, güneş paneli ve jeneratör. Kademeli redresör önce hızlı doldurur, sonra akımı azaltıp aküyü dolu tutar. Akü tipi ayarını AGM, jel ya da lityuma göre yapmadan cihazı devreye almayın.",
+    "Marş ve servis akülerini ayırın. Otomatik şarj rölesi, motor çalışırken ikisini birlikte doldurur, durunca ayırır. Böylece gece buzdolabı marş aküsünü bitirmez."
+   ]
+  },
+  {
+   "baslik": "Sahil elektriğine bağlanırken",
+   "paragraflar": [
+    "Kabloyu önce tekneye, sonra iskele panosuna takın, ayrılırken ters sırayı izleyin. Kopan uç suya düşerse elektrikli olmasın.",
+    "Tekne içinde kaçak akım rölesi bulunmalıdır. Kabloyu tamburda sarılı bırakmak yük altında ısınmasına yol açar. Yanık izi olan fişi temizleyip kullanmayın, değiştirin."
+   ]
+  },
+  {
+   "baslik": "Arıza ararken sıra",
+   "paragraflar": [
+    "Çalışmayan cihazın kendisi çoğu zaman sağlamdır."
+   ],
+   "liste": [
+    "Akü voltajını yük altında ölçün.",
+    "Sigortaya ve yuvasındaki oksite bakın.",
+    "Cihazın artı ucundaki voltajı ölçün.",
+    "Eksi dönüş hattını kontrol edin, arızaların büyük payı buradadır.",
+    "Son olarak cihazı aküye doğrudan bağlayıp deneyin."
+   ]
+  },
+  {
+   "baslik": "Sık yapılan hatalar",
+   "paragraflar": [
+    "Sonradan eklenen her cihaz eski tesisata biraz daha yük bindirir."
+   ],
+   "liste": [
+    "Sintine pompası hariç cihazları akü şalterinin önünden bağlamak.",
+    "Atan sigortanın yerine büyüğünü takmak.",
+    "Benzinli makine dairesinde kıvılcım korumasız şalter kullanmak.",
+    "Seyir fenerine rastgele LED ampul takmak. Renk ve görünürlük değişebilir."
+   ]
+  }
+ ],
+ "sss": [
+  {"s": "Tekne kablosu ile ev kablosu arasındaki fark ne?", "c": "Marin kablo kalay kaplı, çok ince telli ve yağa, neme dayanıklı kılıflıdır. Ev kablosu titreşimde kırılabilir ve uçlarından karararak direnç kazanır."},
+  {"s": "24 V teknede 12 V cihaz kullanabilir miyim?", "c": "Doğrudan bağlanmaz. Voltaj düşürücü kullanılır. İki akünün yalnız birinden 12 V almak akülerin dengesini bozar."},
+  {"s": "Sintine pompası neden akü şalterinden ayrı bağlanır?", "c": "Tekneyi bırakıp şalteri kapattığınızda da çalışabilmesi için. Bu hat kendi sigortasıyla doğrudan aküye gider."},
+  {"s": "LED aydınlatma ne kazandırır?", "c": "Aynı ışık için halojene göre çok daha az akım çeker, aküyü yormaz ve az ısınır. Demir feneri gibi bütün gece yananlarda fark hemen görülür."},
+  {"s": "Tekne kliması hangi güçte olmalı?", "c": "Kabin hacmi, cam yüzeyi ve güneş alma durumu birlikte değerlendirilir. BTU değerini yalnız metrekareyle seçmeyin, elektrik kaynağınızın kalkış akımını kaldırdığını da kontrol edin."},
+  {"s": "Fener ampulünü LED ile değiştirebilir miyim?", "c": "Yalnız fener üreticisinin onayladığı ampulle. Aksi halde görünme mesafesi ve açısı kurala uymayabilir. Komple LED fener daha güvenli yoldur."}
+ ],
+ "altlar": {
+  "aku-aksesuarlari": {
+   "kisa": "Akü kutusu, kutup başı, şalter, braket ve muhafazalar. Aküyü sabit ve güvenli tutmak için.",
+   "giris": "Teknede akü devrilmemeli, kutup başları açıkta kalmamalıdır. Kutu seçerken akü grubunu değil, gerçek dış ölçüleri kapağıyla birlikte ölçün. Braket ve kayış, dalgada 25 kiloluk bir kütleyi tutacağı için gövdeye cıvatalanmalıdır. Çabuk sökülen kutup başı kışın aküyü indirenler için pratiktir, sürekli yüksek akım çeken hatta ise cıvatalı pabuç daha güvenilirdir. Akü şalterini seçerken sürekli akım değerine bakın, marş için verilen kısa süreli değer sizi yanıltmasın. İki akülü teknede birleştirme konumu olan şalter, bitmiş marş aküsüne destek vermenizi sağlar."
+  },
+  "cakmak-ve-aksesuarlari": {
+   "kisa": "Çakmak tipi priz, soket ve fişler. Taşınabilir küçük cihazları beslemek için.",
+   "giris": "Çakmak tipi bağlantı pratiktir ama tutma gücü zayıftır, dalgada gevşeyebilir. Bu nedenle telefon, el feneri, küçük pompa gibi geçici kullanım içindir, buzdolabı ya da balık bulucu gibi sürekli cihazlara sabit bağlantı yapın. Açık havuzlukta kapaklı ve su geçirmez priz seçin, kabin içinde düz soket yeterlidir. Kilitlenen fişler denizde ayrılmayı azaltır, karşı tarafın da aynı marka ve tipte olması gerekir. Prizin izin verdiği amperi hattaki sigortayla eşleştirin. Çiftli soket iki cihaz için kolaylık sağlar, toplam akım değişmez, ikiye bölünür."
+  },
+  "devre-elemanlari": {
+   "kisa": "Kelepçe, kablo tutucu, örgü kılıf ve bağlantı parçaları. Düzenli ve onarılabilir tesisat için.",
+   "giris": "İyi tesisat, arıza çıktığında gecenin karanlığında bile izlenebilen tesisattır. Kablo kelepçeleri hattı sık aralıkla sabitler, sarkan kablonun titreşimle kırılmasını önler. Örgü kılıf demeti toplar ve keskin kenardan korur, esnek olanı dönüşlerde, kalın duvarlısı sürtünme olan yerde kullanılır. Kelepçe çapını demetin gerçek kalınlığına göre alın, plastik tutucu kuru kabinde, paslanmaz kelepçe makine dairesinde ve ağır kabloda daha uygundur. Her iki uca aynı numarayı yazmak birkaç dakikalık iştir. Kılıfı aşırı doldurmayın, sıkışan kablolar ısısını atamaz."
+  },
+  "dis-aydinlatma": {
+   "kisa": "Güverte projektörleri ve su altı lambaları. Gece çalışması ve demirde ışık için.",
+   "giris": "Güverte ışığı ile su altı lambası ayrı amaçlara hizmet eder. Güverte projektörü geniş ve göz almayan ışık vermeli, kaptanın gece görüşünü bozmayacak yere bakmalıdır. Su altı lambasında gövde malzemesi önce gelir: bronz ve alüminyum gövdeyi teknenin malzemesine ve tutya düzenine göre, polimer gövdeyi galvanik sorun istemeyenler için düşünün. Yüzeye monte edilenler küçük delikle takılır, gömme olanlar daha büyük iş çıkarır. Bazı su altı lambaları suyla soğur ve karada yakılmaz. Dış aydınlatmanın seyir fenerleriyle karışmaması gerektiğini de unutmayın."
+  },
+  "fis-ve-priz": {
+   "kisa": "USB soket, marin fiş ve priz, adaptör ve römork fişleri.",
+   "giris": "Priz seçerken önce hangi voltajı taşıyacağını ayırın. 12 ve 24 V tüketiciler için kilitli düşük voltaj fişleri, kabin içi şebeke elektriği için ayrı prizler kullanılır ve bu ikisi asla birbirine takılabilir olmamalıdır. USB soketlerde toplam akıma bakın, tablet ve telefonu birlikte doldurmak için güçlü çıkış gerekir. Boşta akım çeken modellerde küçük bir anahtar aküyü korur. Açık alanda kapaklı ve sızdırmaz, içeride sade tip yeter. Marina adaptörü iki farklı fişi buluşturur ama gücü arttırmaz, zayıf olan tarafın amper sınırı geçerlidir."
+  },
+  "ic-aydinlatma": {
+   "kisa": "Tavan lambası, spot, şerit LED ve merdiven lambaları. Kabin ve havuzluk için.",
+   "giris": "Kabinde tek güçlü lamba yerine birkaç küçük ışık daha rahattır. Tavan lambası genel aydınlatma, spot okuma ve harita masası, merdiven lambası ise gece basacağınız yeri göstermek içindir. Sıcak beyaz kabini yumuşatır, soğuk beyaz tezgâh ve makine dairesinde ayrıntıyı seçtirir. Kırmızı ışık gece görüşünü daha az bozduğundan seyir sırasında işe yarar. Akü voltajı dalgalanır, bu yüzden geniş voltaj aralığında çalışan LED seçin, ev tipi 12 V LED şarj sırasında yanabilir. Gömme modelde tavan arkasındaki derinliği ölçmeyi unutmayın."
+  },
+  "kablo": {
+   "kisa": "Kalaylı marin kablo, akü kablosu, sinyal ve sahil besleme kabloları.",
+   "giris": "Kabloyu üç soruyla seçin: kaç amper geçecek, hat kaç metre, nerede duracak. Kesiti Tekne Elektrik sayfasındaki tablodan bulun, emin değilseniz bir üstünü alın, kalın kablonun zararı yalnız fiyatıdır. İkili kablo artı ve eksiyi birlikte taşır, montajı düzgün olur. Üçlü kablo şebeke voltajı ya da sinyalli cihazlar içindir. Akü ve ırgat hattında çok telli esnek akü kablosu kullanılır. Yassı üçlü kablo dar geçişlerde yatar, yuvarlak olan rakordan daha iyi sızdırmazlık sağlar. Sipariş metresine bağlantı payı ekleyin, araya ek yapmak en zayıf noktayı yaratır."
+  },
+  "klima": {
+   "kisa": "Deniz suyu soğutmalı marin klima ve tesisat parçaları: ızgara, menfez, pompa, filtre.",
+   "giris": "Tekne kliması evdekinin aksine dış ünite kullanmaz, ısıyı deniz suyuna verir. Bu yüzden klimayla birlikte su girişi, vana, filtre, pompa ve çıkıştan oluşan küçük bir devre kurulur. Pompa su hattının altında olmalı, hortum hava cebi yapmadan yükselmelidir. Kapasiteyi kabinin hacmine, cam oranına ve güneşe göre seçin. Gereğinden büyük cihaz sık durup kalkar ve nemi alamaz. Hava emiş ızgarası küçük kalırsa ses artar, soğutma düşer. Elektrik tarafında ise kalkış akımını jeneratörünüzün ya da iskele sigortasının taşıdığını doğrulayın."
+  },
+  "kontak-anahtari": {
+   "kisa": "Kontak, marş düğmesi, güvenlik anahtarı ve solenoid şalterler.",
+   "giris": "Kontak anahtarını değiştirirken ilk sayacağınız şey konum sayısıdır: kapalı, açık, marş ve bazen ısıtma. Dizelde ısıtma konumu, benzinlide jikle gerekebilir. Arkadaki uçların sayısı ve harfleri de eskisiyle uyuşmalıdır, sökmeden önce fotoğraf çekin. Dıştan takma motorlar için olan kontakların çalışma mantığı farklıdır, motoru durdururken devreyi açmak yerine şaseye verebilir. Bu yüzden genel tip kontak her motora takılmaz. Yüksek akım kontaktan geçirilmez, solenoid üzerinden kumanda edilir. Kordonlu güvenlik anahtarı ise dümenden düşüldüğünde motoru susturur, her açık teknede bulunmalıdır."
+  },
+  "korna": {
+   "kisa": "Elektrikli, havalı ve spreyli tekne kornaları. Uyarı ve sis işareti için.",
+   "giris": "Korna denizde nezaket değil, işaret aracıdır: manevranızı ve sisteki varlığınızı duyurur. Gömme elektrikli model yer kaplamaz ve küçük tekneye yeter. Trompet tipi daha uzağa duyurur, güvertede montaj yeri ister. Kompresörlü havalı korna büyük teknede tercih edilir ve sesi en güçlü olandır, kompresör için besleme hattını ayrı düşünün. Sprey korna elektrik istemez, elektrik kesildiğinde yedek olur, tüpünün ağırlığını sezon başında kontrol edin. Trompeti hafif aşağı bakacak biçimde bağlayın ki içinde su birikmesin. Hattı kendi sigortasıyla ve kısa kabloyla kurun."
+  },
+  "olcum-ekipmanlari": {
+   "kisa": "Voltmetre, ampermetre, pens multimetre ve panel göstergeleri.",
+   "giris": "Akünün ne kadar dolu olduğunu voltmetre, neyin tükettiğini ampermetre söyler. İkisi birlikte olunca gece hangi cihazın aküyü bitirdiğini bulursunuz. Dinlenmiş 12 V kurşun aküde 12,7 V dolayı dolu, 12,2 V dolayı yarı dolu demektir, ölçümü şarj kesildikten birkaç saat sonra yapın. Ampermetrede harici şönt kullanan model kalın kabloyu panele kadar getirme zorunluluğunu kaldırır. Doğru ve alternatif akım göstergeleri ayrı ürünlerdir, etiketine bakın. Pens multimetre ise kabloyu kesmeden akım ölçer, doğru akımı da okuyabilen modeli seçmezseniz teknede işe yaramaz."
+  },
+  "sahil-besleme-ekipmani": {
+   "kisa": "Sahil elektriği kablosu, marin fiş ve priz, koruyucu kılıflar.",
+   "giris": "İskelede kaç amperlik priz olduğunu bilmeden kablo almayın. Türkiye'deki ve Akdeniz'deki marinalarda küçük tekneler için 16 A, daha büyükler için 32 A prizler yaygındır, üstü yüksek yük isteyen yatlar içindir. Kablo kesiti, fiş ve teknedeki priz aynı akım sınıfında olmalıdır. Boyu, kıçtan ya da baştan bağlandığınızda panoya yetecek kadar seçin, fazlasını sarılı bırakmadan sererek kullanın. Paslanmaz priz kapağı dış yüzeyde uzun ömürlüdür. Koruyucu kılıf fişin dibini yağmur ve çekmeden korur. Fişte sararma ya da gevşeme görürseniz hemen değiştirin."
+  },
+  "seyir-feneri": {
+   "kisa": "Borda, silyon, pupa ve demir fenerleri ile yedek ampulleri. Gece ve kısıtlı görüşte seyir yapan her tekne için.",
+   "giris": "Fener seçiminde önce teknenizin boyunu, sonra yürütme biçimini belirleyin. 12 metre altındaki motorlu teknede çepeçevre beyaz fener ile birleşik kırmızı yeşil baş feneri sade bir çözümdür. Daha uzun teknede borda fenerlerinin görünürlük mesafesi artar, etiketinde kendi boyunuza uygun olduğu yazmalıdır. LED fener az akım çeker ve ampul derdi yoktur, klasik gövde ise eski düzeni bozmadan yenilenir. Teleskopik direkli beyaz fener balık ve gündüz kullanımında sökülebilir. Montajda ışığın tente, bayrak ya da kişi tarafından kapanmadığını geceleyin karşıdan bakarak kontrol edin."
+  },
+  "sigorta-panel-switch-ve-aksesuarlari": {
+   "kisa": "Sigorta paneli, anahtar, yüksek akım sigortası ve devre kesiciler.",
+   "giris": "Panel alırken bugünkü cihaz sayısına birkaç boş göz ekleyin, tekne sahibi olup da yeni cihaz takmayan azdır. Sigortalı panel ucuz ve onarımı kolaydır, devre kesicili panel attığında yedek aratmaz. Açıkta duran anahtarlar için lastik kapaklı ya da su geçirmez model, kabin içinde standart anahtar yeterlidir. Bıçak tipi sigortalar küçük devreler içindir, akü ve ırgat hattında yüksek akım sigortası gerekir ve aküye yakın durur. Işıklı anahtar hangi devrenin açık kaldığını gösterir. Her gözü etiketleyin, acele anında doğru devreyi bulmak buna bağlıdır."
+  },
+  "silecek": {
+   "kisa": "Silecek motoru, kol ve lastikler. Kapalı köprüüstü ve kabinli tekneler için.",
+   "giris": "Silecek takımı üç parçanın uyumudur: motor, kol ve lastik. Motorun gücünü camın boyu ve kolun uzunluğu belirler, uzun kolu zayıf motora takmak dişliyi yer. Mil boyu, panel kalınlığına yetmelidir, delmeden önce ölçün. Tek kol küçük camda yeterlidir. Pantografik kol lastiği hep dik tuttuğu için dikdörtgen camda daha geniş alan temizler, iki noktadan bağlanır. Lastik boyu kol gücüne göre seçilir. Tuz kristali camı çizer, bu yüzden kuru camda çalıştırmayın, mümkünse tatlı su püskürtme ekleyin. Lastikleri yılda bir yenilemek camı değiştirmekten ucuzdur."
+  },
+  "sarj-ekipmani-invertor": {
+   "kisa": "Redresör, invertör, şarj kontrol cihazı ve USB çıkışları. Akülerini doğru dolduran ve teknede 220 V isteyenler için.",
+   "giris": "Redresör iskele elektriğini aküye, invertör aküyü cihazlarınıza çevirir, ikisini bir arada yapan birleşik üniteler de vardır. Redresör gücü için pratik ölçü, kurşun akü kapasitesinin yaklaşık onda biri ile beşte biri arasında amperdir. Küçük kalan cihaz bitmez, büyük kalan aküyü zorlar. Çok çıkışlı model marş ve servis aküsünü ayrı besler. İnvertörde aynı anda çalışacak cihazların toplamını alın, motorlu olanların kalkışını ekleyin. Hassas cihaz için tam sinüs seçin. İnvertörü aküye yakın koyun, 1.000 W yük 12 V sistemde 80 amperin üzerinde akım demektir."
+  }
+ }
+}

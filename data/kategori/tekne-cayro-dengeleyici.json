@@ -1,0 +1,86 @@
+{
+ "h1": "Cayro Dengeleyici",
+ "title": "Cayro Dengeleyici: Yalpa Önleyici Sistem Rehberi",
+ "description": "Cayro dengeleyici yalpayı nasıl azaltır? Finli sistemlerle farkı, soğutma, yer, enerji ve hazırlık süresi karşılaştırmasıyla seçim rehberi.",
+ "giris": [
+  "Demirde, yan gelen ölü dalgada bardakların kayması yelkenliden çok motoryatın derdidir. Cayro dengeleyici, içinde yüksek devirde dönen ağır bir volanın direncini kullanarak bu yalpayı azaltır ve teknenin yol almasına ihtiyaç duymaz.",
+  "Quick MC² X serisi dengeleyiciler ile dokunmatik kontrol paneli bu kategoride yer alır. Dengeleyiciler teknenin ağırlığına ve makine dairesine göre seçildiği için fiyat teklif üzerinden verilir. Sayfanın amacı, teklif istemeden önce hangi soruları soracağınızı netleştirmek."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Yalpayı azaltan yöntemler",
+   "aciklama": "Cayro tek yol değildir. Teknenizi en çok nerede rahatsız hissettiğinize göre sıralama değişir.",
+   "sutunlar": ["Yöntem", "Demirde", "Seyirde", "Gövdeye etkisi", "Enerji"],
+   "satirlar": [
+    ["Cayro dengeleyici", "Etkili", "Etkili", "Dışarıda parça yok, içeride sağlam yatak ister", "Sürekli elektrik ister"],
+    ["Finli dengeleyici", "Durunca klasik finin etkisi çok azalır", "Hızla birlikte güçlenir", "Su altında kanat, gövdede delik", "Hidrolik ya da elektrik"],
+    ["Otomatik trim tab", "Etkisi yok", "Kayma hızında yan yatmayı düzeltir", "Kıç aynaya flap", "Düşük"],
+    ["Asma yalpa kesici", "Bir ölçüde etkili", "Kullanılmaz", "Bumba ya da matafora ister", "Yok"]
+   ],
+   "not": "Demirde de çalışacak biçimde üretilmiş finler vardır. Klasik fin su akışına ihtiyaç duyar."
+  },
+  {
+   "baslik": "Hava soğutmalı ve su soğutmalı cayro",
+   "aciklama": "Volan ve yataklar ısı üretir. Bu ısının nereye gittiği montajı doğrudan etkiler.",
+   "sutunlar": ["Ölçüt", "Hava soğutmalı", "Vakumlu, su soğutmalı"],
+   "satirlar": [
+    ["Tesisat", "Deniz suyu devresi yok", "Pompa, eşanjör ve su girişi gerekir"],
+    ["Bulunduğu hacim", "Isıyı ortama verir, havalandırma ister", "Isı deniz suyuyla atılır"],
+    ["Bakım kalemi", "Hava yollarının açık tutulması", "Pompa, impeller ve eşanjör bakımı"],
+    ["Volan ortamı", "Hava içinde döner", "Vakumlu kürede daha az sürtünmeyle döner"]
+   ],
+   "not": "Quick MC² X hava soğutmalıdır. Montaj yerinin hava akışı bu yüzden baştan planlanmalıdır."
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Nasıl çalışır?",
+   "paragraflar": [
+    "Bisiklet tekerleğini hızla döndürüp eksenini eğmeye çalışırsanız elinizde bir direnç hissedersiniz. Cayro dengeleyicide aynı ilke büyütülmüştür. Tekne yalpaya başladığında volan kendi çerçevesi içinde öne arkaya yatar ve yalpaya ters bir moment üretir.",
+    "Baş kıç vurmayı düzeltmez, teknenin manevrasını da değiştirmez. Görevi yalnız sancak iskele sallantısıdır."
+   ]
+  },
+  {
+   "baslik": "Hazırlık süresi günlük kullanımı belirler",
+   "paragraflar": [
+    "Volanın çalışma devrine çıkması zaman alır. Quick kılavuzunda dengelemeye hazır olma süresi yaklaşık yarım saat olarak verilir, kapatıldıktan sonra volanın tamamen durması bir saati bulabilir.",
+    "Koya varmadan önce çalıştırmak en iyi alışkanlıktır. Seyirde ve demirde sürekli elektrik gerektiğinden jeneratör ya da akü kapasitesi baştan hesaba katılmalıdır."
+   ]
+  },
+  {
+   "baslik": "Model seçimi için gereken bilgiler",
+   "paragraflar": [
+    "Boy, tek başına yanıltır. Aynı boydaki iki teknenin yükü ve genişliği çok farklı olabilir."
+   ],
+   "liste": [
+    "Yüklü deplasman: yakıt, su ve ekipmanla birlikte teknenin ağırlığı",
+    "Tekne eni ve gövde tipi",
+    "Kullanılabilir hacmin en, boy ve yüksekliği",
+    "Mevcut elektrik: doğru akım voltajı, jeneratör gücü",
+    "En çok nerede kullanılacağı: demirde mi, düşük hızda balıkta mı, seyirde mi"
+   ]
+  },
+  {
+   "baslik": "Montajda dikkat edilecekler",
+   "paragraflar": [
+    "Cihaz ürettiği momenti gövdeye aktarır. Bu yüzden yalnız ağırlığını değil, çalışırken oluşan yükü de taşıyacak bir yatağa bağlanır. Yapı hesabı olmadan döşemeye cıvatalamak çatlakla sonuçlanabilir.",
+    "Tam orta hatta olması şart olmayabilir ama üreticinin yön ve açı kuralına uyulur. Birden fazla cihaz kullanılacaksa volanların dönüş yönü kılavuza göre ayarlanır."
+   ]
+  },
+  {
+   "baslik": "Bakım ve güvenlik",
+   "paragraflar": [
+    "Quick, periyodik bakımın yetkili serviste, 1.000 saatte bir ya da yılda bir yapılmasını ister. Dışını nemli bezle silmek ve hava çıkışlarını açık tutmak size düşen iştir.",
+    "Kapak volan durmadan açılmaz. Cihaz çalışırken enerjisini ana şalterden kesmek, kontrol sisteminin de kapanması demektir, kapatmayı her zaman panelden yapın."
+   ]
+  }
+ ],
+ "sss": [
+  {"s": "Cayro yalpayı tamamen bitirir mi?", "c": "Hayır, azaltır. Sonuç dalganın boyuna, tekne ağırlığına ve cihazın kapasitesine bağlıdır. Kapasitesi küçük seçilen cihaz sert dalgada sınırına gelir."},
+  {"s": "Motor kapalıyken çalışır mı?", "c": "Elektrik olduğu sürece çalışır. Demirde bu elektriği jeneratör ya da yeterli akü grubu sağlar."},
+  {"s": "Sonradan takılabilir mi?", "c": "Uygun hacim ve sağlam yapı varsa evet. Finli sisteme göre gövde altında delik açılmaması artısıdır, buna karşılık içeride yer ve taşıyıcı yatak gerekir."},
+  {"s": "Kabinde ses yapar mı?", "c": "Dönen bir kütle olduğu için hafif bir uğultusu vardır. Ses, montaj yatağının sertliğine ve bölmenin yalıtımına göre değişir."},
+  {"s": "Teklif için hangi bilgiler gerekir?", "c": "Tekne marka ve modeli, boy, en, yüklü ağırlık, elektrik sistemi ve düşünülen montaj yerinin ölçüleri. Makine dairesinden birkaç fotoğraf süreci hızlandırır."}
+ ],
+ "altlar": {}
+}

@@ -1,0 +1,198 @@
+{
+ "h1": "Sintine Pompaları ve Alarm Sistemleri",
+ "title": "Sintine Pompası Seçimi: Otomatik, Manuel, Flatör",
+ "description": "Santrifüj, diyafram ve manuel sintine pompası karşılaştırması, gerçek debi hesabı, flatör ve alarm bağlantısı, hortum çapı ve bakım önerileri.",
+ "giris": [
+  "Kutunun üstünde yazan debi, pompanın masa üstünde, hortumsuz ve tam gerilimle attığı sudur. Teknede ise aynı pompa suyu bir metre yukarı çıkarır, birkaç metre hortumdan geçirir ve çoğu zaman yorgun aküyle çalışır. Aradaki farkı bilerek alırsanız gece uykunuz değişir.",
+  "Sintine düzeni üç katlıdır: birikeni kendiliğinden atan otomatik pompa, yüksek suyu haber veren alarm ve elektrik gittiğinde kolla çalışan yedek. Biri diğerinin yerine geçmez.",
+  "Tekne su aldığında pompa yalnız zaman kazandırır. Asıl çözüm deliği bulmaktır, bu yüzden vana ve tapalarınıza da en az pompa kadar dikkat edin."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Pompa tipleri",
+   "aciklama": "Küçük kaçağı kurutmak ile çok suyu hızlı atmak farklı işlerdir.",
+   "sutunlar": [
+    "Tip",
+    "Emiş",
+    "Pis sudaki davranışı",
+    "Kuru çalışma",
+    "En iyi görevi"
+   ],
+   "satirlar": [
+    [
+     "Dalgıç santrifüj",
+     "Suyun içinde durmalı",
+     "Süzgeci tıkanabilir",
+     "Kısa süre dayanır",
+     "Ana otomatik pompa, yüksek debi"
+    ],
+    [
+     "Diyafram",
+     "Uzaktan emer",
+     "Ön süzgeç ister",
+     "Kısa süre dayanır",
+     "Sığ sintine, son suyu alma"
+    ],
+    [
+     "Esnek impeller",
+     "Uzaktan emer",
+     "Parçacığa kısmen dayanır",
+     "Hızla bozulur",
+     "Transfer, gözetimli kullanım"
+    ],
+    [
+     "Manuel diyafram",
+     "Uzaktan emer",
+     "Geniş valfle iyi",
+     "Dayanır",
+     "Akü bittiğinde yedek"
+    ]
+   ]
+  },
+  {
+   "baslik": "Pompayı kim çalıştıracak?",
+   "aciklama": "Anahtarlama tipi, pompanın kendisi kadar arıza kaynağıdır.",
+   "sutunlar": [
+    "Yöntem",
+    "Nasıl algılar",
+    "Artısı",
+    "Zayıf yanı"
+   ],
+   "satirlar": [
+    [
+     "Kollu flatör",
+     "Yüzen kol yükselir",
+     "Basit, elle denenir",
+     "Kir ve kablo kola takılabilir"
+    ],
+    [
+     "Elektronik flatör",
+     "Suyu elektrikle algılar",
+     "Hareketli parça yok",
+     "Yağ ve kir yüzeyi yanıltabilir"
+    ],
+    [
+     "Gövdesi otomatik pompa",
+     "Belirli aralıkta yükü ölçer ya da iç algılayıcı",
+     "Tek parça, kolay takılır",
+     "Aralıklı çalışan tip sürekli az akım çeker"
+    ],
+    [
+     "Panelden elle",
+     "Siz",
+     "Tam denetim",
+     "Teknede kimse yokken işe yaramaz"
+    ]
+   ]
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Gerçek debiyi düşünmek",
+   "paragraflar": [
+    "Suyun çıkacağı yükseklik, hortum boyu, dirsek ve düşük gerilim debiyi birlikte düşürür. Üretici verim eğrisi veriyorsa sizin basma yüksekliğinize karşılık gelen değeri okuyun, vermiyorsa kutudaki sayının belirgin biçimde altını bekleyin.",
+    "GPH değerini litreye çevirirken 3,8 ile çarpın: 1.000 GPH saatte yaklaşık 3.800 litredir. Bir büyük pompa yerine, biri dipte küçük, diğeri biraz yüksekte büyük iki pompa daha güvenli bir düzendir."
+   ]
+  },
+  {
+   "baslik": "Hortum yolu ve çıkış",
+   "paragraflar": [
+    "Hortumu pompa çıkışından dar almayın. Hattı düzgün yükseltin, çukur bırakmayın ve gövdeden su üstünde çıkarın."
+   ],
+   "liste": [
+    "İç yüzeyi düz hortum, oluklu ucuz hortuma göre daha az kayıp verir",
+    "Çıkış tekne yatınca su altında kalıyorsa sifon kırıcı gerekir",
+    "Çek valfe güvenmeyin; kapalı ya da açık takılabilir, sifona karşı koruma sayılmaz",
+    "İki pompayı aynı çıkışta birleştirmeyin"
+   ]
+  },
+  {
+   "baslik": "Elektrik bağlantısı",
+   "paragraflar": [
+    "Otomatik pompa, ana şalter kapalıyken de beslenecek biçimde aküye kendi sigortasıyla bağlanır. Sigorta değerini pompanın etiketinden alın; fazla büyük sigorta sıkışan motoru yakar. Ekleri sintine suyunun üstünde, ısıyla büzülen makaronla yapın. Uzun kabloda gerilim düşümü debiyi çalar, kesiti cömert seçin."
+   ]
+  },
+  {
+   "baslik": "Yağlı sintine suyu denize gitmez",
+   "paragraflar": [
+    "Motor altındaki su çoğunlukla yakıt ve yağ taşır. Yağ emici ped ya da su-yağ ayırıcı kullanın, toplananı marinadaki atık kabul noktasına verin. Yağı deterjanla dağıtıp pompalamak kirliliği gidermez, yalnız görünmez yapar. Motor bölmesindeki otomatik pompayı bu gözle yeniden düşünün."
+   ]
+  },
+  {
+   "baslik": "Ayda bir yapılacak sınama",
+   "paragraflar": [
+    "Kovadan sintineye su dökün ve pompanın kendiliğinden başlayıp durduğunu izleyin."
+   ],
+   "liste": [
+    "Süzgeci çıkarıp saç, talaş ve etiket parçalarını temizleyin",
+    "Çıkıştan akan suyun gücünü gözleyin",
+    "Alarmı ve paneldeki ışığı duyup görün",
+    "Manuel pompayı on kez çevirin, zarı sertleşmişse yenileyin"
+   ]
+  },
+  {
+   "baslik": "Sık yapılan yanlışlar",
+   "paragraflar": [
+    "Batan küçük teknelerin birçoğunda pompa vardır, çalışmıyordur."
+   ],
+   "liste": [
+    "Flatörü pompadan daha alçak ya da yan duvara bitişik takmak",
+    "Tek pompaya bütün tekneyi emanet etmek",
+    "Pompayı söküp temizlenemeyecek yere gömmek",
+    "Pompa sık çalışıyor diye sevinip kaçağı aramamak"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Tekneme kaç GPH pompa gerekir?",
+   "c": "Tek bir sayı yoktur; tekne boyu, bölme sayısı ve gövdedeki delik çapı belirler. Üreticinin boy tablosundan başlayın, basma yüksekliği kaybını ekleyin ve mümkünse iki pompaya bölün."
+  },
+  {
+   "s": "Otomatik pompa ile flatörlü pompa arasında ne fark var?",
+   "c": "Otomatik pompada algılayıcı gövdenin içindedir ve montaj kolaydır. Ayrı flatörde ise parça bozulunca yalnız o değişir, seviye ayarını siz belirlersiniz."
+  },
+  {
+   "s": "Pompa durduktan sonra neden su geri geliyor?",
+   "c": "Hortumda kalan su aşağı iner. Uzun hatta bu normaldir, pompa sürekli açılıp kapanıyorsa hattı kısaltın ya da diyafram pompa düşünün."
+  },
+  {
+   "s": "Teknede kimse yokken pompa yeterli mi?",
+   "c": "Kısa süre evet. Akü kapasitesi sınırlıdır, kara elektriği kesilirse de şarj durur. Vanaları kapatmak ve tekneyi düzenli kontrol ettirmek pompadan önce gelir."
+  },
+  {
+   "s": "Matkapla çalışan pompa ne işe yarar?",
+   "c": "Su ya da başka uygun sıvıyı gözetim altında aktarmak için pratiktir. Yakıt, tiner gibi yanıcı sıvıda matkap kıvılcımı tehlikelidir, kullanmayın."
+  },
+  {
+   "s": "Sintine alarmı pompanın ışığıyla aynı şey mi?",
+   "c": "Değil. Panel ışığı pompanın çalıştığını, alarm ise suyun pompaya rağmen yükseldiğini bildirir. Alarm algılayıcısı pompa seviyesinin biraz üstüne takılır."
+  }
+ ],
+ "altlar": {
+  "elektrikli-sintine-pompasi": {
+   "kisa": "Suyu kendiliğinden ya da düğmeyle atan 12/24 V pompalar; otomatik, ağır hizmet ve taşınabilir modeller.",
+   "giris": "Dar ve derin sintineye ince gövdeli dalgıç, geniş ve sığ olana ise uzaktan emen model daha iyi oturur. Otomatik seri ayrı flatör istemez, küçük teknede tesisatı sadeleştirir. Ağır hizmet modeli uzun çalışmaya dayanır ve yüksek debi verir, buna göre daha kalın kablo ile hortum gerektirir. Kartuşu gövdeden ayrılan pompada temizlik saniyeler sürer. Taşınabilir pompa bot ve kanoda pratiktir, sabit düzenin yerini tutmaz. Karşılaştırmayı yalnız GPH ile değil, belirli bir yükseklikteki debi, akım ve çıkış çapıyla yapın."
+  },
+  "hortum": {
+   "kisa": "Takviyeli PVC ve spiralli sintine hortumları ile su-yağ ayırıcı. Debiyi koruyan, ezilmeyen hat için.",
+   "giris": "Basma hattında iç yüzeyin düz olması, emiş hattında ise hortumun vakumla büzüşmemesi aranır; bu nedenle emişte telli ya da spiralli yapı seçilir. Çapı pompanın çıkışından okuyun, araya daraltıcı koyarak eldeki hortumu kullanmak debiyi keser. Saydam ve örgü takviyeli hortum içindeki kiri gösterir, fakat güneşte sertleşir. Motor bölmesine giren hatta ısı ve yakıta dayanım bilgisine bakın. Metreyi alırken yükselen kıvrım için pay ekleyin, bükülme yarıçapını zorlamayın. Su altı bağlantıda her uca iki paslanmaz kelepçe takmak ucuz bir güvencedir."
+  },
+  "manuel-sintine-pompasi": {
+   "kisa": "Kolla çalışan sabit ve elde kullanılan pompalar. Elektriksiz teknede ana araç, diğerlerinde son güvence.",
+   "giris": "Sabit manuel pompayı dümenci kalkmadan kullanabileceği yere koyun; kapak kapalıyken de kolu çevrilebilmelidir. Güverteden geçme model bordanın içini boş bırakır, bölmeye takılan tipin bakımı daha kolaydır. Her harekette attığı su miktarı ile dakikada kaç kez rahat çevrildiğini birlikte düşünün, çok büyük pompa küçük kişiyi beş dakikada yorar. Geniş valfli diyafram talaşa ve yosuna takılmaz. Yedek zar ve valf takımını saklayın. Küçük el pompası bot ile dolap diplerinde işe yarar. Kolu bir iple yerine bağlayın; acil anda ilk kaybolan odur."
+  },
+  "sintine-alarmi": {
+   "kisa": "Su belirlenen seviyeyi geçince sesli ve ışıklı uyaran cihaz. Pompanın yetişmediğini erkenden bildirir.",
+   "giris": "Alarmı pompanın kopyası olarak değil, onun bekçisi olarak yerleştirin: algılayıcısı normal çalışma seviyesinin birkaç parmak üstünde durmalı ve ayrı sigortadan beslenmeli. Sesin hem dümende hem yatılan kamarada duyulması gerekir, motor gürültüsünde fark edilmeyen uyarı yok hükmündedir. Susturma düğmesi olan model paniği azaltır, ancak durum sürdükçe ışığı yanık kalmalı. 12 V ve 24 V uyumunu kontrol edin. Kendi flatörüyle gelip gelmediğini sorun. Ayda bir algılayıcıyı elle kaldırarak deneyin. Birden fazla su geçirmez bölmesi olan teknede her bölme ayrı izlenmelidir."
+  },
+  "sintine-flatoru": {
+   "kisa": "Su yükselince pompayı çalıştıran mekanik ve elektronik seviye anahtarları.",
+   "giris": "Mekanik flatör gözle anlaşılır; kolu kaldırırsınız, pompa çalışır. Kafesli model kablonun ve çöpün kola takılmasını önler. Elektronik flatör dar yere girer, hareketli parçası yoktur ve genellikle kısa bir gecikmeyle durarak dalgada aç kapa yapmaz; yağlı sintinede yüzeyini düzenli silmek gerekir. Hangisini alırsanız alın, anahtarın akım sınırı pompanın çektiğinden yüksek olmalı, aksi hâlde röle kullanın. Flatörü pompanın tabanıyla aynı ya da biraz yüksek düzeye, kolu tekne boyunca hareket edecek biçimde takın. Cıva içermeyen ürünler tercih edilir, eski cıvalıyı atık noktasına teslim edin."
+  },
+  "sintine-pompasi-anahtari": {
+   "kisa": "Otomatik, kapalı ve elle konumları olan panel anahtarları. Pompanın durumunu dümenden gösterir.",
+   "giris": "Üç konumlu anahtarda yukarı ya da aşağının hangisi otomatik demek olduğu etiketten açıkça okunmalı. Elle konumun yaylı olması, pompanın unutulup saatlerce kuru çalışmasını engeller. Işıklı model pompa çalışırken yanar, sık yanan ışık kaçak haberidir. Sigorta yuvası panelin içindeyse montaj sadeleşir, sigortanın değeri pompaya göre seçilir. İki pompa için iki ayrı anahtar kullanın, bir arızanın ikisini birlikte susturmaması için. Anahtarı açık kokpite takacaksanız su koruma kapağı arayın. Kapalı konumda flatörün de devreden çıktığını mürettebata anlatın."
+  }
+ }
+}

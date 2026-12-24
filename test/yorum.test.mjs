@@ -138,7 +138,7 @@ test('bağlantılar: sipariş sayfası, ürün sayfası, kart, yönetici, kuyruk
   const kvkk = read('app/kvkk/page.js');
   assert.match(kvkk, /görünen adınız[^.]*yayınlanır/);
   assert.match(kvkk, /E-posta adresiniz, telefonunuz, adresiniz ve sipariş bilgileriniz yayınlanmaz/);
-  assert.match(kvkk, /yayınlanan değerlendirmeler — puan, başlık, yorum metni ve görünen ad — hariç/);
+  assert.match(kvkk, /yayınlanan değerlendirmelerin puanı, başlığı, yorum metni ve görünen adı hariç/);
   assert.match(kvkk, /teşekkür e-postasında ürünlerinizi değerlendirmeniz rica edilir/);
   assert.doesNotMatch(kvkk, /bir hafta sonra/);
   const schema = read('db/schema.sql');
