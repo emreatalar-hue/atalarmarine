@@ -1,3 +1,4 @@
+import { paySentence } from '@/lib/pay-text.js';
 import { sellerInfo } from '@/lib/shop.js';
 import { sellerLines } from '@/lib/legal.js';
 import { mapsHref, telHref, waHref } from '@/lib/contact.js';
@@ -48,7 +49,7 @@ export default function ContactPage() {
       <h2>Sık sorulan konular</h2>
       <ul>
         <li><strong>Siparişim ne zaman kargoya verilir?</strong> Siparişler, ödemeniz onaylandıktan sonra <span className="am-nowrap">{SHIP_WITHIN}</span> içinde kargoya verilir. Üye iseniz siparişlerinizi <a href="/hesap">hesabınızdan</a> izleyebilirsiniz.</li>
-        <li><strong>Ödeme nasıl yapılır?</strong> Kredi kartı ya da havale / EFT ile ödeyebilirsiniz. Havalede banka bilgileri sipariş oluşturulduktan sonra gösterilir; açıklamaya sipariş numaranızı yazmayı unutmayın.</li>
+        <li><strong>Ödeme nasıl yapılır?</strong> {paySentence()} Havalede banka bilgileri sipariş oluşturulduktan sonra gösterilir; açıklamaya sipariş numaranızı yazmayı unutmayın.</li>
         <li><strong>İade ve cayma:</strong> Koşullar ve cayma formu için <a href="/iade-ve-cayma">İade ve cayma hakkı</a> sayfasına bakın.</li>
         <li><strong>Kurumsal / toplu alım:</strong> Firmanız için teklif almak isterseniz <a href="/teklif">teklif formunu</a> doldurun.</li>
       </ul>

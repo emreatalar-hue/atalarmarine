@@ -18,6 +18,11 @@ export function loadKeys() {
   return true;
 }
 
+// Şifreli müşteri verisi tutan tablolar (db/schema.sql "_enc" sütunları). Site ayarı gibi veri içermeyen tablolar yoktur.
+const NONEMPTY = ['users', 'orders', 'quote_requests', 'customer_addresses', 'customer_invoices', 'order_receipts', 'payment_events'];
+const NOTNULL = { admins: ['totp_secret_enc', 'totp_pending_enc'], product_questions: ['email_enc'], product_alerts: ['email_enc'], cart_reminders: ['email_enc'] };
+export const HAS_ENCRYPTED_SQL = `SELECT (${[...NONEMPTY.map((t) => `EXISTS (SELECT 1 FROM ${t})`), ...Object.entries(NOTNULL).map(([t, c]) => `EXISTS (SELECT 1 FROM ${t} WHERE ${c.map((x) => `${x} IS NOT NULL`).join(' OR ')})`)].join(' OR ')}) AS x`;
+
 /** İlk kurulum: anahtar üretir. hasData: veritabanında şifreli kayıt varsa üretmez (eski veri açılamaz olurdu). */
 export function createKeys({ hasData }) {
   if (hasData) throw new Error(`Veritabanında şifreli müşteri verisi var ama anahtar yok (${KEY_FILE}). Yedekteki anahtarı geri koyun; yeni anahtar üretilmedi.`);

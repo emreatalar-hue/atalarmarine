@@ -237,7 +237,7 @@ export function CartView({ updated = false, logos = {} }) {
       {updated && <p className="pk-error" role="alert">Sepetinizdeki fiyat ya da stok bilgisi güncellendi. Lütfen yeni tutarı kontrol edip siparişi yeniden tamamlayın.</p>}
       <Lines q={q} setQty={setQty} editable />
       {q.lines.some((l) => l.inStock) && <Totals q={q} />}
-      <p className="pk-meta">Fiyatlara KDV dahildir. {thresholdText()} ve üzeri ürünlerde kargo ücretsizdir. Kredi kartı ya da havale / EFT ile ödeyebilirsiniz.</p>
+      <p className="pk-meta">Fiyatlara KDV dahildir. {thresholdText()} ve üzeri ürünlerde kargo ücretsizdir. Ödeme yöntemini sonraki adımda görürsünüz.</p>
       <Carriers logos={logos} />
       {blocked ? (
         <>
@@ -259,7 +259,7 @@ export function CartView({ updated = false, logos = {} }) {
 export const CITIES = ['Adana','Adıyaman','Afyonkarahisar','Ağrı','Aksaray','Amasya','Ankara','Antalya','Ardahan','Artvin','Aydın','Balıkesir','Bartın','Batman','Bayburt','Bilecik','Bingöl','Bitlis','Bolu','Burdur','Bursa','Çanakkale','Çankırı','Çorum','Denizli','Diyarbakır','Düzce','Edirne','Elazığ','Erzincan','Erzurum','Eskişehir','Gaziantep','Giresun','Gümüşhane','Hakkari','Hatay','Iğdır','Isparta','İstanbul','İzmir','Kahramanmaraş','Karabük','Karaman','Kars','Kastamonu','Kayseri','Kilis','Kırıkkale','Kırklareli','Kırşehir','Kocaeli','Konya','Kütahya','Malatya','Manisa','Mardin','Mersin','Muğla','Muş','Nevşehir','Niğde','Ordu','Osmaniye','Rize','Sakarya','Samsun','Şanlıurfa','Siirt','Sinop','Şırnak','Sivas','Tekirdağ','Tokat','Trabzon','Tunceli','Uşak','Van','Yalova','Yozgat','Zonguldak'];
 
 // saved (yalnız üye): { addresses: [{ id, isDefault, name, phone, city, district, address }], invoice: { invoice, company, taxOffice, taxNo } | null }
-export function CheckoutForm({ card = false, me, open = true, logos = {}, seller, saved = null, remind = false }) {
+export function CheckoutForm({ card = false, bank = true, me, open = true, logos = {}, seller, saved = null, remind = false }) {
   const [method, setMethod] = useState(card ? 'kart' : 'havale');
   const { items, ready, rename } = useCart();
   const [coupon, setCoupon] = useState(''); // sunucuya gönderilen kod; indirimi sunucu hesaplar
@@ -485,7 +485,7 @@ export function CheckoutForm({ card = false, me, open = true, logos = {}, seller
         {method === 'kart' ? (
           <p className="pk-paynote">Siparişi onayladığınızda ödeme kuruluşunun güvenli ödeme ekranı açılır. Kart bilgileriniz bize ulaşmaz ve sitemizde saklanmaz.</p>
         ) : (
-          <>
+          !bank ? <p className="pk-paynote"><strong>Havale / EFT.</strong> Siparişiniz oluşunca hesap bilgisi için sizi ararız ya da WhatsApp’tan yazarız. Ödeme yapmadan önce bilgiyi bizden doğrulayın.</p> : <>
         <p className="pk-paynote"><strong>Havale / EFT.</strong> Siparişiniz oluşunca banka hesap bilgilerimiz ve sipariş numaranız gösterilir. Ödemeyi yaparken açıklamaya sipariş numarasını yazmanız yeterlidir.</p>
         <SafePay seller={seller || undefined} />
         <ol className="pk-steps" aria-label="Havale ile sipariş nasıl tamamlanır">

@@ -1,3 +1,5 @@
+import { paySentence } from '@/lib/pay-text.js';
+import { cardProvider } from '@/lib/payments/index.js';
 import { menuGroups } from '@/lib/catalog.js';
 import { feeText, thresholdText } from '@/lib/ui-money.js';
 import { toDepartments } from '@/lib/departments.js';
@@ -7,7 +9,7 @@ import { SITE_NAME } from '@/lib/brand.js';
 
 export const metadata = {
   title: 'Hakkımızda',
-  description: 'Atalar Marine: İzmir Bayraklı\'da dıştan takma motor, şişme bot, su altı scooterı ve tekne malzemesi. KDV dahil fiyat, kredi kartı ya da havale / EFT ile ödeme.',
+  description: 'Atalar Marine: İzmir Bayraklı\'da dıştan takma motor, şişme bot, su altı scooterı ve tekne malzemesi. KDV dahil fiyat ve güvenli ödeme.',
   alternates: { canonical: '/hakkimizda' },
 };
 export const dynamic = 'force-dynamic';
@@ -25,7 +27,7 @@ export default async function AboutPage() {
       <h2>Alışverişte bilmeniz gerekenler</h2>
       <ul>
         <li><strong>Fiyat:</strong> Fiyatlar TL&apos;dir ve KDV dahildir. Honda, Yamaha, Tohatsu, Parsun ve Suzuki dıştan takma motorlarda fiyatı teklifle bildiririz.</li>
-        <li><strong>Ödeme:</strong> Kredi kartı ya da havale / EFT ile ödeyebilirsiniz. Kart bilgilerinizi ödeme kuruluşunun güvenli ekranına yazarsınız; sitemizde saklanmaz.</li>
+        <li><strong>Ödeme:</strong> {paySentence()}{cardProvider() && ' Kart bilgilerinizi ödeme kuruluşunun güvenli ekranına yazarsınız; sitemizde saklanmaz.'}</li>
         <li><strong>Kargo:</strong> Birim fiyatı {thresholdText()} ve üzeri olan ürünlerde ücretsizdir. {thresholdText()} altındaki her ürün için, adetten bağımsız {feeText()} eklenir ve sepette ayrı satırda gösterilir.</li>
         <li><strong>Gönderim:</strong> Siparişler, ödemeniz onaylandıktan sonra <span className="am-nowrap">{SHIP_WITHIN}</span> içinde kargoya verilir.</li>
         <li><strong>İade:</strong> Teslimden itibaren {WITHDRAWAL_DAYS} gün içinde cayma hakkınızı kullanabilirsiniz. Ayrıntılar: <a href="/iade-ve-cayma">İade ve cayma hakkı</a>.</li>

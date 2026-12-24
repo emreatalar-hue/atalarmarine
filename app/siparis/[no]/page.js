@@ -130,7 +130,15 @@ export default async function OrderPage({ params, searchParams }) {
         </section>
       )}
 
-      {waiting && (
+      {waiting && !banks.length && (
+        <section className="pk-bank" aria-labelledby="pk-pay-title">
+          <h2 id="pk-pay-title">Havale / EFT ile ödeme</h2>
+          <p>Siparişinizi aldık. Ödenecek tutar: <strong>{priceText(o.total)}</strong>. Hesap bilgisi için sizi arayacağız; beklemek istemezseniz sipariş numaranızla bize yazın.</p>
+          {sellerInfo().mobile && <p><a className="pk-btn pk-btn-wa" href={waHref(sellerInfo().mobile, `Merhaba, ${o.orderNo} numaralı siparişim için hesap bilgisi rica ediyorum.`)} target="_blank" rel="noopener noreferrer">WhatsApp&apos;tan hesap bilgisi isteyin</a></p>}
+        </section>
+      )}
+
+      {waiting && banks.length > 0 && (
         <section className="pk-bank" aria-labelledby="pk-pay-title">
           <h2 id="pk-pay-title">Havale / EFT ile ödeme</h2>
           <p>Aşağıdaki hesaba <strong>{priceText(o.total)}</strong>{o.shipping > 0 ? ` (${priceText(o.shipping)} kargo ücreti dahil)` : ''} gönderin. Ödemeniz hesabımıza geçince siparişiniz hazırlanır. {handlingSentence()} {payBy ? <>Ödemenizi <strong>{payBy}</strong> tarihine kadar yapmanızı rica ederiz; bu tarihe kadar ödemesi yapılmayan siparişler iptal edilebilir.</> : `${PAY_DAYS} gün içinde ödemesi yapılmayan siparişler iptal edilebilir.`}</p>

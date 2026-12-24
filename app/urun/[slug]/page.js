@@ -1,3 +1,5 @@
+import { payText } from '@/lib/pay-text.js';
+import { cardProvider } from '@/lib/payments/index.js';
 import { attrLabel } from '@/lib/attr-label.js';
 import { notFound, permanentRedirect } from 'next/navigation';
 import { feeText, priceNote, priceText, thresholdText } from '@/lib/ui-money.js';
@@ -33,7 +35,7 @@ import Stars from '@/components/Stars.js';
 import { ReviewList } from '@/components/Reviews.js';
 import SafeImg from '@/components/SafeImg.js';
 import { StackTable } from '@/components/CategoryView.js';
-import { SITE_NAME, PAY_TEXT } from '@/lib/brand.js';
+import { SITE_NAME } from '@/lib/brand.js';
 import { descBlocks } from '@/lib/desc-blocks.js';
 import { specBadges } from '@/lib/spec-badges.js';
 import { attrRows, NO_VALUE } from '@/lib/compare-rules.js';
@@ -256,7 +258,7 @@ export default async function ProductPage({ params }) {
                 {!quote && priced && p.in_stock && (
                   <li><Icon d={ICONS.clock} /><span><strong>{handlingText()} içinde kargoda</strong>{shipBy ? `${shipBy.lead} ${shipBy.date} ${shipBy.tail}` : 'Süre, ödemeniz onaylanınca başlar.'}</span></li>
                 )}
-                {!quote && <li><Icon d={ICONS.card} /><span><strong>{PAY_TEXT}</strong>Kart bilgileriniz sitemizde saklanmaz.</span></li>}
+                {!quote && <li><Icon d={ICONS.card} /><span><strong>{payText()}</strong>{cardProvider() ? 'Kart bilgileriniz sitemizde saklanmaz.' : 'Hesap bilgisi siparişten sonra gösterilir.'}</span></li>}
                 {!quote && <li><Icon d={ICONS.back} /><span><strong>{WITHDRAWAL_DAYS} gün cayma hakkı</strong><a href="/iade-ve-cayma">İade ve cayma koşulları</a></span></li>}
                 {quote && <li><Icon d={ICONS.chat} /><span><strong>Teklif ücretsizdir</strong>Sizi hiçbir yükümlülük altına sokmaz.</span></li>}
                 {warranty && <li><Icon d={ICONS.shield} /><span><strong>{warranty.strong} garantili</strong></span></li>}

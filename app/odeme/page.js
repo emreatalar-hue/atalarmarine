@@ -1,3 +1,4 @@
+import { bankStatus } from '@/lib/shop-rules.js';
 import { carrierLogos } from '@/lib/carrier-logos.js';
 import { cardProvider } from '@/lib/payments/index.js';
 import { CheckoutForm } from '@/components/Cart.js';
@@ -18,7 +19,7 @@ export default async function CheckoutPage() {
     <div className="pk-wrap pk-mid">
       <h1>Siparişi tamamla</h1>
       {!me && <p className="pk-meta">Üye olmadan sipariş verebilirsiniz. <a href="/giris">Giriş yaparsanız</a> siparişleriniz Hesabım sayfasında listelenir.</p>}
-      <CheckoutForm card={Boolean(cardProvider())} logos={carrierLogos()} open={ordersOpen()} me={me ? { name: me.name, email: me.email } : null} seller={{ title: sellerInfo().title, phone: sellerInfo().phone }} saved={saved} remind={remindOn()} />
+      <CheckoutForm card={Boolean(cardProvider())} bank={!bankStatus().missing} logos={carrierLogos()} open={ordersOpen()} me={me ? { name: me.name, email: me.email } : null} seller={{ title: sellerInfo().title, phone: sellerInfo().phone }} saved={saved} remind={remindOn()} />
     </div>
   );
 }

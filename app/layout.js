@@ -1,3 +1,4 @@
+import { payText } from '@/lib/pay-text.js';
 import './globals.css';
 import { feeText, thresholdText } from '@/lib/ui-money.js';
 import { lastSyncTime, menuGroups } from '@/lib/catalog.js';
@@ -18,7 +19,7 @@ import { shortStamp } from '@/lib/format.js';
 import { sellerInfo } from '@/lib/shop.js';
 import { headers } from 'next/headers';
 import { telHref, waHref } from '@/lib/contact.js';
-import { SITE_NAME, SITE_ALT_NAMES, SITE_EMAIL, PAY_TEXT, HOME_TITLE, HOME_DESCRIPTION } from '@/lib/brand.js';
+import { SITE_NAME, SITE_ALT_NAMES, SITE_EMAIL, HOME_TITLE, HOME_DESCRIPTION } from '@/lib/brand.js';
 
 export const metadata = {
   metadataBase: new URL(process.env.APP_URL || 'https://atalarmarine.com'),
@@ -149,7 +150,7 @@ export default async function RootLayout({ children }) {
               </nav>
             </div>
             <div className="am-foot-end">
-              <p><strong>Ödeme:</strong> {PAY_TEXT}</p>
+              <p><strong>Ödeme:</strong> {payText()}</p>
               <p>Fiyatlara KDV dahildir. {thresholdText()} ve üzeri ürünlerde kargo ücretsizdir; altındaki her ürün için {feeText()} kargo ücreti eklenir.{updated && <> Fiyat ve stok bilgisi {shortStamp(updated)} itibarıyla günceldir.</>}</p>
               <p>© {new Date().getFullYear()} {SITE_NAME}{seller.title && <>. Satıcı: {seller.title}. <a href="/iletisim">Şirket bilgileri</a></>}</p>
             </div>

@@ -1,6 +1,6 @@
 // Kapsayıcı başlangıcı: şemayı uygular, eşitleme işçisini ve web sunucusunu başlatır.
 import { spawn } from 'node:child_process';
-import { loadKeys, createKeys } from './anahtar.mjs';
+import { loadKeys, createKeys, HAS_ENCRYPTED_SQL } from './anahtar.mjs';
 import { migrate } from './migrate.mjs';
 import { seedCatalog } from './tohum.mjs';
 import { pool, one } from '../lib/db.js';
@@ -32,7 +32,7 @@ for (let i = 0; ; i++) {
 // Anahtarlar: ortamdan ya da kalıcı birimdeki dosyadan; ilk kurulumda bir kez üretilir. Hatalıysa site yarım çalışmasın.
 try {
   if (!loadKeys()) {
-    const { x } = await one('SELECT (EXISTS (SELECT 1 FROM orders) OR EXISTS (SELECT 1 FROM users)) AS x');
+    const { x } = await one(HAS_ENCRYPTED_SQL);
     createKeys({ hasData: x });
     console.log('Şifreleme anahtarları üretildi ve kalıcı birime yazıldı; yedekleyin.');
   }
