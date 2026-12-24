@@ -1,0 +1,232 @@
+{
+ "slug": "misina-cekeri-ve-fren-ayari",
+ "baslik": "Misina çekeri, fren ayarı ve makara kapasitesi hesabı",
+ "aciklama": "Etiketteki lb değerini kiloya çevirin, freni teraziyle ayarlayın, makaranızın farklı kalınlıkta kaç metre misina alacağını hesaplayın.",
+ "tarih": "2026-12-26T13:00:00+03:00",
+ "kategori": "tekne-balikcilik",
+ "ozet": "Misinayı koparan çoğu zaman düşük çeker değil, yanlış ayarlanmış frendir. Üç kısa hesap takımınızı dengeler.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "60090060"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "\"0,40 misina kaç kilo çeker?\" sorusunun cevabı bobinin üstünde yazar. Asıl fark yaratan sorular ise ondan sonra gelir: fren kaç kiloda boşalmalı, bu makaraya kaç metre sığar, köstek nerede kopmalı? Hepsi dört işlemle çözülür."
+  },
+  {
+   "t": "h2",
+   "x": "lb değerini kiloya çevirin"
+  },
+  {
+   "t": "p",
+   "x": "Birçok bobinde çeker libre (lb) olarak yazar. 0,45 ile çarpmak yeterince doğru sonuç verir."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Mağazadaki misinalardan örnek değerler",
+   "sutunlar": [
+    "Misina",
+    "Kalınlık",
+    "Etiketteki çeker",
+    "Yaklaşık kilo"
+   ],
+   "satirlar": [
+    [
+     "Emotion Silicone",
+     "0,30 mm",
+     "14,4 lb",
+     "6,5 kg"
+    ],
+    [
+     "Phaser Polymer",
+     "0,40 mm",
+     "27,1 lb",
+     "12,3 kg"
+    ],
+    [
+     "Scorpion florokarbon",
+     "0,50 mm",
+     "38,7 lb",
+     "17,6 kg"
+    ],
+    [
+     "Steelex 8 örgülü ip",
+     "0,50 mm",
+     "80 lb",
+     "36,3 kg"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Tablo iki şeyi gösterir. [0,30 mm Emotion](/urun/protackle-emotion-silicone-misina-boy-0-30mm-21208300) ile [0,40 mm Phaser](/urun/protackle-phaser-polymer-misina-boy-0-40mm-21201400) arasında kalınlık üçte bir artarken çeker neredeyse iki katına çıkar. Aynı 0,50 mm kalınlıkta ise [Steelex örgü ip](/urun/protackle-steelex-8-orgulu-ip-misina-boy-0-50mm-ambalaj-400m-21210500), [Scorpion florokarbonun](/urun/protackle-scorpion-flourocarbon-misina-boy-0-50mm-21207500) iki katından fazlasını taşır."
+  },
+  {
+   "t": "p",
+   "x": "Bu değerler düğümsüz, yeni misina içindir. Düğüm, çizik ve güneşte geçen aylar gerçek dayanımı düşürür. Hesabı etiketle yapın ama payını siz bırakın."
+  },
+  {
+   "t": "h2",
+   "x": "Fren kaç kiloda boşalmalı?"
+  },
+  {
+   "t": "p",
+   "x": "Fren bir sigortadır: misina kopmadan önce açılır. Deniz balıkçılığı dergisi Salt Water Sportsman'in verdiği başlangıç oranları misinanın cinsine göre değişir:"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Naylonda 20 lb'ye kadar çekerin yüzde 20'si, 30-50 lb arasında yüzde 25'i.",
+    "Örgü ipte 30-65 lb arasında yüzde 20'si, 65 lb üzerinde yüzde 25'i."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Naylon esneyerek ani darbeyi yutar, örgü ip yutmaz. Örgüde oranın bir kademe düşük olması bundandır. Yukarıdaki Phaser için hedef 12,3 kilonun beşte biri ile dörtte biri arası, yani 2,5-3 kg eder. 80 lb örgüde üst sınır 9 kg dolayıdır, ama önündeki köstek daha zayıfsa hesabı kösteğe göre yapmanız gerekir."
+  },
+  {
+   "t": "h3",
+   "x": "Teraziyle ayar, 4 adım"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Misinayı kamış halkalarından geçirin, ucunu el terazisine bağlayın. Teraziyi sabit bir yere takın, balkon demiri olur.",
+    "Kamışı balıkla uğraşır gibi 45 derece tutun ve yavaşça geri çekilin.",
+    "Fren boşalmaya başladığı anda terazideki değeri okuyun. Kalkıştaki ilk değeri değil, akarken gördüğünüz değeri esas alın.",
+    "Hedefe gelene kadar ayar düğmesini küçük adımlarla çevirin, üç kez tekrarlayın. Değer her seferinde zıplıyorsa fren pulları kirli ya da kuru demektir."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Av bitince freni gevşetin. Bütün kış sıkılı kalan pullar yapışır ve ilk balıkta tutukluk yapar."
+  },
+  {
+   "t": "h2",
+   "x": "Balık uzaklaştıkça fren kendiliğinden sertleşir"
+  },
+  {
+   "t": "p",
+   "x": "Makaradaki misina azaldıkça sarım çapı küçülür. Aynı fren, küçülen çapta daha yüksek çekişe dönüşür. Dolu makarada çap 50 mm, balık kaçarken 35 mm'ye indiyse 3 kilogramlık fren 3 × 50 / 35 = 4,3 kiloya çıkmıştır. Suyun misinaya uyguladığı direnç de üstüne eklenir. Uzun kaçışta freni sıkmak değil, hafifçe gevşetmek gerekir."
+  },
+  {
+   "t": "h2",
+   "x": "Makaranız kaç metre alır?"
+  },
+  {
+   "t": "p",
+   "x": "[Makinelerin](/kategori/tekne-balikcilik/makineler) kapasitesi çoğunlukla tek kalınlık için yazılır. Örneğin [Protackle FA Serisi 6000](/urun/protackle-fa-serisi-spinning-makine-boy-6000-60090060) için değer 0,40 mm misinayla 160 metredir. Başka kalınlığa geçince boy, çapların oranının karesiyle değişir:"
+  },
+  {
+   "t": "p",
+   "x": "Yeni boy = 160 × (0,40 / yeni kalınlık) × (0,40 / yeni kalınlık)"
+  },
+  {
+   "t": "tablo",
+   "baslik": "0,40 mm - 160 m kapasiteli makarada yaklaşık boy",
+   "sutunlar": [
+    "Kalınlık",
+    "Hesap",
+    "Yaklaşık boy"
+   ],
+   "satirlar": [
+    [
+     "0,28 mm",
+     "160 × 2,04",
+     "325 m"
+    ],
+    [
+     "0,30 mm",
+     "160 × 1,78",
+     "285 m"
+    ],
+    [
+     "0,35 mm",
+     "160 × 1,31",
+     "210 m"
+    ],
+    [
+     "0,45 mm",
+     "160 × 0,79",
+     "125 m"
+    ],
+    [
+     "0,50 mm",
+     "160 × 0,64",
+     "100 m"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "200 metre misina istiyorsanız bu makarada 0,35 mm sınırdır. Daha kalın gerekiyorsa makinenin numarasını büyütün. Makarayı ağzına kadar doldurmayın, kenarda 2 mm kadar boşluk bırakın. Taşan sarım ilk atışta düğüm olup çıkar."
+  },
+  {
+   "t": "h2",
+   "x": "Zayıf halkayı siz seçin"
+  },
+  {
+   "t": "p",
+   "x": "Dipte taşa takılan takım mutlaka bir yerden kopar. Nereden kopacağını planlamazsanız bütün misinayı kaybedersiniz. Kurşunun kolunu kösteğe göre, kösteği de ana misinaya göre daha zayıf tutun. Örneğin 12 kiloluk ana beden, 9 kiloluk köstek ve 6 kiloluk kurşun kolu. Takıldığında denizde yalnız kurşun kalır."
+  },
+  {
+   "t": "p",
+   "x": "[Fırdöndü](/kategori/tekne-balikcilik/firdondu) de bu zincirin halkasıdır. Çekeri ana misinadan düşük olan küçük bir fırdöndü, bütün hesabı sessizce bozar."
+  },
+  {
+   "t": "h2",
+   "x": "Bir takımı baştan sona kurmak"
+  },
+  {
+   "t": "p",
+   "x": "Tekneden 25 metre derinliğe olta indiren biri için hesabı birleştirelim. Ana misina 0,40 mm, çeker 12,3 kg. Fren 2,5 kiloya ayarlı. Makarada 160 metre var, yani dibin altı katından fazlası. Balık 100 metre kaçsa bile sarım kalır. Köstek 9 kilo, fırdöndü en az 12 kilo taşır. Fren kösteğin üçte birinden önce açıldığı için takımın hiçbir halkası sınırına yaklaşmaz."
+  },
+  {
+   "t": "h2",
+   "x": "Sık yapılan dört hata"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Freni elle çekip \"sıkı\" diyerek ayarlamak. Parmakla 2 kilo ile 5 kiloyu ayırmak zordur.",
+    "Kalın misinayla küçük makinede uzak atış beklemek.",
+    "Düğümü kuru sıkmak. Sürtünme ısısı naylonu zayıflatır, önce ıslatın.",
+    "Geçen sezonun misinasını kontrol etmeden kullanmak. İlk birkaç metreyi parmak arasında kaydırın, pürüz hissediyorsanız kesin."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Tür, boy ve adet sınırları için çıkmadan önce Tarım ve Orman Bakanlığı'nın yürürlükteki amatör avcılık kurallarına bakın. Diğer kalınlıklar [misina](/kategori/tekne-balikcilik/misina) sayfasında listelenir."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "60090060",
+    "21201400",
+    "21210500",
+    "21207500"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Örgü ip makarada neden kayıyor?",
+   "c": "Kaygan ve esnemez olduğu için metal göbeği kavramaz. Önce birkaç tur naylon sarın, örgü ipi ona bağlayıp gergin biçimde doldurun."
+  },
+  {
+   "s": "Çekeri yüksek misina her zaman daha mı iyi?",
+   "c": "Hayır. Kalınlaşan misina daha görünür olur, atışı kısaltır ve yemin hareketini bozar. Freniniz zaten çekerin dörtte birinde açılıyorsa fazlası kullanılmaz."
+  },
+  {
+   "s": "Misinayı ne sıklıkla değiştirmeliyim?",
+   "c": "Naylonu sık avlanıyorsanız her sezon, az kullanıyorsanız sertlik ve iz kalıcılığı başlayınca yenileyin. Örgü ip daha uzun dayanır, tüylenen uç kesilerek kullanılabilir."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Salt Water Sportsman: How to manage your drag",
+   "url": "https://www.saltwatersportsman.com/how-to-manage-your-drag"
+  }
+ ]
+}

@@ -1,7 +1,8 @@
 import { notFound } from 'next/navigation';
+import '../../kategori.css';
 import CategoryView from '@/components/CategoryView.js';
 import { headers } from 'next/headers';
-import { categoryPage, categoryMeta, groupThumbs, hasStock, menuGroups } from '@/lib/catalog.js';
+import { categoryPage, categoryMeta, groupThumbs, departmentOf, guidePicks, hasStock, menuGroups } from '@/lib/catalog.js';
 import { DEPARTMENTS } from '@/lib/departments.js';
 import { categoryContent, categoryPhoto, faqLd } from '@/lib/category-content.js';
 import { categoryDescription, categoryCrumbLd } from '@/lib/seo.js';
@@ -44,14 +45,20 @@ export default async function CategoryPage({ params, searchParams }) {
   // Ürünü olmayan kategori: aynı başlıktaki dolu kategorilere bağlantı.
   const mates = data.stock > 0 ? [] : DEPARTMENTS.find((d) => d.groups.includes(slug))?.groups || [];
   const near = mates.length ? (await menuGroups().catch(() => [])).filter((c) => mates.includes(c.slug)).map((c) => ({ href: `/kategori/${c.slug}`, name: c.name })) : [];
-  const thumbs = await groupThumbs(slug).catch(() => ({}));
+  // Rehber yalnız süzgeçsiz 1. sayfada; ızgara görünümü süzgeç sayılmaz.
+  const plain = page === 1 && !isFiltered({ ...filters, gorunum: undefined });
+  const [thumbs, dept, picks] = await Promise.all([
+    groupThumbs(slug).catch(() => ({})),
+    departmentOf(slug).catch(() => null),
+    plain && data.total > 0 ? guidePicks(slug).catch(() => []) : [],
+  ]);
   const nonce = (await headers()).get('x-nonce') || undefined;
   // Sorular yalnız sayfada görünüyorsa (1. sayfa, süzgeçsiz) yapılandırılmış veriye yazılır.
-  const ld = [categoryCrumbLd(process.env.APP_URL || 'https://atalarmarine.com', data.category), page === 1 && !isFiltered(filters) ? faqLd(content.sss) : null].filter(Boolean);
+  const ld = [categoryCrumbLd(process.env.APP_URL || 'https://atalarmarine.com', data.category), plain ? faqLd(content.sss) : null].filter(Boolean);
   return (
     <>
       {ld.map((x) => <script key={x['@type']} type="application/ld+json" suppressHydrationWarning nonce={nonce} dangerouslySetInnerHTML={{ __html: JSON.stringify(x).replace(/</g, '\\u003c') }} />)}
-      <CategoryView data={data} content={content} image={categoryPhoto(slug)} thumbs={thumbs} near={near} />
+      <CategoryView data={data} content={content} image={categoryPhoto(slug)} thumbs={thumbs} near={near} dept={dept} picks={picks} />
     </>
   );
 }

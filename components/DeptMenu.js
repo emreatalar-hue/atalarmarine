@@ -6,7 +6,7 @@ import { nf } from '@/lib/ui-money.js';
  * Üst kategori menüsü: ana başlıklar (Motorlar, Bot ve Su Sporu...) ve altında kategoriler. Tek kategorili başlık doğrudan bağlantıdır.
  * Masaüstünde fareyle üzerine gelince, dokunmatikte tıklayınca açılır; dışarı tıklayınca ya da Esc ile kapanır.
  */
-export default function DeptMenu({ depts }) {
+export default function DeptMenu({ depts, blog = false }) {
   const [open, setOpen] = useState(null);
   const ref = useRef(null);
   const hoverable = useRef(false);
@@ -48,6 +48,7 @@ export default function DeptMenu({ depts }) {
           </div>
         );
       })}
+      {blog && <div className="pk-dept"><a className="pk-dept-btn" href="/blog">Blog</a></div>}
     </div>
   );
 }

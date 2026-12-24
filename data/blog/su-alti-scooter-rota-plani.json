@@ -1,0 +1,208 @@
+{
+ "slug": "su-alti-scooter-rota-plani",
+ "baslik": "Su altı scooter ile rota planı: gidiş kolay, dönüş zor",
+ "aciklama": "Hız kademesine göre kaç metre gidersiniz, akıntı dönüşü nasıl uzatır, batarya biterse ne olur? Su altı scooter için sayılarla rota planı.",
+ "tarih": "2026-12-25T09:00:00+03:00",
+ "kategori": "su-alti-scooter",
+ "ozet": "En yüksek kademe sizi en uzağa götürmez. Kademe, akıntı ve yüzme hızınızla on dakikada yapılan basit bir plan dönüşü güvenceye alır.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "SASNavbow02"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Koyun öbür ucundaki kayalık scooterla yakın görünür. Tetiğe basarsınız, on dakika sonra oradasınızdır. Asıl soru dönüşte başlar: batarya yarıya inmiş, akıntı karşıdan geliyor ve palet vurmayalı epey olmuştur. İyi haber, bu tabloyu suya girmeden hesaplayabilirsiniz."
+  },
+  {
+   "t": "h2",
+   "x": "Hızlı kademe daha uzağa götürmez"
+  },
+  {
+   "t": "p",
+   "x": "Hız arttıkça su direnci dik biçimde yükselir, batarya da aynı hızla boşalır. [Sublue Navbow](/urun/sublue-navbow-su-alti-sea-scooter-sasnavbow02) ve [Asiwo Manta](/urun/asiwo-manta-su-alti-scooter-tek-batarya-126wh-turuncu-manta-turuncu) için kademe kademe verilen süreleri mesafeye çevirince durum açıkça görülür."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Durgun suda tek bataryayla kuramsal toplam yol",
+   "sutunlar": [
+    "Model",
+    "Kademe",
+    "Hız",
+    "Süre",
+    "Yol"
+   ],
+   "satirlar": [
+    [
+     "Asiwo Manta",
+     "Yavaş",
+     "0,6 m/s",
+     "35 dakikaya kadar",
+     "Yaklaşık 1.260 m"
+    ],
+    [
+     "Asiwo Manta",
+     "Orta",
+     "1 m/s",
+     "Yaklaşık 20 dakika",
+     "Yaklaşık 1.200 m"
+    ],
+    [
+     "Asiwo Manta",
+     "Hızlı",
+     "1,5 m/s",
+     "Yaklaşık 12 dakika",
+     "Yaklaşık 1.080 m"
+    ],
+    [
+     "Sublue Navbow",
+     "Free",
+     "1 m/s",
+     "45 dakika",
+     "Yaklaşık 2.700 m"
+    ],
+    [
+     "Sublue Navbow",
+     "Sport",
+     "1,5 m/s",
+     "20 dakika",
+     "Yaklaşık 1.800 m"
+    ],
+    [
+     "Sublue Navbow",
+     "Turbo",
+     "2 m/s",
+     "8 dakika",
+     "Yaklaşık 960 m"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "[Navbow](/urun/sublue-navbow-su-alti-sea-scooter-sasnavbow02) örneğinde Turbo yerine Free seçmek yolu neredeyse üç katına çıkarır. [Asiwo Manta](/urun/asiwo-manta-su-alti-scooter-tek-batarya-126wh-turuncu-manta-turuncu) ise üç kademede birbirine yakın mesafe verir, orada kazandığınız şey yol değil suda geçen zamandır. Turbo'yu dönüş için saklamayı da düşünmeyin: Navbow bu kademeyi yalnız batarya yarıdan fazla doluyken açar."
+  },
+  {
+   "t": "p",
+   "x": "Tablodaki sayılar üst sınırdır. Giysi, kamera, dalga ve serin su hepsini aşağı çeker."
+  },
+  {
+   "t": "h2",
+   "x": "Üçte bir kuralı"
+  },
+  {
+   "t": "p",
+   "x": "Bataryayı üç parçaya bölün: biri gidiş, biri dönüş, biri de hesaba katmadıklarınız için. Navbow'u Free kademesinde kullanıyorsanız gidişe düşen pay 900 metredir. Manta'nın orta kademesinde aynı pay 400 metreye iner."
+  },
+  {
+   "t": "p",
+   "x": "Bu mesafeyi haritada kıyıya paralel çizin. Açığa doğru değil, kıyı boyunca giden rota aynı uzunlukta olsa da her noktasında karaya çıkma şansı verir."
+  },
+  {
+   "t": "h2",
+   "x": "Akıntı hesabı nasıl bozar?"
+  },
+  {
+   "t": "p",
+   "x": "Saniyede 0,3 metre, gözle zor fark edilen bir akıntıdır. 1 m/s hızla giden bir scooterda etkisi şöyle olur:"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Akıntıyla birlikte 10 dakikada 780 m yol alırsınız.",
+    "Aynı 780 metreyi akıntıya karşı 0,7 m/s ile dönersiniz. Bu 18,5 dakika sürer."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Gidiş ile dönüş arasında neredeyse iki kat fark vardır. Çözüm basit: geziye her zaman akıntıya karşı başlayın. Yorulduğunuzda su sizi başladığınız yere taşır. Akıntının yönünü demirli teknelerin burnundan, suyun yüzeyindeki yosundan ya da beş dakika hareketsiz durup kıyıya bakarak anlayabilirsiniz."
+  },
+  {
+   "t": "h2",
+   "x": "En önemli sayı: kendi yüzme hızınız"
+  },
+  {
+   "t": "p",
+   "x": "Cihaz bozulursa sizi eve götürecek motor bacaklarınızdır. Paletle 100 metreyi kaç dakikada yüzdüğünüzü ölçün. 4 dakika çıktıysa hızınız saniyede 0,42 metredir. Durgun suda 780 metre yarım saatten biraz fazla sürer. Karşıdan 0,3 m/s akıntı varsa gerçek ilerleme saniyede 0,12 metreye düşer ve aynı yol iki saate yaklaşır."
+  },
+  {
+   "t": "p",
+   "x": "Bu yüzden rotanın en uzak noktası, bataryanın değil sizin geri yüzebileceğiniz yer olmalıdır. Scooter gücünüzü artırır, sınırınızı değiştirmez."
+  },
+  {
+   "t": "h2",
+   "x": "Suya girmeden önce kontrol sırası"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Batarya dolu mu, yuvanın contası temiz ve kuru mu? Contada kalan tek kum tanesi su aldırabilir.",
+    "Rüzgâr karadan mı esiyor? Öyleyse açığa sürüklenirsiniz, gezi başka güne kalsın.",
+    "Yüzey şamandırası bağlı mı, ipi pervaneden uzak mı?",
+    "Yanınızda en az bir kişi var mı? İkinizin planı ve dönüş saati aynı mı?",
+    "Kıyıda kalan birine nereye gittiğinizi ve kaçta döneceğinizi söylediniz mi?",
+    "İlk 5 dakika sığ suda dur kalk yapıp tetiği, kilidi ve kademeleri denediniz mi?"
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "Örnek plan: 600 metrelik koy turu"
+  },
+  {
+   "t": "p",
+   "x": "Elinizde bir Navbow, karşınızda durgun bir koy var. Kıyı boyunca 300 metre ilerideki burna gidip döneceksiniz. Free kademesinde saniyede 1 metreyle gidiş 5, dönüş 5 dakikadır. Burunda 10 dakika şnorkelle dolaşırsanız cihaz o sırada çalışmaz."
+  },
+  {
+   "t": "p",
+   "x": "Toplam motor süresi 10 dakika eder, 45 dakikalık kesintisiz sürenin dörtte birinden azdır. Cihaz susarsa 300 metreyi paletle, kendi 100 metre sürenizi üçle çarparak dönersiniz: örneğimizde 12 dakika. Bu plan iki yönden de güvenlidir. Aynı turu 1.500 metreye uzattığınızda batarya hâlâ yeter ama yüzerek dönüş yarım saati bulur. Sınırı koyan artık sizsiniz."
+  },
+  {
+   "t": "h2",
+   "x": "Derine inecekler için ayrı bir uyarı"
+  },
+  {
+   "t": "p",
+   "x": "Cihazın derinlik sınırı sizin sınırınız değildir. Kataloğunda 40 metre yazan bir scooter, eğitimsiz birini 5 metrede de tehlikeye sokabilir. Hızlı inişte kulak eşitlemesi geride kalır. Tüplü dalışta kontrolsüz hızlı yükselme akciğer hasarına ve vurguna yol açabilir. Nefes tutarak dalıyorsanız yalnız dalmayın, biri yüzeyde sizi izlesin."
+  },
+  {
+   "t": "h2",
+   "x": "Hangi model bu plana uyar?"
+  },
+  {
+   "t": "p",
+   "x": "Yüzeyden gezen ve rotası 1 kilometreyi geçmeyen biri için 3,5 kiloluk Manta ya da [WhiteShark Mix](/urun/sublue-whiteshark-mix-uzay-mavi-su-alti-deniz-scooter-s69d6448b29497) sırt çantasına girer. Aynı gün iki tur atıyorsanız büyük cihaz yerine [yedek Navbow aküsü](/urun/sublue-navbow-yedek-aku-sacnavydk25) çoğu zaman daha akıllıca bir yoldur: her tur kendi üçte birlik payını yeniden kazanır. Hiç dalmayacaksanız [yüzme destekleyici](/kategori/su-alti-scooter/yuzme-destekleyici) grubuna bakın."
+  },
+  {
+   "t": "p",
+   "x": "Kararsızsanız [sublue.com.tr](https://sublue.com.tr/hangi-scooter/) üzerindeki kısa test kullanım yerinizi ve deneyiminizi sorarak model önerir. Bütün seçenekler [su altı scooter](/kategori/su-alti-scooter) sayfasında yan yana durur."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "SASNavbow02",
+    "manta-turuncu",
+    "S69d6448b29497",
+    "SACnavydk25"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Kutuda yazan 60 dakikaya neden ulaşamıyorum?",
+   "c": "Bu süre dur kalk kullanımda ve düşük kademede geçerlidir. Navbow'da kesintisiz süre Free kademesinde 45, Turbo'da 8 dakikadır."
+  },
+  {
+   "s": "Scooterı elimden kaçırırsam ne olur?",
+   "c": "Modele ve takılı şamandıraya göre yüzeye çıkabilir ya da asılı kalabilir. Emniyet kayışını her zaman bileğinize takın ve cihazın davranışını ilk gün sığ suda deneyin."
+  },
+  {
+   "s": "Bataryayı uçağa alabilir miyim?",
+   "c": "100-160 Wh arası bataryalar havayolu onayıyla ve el bagajında taşınır. Bilet almadan önce şirketinize batarya etiketindeki değeri bildirin."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Sublue Türkiye: Model karşılaştırma",
+   "url": "https://sublue.com.tr/karsilastirma/"
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "slug": "sisme-bot-hava-kaciriyor",
+ "baslik": "Şişme bot hava kaçırıyor mu? Kaçağı bulma ve yama yapma",
+ "aciklama": "Akşam yumuşayan bot her zaman delik değildir. Sıcaklık hesabı, sabunlu su testi, valf kontrolü ve kalıcı yama adımlarını sırayla uygulayın.",
+ "tarih": "2026-12-27T09:00:00+03:00",
+ "kategori": "sisme-bot",
+ "ozet": "Öğlen taş gibi olan bot akşam yumuşadıysa önce havanın sıcaklığına, sonra valfe, en son kumaşa bakın. Yama son adımdır.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "6636400"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Sabah bota basarsınız, parmağınız gömülür. İlk düşünce deliktir ve eller hemen yama kutusuna gider. Oysa yumuşayan botların bir bölümünde kumaş sapasağlamdır. Doğru sırayla bakarsanız yarım saatte ne olduğunu anlarsınız, gereksiz yere tutkal sürmezsiniz."
+  },
+  {
+   "t": "h2",
+   "x": "1. Önce sıcaklığı eleyin"
+  },
+  {
+   "t": "p",
+   "x": "Havanın hacmi sabitken basıncı sıcaklıkla değişir. Botunuzu 20 °C'de 0,25 bara şişirdiğinizi düşünelim. Aynı hava, hiç kaçmadan şu değerlere gelir:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "20 °C'de 0,25 bar olan hortumun basıncı",
+   "sutunlar": [
+    "Hortumdaki hava",
+    "Yaklaşık basınç",
+    "Nasıl hissedilir?"
+   ],
+   "satirlar": [
+    [
+     "10 °C",
+     "0,21 bar",
+     "Belirgin yumuşak"
+    ],
+    [
+     "15 °C",
+     "0,23 bar",
+     "Biraz yumuşak"
+    ],
+    [
+     "30 °C",
+     "0,29 bar",
+     "Sert"
+    ],
+    [
+     "45 °C, güneşte koyu renk hortum",
+     "0,36 bar",
+     "Aşırı sert, hava alınmalı"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Öğlen güneşinde ölçülen basınçla gece serinliğindeki basınç arasındaki fark bu yüzden normaldir. Tersi daha tehlikelidir: serin sabahta en üst değere şişirilen bot, öğlen kızgın iskelede dikişlerini zorlar. Suya değen alt yüzey de havayı soğutur, karada sert olan bot denize inince yumuşar."
+  },
+  {
+   "t": "p",
+   "x": "Karar için ölçümü aynı saatte ve aynı koşulda tekrarlayın. [Manometreyle](/urun/scoprega-bravo-sp-125-1-manometre-6688091) iki sabah üst üste bakın. Fark yoksa kaçak da yoktur. Botun doğru basıncı plakasında ya da kılavuzunda yazar, tablodaki 0,25 bar yalnız örnektir."
+  },
+  {
+   "t": "h2",
+   "x": "2. Hangi oda kaçırıyor?"
+  },
+  {
+   "t": "p",
+   "x": "Botun hortumları birbirinden ayrı odalardan oluşur. Hepsini aynı basınca getirip bir gece bırakın. Sabah hangisi düşükse arama alanınız üçte bire iner. Bütün odalar eşit düşmüşse yine sıcaklığı düşünün."
+  },
+  {
+   "t": "h2",
+   "x": "3. Valf, kumaştan önce gelir"
+  },
+  {
+   "t": "p",
+   "x": "Bir bardak suya birkaç damla bulaşık deterjanı koyun, fırçayla valfin içine ve çevresine sürün."
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Ortadan kabarcık: İçte kum ya da saç kalmıştır. Pistona birkaç kez basıp hava üfletin, sonra yeniden deneyin.",
+    "Kenardan kabarcık: Valf gövdesi gevşemiştir. [Valf anahtarıyla](/urun/scoprega-sisme-bot-valfi-anahtari-6688141) çeyrek tur sıkın, anahtarın botunuzdaki valfe uyduğunu önceden doğrulayın.",
+    "Kapak takılınca duruyor: Kapak geçici çözümdür, valf yenilenmelidir."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Basıncı düşürmeden valfi sökmeyin. Küçük parçalar yüzünüze fırlayabilir."
+  },
+  {
+   "t": "h2",
+   "x": "4. Kabarcık avı"
+  },
+  {
+   "t": "p",
+   "x": "Valf temizse aynı köpüğü hortuma sürün. En çok aşınan yerlerden başlayın: suya oturan alt çizgi, kıç aynanın yapıştığı kenar, kürek yuvaları ve tutamak dipleri. Küçük delik tek noktada büyüyen bir kabarcık yapar, dikiş kaçağı ise boncuk dizisi gibi görünür."
+  },
+  {
+   "t": "p",
+   "x": "Bulduğunuz yeri tükenmez kalemle daire içine alın, köpüğü tatlı suyla yıkayın. Tuz ve sabun kalıntısı yapışmayı engeller."
+  },
+  {
+   "t": "h2",
+   "x": "5. Kumaşı tanıyın"
+  },
+  {
+   "t": "p",
+   "x": "PVC ile Hypalon ayrı tutkal ister. Botun plakasına bakın, orada yazmıyorsa üreticiye sorun. PVC genellikle parlak ve kaygan, Hypalon mat ve lastiksidir ama yalnız görünüşe güvenmeyin. [Adegrip](/urun/adeco-adegrip-pvc-yapistirici-gramaj-850-g-50-ml-6636252) PVC içindir, [Adeprene Forte](/urun/adeco-adeprene-forte-yapistirici-hypalon-sisme-botlar-icin-gramaj-500-g-30-ml-6636240) ise Hypalon botlar için üretilmiştir. Yama parçası da gövdeyle aynı malzemeden olmalıdır."
+  },
+  {
+   "t": "h2",
+   "x": "6. Yama, adım adım"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Hava 18-25 °C, nem yüzde 60'ın altında olsun. Gölgede ama havadar bir yerde çalışın.",
+    "Odayı tamamen söndürün, yüzeyi düz bir tahtaya yatırın.",
+    "Yamayı, deliği her yönden en az 5 cm geçecek boyda ve yuvarlak köşeli kesin. Sivri köşe kalkar.",
+    "Yamanın dış hattını bota çizin, çevresini bantlayın.",
+    "Yüzeyi tutkalın talimatında yazan temizleyiciyle silin ve kurumasını bekleyin. Hypalon ayrıca hafifçe zımparalanır. PVC'de zımpara gerekip gerekmediğini tutkalın kılavuzu söyler.",
+    "İki bileşenli tutkalı yazan oranda karıştırın. Hem bota hem yamaya ince kat sürün, ilk katı en az 20 dakika kurutun.",
+    "İkinci katı sürün, parmağa hafif yapışan kıvama gelince yamayı ortadan kenara doğru rulo ile bastırarak oturtun.",
+    "Üzerine düz bir ağırlık koyup en az 24 saat bekleyin. Süre dolmadan şişirmeyin."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Tutkal ve temizleyici buharı yanıcıdır, başınızı döndürebilir. Kapalı kamarada çalışmayın, yakında ateş, ısıtıcı ve sigara olmasın. Eldiven takın."
+  },
+  {
+   "t": "p",
+   "x": "Yaklaşık 5 cm'den uzun yırtık, dikiş açılması ve ayna çevresindeki ayrılma ev işi değildir. Yük taşıyan bu bölgeleri servise bırakın."
+  },
+  {
+   "t": "h3",
+   "x": "Yama tuttu mu?"
+  },
+  {
+   "t": "p",
+   "x": "24 saat dolunca odayı önce yarım basınca getirin. Yamanın kenarına köpük sürün, beş dakika bekleyin. Kabarcık yoksa tam basınca çıkıp bir gece bırakın. Kenarda kalkma görürseniz üstüne yeniden tutkal sürmeyin. Eski yamayı söküp yüzeyi temizleyin ve baştan başlayın."
+  },
+  {
+   "t": "h3",
+   "x": "Kaçak neden geri gelir?"
+  },
+  {
+   "t": "p",
+   "x": "Çoğu ikinci arıza aynı yerde değil, aynı nedenle olur. Botu her gün aynı çakılın üzerinden çekiyorsanız deliği değil, sürüklemeyi durdurun. Botu kıyıya iki kişiyle kaldırarak ya da tekerlekle çıkarın. Hortumla taban arasında kalan kumu her hafta akıtmak da yeni bir deliği önler."
+  },
+  {
+   "t": "h2",
+   "x": "7. Teknede ne bulunsun?"
+  },
+  {
+   "t": "p",
+   "x": "Tamir kitini teknede tutmak akıllıca, içindeki tutkalı yıllarca unutmak değildir. Açılmış ya da tarihi geçmiş tutkal tutmaz. [Adeco tamir kitini](/urun/adeco-sisme-bot-tamir-kiti-renk-gri-ral7035-6636400) sezon başında açıp kontrol edin, yanına küçük bir manometre ve yedek valf kapağı ekleyin. Şişirmek için [Bravo GP 5 bot pompası](/urun/scoprega-bravo-gp-5-sisme-bot-pompasi-6688019) en çok 300 mbar verir, bu da ölçüsüz basan bir kompresörden daha güvenlidir."
+  },
+  {
+   "t": "p",
+   "x": "Onarımdan sonra ilk gün botu yakın mesafede, [can yeleğiyle](/kategori/tekne-guvenlik/can-yelegi) kullanın. Bir gece daha basıncını izleyin. Tüm malzemeler [bot ekipmanı](/kategori/sisme-bot/ekipman) sayfasındadır."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "6636400",
+    "6636252",
+    "6688091",
+    "6688141"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Sıvı lastik ya da köpük kaçağı kalıcı çözer mi?",
+   "c": "Odaya dökülen sızdırmazlık ürünleri iğne deliği gibi çok küçük kaçaklarda zaman kazandırabilir. Kesik, dikiş ve valf arızasını çözmez, sonradan yapılacak yamayı da zorlaştırabilir."
+  },
+  {
+   "s": "Denizde patlayan botu nasıl geri getiririm?",
+   "c": "Yolcuları sağlam odaların üzerine alın, motoru yavaş çalıştırın ve en yakın kıyıya gidin. Sağlam odalar botu yüzdürmek için tasarlanır ama yük kapasitesi düşer."
+  },
+  {
+   "s": "Botu kışın şişik mi saklamalıyım?",
+   "c": "Yer varsa hafif havalı, gölgede ve örtülü bırakmak kat izini önler. Katlayacaksanız önce iyice kurutup talkla ovun."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "RIBstore: How to repair inflatable boat punctures",
+   "url": "https://cdn.shopify.com/s/files/1/0131/7601/2900/files/HOW-TO-repair-inflatable-boat-punctures.pdf"
+  }
+ ]
+}

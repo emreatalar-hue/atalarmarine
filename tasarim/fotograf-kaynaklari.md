@@ -55,3 +55,49 @@ Son güncelleme: 24.12.2026. Tüm dosyalar kendi sunucumuzda durur; dış adrest
 | public/sahne/guverte.webp | Seyir hâlindeki yelkenlinin tik güvertesi | https://pxhere.com/en/photo/719763 | belirtilmemiş | CC0 1.0 | kırpma |
 | public/sahne/bot.webp | Turuncu beyaz motorlu bot denizde ilerliyor | https://pxhere.com/en/photo/1403931 | belirtilmemiş | CC0 1.0 | kırpma |
 | public/sahne/su-alti.webp | Mercan kayalığı ve balık sürüsü | https://pxhere.com/en/photo/893666 | belirtilmemiş | CC0 1.0 | kırpma |
+
+## Kategori küçük görselleri (tek set, 24.12.2026)
+
+Sitenin kendi ürün fotoğraflarından üretilir: ürün zemininden kesilir, aynı açık mavi zemine aynı ölçek, ışık ve gölgeyle konur (`/home/claude/tools/kat-set.py`). Kare görseller `public/ana/set-<slug>-{320,640}.webp`, ana sayfadaki yuvarlak kısayollar `public/ana/tur-<ad>-320.webp`. Kodda adres `lib/kategori-gorsel.js` `catThumb(slug)` ile alınır.
+
+| Görsel | Ürün kodu | Fotoğraf sırası | Ürün |
+|---|---|---|---|
+| set-deniz-motoru | YAMAHA-F15C | 2 | Yamaha F15C 15 Hp Dıştan Takma Deniz Motoru, 4 Zamanlı, Kısa/Uzun Şaft Seçenekli, İpli, Yekeli |
+| set-tekne-motor-aksami | 4733657 | 1 | Turning Point Pervane - Model R4-0909 |
+| set-tekne-dumen-kumanda | 4536172 | 1 | Osculati Ahşap dümen, paslanmaz çelik tutamaklı - Ø (mm) 720 |
+| set-tekne-yakit-sistemi | 1835021 | 1 | Nuova Rade benzin tankı |
+| set-tekne-bas-pervanesi | 0266565B | 1 | Vetus baş manevra pervaneleri - Güç 600 N (60 kgf), Uygun Sigorta 200 A |
+| set-tekne-vetus-motor | VED/VF60058 | 1 | Vetus Yakıt Filtreleri - Uygun Motor Modeli F1.02 |
+| set-tekne-minn-kota-aksesuar | 7453714 | 1 | Minn Kota Mikro Uzaktan Kumanda - Model i-Pilot / i-Pilot LINK |
+| set-sisme-bot | 2250572B | 1 | X-Cape Şişme Tabanlı Bot Lacivert-Açık Gri |
+| set-su-alti-scooter | SASNavbow02 | 1 | Sublue Navbow Su Altı Scooter |
+| set-tekne-su-sporu | 7485670 | 1 | Connelly Ringo |
+| set-tekne-romork | 7757100C | 1 | Load Rite Galvanizli çelik traversli Jet Ski, bot römorku |
+| set-tekne-elektronik | 2624203 | 1 | Humminbird Helix 5 Chirp DI Gps G3 (Balık bulucu+Down imaging) |
+| set-tekne-navigasyon | 2540071 | 1 | Ritchie Helmsman HB-741 pusula |
+| set-tekne-elektrik | 1136705 | 1 | Osculati Baş, sancak, iskele feneri |
+| set-tekne-jenerator | 1555012B | 1 | WhisperPower Piccolo Serisi Marin Jeneratörler (1555012B) |
+| set-tekne-guverte | 4836547 | 1 | Osculati Merdiven, paslanmaz çelik |
+| set-tekne-demirleme-rihtim | 0136254 | 1 | Osculati Force çıpa - Ağırlık 15 kg |
+| set-tekne-yelken | 6970736 | 1 | Ronstan 30 Serisi Bilyalı Orbit Makaralar - Model RF 35332 |
+| set-tekne-havalandirma | 1966273 | 1 | Vetus Boreas manikalar - Model Boreas 125 |
+| set-tekne-cayro-dengeleyici | 0339016D | 1 | Quick MC² X Cayro Dengeleyici - Model MC²X 16k |
+| set-tekne-kabin | 5058860 | 2 | Vitrifrigo Buzdolabı. Model C62iX OCX2 |
+| set-tekne-tatli-su | 1736709 | 1 | Osculati Diana lavabo bataryası |
+| set-tekne-su-yapici | 6536903 | 1 | Osculati Su yapıcı için bakım kiti. Koruyucu |
+| set-tekne-sintine | 1620114 | 1 | Rule® Sintine pompası - Model 27DA |
+| set-tekne-pis-su | 5020121 | 1 | Jabsco Manuel Tuvalet - Model 29120-5000 |
+| set-tekne-boya-bakim | 6521102 | 1 | Redtree Badger, yuvarlatılmış formlu düz kesimli, kalem tip ahşap saplı, doğal samur fırça - Ebat 1 1/2 |
+| set-tekne-guvenlik | 2236406 | 1 | Osculati Can simidi |
+| set-tekne-giyim | 2415122 | 1 | The Cape Inshore Ceket - Beden M |
+| set-tekne-balikcilik | 60020040 | 1 | Protackle Bogan Kencron Spinning Makine - Boy 4000 |
+| set-tekne-hobi | 3350317 | 1 | Neta Ahşap kitap tutucu, makara figürlü (Hobi kategorisinde ürün yok; Hediyelik ürünü) |
+| set-tekne-hediyelik | 3350312 | 1 | Neta Masa üstü kalemlik |
+| set-tekne-kitap | 3350021 | 1 | İzlanda Yolcusu, kitap |
+| set-tekne-diger | 34630229 | 1 | Protackle 2070 Kamış tutucu - Boy 50 cm |
+| tur-benzinli | YAMAHA-F15C | 2 | Yamaha F15C 15 Hp Dıştan Takma Deniz Motoru, 4 Zamanlı, Kısa/Uzun Şaft Seçenekli, İpli, Yekeli |
+| tur-elektrikli | SU-1000-S0 | 1 | ePropulsion Spirit 1 Kısa Şaft Elektrikli Dıştan Takma Deniz Motoru ve Batarya Seti 1 kW |
+| tur-bot | 2250572B | 1 | X-Cape Şişme Tabanlı Bot Lacivert-Açık Gri |
+| tur-ringo | 7485794 | 1 | Connelly Ringo |
+| tur-sup | 7485212 | 1 | Connelly kürek sörfü - Model Classic 12 |
+| tur-scooter | SASNavbow02 | 1 | Sublue Navbow Su Altı Scooter |

@@ -1,0 +1,223 @@
+{
+ "slug": "bota-elektrikli-mi-benzinli-mi-motor",
+ "baslik": "Bota elektrikli mi, benzinli mi motor? Örnek hesapla karar",
+ "aciklama": "Kıyıya gidip gelen bir bot için elektrikli ve benzinli motoru menzil, ağırlık, şarj ve yakıt hesabıyla karşılaştırdık. Kendi rakamınızı da çıkarın.",
+ "tarih": "2026-12-24T09:00:00+03:00",
+ "kategori": "deniz-motoru",
+ "ozet": "Aynı koy, aynı bot, iki farklı motor. Günlük yolunuzu kilometreye çevirince hangisinin size uyduğu birkaç satırlık hesapla ortaya çıkar.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "SACSpiritK08"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Demirdeki tekneyle kıyı arasında mekik dokuyan bir botun motoru, hayatının büyük kısmını birkaç yüz metrelik yollarda geçirir. Buna rağmen seçim çoğu zaman en uzun ve en hızlı seyre göre yapılır. Oysa karar için gereken şey bir kalem, bir kâğıt ve günlük yolunuzun gerçek uzunluğudur."
+  },
+  {
+   "t": "p",
+   "x": "Aşağıda aynı günü iki motorla da yaşayacağız. Rakamları kendi koyunuza göre değiştirdiğinizde sizin cevabınız çıkar."
+  },
+  {
+   "t": "h2",
+   "x": "Önce günlük yolu yazın"
+  },
+  {
+   "t": "p",
+   "x": "Örnek teknemiz kıyıdan 1,5 km açıkta demirli olsun. Sabah ekmek, öğlen plaj, akşam yemek derken bot günde üç kez gidip geliyor. Toplam yol 3 × 2 × 1,5 = 9 km eder."
+  },
+  {
+   "t": "p",
+   "x": "Şimdi bu 9 kilometreyi elektrikli motorla gidelim. [ePropulsion Spirit 1.0 Plus](/urun/epropulsion-spirit-1-0-plus-kisa-saft-elektrikli-distan-takma-motor-sacspiritk08) 1.276 Wh batarya taşır. Üreticinin 12 fit (yaklaşık 3,7 m) alüminyum tekneyle yaptığı ölçümler şöyle:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "9 km'lik gün, üç farklı gaz konumunda",
+   "sutunlar": [
+    "Çekilen güç",
+    "Ölçülen hız",
+    "9 km ne kadar sürer",
+    "Harcanan enerji",
+    "Bataryadan giden pay"
+   ],
+   "satirlar": [
+    [
+     "1.000 W",
+     "10 km/sa",
+     "54 dakika",
+     "900 Wh",
+     "Yaklaşık %71"
+    ],
+    [
+     "500 W",
+     "8,5 km/sa",
+     "64 dakika",
+     "530 Wh",
+     "Yaklaşık %42"
+    ],
+    [
+     "125 W",
+     "5,6 km/sa",
+     "96 dakika",
+     "200 Wh",
+     "Yaklaşık %16"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Tam gazla orta gaz arasındaki fark günde on dakikadır, ama bataryadan neredeyse iki kat enerji götürür. Bataryanın üçte birini rüzgârlı dönüş için ayırırsanız elinizde yaklaşık 850 Wh kalır. Tam gazda aynı gün bu sınırı aşar, yarım gazda rahatça altında kalır."
+  },
+  {
+   "t": "p",
+   "x": "Sizin botunuz şişme gövdeli, yüklü ya da altı yosunluysa sayılar kötüleşir. İlk çıkışta telefonun GPS'iyle bilinen bir mesafeyi yarım gazda gidin ve ekrandaki tüketimi not edin. Bundan sonra tahmin değil, kendi ölçünüz konuşur."
+  },
+  {
+   "t": "h2",
+   "x": "Şarjı nerede yapacaksınız?"
+  },
+  {
+   "t": "p",
+   "x": "Elektrikli motorda asıl soru çoğu zaman menzil değil, prizdir. Marinada geceliyorsanız [220 V standart şarj cihazı](/urun/epropulsion-spirit-1-0-plus-standart-batarya-sarj-cihazi-sacst14) boş bataryayı yaklaşık 8,5 saatte doldurur. 530 Wh harcadığınız günün sabahında batarya hazırdır."
+  },
+  {
+   "t": "p",
+   "x": "Demirde geceliyorsanız iş değişir. [12 V şarj cihazı](/urun/epropulsion-spirit-1-0-plus-batarya-sarj-cihazi-12volt-sac12v21) en çok 70 W çeker. 530 Wh'yi yerine koymak kayıpları saymadan 7,5 saat sürer ve servis aküsünden yaklaşık 44 Ah alır. Bu miktar birçok teknede bir günlük elektrik bütçesine yakındır. [Güneş paneliniz](/urun/osculati-esnek-gunes-paneli-maksimum-guc-wp-180-1436376) yoksa ya da motoru zaten çalıştırmıyorsanız bu yükü baştan hesaba katın."
+  },
+  {
+   "t": "h2",
+   "x": "Aynı gün benzinli motorla"
+  },
+  {
+   "t": "p",
+   "x": "Dört zamanlı küçük motorlarda tam gaz tüketimi için kaba kural, her beygir başına saatte 0,3 litredir. 2,5 beygirlik bir motor buna göre tam gazda saatte 0,8 litre dolayında yakar. Yarım gazda tüketim belirgin biçimde düşer."
+  },
+  {
+   "t": "p",
+   "x": "[Tohatsu MFS2.5C](/urun/tohatsu-mfs2-5c-2-5-hp-distan-takma-deniz-motoru-4-zamanli-kisa-uzun-saft-secenekli-ipli-yekeli) 1 litrelik, [Honda BF 2.3](/urun/honda-bf-2-3-dh-schu-2-3-hp-distan-takma-deniz-motoru-4-zamanli-kisa-saft-ipli-yekeli) 1,5 litrelik dahili depoyla gelir. Yani 9 kilometrelik gün, bir ya da iki küçük dolum demektir. Menzil sorunu yoktur. Buna karşılık teknede benzin taşır, dalgada huniyle dolum yapar ve sezon sonunda karbüratörü düşünürsünüz."
+  },
+  {
+   "t": "h2",
+   "x": "Elle taşıyacaksanız kiloya bakın"
+  },
+  {
+   "t": "p",
+   "x": "Motoru her akşam aynadan söküp güverteye alan biri için beygirden önce kilo gelir."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Tek seferde kaldıracağınız ağırlık",
+   "sutunlar": [
+    "Motor",
+    "Güç",
+    "Kaldırılan parça",
+    "Yakıt ya da enerji"
+   ],
+   "satirlar": [
+    [
+     "Spirit 1.0 Plus",
+     "1 kW",
+     "Motor 10,6 kg, batarya 8,7 kg, ayrı ayrı",
+     "1.276 Wh batarya"
+    ],
+    [
+     "Honda BF 2.3",
+     "2,3 hp",
+     "13,5 kg, kuru",
+     "1,5 L dahili depo"
+    ],
+    [
+     "Tohatsu MFS2.5C",
+     "2,5 hp",
+     "18,4 kg, en hafif sürüm",
+     "1 L dahili depo"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Elektrikli motorun toplamı 19,3 kg ile en hafif değildir, ama iki parçaya bölünür. Dalgalı havada merdivenden uzatırken bu fark hissedilir. Motoru ve bataryayı arabaya kadar taşıyorsanız serinin [taşıma çantası](/urun/epropulsion-spirit-motor-ve-batarya-cantasi-saccanta24) ıslak parçaları toparlar."
+  },
+  {
+   "t": "h2",
+   "x": "Hangi durumda hangisi?"
+  },
+  {
+   "t": "h3",
+   "x": "Elektrikli daha mantıklı"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Günlük yolunuz 10 km'nin altında ve akşamları prize erişiyorsunuz.",
+    "Botu çocuklar ya da konuklar da kullanıyor. İp çekmek yok, azami güç sınırlanabiliyor.",
+    "Koyda gürültü ve yakıt kokusu istemiyorsunuz."
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "Benzinli daha mantıklı"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Priz günlerce yok ve servis aküsünün boş kapasitesi sınırlı.",
+    "Bot sık sık akıntıya karşı uzun yol yapıyor.",
+    "Dört kişiyi ve malzemeyi hızlı taşımak, botu kaymaya kaldırmak istiyorsunuz. Bunun için [benzinli motorlarda](/kategori/deniz-motoru/benzinli) daha yüksek güçlere bakmak gerekir."
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "Kararsız kalanlar için kısa sınama"
+  },
+  {
+   "t": "p",
+   "x": "Bir hafta boyunca botla her çıkışınızı deftere yazın: kaç metre, kaç kişi, rüzgâr var mıydı? Haftanın en uzun günü elektrikli motorun yarım gazdaki payına sığıyorsa sessiz seçenek size yeter. Yalnız bir gün taşıyorsa hızınızı o gün için kısabilirsiniz. Üç gün ve fazlası taşıyorsa benzinliye ya da daha büyük bataryaya bakın."
+  },
+  {
+   "t": "h2",
+   "x": "Sipariş vermeden son iki ölçü"
+  },
+  {
+   "t": "p",
+   "x": "Aynanın üst kenarından gövde altına kadar olan yüksekliği ölçün. Spirit 1.0 Plus'ta üretici 40-50 cm ayna için kısa, 30-40 cm için ekstra kısa şaftı gösterir. Benzinli motorlarda ise kısa şaft yaklaşık 38 cm aynaya göredir, iki listeyi birbirine karıştırmayın."
+  },
+  {
+   "t": "p",
+   "x": "İkinci ölçü botun plakasındaki azami motor gücüdür. Hesap ne söylerse söylesin o sınır aşılmaz. Modelin ayrıntılı değerlerini [epropulsionmotor.com](https://epropulsionmotor.com/urun/spirit-1-plus) sayfasında, diğer seçenekleri [elektrikli motorlar](/kategori/deniz-motoru/elektrikli) bölümünde bulabilirsiniz."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "SACSpiritK08",
+    "TOHATSU-MFS2.5C",
+    "HONDA-BF2.3DHSCHU",
+    "SAC12v21"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "1 kW elektrikli motor kaç beygire denk gelir?",
+   "c": "Birim çevirisiyle 1 kW yaklaşık 1,36 beygirdir. Üretici, düşük hızdaki itişi nedeniyle Spirit 1.0 Plus'ı 3 beygirlik benzinli motorla eşleştirir. Bu eşleştirme yavaş seyir içindir, aynı son hız beklenmemelidir."
+  },
+  {
+   "s": "Batarya denizin ortasında biterse ne yapmalıyım?",
+   "c": "Botta her zaman kürek ve küçük bir çapa bulundurun. Bataryanın üçte biri kaldığında yolun neresinde olursanız olun dönüşe geçin."
+  },
+  {
+   "s": "Benzinli motorun fiyatını nasıl öğrenirim?",
+   "c": "Honda ve Tohatsu dıştan takma motorlar teklifle satılır. Ürün sayfasındaki düğmeden, WhatsApp'tan ya da telefonla güncel bilgi alabilirsiniz."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "ePropulsion Motor: Spirit 1.0 Plus",
+   "url": "https://epropulsionmotor.com/urun/spirit-1-plus"
+  },
+  {
+   "ad": "Boating Magazine: Calculating Boat Fuel Consumption",
+   "url": "https://www.boatingmag.com/story/how-to/calculating-boat-fuel-consumption/"
+  }
+ ]
+}

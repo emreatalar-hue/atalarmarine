@@ -1,0 +1,207 @@
+{
+ "slug": "kurek-sorfune-baslarken-ilk-cikis",
+ "baslik": "Kürek sörfüne başlarken: doğru tahta, kürek boyu, ilk çıkış",
+ "aciklama": "Kürek sörfünde taşıma payını hesaplayın, kürek boyunu ayarlayın ve rüzgârı okuyun. İlk çıkış için adımlar ve güvenlik listesi yazıda.",
+ "tarih": "2026-12-28T09:00:00+03:00",
+ "kategori": "tekne-su-sporu",
+ "ozet": "Tahtanın taşıma sınırı kilonuza değil, tahtanın üstündeki her şeye göredir. Doğru boy, doğru kürek ve kıyıya bakan bir rota ilk günü kurtarır.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "7450029"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Kürek sörfü dışarıdan yürüyüş kadar kolay görünür. İlk on dakikada sürekli düşüyorsanız sorun yalnız dengeniz olmayabilir: tahta size küçük gelmiştir, küreği ters tutuyorsunuzdur ya da rüzgâr sizi çoktan açığa itmeye başlamıştır. Üçü de suya girmeden çözülür."
+  },
+  {
+   "t": "h2",
+   "x": "Taşıma sınırını nasıl okumalı?"
+  },
+  {
+   "t": "p",
+   "x": "Kataloglardaki en yüksek yük, tahtanın hâlâ yüzdüğü değerdir, rahat kürek çektiğiniz değer değil. Sınıra yaklaştıkça gövde suya oturur, yavaşlar ve küçük dalgada bile sallanır. İyi bir alışkanlık, sınırın yüzde 80'ini hedef almaktır."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Örnek yük hesabı",
+   "sutunlar": [
+    "Tahtaya binen",
+    "Tek kişi",
+    "Yetişkin ve çocuk"
+   ],
+   "satirlar": [
+    [
+     "Kürekçi",
+     "78 kg",
+     "78 kg"
+    ],
+    [
+     "Çocuk",
+     "-",
+     "24 kg"
+    ],
+    [
+     "Yelek, su, çanta",
+     "6 kg",
+     "8 kg"
+    ],
+    [
+     "Toplam",
+     "84 kg",
+     "110 kg"
+    ],
+    [
+     "Gereken sınır (toplam / 0,8)",
+     "105 kg",
+     "138 kg"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "[X-Cape 290 cm şişme kürek sörfü](/urun/x-cape-sisme-kurek-sorfu-290-cm-cm-7450029) en çok 125 kg taşır, tek kişilik örneğe uyar. Çocukla birlikte çıkacak yetişkin için 145 kg sınırlı [330 cm model](/urun/x-cape-sisme-kurek-sorfu-330-cm-cm-7450033) daha doğru seçimdir. İkisi arasındaki ağırlık farkı yalnız 1 kilodur, taşırken fark etmezsiniz."
+  },
+  {
+   "t": "h2",
+   "x": "Şişme mi, sert mi?"
+  },
+  {
+   "t": "p",
+   "x": "Şişme tahta sönünce sırt çantasına girer, tekneye ve apartman dolabına uyar. İskeleye çarptığında çatlamaz. Buna karşılık her çıkışta pompalamak gerekir ve düşük basınçta ortası çöker."
+  },
+  {
+   "t": "p",
+   "x": "Sert tahta suda daha keskin kayar, havası inmez. Ama araç üstü taşıyıcı ve uzun bir duvar ister. [Connelly Classic 12](/urun/connelly-kurek-sorfu-model-classic-12-7485212) 366 × 79 cm ölçüsüyle bu gruptadır, uzun gövdesi düz rotada enerjiyi daha iyi kullanır. Teknede yer varsa ve hep aynı koydan çıkıyorsanız sert tahta, taşıyarak geziyorsanız şişme tahta işinizi görür."
+  },
+  {
+   "t": "h2",
+   "x": "Kürek boyu: bileğinize bakın"
+  },
+  {
+   "t": "p",
+   "x": "Küreği yanınıza dik koyun, kolunuzu yukarı uzatın. Tutamak bileğinize denk geliyorsa başlangıç boyu doğrudur. Fazla uzun kürek omzu, fazla kısa olan beli yorar. İki kişi paylaşacaksa [ayarlanabilir kürek](/urun/connelly-2-parcali-ayarlanabilir-karbon-kurek-7485250) gerekir. Kilidi her ayardan sonra elinizle çevirerek deneyin."
+  },
+  {
+   "t": "p",
+   "x": "Palanın açısı en sık karıştırılan ayrıntıdır. Pala öne, tahtanın burnuna doğru eğik durmalıdır. Ters tutarsanız kürek suyu kaldırır ve sizi aşağı bastırır."
+  },
+  {
+   "t": "h2",
+   "x": "Rüzgâr, dalgadan daha tehlikelidir"
+  },
+  {
+   "t": "p",
+   "x": "Karadan denize esen rüzgârda kıyıdaki su çarşaf gibidir, tam da bu yüzden kandırır. Ayakta duran insan yelken gibi çalışır. Saatte 2 km sürüklenme bile 20 dakikada sizi 650 metreden fazla açığa taşır. Dönüşte aynı rüzgâra karşı kürek çekmeniz gerekir."
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Rüzgâr karadan esiyorsa çıkmayın. Şişme oyuncaklar için de aynı kural geçerlidir.",
+    "Kıyıya paralel gezin ve önce rüzgâra karşı gidin. Yorulunca rüzgâr sizi geri getirsin.",
+    "Ayakta zorlanıyorsanız diz çökün. Yere yaklaştıkça rüzgâr yükü azalır.",
+    "Çok sertleştiyse yüzüstü yatıp ellerinizle kulaç atın, küreği göğsünüzün altına alın. Tahtayı bırakmayın, sizi su üstünde tutan en büyük parça odur."
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "Üzerinizde ne olmalı?"
+  },
+  {
+   "t": "p",
+   "x": "Bedeninize oturan bir [yüzdürme yardımcısı](/urun/osculati-aqua-sailor-yuzdurme-yardimcisi-beden-m-l-7436223) giyin. Tahtaya geri çıkmayı da kolaylaştırır. Yüzmesi zayıf olanlar ve çocuklar için tam bir [can yeleği](/kategori/tekne-guvenlik/can-yelegi) düşünün, çocuğu boyunu aşan suya sokmayın."
+  },
+  {
+   "t": "p",
+   "x": "Tahtayı size bağlayan kordon denizde ayak bileğine takılabilir. Nehir ağzı ve akıntılı suda ise bir dala takılıp sizi suyun altında tutabilir. Orada belden, tek hamlede açılan tipi kullanın."
+  },
+  {
+   "t": "p",
+   "x": "Telefonu tahtadaki çantaya değil, su geçirmez kılıf içinde üzerinize koyun. Tahta sizden uzaklaşırsa telefon da gider. Türkiye'de acil çağrı numarası 112'dir."
+  },
+  {
+   "t": "h2",
+   "x": "İlk çıkış, adım adım"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Sabah, rüzgâr çıkmadan önce, yüzülen ama kalabalık olmayan sakin bir koy seçin.",
+    "Birine nereye gittiğinizi ve dönüş saatinizi söyleyin. İlk gün yalnız çıkmayın.",
+    "Tahtayı kılavuzda yazan basınca getirin, fini takın, kordonu bağlayın.",
+    "Diz boyu suda tahtaya diz üstü çıkın. Ağırlık merkezi tutamağın hizasında olsun.",
+    "Birkaç metre diz üstünde kürek çekip dönmeyi deneyin.",
+    "Önce bir ayağı, sonra ötekini dizlerin yerine koyup kalkın. Ayaklar omuz genişliğinde, dizler hafif bükük.",
+    "Ayaklarınıza değil ufka bakın. Küreği suya tamamen batırıp ayak hizanızda çıkarın.",
+    "Bilerek düşün. Tahtadan uzağa, yana düşmeyi ve sırt tutamağından geri çıkmayı sığ suda çalışın."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "İlk gün yarım saat yeterlidir. Ertesi gün baldırlarınız neden kısa tuttuğunuzu anlatır."
+  },
+  {
+   "t": "h2",
+   "x": "İkinci çıkışta neyi değiştirmeli?"
+  },
+  {
+   "t": "p",
+   "x": "İlk günden aklınızda kalan şikâyet, ayarı size söyler:"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Tahta sürekli bir yana dönüyor: Küreği gövdeye yakın ve dik çekin, her dört beş vuruşta taraf değiştirin.",
+    "Ayak tabanınız yandı: Parmaklarınızla tahtayı sıkıyorsunuz. Dizleri gevşetip ağırlığı topuğa dağıtın.",
+    "Omzunuz ağrıdı: Küreği 5 cm kısaltın ve kolunuzla değil gövdenizi çevirerek çekin.",
+    "Burun suya gömülüyor: Yarım adım geri gidin. Kıç gömülüyorsa öne gelin.",
+    "Tahta ortadan esniyor: Basınç eksiktir, kılavuzdaki değere tamamlayın."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Bir seferde yalnız birini değiştirin. İkisini birden oynarsanız hangisinin işe yaradığını bilemezsiniz."
+  },
+  {
+   "t": "p",
+   "x": "Bu ayarların hepsini kıyıya yakın, boyunuzu aşmayan suda yapın. Uzun rotayı üçüncü ya da dördüncü çıkışa bırakın."
+  },
+  {
+   "t": "h2",
+   "x": "Dönünce"
+  },
+  {
+   "t": "p",
+   "x": "Tatlı suyla yıkayın, gölgede kurutun. Güneşte bırakılacaksa biraz hava alın, ısınan hava basıncı yükseltir. Fini her seferinde sökün, yatarak saklanan tahtada tabanı iz yapar. Diğer tahtaları [kürek sörfü](/kategori/tekne-su-sporu/kurek-sorfu) sayfasında bulabilirsiniz."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "7450029",
+    "7450033",
+    "7485212",
+    "7485250"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Yüzme bilmeden kürek sörfü yapılır mı?",
+   "c": "Hayır. Düşmek bu sporun parçasıdır. Önce yüzmeyi öğrenin, sonra boyunuzu aşmayan suda ve gözetimle başlayın."
+  },
+  {
+   "s": "Tahtayı teknenin arkasına bağlayıp çekebilir miyim?",
+   "c": "Kürek sörfü çekilmek için üretilmez. Boş tahtayı bile yüksek hızda çekmek bağlantı halkasını koparabilir. Seyirde güverteye alın."
+  },
+  {
+   "s": "Çocuk için ayrı tahta gerekir mi?",
+   "c": "Kendi başına kürek çekecekse daha kısa kürek ve dar tahta işini kolaylaştırır. Sizinle binecekse taşıma sınırını birlikte hesaplayın."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "RNLI: Stand up paddle boarding safety",
+   "url": "https://rnli.org/safety/choose-your-activity/stand-up-paddle-boarding"
+  }
+ ]
+}

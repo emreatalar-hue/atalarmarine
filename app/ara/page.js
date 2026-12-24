@@ -1,13 +1,16 @@
+import '../kategori.css';
 import Vitrin from '@/components/Vitrin.js';
 import { nf } from '@/lib/ui-money.js';
-import { groupLabels, menuGroups } from '@/lib/catalog.js';
+import { groupLabels, menuGroups, attachSpecs } from '@/lib/catalog.js';
 import { searchPage, parseQuery } from '@/lib/search.js';
 import groups from '@/lib/sync/groups.js';
 import { headers } from 'next/headers';
 import { notFound } from 'next/navigation';
 import { clientIp } from '@/lib/ip.js';
 import { rateLimit } from '@/lib/security.js';
-import { parsePage, parseCatFilters, pageHref, pageWindow } from '@/lib/rows.js';
+import { parsePage, parseCatFilters, pageHref } from '@/lib/rows.js';
+import { brandLogos } from '@/lib/brand-logos.js';
+import { shipBySentence } from '@/lib/ship-date.js';
 
 export const dynamic = 'force-dynamic';
 const allLabels = Object.fromEntries(groups.map((g) => [g.slug, g.name]));
@@ -23,13 +26,14 @@ async function searchAllowed() {
 
 /** Arama adresi: ?q=…&sirala=…&fiyat=…&grup=…&stok=1&sayfa=N (tanımsız değerler varsayılana döner). */
 function readParams(sp) {
-  const f = parseCatFilters({ fiyat: sp.fiyat, sirala: sp.sirala, stok: sp.stok });
+  const f = parseCatFilters({ fiyat: sp.fiyat, sirala: sp.sirala, stok: sp.stok, gorunum: sp.gorunum });
   const grup = String(one(sp.grup) ?? '');
   return {
     q: String(one(sp.q) ?? '').replace(/\s+/g, ' ').trim().slice(0, 120),
     fiyat: f.fiyat,
     sirala: f.sirala,
     stok: Boolean(f.stok),
+    gorunum: f.gorunum,
     grup: Object.hasOwn(allLabels, grup) ? grup : '',
   };
 }
@@ -61,7 +65,8 @@ export default async function SearchPage({ searchParams }) {
   const res = ok ? await searchPage(text, { page, sirala: f.sirala, fiyat: f.fiyat, grup: f.grup, stok: f.stok }) : null;
   if (ok && !res) notFound(); // olmayan sayfa
   const total = res?.total || 0;
-  const filters = { q: text, fiyat: f.fiyat, sirala: f.sirala, grup: f.grup, stok: f.stok || undefined };
+  const filters = { q: text, fiyat: f.fiyat, sirala: f.sirala, grup: f.grup, stok: f.stok || undefined, gorunum: f.gorunum };
+  const rows = res ? await attachSpecs(res.rows).catch(() => res.rows) : [];
   const narrowed = f.grup || f.fiyat !== '0-0' || f.stok;
   const cats = ok && !total && !narrowed ? await menuGroups().catch(() => []) : [];
   const allCount = res ? res.groups.reduce((s, g) => s + g.n, 0) : 0;
@@ -98,21 +103,15 @@ export default async function SearchPage({ searchParams }) {
         </section>
       )}
       {res && (total > 0 || narrowed) && (
-        <Vitrin
-          rows={res.rows}
-          total={total}
-          stockCount={res.stockCount}
-          server={{ base, filters, searchLabel: 'Aramayı değiştir', searchPlaceholder: 'Ürün, marka ya da kod ara', qMax: 120 }}
-          labels={{ ...groupLabels, ...allLabels }} showGroups={false} mixedLabel="En ilgili" />
-      )}
-      {res && res.pages > 1 && (
-        <nav className="pk-wrap pk-pager" aria-label="Sayfalar">
-          {res.page > 1 && <a href={pageHref(base, res.page - 1, filters)} rel="prev">‹ Önceki</a>}
-          {pageWindow(res.page, res.pages).map((p, i) => (p === null
-            ? <span key={`gap-${i}`} aria-hidden="true">…</span>
-            : <a key={p} href={pageHref(base, p, filters)} className={p === res.page ? 'is-on' : ''} aria-current={p === res.page ? 'page' : undefined} aria-label={`Sayfa ${p}`}>{p}</a>))}
-          {res.page < res.pages && <a href={pageHref(base, res.page + 1, filters)} rel="next">Sonraki ›</a>}
-        </nav>
+        <div className="kt kt-search">
+          <Vitrin
+            rows={rows}
+            total={total}
+            stockCount={res.stockCount}
+            server={{ base, filters, page: res.page, pages: res.pages, stickyQuery: true, searchLabel: 'Aramayı değiştir', searchPlaceholder: 'Ürün, marka ya da kod ara', qMax: 120 }}
+            logos={brandLogos()} shipBy={shipBySentence()?.date || ''}
+            labels={{ ...groupLabels, ...allLabels }} mixedLabel="En ilgili" />
+        </div>
       )}
     </>
   );

@@ -1,0 +1,83 @@
+import '../blog.css';
+import { headers } from 'next/headers';
+import { notFound } from 'next/navigation';
+import BlogCard from '@/components/BlogCard.js';
+import ProductTile from '@/components/ProductTile.js';
+import SafeImg from '@/components/SafeImg.js';
+import { StackTable } from '@/components/CategoryView.js';
+import { anchor, blogDate, inline, plain, postBySlug, readMinutes, relatedPosts } from '@/lib/blog.js';
+import { postImage, postProducts } from '@/lib/blog-data.js';
+import { categoryMeta } from '@/lib/catalog.js';
+import { faqLd } from '@/lib/category-content.js';
+import { SITE_NAME } from '@/lib/brand.js';
+import { nbspTL } from '@/lib/ui-money.js';
+
+export const dynamic = 'force-dynamic';
+
+export async function generateMetadata({ params }) {
+  const post = postBySlug((await params).slug);
+  if (!post) return { title: 'Yazı bulunamadı', robots: { index: false } };
+  return {
+    title: post.baslik,
+    description: post.aciklama,
+    alternates: { canonical: `/blog/${post.slug}` },
+    openGraph: { type: 'article', title: post.baslik, description: post.aciklama, publishedTime: post.tarih, url: `/blog/${post.slug}` },
+  };
+}
+
+const Rich = ({ x }) => inline(nbspTL(x)).map((p, i) => (p.href ? <a key={i} href={p.href} {...(p.href.startsWith('/') ? {} : { target: '_blank', rel: 'noopener' })}>{p.x}</a> : p.x));
+
+function Block({ b, products }) {
+  if (b.t === 'h2') return <h2 id={anchor(b.x)}>{plain(b.x)}</h2>;
+  if (b.t === 'h3') return <h3>{plain(b.x)}</h3>;
+  if (b.t === 'ul') return <ul>{b.x.map((t, i) => <li key={i}><Rich x={t} /></li>)}</ul>;
+  if (b.t === 'ol') return <ol>{b.x.map((t, i) => <li key={i}><Rich x={t} /></li>)}</ol>;
+  if (b.t === 'tablo') return <div className="bl-table">{b.baslik && <p className="bl-cap">{plain(b.baslik)}</p>}<StackTable head={b.sutunlar.map(plain)} rows={b.satirlar.map((r) => r.map((c, i) => <Rich key={i} x={String(c)} />))} caption={plain(b.baslik || '')} /></div>;
+  if (b.t === 'urunler') {
+    const list = (b.sku || []).map((s) => products.get(s)).filter((p) => p?.inStock);
+    return list.length ? <ul className="am-tiles is-four bl-prods">{list.slice(0, 4).map((p) => <ProductTile key={p.id} p={p} />)}</ul> : null;
+  }
+  return <p><Rich x={b.x} /></p>;
+}
+
+export default async function BlogPost({ params }) {
+  const post = postBySlug((await params).slug);
+  if (!post) notFound();
+  const related = relatedPosts(post);
+  const [products, category] = await Promise.all([postProducts([post, ...related]), categoryMeta(post.kategori).catch(() => null)]);
+  const names = Object.fromEntries(await Promise.all(related.map(async (p) => [p.kategori, (await categoryMeta(p.kategori).catch(() => null))?.name])));
+  const img = postImage(post, products);
+  const toc = post.govde.filter((b) => b.t === 'h2');
+  const nonce = (await headers()).get('x-nonce') || undefined;
+  const base = (process.env.APP_URL || 'https://atalarmarine.com').replace(/\/+$/, '');
+  const org = { '@type': 'Organization', name: SITE_NAME, url: `${base}/`, logo: `${base}/logo.png` };
+  const ld = [
+    { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: post.baslik, description: post.aciklama, datePublished: post.tarih, dateModified: post.guncelleme || post.tarih, inLanguage: 'tr', mainEntityOfPage: `${base}/blog/${post.slug}`, author: org, publisher: org, ...(img ? { image: new URL(img.src, `${base}/`).href } : {}) },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Ana sayfa', '/'], ['Blog', '/blog'], [post.baslik, `/blog/${post.slug}`]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${base}${u}` })) },
+    ...(post.sss?.length ? [faqLd(post.sss)] : []),
+  ].filter(Boolean);
+  return (
+    <article className="bl">
+      <script type="application/ld+json" suppressHydrationWarning nonce={nonce} dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, '\\u003c') }} />
+      <header className="bl-head"><div className="pk-wrap bl-head-in">
+        <div>
+          <nav className="pk-crumbs" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/blog">Blog</a>{category && <> / <a href={`/kategori/${category.slug}`}>{category.name}</a></>}</nav>
+          <h1>{post.baslik}</h1>
+          <p>{post.ozet}</p>
+          <p className="bl-meta"><time dateTime={post.tarih}>{blogDate(post.tarih)}</time> · {readMinutes(post)} dakika okuma</p>
+        </div>
+        {img && <div className={`bl-hero ${img.product ? 'is-product' : ''}`}>{img.product ? <SafeImg src={img.src} alt="" width="720" height="480" widths={[400, 800]} sizes="(max-width: 760px) 92vw, 460px" /> : <img src={img.src} alt="" width="720" height="480" />}</div>}
+      </div></header>
+      <div className="pk-wrap bl-body">
+        {toc.length > 2 && <nav className="bl-toc" aria-labelledby="bl-ic"><h2 id="bl-ic">İçindekiler</h2><ol>{toc.map((b, i) => <li key={i}><a href={`#${anchor(b.x)}`}>{plain(b.x)}</a></li>)}</ol></nav>}
+        <div className="bl-text">
+          {post.govde.map((b, i) => <Block key={i} b={b} products={products} />)}
+          {post.sss?.length > 0 && <section className="am-faq"><h2 id="sorular">Sık sorulan sorular</h2><div>{post.sss.map((x, i) => <details key={i}><summary>{x.s}</summary><p><Rich x={x.c} /></p></details>)}</div></section>}
+          {post.kaynaklar?.length > 0 && <section className="bl-src"><h2>Kaynaklar</h2><ul>{post.kaynaklar.map((k) => <li key={k.url}><a href={k.url} target="_blank" rel="noopener nofollow">{k.ad}</a></li>)}</ul></section>}
+          {category && <p><a className="am-btn" href={`/kategori/${category.slug}`}>{category.name} ürünlerini görün</a></p>}
+        </div>
+      </div>
+      {related.length > 0 && <section className="pk-wrap bl-rel"><h2>Bunlar da ilginizi çekebilir</h2><ul className="bl-list">{related.map((p) => <BlogCard key={p.slug} post={p} img={postImage(p, products)} category={names[p.kategori]} h="h3" />)}</ul></section>}
+    </article>
+  );
+}

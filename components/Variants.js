@@ -21,6 +21,9 @@ export function VariantPick({ opts }) {
   );
 }
 
+// Kısa değerde sayı ile birim ayrı satıra düşmez ("25 mm").
+const unit = (v) => (v.length <= 12 ? v.replace(/(\d) (?=\S+$)/, '$1\u00a0') : v);
+
 function Table({ keys, rows }) {
   return (
     <table className="am-var">
@@ -29,7 +32,7 @@ function Table({ keys, rows }) {
       <tbody>
         {rows.map((r) => (
           <tr key={r.slug} className={r.on ? 'is-on' : ''}>
-            {r.cells.map((c, i) => <td key={keys[i]} className={`am-var-a${c ? '' : ' is-bos'}`} data-l={attrLabel(keys[i])}>{c || 'Belirtilmemiş'}</td>)}
+            {r.cells.map((c, i) => <td key={keys[i]} className={`am-var-a${c ? '' : ' is-bos'}`} data-l={attrLabel(keys[i])}>{c ? unit(c) : 'Belirtilmemiş'}</td>)}
             <td className="am-var-a" data-l="Kod">{r.code}</td>
             <td className="am-var-f">{r.price > 0 ? priceText(r.price) : 'Bize sorun'}</td>
             <td className="am-var-s"><span className={`pk-stock ${r.inStock ? 'is-in' : 'is-out'}`}>{r.inStock ? 'Stokta' : 'Stokta yok'}</span></td>
@@ -46,15 +49,17 @@ export function VariantTable({ opts }) {
   const { keys, rows } = opts;
   const rest = rows.slice(SHOWN);
   return (
-    <section className="pk-wrap am-psec" id="secenekler">
-      <h2>Diğer ölçü ve seçenekler</h2>
-      <Table keys={keys} rows={rows.slice(0, SHOWN)} />
-      {rest.length > 0 && (
-        <details className="am-var-more" open={rest.some((r) => r.on) || undefined}>
-          <summary className="am-btn is-line">Diğer {rest.length} seçenek</summary>
-          <Table keys={keys} rows={rest} />
-        </details>
-      )}
+    <section className="ur-bolge" id="secenekler" aria-labelledby="secenek-baslik">
+      <h2 id="secenek-baslik">Diğer ölçü ve seçenekler</h2>
+      <div className="ur-kutu ur-cesit">
+        <Table keys={keys} rows={rows.slice(0, SHOWN)} />
+        {rest.length > 0 && (
+          <details className="am-var-more ur-ac" open={rest.some((r) => r.on) || undefined}>
+            <summary className="am-btn is-line">Diğer {rest.length} seçenek</summary>
+            <Table keys={keys} rows={rest} />
+          </details>
+        )}
+      </div>
     </section>
   );
 }

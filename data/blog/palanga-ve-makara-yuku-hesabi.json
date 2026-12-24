@@ -1,0 +1,222 @@
+{
+ "slug": "palanga-ve-makara-yuku-hesabi",
+ "baslik": "Palanga hesabı: makaraya binen gerçek yük nasıl bulunur?",
+ "aciklama": "4:1 palanga gerçekten yükü dörtte bire indirir mi? Sürtünme, dönüş açısı ve çalışma yüküyle doğru makarayı seçmek için iki kısa tablo.",
+ "tarih": "2026-12-27T17:00:00+03:00",
+ "kategori": "tekne-yelken",
+ "ozet": "Halatta 150 kg varken makarada 300 kg olabilir. Dönüş açısını ve sürtünmeyi hesaba katınca doğru makara kendiliğinden belirir.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "6970148"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Iskotayı değiştirdiniz, eski makaranın yerine \"aynı boyda\" bir yenisini taktınız ve ilk sert havada mapası açıldı. Halat sağlamdı, yelken sağlamdı. Hesaba katılmayan şey, makaranın halattan daha fazla yük taşımasıydı."
+  },
+  {
+   "t": "h2",
+   "x": "Yükü bölen, yukarı giden halat sayısıdır"
+  },
+  {
+   "t": "p",
+   "x": "Palangada kazancı makara adedi değil, hareketli takımı çeken halat kolu sayısı belirler. Bumbaya bağlı hareketli makaradan dört kol çıkıyorsa oran 4:1'dir. Sabit noktadaki makara yalnız yön değiştirir, yük azaltmaz."
+  },
+  {
+   "t": "p",
+   "x": "Bedeli boydur. 4:1 palangada bumbayı 1 metre içeri almak için 4 metre halat çekersiniz. Bumba ucunun gezdiği yol 2,5 metreyse palanga için 10 metre, üstüne elde kalacak ve bağlanacak 2-3 metre daha gerekir."
+  },
+  {
+   "t": "h2",
+   "x": "Sürtünme ne kadarını geri alır?"
+  },
+  {
+   "t": "p",
+   "x": "Halat her makaradan geçerken bir miktar çekiş kaybeder. Aşağıdaki tabloda 200 kiloluk yükü tutmak için gereken el kuvveti üç durum için hesaplandı. Yüzde 5 kayıp iyi durumda bilyalı, yüzde 10 kayıp ise burçlu ya da bakımsız makara için kabul edilen örnek değerlerdir."
+  },
+  {
+   "t": "tablo",
+   "baslik": "200 kg yük için halatın ucunda gereken çekiş",
+   "sutunlar": [
+    "Oran",
+    "Sürtünmesiz",
+    "Her makarada %5 kayıp",
+    "Her makarada %10 kayıp"
+   ],
+   "satirlar": [
+    [
+     "2:1",
+     "100 kg",
+     "103 kg",
+     "105 kg"
+    ],
+    [
+     "3:1",
+     "67 kg",
+     "70 kg",
+     "74 kg"
+    ],
+    [
+     "4:1",
+     "50 kg",
+     "54 kg",
+     "58 kg"
+    ],
+    [
+     "6:1",
+     "33 kg",
+     "38 kg",
+     "43 kg"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Oran büyüdükçe kayıp da birikir. Makara başına yüzde 15 kaybeden, tuzdan sertleşmiş 6:1 palanga aynı yükte 48 kilo ister. İyi bakılmış bilyalı 5:1 ise 44 kiloyla yetinir. Bir makara daha eklemeden önce var olanları tatlı suyla yıkayın."
+  },
+  {
+   "t": "p",
+   "x": "İkinci etki gevşetirken görülür. Sürtünme ıskotayı boşaltırken de çalışır, hafif havada bumba dışarı açılmaz. Hafif hava teknelerinde az kollu, akıcı palanga bu yüzden daha keyiflidir."
+  },
+  {
+   "t": "h2",
+   "x": "Dönüş açısı makaranın yükünü belirler"
+  },
+  {
+   "t": "p",
+   "x": "Halat makarada yön değiştirdiğinde iki kol birden makarayı çeker. Açı büyüdükçe iki kuvvet aynı yöne bakar ve toplanır."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Halatta 150 kg varken makaraya binen yük",
+   "sutunlar": [
+    "Halatın saptığı açı",
+    "Çarpan",
+    "Makaradaki yük"
+   ],
+   "satirlar": [
+    [
+     "30°",
+     "0,52",
+     "78 kg"
+    ],
+    [
+     "60°",
+     "1,00",
+     "150 kg"
+    ],
+    [
+     "90°",
+     "1,41",
+     "212 kg"
+    ],
+    [
+     "120°",
+     "1,73",
+     "260 kg"
+    ],
+    [
+     "180°, geri dönüş",
+     "2,00",
+     "300 kg"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Direk dibinde mandarı kokpite çeviren makara yaklaşık 90 derece döndürür: halattaki yükün 1,4 katını taşır. Cenova ıskotasını geriden öne çeviren makarada bu oran 2'ye yaklaşır. Mapası, vidası ve altındaki güverte de aynı yükü çeker. Kopan parça çoğu zaman makara değil, küçük bir köprü vidasıdır."
+  },
+  {
+   "t": "h2",
+   "x": "Çalışma yükü ile kırılma yükü"
+  },
+  {
+   "t": "p",
+   "x": "Ürün sayfalarında iki değer görürsünüz. Kırılma yükü parçanın dağıldığı noktadır, çalışma yükü ise her gün güvenle bineceğiniz sınırdır. Örneğin [Ronstan RF 41821 yönlendirme makarasında](/urun/ronstan-yonlendirme-makaralari-6970818) kırılma 1.000 kg, çalışma 500 kg'dır. [Wichard D halkalı makarada](/urun/wichard-makara-d-halkali-6962418) bu değerler 1.500 ve 720 kg olarak verilir."
+  },
+  {
+   "t": "p",
+   "x": "Yalnız kırılma yükü yazıyorsa, bu iki örnekteki gibi yarısını üst sınır kabul edip mümkünse daha da altında kalın. [40 serisi bilyalı makara](/urun/ronstan-40-serisi-bilyali-makaralar-model-rf-40210-6970148) için 1.200 kg kırılma değeri böyle okunduğunda 600 kg çalışma demektir. Kesin rakamı üretici kataloğundan doğrulayın. Dalgada tramola atan yelkenin yarattığı ani yük, sakin havadaki ölçünün çok üzerine çıkar."
+  },
+  {
+   "t": "h2",
+   "x": "Örnek: geri dönüş makarası seçimi"
+  },
+  {
+   "t": "p",
+   "x": "Cenova ıskotasında ölçülen ya da hesaplanan çekiş 150 kg olsun. Iskota makarada 180 derece dönüyor."
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Makaradaki yük: 150 × 2 = 300 kg.",
+    "Sağanak payı için 1,5 ile çarpın: 450 kg.",
+    "Çalışma yükü 450 kg'dan büyük olan makarayı seçin. 500 kiloluk model uygundur, 250 kiloluk değildir.",
+    "Halat çapını kontrol edin. RF 41821 en çok 12 mm halat alır.",
+    "Bağlandığı mapanın ve vidaların da 450 kilodan fazlasını taşıdığını doğrulayın, arkasına plaka koyun."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Aynı çekişe [55 serisi Orbit makarada](/urun/ronstan-55-serisi-orbit-vitesli-makara-6970454) bakalım. Çalışma yükü 250 kg'dır, 180 derecelik dönüşte halattaki 125 kiloya karşılık gelir. Küçük teknenin balon ıskotasında rahat çalışır, büyük cenovada sınırı aşar. Aynı marka ve aynı görünüm, iki farklı iş demektir."
+  },
+  {
+   "t": "h2",
+   "x": "Tutan parça da zincirin halkası"
+  },
+  {
+   "t": "p",
+   "x": "Palangayı elde tutmamak için uca [cem kilit](/urun/ronstan-cem-kilit-model-rf-5010-6970306g-6970306g) konur. RF 5010 modelinin aralığı 3-12 mm halattır, kırılma yükü 360 kg'dır. 4:1 palanganın ucundaki 58 kilo için bol bol yeterlidir. Aynı kilidi 2:1 palanganın ucuna, 200 kiloluk mandara takarsanız dişleri kısa sürede yuvarlanır."
+  },
+  {
+   "t": "p",
+   "x": "Kilidin yüksekliği de önemlidir. Halat kilide düz ya da hafif yukarıdan gelmelidir. Yanlış açıda ya halat kendiliğinden çıkar ya da yük altındayken kurtarılamaz. Montajdan önce kilidi elinizle tutup halatı oturduğunuz yerden çekerek deneyin."
+  },
+  {
+   "t": "h2",
+   "x": "Güverte güvenliği"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Yük altındaki halatın dönüş açısının içinde durmayın. Makara koparsa halat o üçgenin içinden geçer.",
+    "Bilyalı makarayı yağlamayın. Yağ kumu tutar, deterjanlı tatlı suyla yıkayıp döndürmek yeterlidir.",
+    "Makaranın yanağında çizgi biçiminde aşınma varsa halat yana biniyordur. Bağlantıyı yükün yönüne dönebilecek hale getirin.",
+    "Yük altında kilidi açmadan önce halatı vince alın."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Defterinize teknedeki her makaranın yanına halat yükünü, açıyı ve çalışma yükünü yazın. Üç sütunluk bu liste, sezon başında hangi parçayı önce yenileyeceğinizi söyler. Diğer seriler [makara](/kategori/tekne-yelken/makara) sayfasında."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "6970148",
+    "6970818",
+    "6962418",
+    "6970454"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Halattaki gerçek yükü nasıl ölçerim?",
+   "c": "Küçük teknede ıskotanın ucuna geçici olarak bağlanan bir vinç terazisi yeterince iyi fikir verir. Büyük teknede üretici formülleri ya da armacı hesabı kullanın."
+  },
+  {
+   "s": "Vitesli palanga ne işe yarar?",
+   "c": "Halatın iki ucunu ayrı ayrı çekebildiğiniz düzendir. Hafif havada hızlı, sert havada daha yüksek oranla çalışırsınız. Halat boyu ve kilit sayısı artar."
+  },
+  {
+   "s": "Daha kalın halat makaranın yükünü azaltır mı?",
+   "c": "Hayır. Yük aynı kalır, kalın halat yuvada sıkışırsa sürtünme artar. Makaranın verdiği en büyük çapın bir boy altını tercih edin."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Harken: Block loading vs angle of deflection",
+   "url": "https://harken.brandbits.com/flipbooks/oagr/inc/html/page282.html"
+  }
+ ]
+}

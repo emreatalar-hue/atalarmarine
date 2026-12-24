@@ -74,7 +74,7 @@ export default function CookieConsent({ tracking = false }) {
   const consent = useConsent();
   const [mounted, setMounted] = useState(false);
   const [open, setOpen] = useState(false); // kullanıcı alt bilgideki bağlantıyla yeniden açtı
-  const [prefs, setPrefs] = useState(false); // "Tercihler" paneli
+  const [prefs, setPrefs] = useState(false); // "Ayarlar" paneli
   const [analytics, setAnalytics] = useState(false);
   const [marketing, setMarketing] = useState(false);
   const boxRef = useRef(null);
@@ -112,38 +112,27 @@ export default function CookieConsent({ tracking = false }) {
   };
 
   return (
+    // İnce şerit: tek cümle ve düğmeler. "Ayarlar" açılınca seçenekler aynı şeridin üstünde küçük satırlar olarak görünür.
     <section ref={boxRef} tabIndex={-1} className="pk-cc" role="region" aria-labelledby="pk-cc-title" onKeyDown={onKey}>
-      <h2 id="pk-cc-title" className="pk-cc-title">Çerez tercihleri</h2>
-      <p className="pk-cc-text">
-        Sitenin çalışması için zorunlu çerezler kullanılır. Analiz ve pazarlama çerezleri yalnız onay verirseniz açılır.{' '}
-        <a href="/cerez-politikasi">Çerez politikası</a>
-      </p>
+      <h2 id="pk-cc-title" className="pk-sr">Çerez tercihleri</h2>
       {prefs && (
-        <fieldset className="pk-cc-prefs">
-          <legend className="sr-only">Çerez kategorileri</legend>
-          <label className="pk-cc-opt">
-            <input type="checkbox" checked disabled />
-            <span><strong>Zorunlu çerezler</strong> Oturum, güvenlik ve çerez tercihiniz. Kapatılamaz.</span>
-          </label>
-          <label className="pk-cc-opt">
-            <input type="checkbox" checked={analytics} onChange={(e) => setAnalytics(e.target.checked)} />
-            <span><strong>Analiz çerezleri</strong> {tracking ? 'Ziyaret istatistikleri (Google Analytics). Yalnız onayınızla.' : 'Ziyaret istatistikleri. Şu an kullanılmıyor; ileride yalnız onayınızla.'}</span>
-          </label>
-          <label className="pk-cc-opt">
-            <input type="checkbox" checked={marketing} onChange={(e) => setMarketing(e.target.checked)} />
-            <span><strong>Pazarlama çerezleri</strong> {tracking ? 'Reklamlarımızın ölçümü (Google Ads dönüşüm ölçümü). Yalnız onayınızla.' : 'Reklam ölçümü. Şu an kullanılmıyor; ileride yalnız onayınızla.'}</span>
-          </label>
+        <fieldset className="pk-cc-prefs" id="pk-cc-prefs">
+          <legend className="pk-sr">Çerez kategorileri</legend>
+          <label><input type="checkbox" checked disabled /><span><strong>Zorunlu</strong> oturum ve güvenlik, kapatılamaz</span></label>
+          <label><input type="checkbox" checked={analytics} onChange={(e) => setAnalytics(e.target.checked)} /><span><strong>Analiz</strong> {tracking ? 'ziyaret istatistikleri (Google Analytics)' : 'ziyaret istatistikleri, şu an kullanılmıyor'}</span></label>
+          <label><input type="checkbox" checked={marketing} onChange={(e) => setMarketing(e.target.checked)} /><span><strong>Pazarlama</strong> {tracking ? 'reklam ölçümü (Google Ads)' : 'reklam ölçümü, şu an kullanılmıyor'}</span></label>
         </fieldset>
       )}
+      <p className="pk-cc-text">Zorunlu <a href="/cerez-politikasi" aria-label="çerezler (çerez politikası)">çerezler</a> kullanılır; analiz ve pazarlama yalnız onayınızla.</p>
       <div className="pk-cc-btns">
         {prefs ? (
-          <button type="button" className="pk-cc-btn" onClick={() => decide({ analytics, marketing })}>Seçimi kaydet</button>
+          <button type="button" className="pk-cc-btn is-text" onClick={() => decide({ analytics, marketing })}>Seçimi kaydet</button>
         ) : (
-          <button type="button" className="pk-cc-btn" onClick={() => setPrefs(true)}>Tercihler</button>
+          <button type="button" className="pk-cc-btn is-text" aria-expanded="false" onClick={() => setPrefs(true)}>Ayarlar</button>
         )}
         {/* KVKK Çerez Rehberi: reddetmek kabul etmek kadar kolay olmalı; iki düğme aynı görünümdedir. */}
-        <button type="button" className="pk-cc-btn is-main" onClick={() => decide({ analytics: false, marketing: false })}>Reddet</button>
-        <button type="button" className="pk-cc-btn is-main" onClick={() => decide({ analytics: true, marketing: true })}>Kabul et</button>
+        <button type="button" className="pk-cc-btn" onClick={() => decide({ analytics: false, marketing: false })}>Reddet</button>
+        <button type="button" className="pk-cc-btn" onClick={() => decide({ analytics: true, marketing: true })}>Kabul et</button>
       </div>
     </section>
   );

@@ -6,11 +6,14 @@ Site adı **Atalar Marine**. "peşin kaça", "pesinkaca", "Zentra", tarım/bilgi
 ## Tasarım
 - Ana tasarım **Koy Günlüğü** (`tasarim/koy-gunlugu.html`, ekran görüntüsü alınıp izlenir). Tüm sayfalar bu dilden türer.
 - Logo `public/marka/logo.svg` (Righteous yazı tipi; "ATALAR" lacivert #0B2545, "MARINE" turuncu #E07A3F, üç nokta). Tüm site logoya ve yazı karakterine uyumlu olur: başlıklar Righteous, gövde okunaklı bir sans; lacivert + turuncu + açık mavi/beyaz.
-- Kategori sayfası yapısı agrieuro.com kategori sayfası gibi, ürün sayfası yapısı agrieuro.com ürün sayfası gibi (düzen örnek alınır; metin, görsel ve marka alınmaz).
+- Kategori ve ürün sayfası düzeni: `tasarim/AGRIEURO-DUZENI.md` (agrieuro.com düzeni; metin, görsel ve marka alınmaz). Bu düzen Emre'nin isteğidir, sadeleştirilmez.
+- Küçük kategori görselleri tek settir (`lib/kategori-gorsel.js`, public/ana/set-*): yeni kategoriye aynı dilde görsel üretilir.
+- Çerez şeridi çok küçük kalır (masaüstü ≤ 48 px).
 - 320–1920 px'te taşma, üst üste binme, okunmayan yazı olmaz. Dokunma hedefi ≥ 44 px, metin kontrastı ≥ 4,5. Gövde ≥ 16 px, yardımcı metin ≥ 14 px.
 
 ## Fiyat, stok, kaynak
-- Yalnız TL gösterilir, KDV dahil. Marintek: döviz fiyatı × 1,20 × TCMB efektif satış; indirim yok. sualtiscooter.com (Sublue, Suex, Asiwo, ePropulsion, Highfield): TL fiyat yukarı yuvarlanır (≥10.000 → …995, altı → …95).
+- Yalnız TL gösterilir, KDV dahil. Marintek: döviz fiyatı × 1,20 × TCMB efektif satış; indirim yok. Sublue, Suex, Asiwo, ePropulsion: fiyat, stok ve gösterilen kod magaza.atalarmakina.com'dan (`lib/magaza-kod.js`, `lib/sync/magaza.js`); orada karşılığı olmayanlar ve Highfield sualtiscooter.com'dan. İkisinde de TL fiyat yukarı yuvarlanır (≥10.000 → …995, altı → …95).
+- Sublue ürün sayfaları sublue.com.tr'ye, ePropulsion ürün sayfaları epropulsionmotor.com'a "ayrıntılı bilgi" bağlantısı verir (`lib/marka-bilgi.js`).
 - Dıştan takma motorlar (Honda, Yamaha, Tohatsu, Parsun, Suzuki) fiyatsızdır: "Fiyat teklifi al" + WhatsApp + telefon.
 - Fiyat ve stok her gün 15.30'da (İstanbul) denetlenir.
 - Kargo kuralı: birim fiyatı 1.500 TL ve üzeri ürünlerde ücretsiz; altında ürün başına 300 TL (lib/shipping.js; metinde sayılar oradan okunur).
@@ -22,6 +25,9 @@ Site adı **Atalar Marine**. "peşin kaça", "pesinkaca", "Zentra", tarım/bilgi
 - Tüm açıklamalar özgündür; tedarikçi metni kopyalanmaz. Kaynakta olmayan ölçü, güç, sertifika, garanti süresi uydurulmaz. Kategori metinlerinde karşılaştırma öne çıkar.
 - Uydurma yorum, puan, satış adedi, geri sayım ya da "son 3 ürün" baskısı yoktur.
 - Türkçe yazım: binlik nokta, ondalık virgül, sayı ile birim arasında boşluk. Uzun tire (—) kullanılmaz.
+
+## Blog
+- Her gün 3 yazı, 3 farklı kategoriden (`tasarim/BLOG-BICIMI.md`, `data/blog/`). Tarihi gelen yazı kendiliğinden görünür. Ürün / kategori adı geçince bağlantı verilir. Özgün içerik; kontrol ajanı onayı olmadan eklenmez.
 
 ## Çalışma
 - Her değişiklik bağımsız kontrol ajanından geçer; yayın yalnız onaydan sonra. Yayın dalı `main`; geliştirme dalı `magaza`.

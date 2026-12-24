@@ -8,7 +8,7 @@ import SafeImg from './SafeImg.js';
 // Sunucu çıktısında ilk fotoğraf ve tüm küçük resimler bulunur (arama motorları fotoğrafları görür). Harici kütüphane yok.
 
 const MAIN_WIDTHS = [400, 800, 1200];
-const MAIN_SIZES = '(max-width: 900px) calc(100vw - 58px), 640px';
+const MAIN_SIZES = '(max-width: 999px) calc(100vw - 58px), 760px';
 const SWIPE_PX = 40;
 const ZOOM = 2.5;
 const MAX_ZOOM = 4;
@@ -39,10 +39,12 @@ export default function Gallery({ images, name }) {
   // Seçili küçük resim şeritte görünür tutulur (sayfa kaydırılmadan).
   useEffect(() => {
     const strip = thumbs.current;
-    const el = strip?.children[idx];
+    const el = strip?.children[idx + 1]; // ilk kutu adet düğmesi
     if (!strip || !el) return;
     const left = el.offsetLeft - strip.offsetLeft;
+    const top = el.offsetTop - strip.offsetTop;
     if (left < strip.scrollLeft || left + el.offsetWidth > strip.scrollLeft + strip.clientWidth) strip.scrollTo({ left: left - 8, behavior: 'smooth' });
+    else if (top < strip.scrollTop || top + el.offsetHeight > strip.scrollTop + strip.clientHeight) strip.scrollTo({ top: top - 8, behavior: 'smooth' });
   }, [idx]);
 
   if (!n) return <div className="pk-gallery pk-gal-empty"><SafeImg src="" alt={name} width="800" height="600" /></div>;
@@ -75,7 +77,7 @@ export default function Gallery({ images, name }) {
   };
 
   return (
-    <div className="pk-gallery" role="region" aria-roledescription="fotoğraf galerisi" aria-label={`${name} fotoğrafları`} onKeyDown={onKeyDown}>
+    <div className={`pk-gallery ${n > 1 ? '' : 'is-tek'}`} role="region" aria-roledescription="fotoğraf galerisi" aria-label={`${name} fotoğrafları`} onKeyDown={onKeyDown}>
       <div className="pk-gal-stage" onPointerDown={onPointerDown} onPointerUp={onPointerUp} onPointerCancel={() => (swipe.current = null)}>
         <button type="button" className="pk-gal-open" onClick={openViewer} aria-label={`Fotoğrafı tam ekran aç: ${alt(idx)}`}>
           <SafeImg
@@ -102,6 +104,13 @@ export default function Gallery({ images, name }) {
       </div>
       {n > 1 && (
         <ul className="pk-gal-thumbs" ref={thumbs} aria-label="Fotoğraflar">
+          {/* İlk kutu fotoğraf adedini yazar, tam ekran görüntüleyiciyi açar. */}
+          <li>
+            <button type="button" className="ur-adet" onClick={openViewer} aria-label={`${n} fotoğrafı tam ekran açın`}>
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M3 5h18v14H3zM3 16l5-5 4 4 3-3 6 5M15.5 9.2a.6.6 0 1 0 0-.1" /></svg>
+              <strong>{n}</strong>fotoğraf
+            </button>
+          </li>
           {list.map((src, i) => (
             <li key={src}>
               <button type="button" className={`pk-gal-thumb ${i === idx ? 'is-on' : ''}`} aria-current={i === idx ? 'true' : undefined} aria-label={`Fotoğraf ${i + 1} / ${n}`} onClick={() => setIdx(i)}>

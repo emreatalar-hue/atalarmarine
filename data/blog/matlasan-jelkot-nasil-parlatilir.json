@@ -1,0 +1,228 @@
+{
+ "slug": "matlasan-jelkot-nasil-parlatilir",
+ "baslik": "Matlaşan jelkot nasıl parlatılır? Adım adım pasta ve cila",
+ "aciklama": "Tebeşirlenen jelkotu test edin, doğru pastayı seçin, bölge bölge parlatıp cilayla koruyun. Malzeme listesi, süre planı ve sık hatalar yazıda.",
+ "tarih": "2026-12-26T09:00:00+03:00",
+ "kategori": "tekne-boya-bakim",
+ "ozet": "Elinizde beyaz toz bırakan borda boya istemiyor olabilir. Yirmi dakikalık bir deneme, işin pastayla mı yoksa zımparayla mı çözüleceğini gösterir.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "6543262"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Elinizi bordada gezdirin. Avucunuz beyaza dönüyorsa jelkotun en üst katı güneş ve tuzla bozulmuş, tebeşir gibi ufalanıyor demektir. Alttaki malzeme çoğu zaman sağlamdır. Yapacağınız iş renk eklemek değil, ölü katı ince ince alıp sağlam yüzeyi açığa çıkarmaktır."
+  },
+  {
+   "t": "p",
+   "x": "Tekne karadayken kış bu iş için iyi bir zamandır: güneş yüzeyi ısıtmaz, acele yoktur. Yalnız jelkot kuru ve ılık olmalı, sıfıra yakın havada pasta ve cila düzgün çalışmaz."
+  },
+  {
+   "t": "h2",
+   "x": "Önce deneme karesi yapın"
+  },
+  {
+   "t": "p",
+   "x": "Göze batmayan bir yerde 30 × 30 cm'lik alanı bantla ayırın. Yıkayın, kurutun, sonra sırayla deneyin:"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Yalnız ince pasta ya da parlatıcı sürüp ovun. Yüzey parladıysa bütün tekne için bu yeter.",
+    "Parlamadıysa ağır oksidasyon için üretilmiş pastayı deneyin.",
+    "O da yetmezse su zımparası gündeme gelir. Deneme karesinde ince kumla başlayın."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "En hafif yöntemle başlamanın nedeni basittir: jelkot sınırlı kalınlıktadır ve her aşındırma ondan bir parça götürür. İki yıl üst üste ağır pasta çekilen köşelerde alttaki cam elyaf görünmeye başlar."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Deneme karesindeki sonuca göre yol",
+   "sutunlar": [
+    "Ne gördünüz?",
+    "Başlangıç",
+    "Sonraki adım",
+    "Bitiş"
+   ],
+   "satirlar": [
+    [
+     "Su boncuklanıyor, hafif donuk",
+     "Yıkama",
+     "İnce parlatıcı",
+     "Cila"
+    ],
+    [
+     "Koyu bez beyazlanıyor",
+     "Yıkama",
+     "Ağır oksidasyon pastası, sonra ince parlatıcı",
+     "Cila"
+    ],
+    [
+     "Pasta sonrası hâlâ mat, çizikli",
+     "Yıkama",
+     "800 ve 1500 kum su zımparası, pasta, parlatıcı",
+     "Cila"
+    ],
+    [
+     "Örümcek ağı gibi çatlak, kabarcık",
+     "Durun",
+     "Önce onarım, uzmana gösterin",
+     "Onarımdan sonra karar"
+    ]
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "Malzeme listesi"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "[Tekne şampuanı](/urun/propgold-crystilium-tekne-sampuani-1-litre-6536166), yumuşak fırça ve bol tatlı su",
+    "[Ağır oksidasyon pastası](/urun/star-brite-pasta-model-agir-oksidasyon-icin-6543262) ya da serinin normal oksidasyon tipi",
+    "[Mavi maskeleme bandı](/urun/3m-scotchblue-2090-mavi-maskeleme-bandi-ebat-50mmx50m-6541820c), dikme, çıkartma ve conta kenarları için",
+    "Devri ayarlanabilen polisaj makinesi, yün ve sünger pedler",
+    "Mikrofiber bezler, en az on adet",
+    "[Marin cila](/urun/star-brite-marin-cila-6543801), son kat koruma için",
+    "Gözlük, eldiven, toz maskesi, kulaklık"
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Makineyi topraklı ve kaçak akım korumalı prizden besleyin. Islak zeminde, su birikintisinin üzerinde kablo bırakmayın. İskelede yüzerken değil, karada çalışın."
+  },
+  {
+   "t": "h2",
+   "x": "Adım adım"
+  },
+  {
+   "t": "h3",
+   "x": "Yıkama"
+  },
+  {
+   "t": "p",
+   "x": "Tuzu ve kumu alın. Pasta altında kalan tek kum tanesi bordaya uzun bir yay çizer. Şampuanı etiketteki oranda seyreltin, köpüğü kurumadan durulayın."
+  },
+  {
+   "t": "h3",
+   "x": "Bantlama"
+  },
+  {
+   "t": "p",
+   "x": "Kauçuk fitillerin, krom parçaların, tekne adının ve kaymaz güvertenin kenarını kapatın. Pasta kaymaz desenin içine girerse çıkarması saatler alır. Kaymaz yüzeye ayrıca cila sürmeyin, ıslakken buz gibi olur."
+  },
+  {
+   "t": "h3",
+   "x": "Pasta"
+  },
+  {
+   "t": "p",
+   "x": "Pastayı kuru yüzeye değil, pede birkaç nokta halinde koyun. Makineyi yüzeye değdirdikten sonra çalıştırın, yoksa etraf beneklenir. Kabaca 50 × 50 cm'lik karelerle, her geçişte öncekinin yarısını kapatarak ilerleyin. Üretici talimatlarında yün pedle sık görülen aralık 1.200-2.000 devir/dakikadır."
+  },
+  {
+   "t": "p",
+   "x": "Makineyi durdurmayın, bastırmayın. Elinizin tersiyle yüzeyi yoklayın, sıcaksa başka kareye geçin. Kenar ve köşelerde jelkot daha incedir, oraları elle yapın."
+  },
+  {
+   "t": "h3",
+   "x": "Kontrol"
+  },
+  {
+   "t": "p",
+   "x": "Kareyi temiz bezle silin ve yandan ışık tutun. Dalgalı hareler görüyorsanız sünger ped ve ince parlatıcıyla bir tur daha gerekir. Bütün bordayı bitirmeden ilk iki kareyi gün ışığında kontrol edin."
+  },
+  {
+   "t": "h3",
+   "x": "Cila"
+  },
+  {
+   "t": "p",
+   "x": "Pasta parlatır, korumaz. Kalıntıyı yıkayıp kuruttuktan sonra marin cilayı ince kat sürün. Tek seferde 60 × 60 cm'lik alandan fazlasına geçmeyin ve ürünün etiketindeki silme zamanına uyun. İkinci kat, ilk katta atladığınız yerleri kapatır."
+  },
+  {
+   "t": "h2",
+   "x": "Ne kadar sürer?"
+  },
+  {
+   "t": "p",
+   "x": "6 metrelik bir teknenin iki bordası, 90 cm yükseklikle yaklaşık 11 metrekaredir. 60 × 60 cm'lik karelerle 30 parça eder. Her kareye pasta için 6, cila için 4 dakika ayırırsanız yalnız bu iki iş beş saat tutar. Yıkama ve bantlamayla birlikte hafta sonunu ayırın. Yorulunca makine tek noktada durur, jelkot da orada yanar."
+  },
+  {
+   "t": "h2",
+   "x": "İşi bozan üç alışkanlık"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Güneşte çalışmak. Pasta ısınan yüzeyde kuruyup topaklanır. Bordanın gölgede kalan yanından başlayın, güneş döndükçe yer değiştirin.",
+    "Kirli pedle devam etmek. Ped doldukça kesmez, yüzeyi ısıtır. Her iki üç karede bir ped fırçasıyla temizleyin. Pasta için kullandığınız pedi cilada kullanmayın.",
+    "Tekne adının üstünden geçmek. Çıkartmanın altındaki jelkot güneş görmediği için daha koyu kalmıştır. Yazıyı sökmeyi düşünüyorsanız bunu pastadan önce yapın, yoksa eski adın gölgesi ortaya çıkar."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Her kareden sonra bezi çevirin, tozlu yüzle ikinci kez silmeyin. Yere düşen bezi yıkamadan yeniden kullanmayın."
+  },
+  {
+   "t": "h2",
+   "x": "Su zımparası gerekirse"
+  },
+  {
+   "t": "p",
+   "x": "800 kumla başlayıp 1500'e geçmek, derin matlıkta kullanılan bir sıradır. [Su zımparasını](/kategori/tekne-boya-bakim/zimparalar) ıslak tutun ve dümdüz bastıran bir takozla çalışın. 400 gibi kaba kum onarım yüzeyi içindir, sağlam bordada derin çizik bırakır. Zımpara tozunu solumayın, akan suyu toplayın. Karinadaki zehirli boyaya bu yöntemle hiç dokunmayın, onun sökümü ayrı önlem ister."
+  },
+  {
+   "t": "h2",
+   "x": "Parlaklığı geri kaybetmemek"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Her çıkıştan sonra tatlı suyla durulayın. Kuruyan tuz silerken yüzeyi çizer.",
+    "Bulaşık deterjanı kullanmayın, cilayı da söker.",
+    "Su artık boncuklanmıyorsa cilayı yenileyin. Takvim değil, damla karar versin.",
+    "Bordayı [usturmaçanın](/kategori/tekne-guverte/usturmaca-ve-ekipmani) sürttüğü yerde ayda bir silin, siyah iz oturmadan çıkar."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Bir sonraki bahar pastaya hiç ihtiyaç duymamanız işin doğru yapıldığını gösterir. Diğer yüzeyler için [temizlik ve bakım kimyasalları](/kategori/tekne-boya-bakim/temizlik-bakim-kimyasallari) bölümüne bakabilirsiniz."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "6543262",
+    "6543801",
+    "6536166",
+    "6541820C"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Otomobil pastası jelkotta kullanılır mı?",
+   "c": "Jelkot otomobil verniğinden daha kalın ve daha serttir. Araç ürünleri genellikle yavaş kalır, bazıları da dolgu içerdiği için parlaklık birkaç yıkamada gider. Jelkot için üretilmiş ürün seçin."
+  },
+  {
+   "s": "Koyu renkli bordada ne değişir?",
+   "c": "Koyu yüzey daha çok ısınır ve hareleri daha açık gösterir. Gölgede çalışın, son turda ince parlatıcı ve sünger ped kullanın."
+  },
+  {
+   "s": "Boyanmış bordaya pasta yapılır mı?",
+   "c": "İki bileşenli boya filmi jelkottan çok daha incedir. Boya üreticisinin izin verdiği ürün dışında aşındırıcı pasta kullanmayın."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "3M: Gelcoat finishing, heavy oxidation removal",
+   "url": "https://multimedia.3m.com/mws/media/1896732O/marine-sop-gelcoat-finishing-heavy-oxidation-removal-60-4405-0026-6.pdf"
+  },
+  {
+   "ad": "Yachting Magazine: How to restore gelcoat on a boat",
+   "url": "https://www.yachtingmagazine.com/story/how-to/how-to-restore-gelcoat-on-a-boat/"
+  }
+ ]
+}

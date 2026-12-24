@@ -1,7 +1,8 @@
 import { notFound } from 'next/navigation';
+import '../../../kategori.css';
 import CategoryView from '@/components/CategoryView.js';
 import { headers } from 'next/headers';
-import { categoryPage, groupThumbs, hasStock, subgroupName } from '@/lib/catalog.js';
+import { categoryPage, groupThumbs, departmentOf, hasStock, subgroupName } from '@/lib/catalog.js';
 import { categoryContent } from '@/lib/category-content.js';
 import { categoryDescription, categoryCrumbLd } from '@/lib/seo.js';
 import groups from '@/lib/sync/groups.js';
@@ -39,13 +40,13 @@ export default async function SubCategoryPage({ params, searchParams }) {
   const page = parsePage(sp.sayfa);
   const data = page && SLUG.test(slug) && SLUG.test(alt) ? await categoryPage(slug, alt, page, parseCatFilters(sp)) : null;
   if (!data) notFound();
-  const thumbs = await groupThumbs(slug).catch(() => ({}));
+  const [thumbs, dept] = await Promise.all([groupThumbs(slug).catch(() => ({})), departmentOf(slug).catch(() => null)]);
   const nonce = (await headers()).get('x-nonce') || undefined;
   const crumbLd = categoryCrumbLd(process.env.APP_URL || 'https://atalarmarine.com', data.category, data.sub);
   return (
     <>
       <script type="application/ld+json" suppressHydrationWarning nonce={nonce} dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd).replace(/</g, '\\u003c') }} />
-      <CategoryView data={data} content={categoryContent(slug)} thumbs={thumbs} />
+      <CategoryView data={data} content={categoryContent(slug)} thumbs={thumbs} dept={dept} />
     </>
   );
 }

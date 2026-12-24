@@ -1,0 +1,189 @@
+{
+ "slug": "sisen-can-yelegi-kontrolu",
+ "baslik": "Şişen can yeleği evde nasıl kontrol edilir? 7 adım",
+ "aciklama": "Tüpü tartmaktan 24 saat şişik bekletmeye, şişen can yeleğini sezon öncesi 7 adımda kontrol edin. Aile için doğru yelek tablosu da yazıda.",
+ "tarih": "2026-12-24T17:00:00+03:00",
+ "kategori": "tekne-guvenlik",
+ "ozet": "Dolapta temiz görünen bir yelek suda şişmeyebilir. Mutfak terazisi ve bir gece bekleme süresiyle çoğu sorunu evde yakalayabilirsiniz.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "2236402"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Köpüklü yelek yanlışlarınızı affeder, şişen yelek affetmez. İnce ve rahattır, bu yüzden daha çok giyilir. Ama içinde gaz tüpü, tetik düzeni ve ince bir hava haznesi vardır. Üçünden biri çalışmazsa sırtınızdaki şey şık bir kayıştan ibarettir."
+  },
+  {
+   "t": "p",
+   "x": "Kışın teknenin işi azken yelekleri eve getirin. Aşağıdaki kontrol yelek başına on beş dakika sürer, bir gece de beklemesi gerekir."
+  },
+  {
+   "t": "h2",
+   "x": "Neye ihtiyacınız var?"
+  },
+  {
+   "t": "p",
+   "x": "Gram gösteren bir mutfak terazisi, kuru bir oda, not kâğıdı ve yeleğin kendi kılavuzu yeter. Kılavuz kaybolduysa marka ve model etiketinden üreticinin sitesinde bulun. Her modelin tüpü ve tetiği farklıdır, burada yazanlar kılavuzun yerine geçmez."
+  },
+  {
+   "t": "h2",
+   "x": "7 adımda kontrol"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Dış yüz. Dikişleri, tokaları, fermuarı ve kayışları elleyerek gezin. Tüpe sürtünen kumaşta aşınma arayın.",
+    "Tüpü sökün. Saat yönünün tersine çevirip çıkarın. Ağzındaki metal delinmişse tüp boştur, yenilenir.",
+    "Tüpü tartın. Üzerinde en düşük brüt ağırlık yazar. Terazideki değer bunun 2 gramdan fazla altındaysa tüpü kullanmayın. Yazıyı okuyamıyorsanız da değiştirin.",
+    "Pasa bakın. Gövdesi paslı tüp hem kendisi zayıflar hem de hazneyi zımpara gibi aşındırır.",
+    "Tetik parçası. Otomatik modelde suyla eriyen ya da basınçla açılan parçanın tarihine ve göstergesine bakın. Tarihi geçtiyse yenileyin.",
+    "Ağızla şişirin. Tüp sökülüyken yeleği ağız borusundan sertleşene kadar şişirin ve sıcaklığı değişmeyen kuru bir yerde 24 saat bırakın. Ertesi gün yumuşadıysa servise verin, evde yama yapmayın.",
+    "Toplayın. Havayı yalnız boru kapağıyla boşaltın. Tüpü elle sıkıca takın, çekme kolunu dışarıda bırakarak kılavuzdaki sırayla katlayın."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Tüp titreşimle gevşeyebilir. Sezon içinde ayda bir elinizle sıkılığını yoklayın. İngiliz deniz kurtarma kuruluşu RNLI ayrıca yılda bir yetkili servis bakımı önerir. Ev kontrolü servisin yerini tutmaz, iki servis arasındaki boşluğu kapatır."
+  },
+  {
+   "t": "h2",
+   "x": "Parça alırken etikete bakın"
+  },
+  {
+   "t": "p",
+   "x": "[CO2 tüpü](/urun/osculati-sisme-can-yelegi-icin-co2-tup-2236412) gram değeri ve diş ölçüsüyle, [tekrar kullanım kiti](/urun/osculati-otomatik-sisme-can-yelegi-icin-tekrar-kullanim-kiti-2236414) yeleğin tetik modeliyle eşleşmelidir. \"Aynı markanın tüpü\" demek yetmez. 24 gramlık tüp yerine 33 gramlık takmak yeleği daha güvenli yapmaz, hazneye zarar verebilir."
+  },
+  {
+   "t": "p",
+   "x": "Teknede her yelek tipi için bir yedek takım bulundurun. Yelek bir kez şiştiğinde yolculuğun geri kalanında onsuz kalmazsınız."
+  },
+  {
+   "t": "h2",
+   "x": "Kime hangi yelek?"
+  },
+  {
+   "t": "p",
+   "x": "Şişen yelek herkes için doğru cevap değildir. Tüplü model şişene kadar kaldırma sağlamaz. Kullanan kişi korktuğunda ya da soğuk suya düştüğünde kolu çekebilmelidir. Küçük çocukta ve yüzme bilmeyen konukta köpüklü yelek bu yüzden daha güvenlidir."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Bir aile teknesi için örnek dağılım",
+   "sutunlar": [
+    "Kişi",
+    "Uygun tip",
+    "Mağazadaki örnek",
+    "Etiketteki ağırlık aralığı"
+   ],
+   "satirlar": [
+    [
+     "İlkokul çağında çocuk, kıyı seyri",
+     "Köpüklü, 100 N",
+     "EN ISO 12402-4 genç modeli",
+     "15-40 kg"
+    ],
+    [
+     "Çocuk, daha açık su",
+     "Köpüklü, 190 N",
+     "IMO MSC.200(80) genç modeli",
+     "16-43 kg"
+    ],
+    [
+     "Yetişkin konuk",
+     "Köpüklü, 150 N",
+     "EN ISO 12402-3 yetişkin modeli",
+     "40 kg üzeri"
+    ],
+    [
+     "Deneyimli mürettebat",
+     "Şişen",
+     "Manuel şişen yelek",
+     "Etiketine bakın"
+    ],
+    [
+     "Kürek ve su sporu yapan yüzücü",
+     "Yüzdürme yardımcısı",
+     "Aqua Sailor M/L",
+     "60 kg üzeri"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Tablodaki [100 N çocuk yeleği](/urun/osculati-can-yelegi-en-iso-12402-4-100n-model-genc-15-ile-40-kg-arasi-2236453) ile [150 N yetişkin yeleği](/urun/osculati-can-yelegi-en-iso-12402-3-150n-model-yetiskin-40-kg-2236462) farklı kilo ve sular içindir, birbirinin yerine geçmez. Son satırdaki [yüzdürme yardımcısı](/urun/osculati-aqua-sailor-yuzdurme-yardimcisi-beden-m-l-7436223) can yeleği sayılmaz, bilinci kapalı kişiyi çevirmek için tasarlanmamıştır."
+  },
+  {
+   "t": "p",
+   "x": "Çocuk için \"seneye de giyer\" diye büyük beden almayın. Büyük yelek yukarı kayar, ağız ve burun suyun altında kalabilir. Etiketteki kilo ve göğüs ölçüsü ile çocuğun bugünkü ölçüsü tutmalıdır."
+  },
+  {
+   "t": "h2",
+   "x": "Kasık kayışı neden pazarlık konusu değil?"
+  },
+  {
+   "t": "p",
+   "x": "Suya düşen kişiyi yelek yukarı iter, vücut aşağı çeker. Kayış yoksa yelek omuzlardan kulaklara doğru kayar. Kayışı rahat hareket edecek kadar bol ama olabildiğince kısa bağlayın, suya girmeden önce sıkın. Sallanan uç bırakmayın, güvertede bir yere takılır."
+  },
+  {
+   "t": "p",
+   "x": "Bunu denemenin en iyi yolu, yazın sakin ve sığ suda yelekle bir kez suya girmektir. Çocuklar da yeleğin onları nasıl çevirdiğini korkmadan öğrenir. [Şişen yeleği](/urun/osculati-sisme-can-yelegi-model-manuel-aktivasyon-2236402) böyle deneyecekseniz yedek takımınız hazır olsun, çünkü tüp tek kullanımlıktır."
+  },
+  {
+   "t": "h2",
+   "x": "Yelek kullanıldıktan sonra"
+  },
+  {
+   "t": "p",
+   "x": "Suda şişmiş bir yelek işini yapmıştır ama artık boş bir kılıftır. Aynı gün şunları yapın: havasını boru kapağıyla alın, tatlı suyla yıkayın, tamamen kurutun. Sonra tüpü ve tetik parçasını birlikte yenileyin. Yalnız tüpü değiştirmek yetmez, erimiş tetik parçası yeni tüpü takar takmaz delebilir."
+  },
+  {
+   "t": "p",
+   "x": "Kurma işlemini kılavuzdaki resme bakarak yapamıyorsanız yeleği servise bırakın. Yanlış katlanan yelek açılırken fermuarda takılabilir. O sırada herkesin yedek bir köpüklü yeleği olmalıdır."
+  },
+  {
+   "t": "p",
+   "x": "Kontrol sonucunu yeleğin üstünde taşımak işinizi kolaylaştırır. İç yüzdeki etikete kontrol tarihini, tüpün tarttığınız ağırlığını ve tetiğin son kullanma tarihini silinmez kalemle yazın. Bir yıl sonra terazideki sayıyı karşılaştıracak bir başlangıcınız olur."
+  },
+  {
+   "t": "h2",
+   "x": "Saklama"
+  },
+  {
+   "t": "p",
+   "x": "Tuzlu yeleği tatlı suyla durulayın, askıda kurutun. Tüpün üstüne ağırlık koymayın. Yelekleri teknede, ambarın dibinde değil, düşmeden önce ulaşılacak yerde tutun. Gece seyri yapıyorsanız her yeleğe [ışık](/urun/osculati-can-yelegi-isigi-2236923) ekleyin, karanlıkta baş sudan yalnız bir karış yukarıdadır. Diğer sınıfları [can yeleği](/kategori/tekne-guvenlik/can-yelegi) sayfasında karşılaştırabilirsiniz."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "2236402",
+    "2236412",
+    "2236414",
+    "2236462"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Otomatik yelek yağmurda şişer mi?",
+   "c": "Suyla eriyen parçalı modeller yoğun serpinti ya da uzun süre ıslak saklama yüzünden açılabilir. Bu yüzden kuru yerde asılı tutun ve ıslak dolaba kapatmayın."
+  },
+  {
+   "s": "Kontrol için yeleği tüple şişirmem gerekir mi?",
+   "c": "Hayır. Hava kaçağını ağız borusuyla şişirerek ararsınız. Tüp tek kullanımlıktır, delindikten sonra yenisi takılmalıdır."
+  },
+  {
+   "s": "Teknede kaç yelek bulunmalı?",
+   "c": "Teknedeki herkese, bedenine uygun birer yelek düşmelidir. Zorunlu donanımın güncel listesi için bağlı olduğunuz liman başkanlığına danışın."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "RNLI: Guide to Lifejackets and Buoyancy Aids",
+   "url": "https://supporttool.rnli.org/-/media/rnli/downloads/rnli-guide-to-lifejackets-and-buoyancy-aids.pdf"
+  },
+  {
+   "ad": "MAST: How to self-check your inflatable life jacket",
+   "url": "https://media.mast.tas.gov.au/uploads/2020/06/How-to-self-check-your-inflatable-life-jacket.pdf"
+  }
+ ]
+}

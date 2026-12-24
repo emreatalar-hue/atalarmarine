@@ -1,0 +1,198 @@
+{
+ "slug": "sintine-pompasi-kac-litre-olmali",
+ "baslik": "Sintine pompası kaç litre basmalı? Delik hesabıyla cevap",
+ "aciklama": "25 mm'lik bir delikten dakikada kaç litre su girer, sintine pompanız ve akünüz buna ne kadar dayanır? Tablo, örnek hesap ve kova testi yazıda.",
+ "tarih": "2026-12-25T13:00:00+03:00",
+ "kategori": "tekne-sintine",
+ "ozet": "Kopan bir hortumun saldığı suyu hesaplayınca pompanın görevi netleşir: tekneyi kurtarmak değil, size deliği kapatacak zamanı kazandırmak.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "1636514"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Pompa kutusundaki sayı büyük görünür: saatte 1.500 galon. Peki teknenin su hattı altındaki bir hortumu çıkarsa içeri ne kadar su dolar? İki sayıyı yan yana koyunca pompadan ne bekleyebileceğiniz ortaya çıkar."
+  },
+  {
+   "t": "h2",
+   "x": "Delikten giren su"
+  },
+  {
+   "t": "p",
+   "x": "Su hattının altındaki bir delikten giren miktar iki şeye bağlıdır: deliğin alanı ve yüzeye olan derinliği. Çap iki katına çıkınca akış dört katına çıkar. Aşağıdaki değerler fizikteki serbest akış formülüyle, kayıplar yok sayılarak bulundu. Gerçekte kenar kayıpları akışı düşürür, biz planı kötü duruma göre yapıyoruz."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Su hattı altındaki delikten dakikada giren su, üst sınır",
+   "sutunlar": [
+    "Delik çapı",
+    "30 cm derinde",
+    "60 cm derinde",
+    "1 m derinde"
+   ],
+   "satirlar": [
+    [
+     "13 mm",
+     "19 L",
+     "27 L",
+     "35 L"
+    ],
+    [
+     "25 mm",
+     "71 L",
+     "101 L",
+     "130 L"
+    ],
+    [
+     "38 mm",
+     "165 L",
+     "234 L",
+     "301 L"
+    ],
+    [
+     "50 mm",
+     "286 L",
+     "404 L",
+     "522 L"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "13 mm bir musluk hortumu, 38 mm ise birçok teknede tuvalet ya da kokpit gideri çıkışıdır. Tabloyu teknenizdeki en büyük su altı bağlantısıyla okuyun."
+  },
+  {
+   "t": "h2",
+   "x": "Pompanın gerçekten bastığı"
+  },
+  {
+   "t": "p",
+   "x": "Amerikan galonunu 3,785 ile çarpıp 60'a bölerseniz dakikadaki litreyi bulursunuz. 500 galon/saat yaklaşık 32, 800 galon/saat 50, 1.500 galon/saat 95 litre/dakika eder. [Attwood Tsunami T800](/urun/attwood-tsunami-sintine-pompalari-1613808) bu listenin ortasındaki sınıftandır."
+  },
+  {
+   "t": "p",
+   "x": "Bu değerler yüksüz ve dolu voltajla ölçülür. Su yukarı çıkarken, dirsek dönerken ve kablo gerilim kaybederken debi düşer. [Osculati Europump II](/urun/osculati-europump-ii-sintine-pompasi-calisma-voltaji-12v-kapasite-1500-gl-saat-1636514) 1.500 galonluk modelinde üretici en fazla 3,1 m basma yüksekliği verir. Bu yükseklikte akış artık sıfıra iner, yani 1,5 metreye basan bir hatta kutudaki değeri bekleyemezsiniz."
+  },
+  {
+   "t": "p",
+   "x": "Şimdi iki tabloyu birleştirin. 60 cm derinde kopan 25 mm hortum dakikada 101 litre alır. Tek başına 800 galonluk pompa bunun yarısını bile zor atar. Büyük pompa bile ancak kâğıt üzerinde başa baş kalır."
+  },
+  {
+   "t": "h2",
+   "x": "Öyleyse pompa ne işe yarar?"
+  },
+  {
+   "t": "p",
+   "x": "İki işi vardır. İlki gündelik: yağmur, salmastra damlası, duş kaçağı. Bunun için küçük bir [otomatik pompa](/kategori/tekne-sintine/elektrikli-sintine-pompasi) bile yeterlidir. İkincisi acil: deliği bulup kapatana kadar suyu yavaşlatmak."
+  },
+  {
+   "t": "p",
+   "x": "Örnek: sintinede güverteye kadar 1.000 litrelik boşluk olsun. Delikten 101 L/dk giriyor. Pompa yoksa 10 dakikanız var. Gerçekte 60 L/dk basan bir pompa varsa net giriş 41 litreye iner ve süre 24 dakikaya çıkar. Tıkaç bulmak, vanayı kapatmak ve yardım çağırmak için kazanılan 14 dakika, pompanın asıl değeridir."
+  },
+  {
+   "t": "p",
+   "x": "Cruising World yazarının önerisi, tekne boyunun her 10 fitine (yaklaşık 3 m) saatte 1.000 galon kapasite ve bunun birden çok pompaya bölünmesidir. 9 metrelik tekne için iki adet 1.500 galonluk pompa bu ölçüye denk gelir."
+  },
+  {
+   "t": "h2",
+   "x": "Akü ne kadar dayanır?"
+  },
+  {
+   "t": "p",
+   "x": "Teknede kimse yokken suyu atan pompa, aküyü de boşaltır. 100 Ah kurşun asit akünün yarısını kullanılabilir sayalım:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "50 Ah kullanılabilir kapasiteyle kesintisiz çalışma",
+   "sutunlar": [
+    "Pompa",
+    "Çektiği akım",
+    "Süre"
+   ],
+   "satirlar": [
+    [
+     "Attwood Tsunami T800, 800 galon/saat",
+     "3 A",
+     "Yaklaşık 16,5 saat"
+    ],
+    [
+     "Europump II, 1.500 galon/saat",
+     "8 A",
+     "Yaklaşık 6 saat"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Hafta sonu gidip pazartesi dönülen bir teknede sürekli damlayan bir sızıntı pompayı değil aküyü bitirir, sonra tekneyi doldurur. Küçük pompanın dipte, büyük pompanın ve alarmın biraz yukarıda durması bu nedenle iyi bir düzendir. Gündelik suyu [Tsunami T800](/urun/attwood-tsunami-sintine-pompalari-1613808) gibi az çeken pompa atar, büyük olan yalnız gerektiğinde uyanır."
+  },
+  {
+   "t": "h2",
+   "x": "Kova testi: kendi debinizi ölçün"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Sintineyi temizleyin, süzgeci çıkarıp yıkayın.",
+    "Tahliye çıkışının altına 10 litrelik kova tutun.",
+    "Sintineye hortumla su verin, pompa tam akışa geçince kronometreyi başlatın.",
+    "Kova dolunca süreyi yazın. 600'ü saniyeye bölün, sonuç dakikadaki litredir. 12 saniyede dolduysa 50 L/dk.",
+    "Testi bir kez motor kapalıyken yapın. Voltaj düştüğünde debinin nasıl azaldığını görürsünüz."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Ölçüm kutudaki değerin yarısının altındaysa önce hortuma ve kabloya bakın. Dar hortum, uzun hat, oksitli bağlantı ya da saç dolu süzgeç, yeni pompadan çok daha ucuza düzelir."
+  },
+  {
+   "t": "h2",
+   "x": "Alarm, pompadan önce gelir"
+  },
+  {
+   "t": "p",
+   "x": "Pompa sessizce çalışır ve siz su aldığınızı saatler sonra fark edersiniz. [Sintine alarmı](/urun/rule-sintine-alarmi-model-33ala-1620033) otomatik pompanın seviyesinin biraz üstüne kurulursa anlamı nettir: pompa yetişmiyor. [Flatörü](/urun/rule-superswitch-flator-1620037) her ay elle kaldırın, kolunun önünde kablo kalmasın."
+  },
+  {
+   "t": "p",
+   "x": "Alarmı kurduktan sonra bir kez gerçekten çaldırın. Motor çalışırken dümenden duyuluyor mu? Duyulmuyorsa sesli uyarının yanına ışık ekleyin. Tekne bağlıyken çalan alarmı kimin duyacağını da düşünün: marina ofisine ve yan tekneye telefon numaranızı bırakmak, en ucuz uzaktan izleme yöntemidir. Yeni konan pompanın ilk haftasında sintineyi her gün gözle kontrol edin."
+  },
+  {
+   "t": "p",
+   "x": "Aküsüz kaldığınızda son çare koldur. Sabit bir [el pompası](/kategori/tekne-sintine/manuel-sintine-pompasi) dümenden ulaşılabilecek yerde olsun. Her su altı bağlantının yanına da ona uyan ahşap ya da köpük tapa bağlayın. 25 milimetrelik deliği kapatan bir tapa, hiçbir pompanın yapamadığını yapar."
+  },
+  {
+   "t": "p",
+   "x": "Motor altındaki yağlı suyu denize basmadığınızdan emin olun. Yağlı sintinede otomatik pompayı kapatıp suyu atık kabul noktasına vermek doğru yoldur."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "1636514",
+    "1613808",
+    "1620037",
+    "1620033"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "İki pompayı aynı çıkışa bağlayabilir miyim?",
+   "c": "Bağlamayın. Biri çalışırken suyu ötekinin üzerinden geri itebilir ve ikisinin de debisi düşer. Her pompanın kendi hortumu ve çıkışı olsun."
+  },
+  {
+   "s": "Pompaya ne kadar sigorta takmalıyım?",
+   "c": "Pompanın etiketinde ya da kılavuzunda yazan değeri kullanın. Daha büyük sigorta, sıkışan motorun ısınmasına ve yangına yol açabilir."
+  },
+  {
+   "s": "Su alırken ilk ne yapmalıyım?",
+   "c": "Herkese can yeleği giydirin, pompaları çalıştırın, su altı vanalarını kapatarak kaynağı arayın ve durum kötüleşmeden yardım çağırın."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Cruising World: Bilge pumps",
+   "url": "https://www.cruisingworld.com/?p=41304"
+  }
+ ]
+}

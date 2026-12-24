@@ -1,0 +1,212 @@
+{
+ "slug": "teknede-aku-kapasitesi-hesabi",
+ "baslik": "Teknede kaç Ah akü gerekir? İki günlük örnek hesap",
+ "aciklama": "Buzdolabı, aydınlatma ve hidroforun günlük tüketimini toplayın, akü kapasitesini ve güneş panelinin katkısını birkaç satırda hesaplayın.",
+ "tarih": "2026-12-25T17:00:00+03:00",
+ "kategori": "tekne-elektrik",
+ "ozet": "Akü seçimi tahminle değil, bir günlük tüketim listesiyle başlar. Örnek tabloyu kendi cihazlarınızla doldurmanız on dakika alır.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "1465110"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Demirdeki ikinci sabah buzdolabı susar, ekranlar kararır. Çoğu tekne sahibi o gün daha büyük akü almaya karar verir. Oysa sorun kapasitede de olabilir, şarjda da, gece açık unutulan küçük bir cihazda da. Hangisi olduğunu bir tüketim listesi söyler."
+  },
+  {
+   "t": "h2",
+   "x": "1. Bir günü watt saate çevirin"
+  },
+  {
+   "t": "p",
+   "x": "Her cihaz için iki bilgi gerekir: kaç watt çektiği ve günde kaç saat çalıştığı. İkisini çarpınca watt saat çıkar. Toplamı 12 volta bölünce de akünün dilindeki amper saat (Ah) değerine ulaşırsınız."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Örnek tekne, 12 V, demirde bir gün",
+   "sutunlar": [
+    "Cihaz",
+    "Güç",
+    "Günlük çalışma",
+    "Enerji",
+    "12 V'ta"
+   ],
+   "satirlar": [
+    [
+     "Buzdolabı kompresörü",
+     "45 W",
+     "12 saat",
+     "540 Wh",
+     "45 Ah"
+    ],
+    [
+     "LED kabin ışıkları",
+     "10 W",
+     "5 saat",
+     "50 Wh",
+     "4,2 Ah"
+    ],
+    [
+     "Hidrofor",
+     "60 W",
+     "0,5 saat",
+     "30 Wh",
+     "2,5 Ah"
+    ],
+    [
+     "Demir feneri, LED",
+     "3 W",
+     "10 saat",
+     "30 Wh",
+     "2,5 Ah"
+    ],
+    [
+     "Telefon ve tablet şarjı",
+     "20 W",
+     "4 saat",
+     "80 Wh",
+     "6,7 Ah"
+    ],
+    [
+     "Toplam",
+     "",
+     "",
+     "730 Wh",
+     "Yaklaşık 61 Ah"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Güç değerleri örnektir, kendi cihazlarınızın etiketini yazın. [Hidrofor](/kategori/tekne-tatli-su/hidrofor) çok akım çeker ama kısa çalışır, günlük payı bu yüzden küçüktür. [Buzdolabı](/kategori/tekne-kabin/buzdolabi) için 12 saat, kompresörün zamanın yaklaşık yarısında çalıştığı varsayımıdır. Ağustosta, kapağı sık açılan bir dolapta bu süre uzar."
+  },
+  {
+   "t": "p",
+   "x": "Tablo ilk bakışta bir şey daha anlatır: tüketimin dörtte üçü tek cihazdan gelir. Kabin ışığını kısmak size 1 Ah, dolabın yalıtımını ve havalandırmasını düzeltmek 10 Ah kazandırabilir."
+  },
+  {
+   "t": "h2",
+   "x": "2. Etikete güvenmeyin, ölçün"
+  },
+  {
+   "t": "p",
+   "x": "Etikette en yüksek değer yazar, cihaz çoğu zaman daha az çeker. [Pens multimetre](/urun/blue-sea-systems-pens-multimetre-1465110) kabloyu kesmeden akımı gösterir. Yalnız artı ya da yalnız eksi kabloyu çenenin içine alın, iki kabloyu birden alırsanız sıfır okursunuz."
+  },
+  {
+   "t": "p",
+   "x": "Bütün cihazları kapatıp ana eksi kablosundaki akıma da bakın. 0,3 amperlik gizli bir çekiş günde 7 Ah eder, iki haftada 100 Ah'yi geçer. Yedek anahtarı açık kalmış bir radyo ya da gaz dedektörü bu sonucu verebilir. Dedektörü kapatmayın, sadece hesaba yazın."
+  },
+  {
+   "t": "h2",
+   "x": "3. Kapasiteyi bulun"
+  },
+  {
+   "t": "p",
+   "x": "Örnek teknede iki gün motor çalıştırmadan kalmak isteniyor. Gereken enerji 2 × 61 = 122 Ah'dir. Ama akünün tamamı kullanılmaz:"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Kurşun asit, AGM ve jel akülerde anma kapasitesinin en çok yarısını kullanmak ömrü korur. Gereken değeri 2 ile çarpın: yaklaşık 245 Ah.",
+    "Lityum demir fosfat (LiFePO4) akülerde yüzde 80'e kadar düzenli kullanım olağandır. Gereken değeri 1,25 ile çarpın: yaklaşık 155 Ah."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Çarpma işleminden sonra bir üstteki standart kapasiteye yuvarlayın. Akü yaşlandıkça kapasitesini kaybeder, ilk yılın payı üçüncü yılda işe yarar."
+  },
+  {
+   "t": "p",
+   "x": "İnvertörle 220 V cihaz çalıştırıyorsanız kayıp için ek pay koyun. Küçük invertörlerde yüzde 15 iyi bir başlangıçtır."
+  },
+  {
+   "t": "h2",
+   "x": "4. Şarj tarafını aynı deftere yazın"
+  },
+  {
+   "t": "p",
+   "x": "Akü bir depodur, enerji üretmez. 61 Ah harcayan tekneye her gün en az bu kadarı, kayıplarla birlikte biraz fazlası dönmelidir."
+  },
+  {
+   "t": "p",
+   "x": "[180 Wp esnek güneş paneli](/urun/osculati-esnek-gunes-paneli-maksimum-guc-wp-180-1436376) yaz günü gölgesiz bir yüzeyde kabaca 4-5 saatlik tam güneşe denk ışık alır. Yatık duruş, ısınma ve regülatör kayıplarını düşünce günde 500 Wh dolayı, yani 40 Ah kadar beklemek gerçekçi bir plandır. Örnek teknede açık 61 yerine 21 Ah'ye iner. Aynı akü bu kez iki değil, altı güne yakın dayanır. Bumba gölgesi bu hesabı bozar, paneli gölgede kalmayacağı yere koyun."
+  },
+  {
+   "t": "p",
+   "x": "Marinada ise iş [redresöre](/urun/promariner-pronautic-redresor-model-12v-20a-1462120) düşer. 20 amperlik bir cihaz, 120 Ah açığı kâğıt üzerinde 6 saatte kapatır. Gerçekte son bölüm yavaşladığı için bütün geceyi ayırın. Şarj programı akü tipinizi desteklemelidir. Lityumda kurşun asit programı kullanmak hem aküye hem güvenliğe zarar verir."
+  },
+  {
+   "t": "h2",
+   "x": "5. Aküyü yerleştirirken güvenlik"
+  },
+  {
+   "t": "p",
+   "x": "Bir akü, kısa devrede kaynak makinesi kadar akım verebilir. Şunları atlamayın:"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Çalışırken yüzük, saat ve kolye çıkarın, saplı yalıtkan anahtar kullanın.",
+    "Sökerken önce eksi, takarken en son eksi kutbu bağlayın.",
+    "Kurşun asit akü şarjda patlayıcı hidrojen gazı çıkarabilir. Bölmesini havalandırın, yanında kıvılcım ve ateş bulundurmayın.",
+    "Aküyü [akü kutusuna](/urun/osculati-aku-kutusu-model-tek-aku-icin-1436401) koyup kayışla sabitleyin. Kutup başları metal eşyaya değmesin.",
+    "Ana artı kabloya, aküye olabildiğince yakın bir sigorta koyun.",
+    "Lityum akü alırken koruma devresi (BMS) bulunduğunu ve şarj kaynaklarınızla uyumunu satıcıdan yazılı isteyin."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Marş aküsünü servis aküsünden ayrı tutun. Buzdolabının motoru çalıştıracak enerjiyi yemesine izin vermeyin."
+  },
+  {
+   "t": "h2",
+   "x": "Yaygın üç yanılgı"
+  },
+  {
+   "t": "p",
+   "x": "\"Voltaj 12,6, akü sağlam.\" Yüksüz ölçülen voltaj doluluk hakkında fikir verir, kapasite hakkında vermez. Yük altında hızla düşen akü ömrünü tamamlamış olabilir."
+  },
+  {
+   "t": "p",
+   "x": "\"Eskisinin yanına yeni bir akü eklerim.\" Farklı yaş ve tipteki aküler paralel bağlandığında zayıf olan ötekini aşağı çeker. Grubu birlikte yenileyin."
+  },
+  {
+   "t": "p",
+   "x": "\"Panel var, hesap gereksiz.\" Üç bulutlu gün planı bozar. Kapasiteyi panelsiz bir güne göre denetleyin."
+  },
+  {
+   "t": "p",
+   "x": "Hesabınızdaki diğer parçaları [tekne elektriği](/kategori/tekne-elektrik) sayfasında, şarj cihazlarını [şarj ekipmanı ve invertör](/kategori/tekne-elektrik/sarj-ekipmani-invertor) bölümünde bulabilirsiniz. Ana kablo ve sigorta değişikliğini yetkin bir marin elektrikçiye kontrol ettirin."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "1465110",
+    "1436376",
+    "1462120",
+    "1436401"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "12 V yerine 24 V sistemde hesap değişir mi?",
+   "c": "Watt saat aynı kalır, amper saat yarıya iner. 730 Wh, 24 V'ta yaklaşık 30 Ah eder. İki 12 V akü seri bağlandığında voltaj artar, amper saat artmaz."
+  },
+  {
+   "s": "Aküyü tamamen boşaltırsam bozulur mu?",
+   "c": "Kurşun asit aküler derin boşalmadan kalıcı zarar görür ve boş beklerse sülfatlaşır. Boşaldıysa hemen tam şarj edin. Lityumda koruma devresi çıkışı keser, yine de boş bırakmayın."
+  },
+  {
+   "s": "Marş aküsünü servis için kullanabilir miyim?",
+   "c": "Kısa süreli yüksek akım için üretilmiştir, derin boşalmaya dayanmaz. Servis grubu için derin döngüye uygun akü seçin."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Victron Energy: RV battery bank size",
+   "url": "https://www.victronenergy.com/knowledge-articles/2026/9/12/rv-battery-bank-size"
+  }
+ ]
+}

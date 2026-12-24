@@ -1,0 +1,202 @@
+{
+ "slug": "portatif-yakit-tanki-kac-litre",
+ "baslik": "Portatif yakıt tankı kaç litre olmalı? Hesap ve güvenli dolum",
+ "aciklama": "Motorunuzun saatlik yakıtını beygirinden hesaplayın, üçte bir kuralıyla tank hacmini bulun. Güvenli dolum ve arıza sırası da yazıda.",
+ "tarih": "2026-12-28T17:00:00+03:00",
+ "kategori": "tekne-yakit-sistemi",
+ "ozet": "\"Bir depo yeter\" demeden önce motorun saatte ne yaktığını bilin. İki çarpma işlemi size doğru tankı ve yanınıza alacağınız yedeği söyler.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "1878156"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Yakıtı yolda biten tekneci genellikle aynı cümleyi kurar: \"Gidişte yarım depo harcamıştım.\" Rüzgâr dönmüş, yük artmış, dönüş aynı yakıtla bitmemiştir. Tank hacmini motorun yanındaki boşluğa göre değil, yolun hesabına göre seçerseniz bu cümleyi kurmazsınız."
+  },
+  {
+   "t": "h2",
+   "x": "Motor saatte kaç litre yakar?"
+  },
+  {
+   "t": "p",
+   "x": "Dört zamanlı benzinli motorlarda tam gaz tüketimi, beygir başına saatte yaklaşık 0,3 litredir. Hesap, beygir başına saatte yarım libre (227 g) benzin varsayımından gelir. Motorun yaşı, pervanesi ve yükü sonucu yüzde 10-20 oynatır."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Tam gazda yaklaşık benzin tüketimi",
+   "sutunlar": [
+    "Motor gücü",
+    "Saatte",
+    "2 saatte"
+   ],
+   "satirlar": [
+    [
+     "2,5 hp",
+     "0,8 L",
+     "1,6 L"
+    ],
+    [
+     "5 hp",
+     "1,6 L",
+     "3,1 L"
+    ],
+    [
+     "10 hp",
+     "3,1 L",
+     "6,2 L"
+    ],
+    [
+     "15 hp",
+     "4,7 L",
+     "9,3 L"
+    ],
+    [
+     "25 hp",
+     "7,8 L",
+     "15,5 L"
+    ],
+    [
+     "40 hp",
+     "12,4 L",
+     "24,8 L"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Seyir hızında tüketim bunun altına iner. Yine de planı tam gaza göre yapmak rüzgârlı dönüşü baştan hesaba katar. İki zamanlı eski motorlar daha çok yakar, onlar için kendi ölçümünüzü kullanın."
+  },
+  {
+   "t": "h2",
+   "x": "Üçte bir kuralı ile tank hacmi"
+  },
+  {
+   "t": "p",
+   "x": "Yaygın denizcilik kuralı yakıtı üçe böler: bir parça gidişe, bir parça dönüşe, bir parça beklenmedik duruma. Gidiş dönüş için gereken miktarı 1,5 ile çarpınca bu pay kendiliğinden eklenir."
+  },
+  {
+   "t": "p",
+   "x": "Örnek: 10 beygirlik motorla toplam iki saat seyir. Gereken yakıt 6,2 litre, payla birlikte 9,3 litre. Tank ağzına kadar doldurulmaz, genleşme için onda biri boş kalır. 9,3 litreyi 0,9'a bölünce en az 10,3 litrelik tank çıkar. [11,4 litrelik Moeller DingyMate](/urun/moeller-dingymate-kica-montaj-yakit-tanki-litre-11-4-1878156) bu işe yeter. Aynı yolu 15 beygirle yapan biri için hesap 15,5 litreyi bulur, serinin [22,7 litrelik modeli](/urun/moeller-dingymate-kica-montaj-yakit-tanki-litre-22-7-1878157) gerekir."
+  },
+  {
+   "t": "p",
+   "x": "Bir litre benzin yaklaşık 0,75 kg gelir. 22,7 litrelik tank doluyken 17 kiloyu aşar. Bunu kıçın bir köşesine koyarsanız bot yan yatar, ortaya yakın ve kayışla sabitleyin."
+  },
+  {
+   "t": "h2",
+   "x": "Yedek bidon ne zaman gerekir?"
+  },
+  {
+   "t": "p",
+   "x": "Yakıt satışı olmayan koylarda kalıyorsanız bir [taşıma bidonu](/kategori/tekne-yakit-sistemi/tasima-bidonu) alın. [5 litrelik bidon](/urun/osculati-yakit-bidonu-hacim-5-l-1836005) 10 beygirlik motora tam gazda bir buçuk saatten fazla yol verir. Büyük tek bidon yerine iki küçük bidon taşımak dalgada aktarmayı kolaylaştırır."
+  },
+  {
+   "t": "p",
+   "x": "Bidonu kapalı kamarada, dolapta ve güneş altında tutmayın. Isınan benzin basınç yapar, kapağı açtığınızda püskürebilir. Havadar, gölge ve sabit bir yer seçin."
+  },
+  {
+   "t": "h2",
+   "x": "Güvenli dolum sırası"
+  },
+  {
+   "t": "p",
+   "x": "Benzin buharı havadan ağırdır. Görünmeden dibe çöker ve küçük bir kıvılcımı bekler."
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Motoru, ocağı ve elektrikli cihazları kapatın. Sigara yok, yolcular dışarıda.",
+    "Portatif tankı tekneden çıkarıp yere koyun. Plastik zeminli araç kasasında doldurmayın, statik elektrik birikebilir.",
+    "Pompa tabancasını dolum ağzına değdirin ve değecek biçimde tutun.",
+    "Onda dokuzda durun, kapağı kapatın, dışını silin.",
+    "Tankı yerine koyup kayışını bağlayın.",
+    "Kapakları açıp havalandırın. Kapalı motor bölmesi varsa fanı en az 4 dakika çalıştırın.",
+    "Eğilip koklayın. Benzin kokusu varken marşa basmayın, kaynağını bulun."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Denizde bidondan aktarma yapmak zorundaysanız önce motorun soğumasını bekleyin. [Filtreli huni](/urun/flotool-mr-funnel-filtreli-huni-1879008) tortuyu ve suyu ayırır, dalgada iki elinizi serbest bırakacak bir düzen kurun."
+  },
+  {
+   "t": "h2",
+   "x": "Yakıt tankla motor arasında neden durur?"
+  },
+  {
+   "t": "p",
+   "x": "Depo doluyken susan motorda önce hortum hattına bakın, kontrolü hem kolay hem ucuzdur:"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Havalandırma vidası kapalı. Tank içinde vakum oluşur, motor birkaç dakika çalışıp ölür. Portatif tankta seyirden önce vidayı açın, taşırken kapatın.",
+    "Konnektör oturmamış. Klik sesini duymadan basmayın. Hava emen konnektör hortumda kabarcık yapar.",
+    "Puar yanlış yönde. [Benzin puarının](/urun/nuova-rade-benzin-puari-ebat-3-9x14-cm-1835666) üstündeki ok motora bakmalıdır. Sertleşmiyorsa hat hava alıyor ya da tank boştur.",
+    "Filtre tıkalı. Hat üzerindeki [benzin filtresi](/kategori/tekne-yakit-sistemi/filtre) koyulaştıysa değiştirin. İçinde ayrı bir tabaka görüyorsanız yakıtta su vardır.",
+    "Hortum içten çözülmüş. Dışı sağlam, içi soyulmuş eski hortum kapakçık gibi kapanır. Sertleşen ya da yapışkanlaşan hortumu bekletmeyin."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Hattı her sezon başında puarla basınçlandırıp bütün ekleri kuru bezle silin. Bezdeki tek damla, kaçağın yerini söyler."
+  },
+  {
+   "t": "h2",
+   "x": "Tankı yerleştirirken"
+  },
+  {
+   "t": "p",
+   "x": "Hortumun motora giderken keskin dönüş yapmadığından ve kapak altında ezilmediğinden emin olun. Motoru sağa sola tam çevirip yukarı kaldırın, hortum her konumda boşta kalmalı. Tankı akünün yanına koymayın. Kutup başında çıkan bir kıvılcımla buharın arasında en az bir bölme ya da bot boyu kadar uzaklık bulunsun. Her akşam tankı bağlı bırakacaksanız havalandırmayı kapatın, sabah açmayı unutmamak için vidaya renkli bir ip bağlayın."
+  },
+  {
+   "t": "h2",
+   "x": "İki zamanlı motorda karışım"
+  },
+  {
+   "t": "p",
+   "x": "Yağı tankın içinde karıştırıyorsanız önce yağı, sonra benzinin bir bölümünü koyup çalkalayın, sonra tamamlayın. 50:1 oranında 10 litre benzine 200 ml yağ gider, ama oran motordan motora değişir. Kılavuzda yazan geçerlidir. Tankın üzerine oranı ve tarihi yazın. Dört zamanlı motora karışım koymak ya da tersini yapmak iki motoru da sevindirmez."
+  },
+  {
+   "t": "h2",
+   "x": "Kendi rakamınızı ölçün"
+  },
+  {
+   "t": "p",
+   "x": "Dolu tankla çıkın, seyir süresini ve hızınızı yazın. Dönüşte tankı aynı çizgiye kadar doldurup giren litreyi süreye bölün. Üç çıkış sonunda elinizde hiçbir tabloda olmayan bir değer olur: sizin teknenizin, sizin yükünüzle tüketimi. Diğer tank tiplerini [yakıt sistemi](/kategori/tekne-yakit-sistemi) sayfasında bulabilirsiniz."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "1878156",
+    "1878157",
+    "1836005",
+    "1879008"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Benzin tankta ne kadar bekler?",
+   "c": "Katkısız benzin birkaç ay içinde bayatlamaya başlar, sıcakta süre kısalır. Uzun ara verecekseniz tankı ve karbüratörü boşaltın ya da üreticinin izin verdiği dengeleyici katkıyı kullanın."
+  },
+  {
+   "s": "Mazot için benzin tankı kullanılır mı?",
+   "c": "Tankın üzerinde hangi yakıt için üretildiği yazar, onun dışına çıkmayın. Karışan yakıt motora zarar verir, etiketsiz bidon ise hata davetidir."
+  },
+  {
+   "s": "Dökülen yakıta deterjan sıkabilir miyim?",
+   "c": "Hayır. Deterjan yakıtı yok etmez, suya karıştırıp yayar. Emici bezle toplayın ve atık kabul noktasına verin."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Boating Magazine: Calculating Boat Fuel Consumption",
+   "url": "https://www.boatingmag.com/story/how-to/calculating-boat-fuel-consumption/"
+  },
+  {
+   "ad": "BoatUS Foundation: Fueling",
+   "url": "https://boatus.org/study-guide/planning/fuel"
+  }
+ ]
+}

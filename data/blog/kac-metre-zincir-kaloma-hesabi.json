@@ -1,0 +1,232 @@
+{
+ "slug": "kac-metre-zincir-kaloma-hesabi",
+ "baslik": "Kaç metre zincir dökmeli? Örneklerle kaloma hesabı",
+ "aciklama": "Derinlik, baş yüksekliği ve rüzgâra göre dökülecek zinciri tabloyla hesaplayın. Salınma dairesi, zincir işaretleme ve demir atma adımları bir arada.",
+ "tarih": "2026-12-24T13:00:00+03:00",
+ "kategori": "tekne-demirleme-rihtim",
+ "ozet": "Ekranda 5 metre yazıyor diye 25 metre zincir dökmek çoğu teknede eksik kalır. Hesaba giren iki küçük ölçü ve gece uyutan bir salınma dairesi.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "0136716"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Demir tarama hikâyelerinin çoğu aynı cümleyle başlar: \"Beş katını dökmüştük.\" Sorun genellikle katsayıda değil, neyin beş katının alındığındadır. Derinlik göstergesindeki sayı, zincirin gerçekten aştığı yükseklik değildir."
+  },
+  {
+   "t": "h2",
+   "x": "Hesaba girmesi gereken yükseklik"
+  },
+  {
+   "t": "p",
+   "x": "Zincir baş makarasından iner. Bu yüzden suyun derinliğine makaranın sudan yüksekliğini eklemeniz gerekir. Gösterge göndericinin altını ölçüyorsa, göndericiyle su yüzeyi arasındaki pay da eklenir."
+  },
+  {
+   "t": "p",
+   "x": "Örnek: Ekranda 4,4 m okunuyor, gönderici su hattının 0,6 m altında, baş makarası sudan 1 m yukarıda. Gerçek yükseklik 4,4 + 0,6 + 1 = 6 metredir. Beş kat isteyen biri ekrana bakıp 22 m döker, oysa 30 m gerekir. Aradaki 8 metre, sakin öğleden sonrada fark edilmez, gece çıkan rüzgârda fark edilir."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Baş makarası sudan 1 m yüksekte olan tekne için dökülecek boy",
+   "sutunlar": [
+    "Su derinliği",
+    "Toplam yükseklik",
+    "5 kat, sakin ve kısa duruş",
+    "7 kat, geceleme",
+    "10 kat, sert hava"
+   ],
+   "satirlar": [
+    [
+     "3 m",
+     "4 m",
+     "20 m",
+     "28 m",
+     "40 m"
+    ],
+    [
+     "5 m",
+     "6 m",
+     "30 m",
+     "42 m",
+     "60 m"
+    ],
+    [
+     "8 m",
+     "9 m",
+     "45 m",
+     "63 m",
+     "90 m"
+    ],
+    [
+     "12 m",
+     "13 m",
+     "65 m",
+     "91 m",
+     "130 m"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Son sütun neden sığ koyların tercih edildiğini de anlatır. 12 metrede sert hava payını taşıyacak [zincir](/kategori/tekne-demirleme-rihtim/zincir-ve-ekipmani) çoğu gezi teknesinin zincirliğinde yoktur."
+  },
+  {
+   "t": "h2",
+   "x": "Rüzgâra göre ikinci bir kontrol"
+  },
+  {
+   "t": "p",
+   "x": "Sığ koylar için kullanılan başka bir pratik hesap, derinliği değil rüzgârı öne alır: knot cinsinden rüzgâr hızına metre cinsinden tekne boyu eklenir. 10 metrelik tekne 16 knot rüzgârda 26 m, 33 knot rüzgârda 43 m zincir ister. Yöntemi yazan denizci bunu 4-8 m derinlik ve tamamı zincir olan hat için önerir."
+  },
+  {
+   "t": "p",
+   "x": "İki yöntemi birlikte kullanın. Kat hesabı 30 m, rüzgâr hesabı 43 m diyorsa büyük olanı dökün. Zincir, zincirlikte dururken bir işe yaramaz."
+  },
+  {
+   "t": "h2",
+   "x": "Salınma dairesi: komşuya değer miyiz?"
+  },
+  {
+   "t": "p",
+   "x": "Tekne demirin çevresinde bir daire çizer. Yarıçap, dökülen boyun yatay izdüşümü ile tekne boyunun toplamıdır. 5 m suda 42 m zincirle duran 9 metrelik bir teknede yarıçap en kötü durumda 42 + 9 = 51 m olarak alınabilir. Gerçek değer bunun biraz altındadır."
+  },
+  {
+   "t": "p",
+   "x": "Demirlemeden önce bu yarıçapı kafanızda çizin:"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Dairenin içinde kıyı, kaya, dalış şamandırası ya da başka tekne var mı?",
+    "Komşu tekneler halatla mı, zincirle mi duruyor? Halat daha uzun dökülür ve daha geniş salınır.",
+    "Rüzgâr gece dönerse tekne hangi derinliğin üstüne gelecek?"
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Daire sığmıyorsa çözüm daha az zincir dökmek değil, başka yer aramaktır."
+  },
+  {
+   "t": "h2",
+   "x": "Dökülen metreyi görmek: işaretleme"
+  },
+  {
+   "t": "p",
+   "x": "Hesap ancak kaç metre döktüğünüzü biliyorsanız işe yarar. Zinciri iskeleye serin ve her 10 metreye renkli parça takın. [Osculati zincir işaretleme kiti](/urun/osculati-zincir-isaretleme-kiti-8-mm-renk-mavi-0136508m) zincir çapına göre ayrı ölçülerde ve farklı renklerde gelir. Kolay hatırlanan bir düzen şudur:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "60 metrelik zincir için renk düzeni",
+   "sutunlar": [
+    "Metre",
+    "İşaret",
+    "Ne anlatır?"
+   ],
+   "satirlar": [
+    [
+     "10",
+     "1 mavi",
+     "Demir dibe değdi, dökmeye devam"
+    ],
+    [
+     "20",
+     "2 mavi",
+     "3 metrelik suda öğle molası"
+    ],
+    [
+     "30",
+     "1 kırmızı",
+     "5 metrelik suda kısa duruş"
+    ],
+    [
+     "40",
+     "2 kırmızı",
+     "5 metrelik suda geceye yakın"
+    ],
+    [
+     "50",
+     "1 sarı",
+     "Sona yaklaşıyorsunuz"
+    ],
+    [
+     "55",
+     "2 sarı",
+     "Dur, hattın sonu geliyor"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Düzeni zincirlik kapağının içine yazın. Irgatın başına ilk kez geçen kişi de okuyabilsin. Parçaların kavaletadan takılmadan geçtiğini rıhtımda deneyin."
+  },
+  {
+   "t": "h2",
+   "x": "Adım adım demir atma"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Yaklaşırken derinliği okuyun, yukarıdaki toplamı yapın ve kaç metre dökeceğinizi yüksek sesle söyleyin.",
+    "Tekneyi rüzgâra döndürün, yol sıfırlanınca demiri dibe kadar kontrollü indirin.",
+    "Tekne geriye sürüklenirken zinciri serin. Hepsini bir noktaya yığmayın.",
+    "Boyun yarısı çıkınca hafifçe tutup demirin dönmesine izin verin, sonra kalanı dökün.",
+    "Yavaş tornistanla yük verin. Kıyıda üst üste gelen iki nokta seçin, birbirinden kaymıyorsa demir tutmuştur.",
+    "Yükü ırgattan alıp stopere ya da esneyen bir kamçı halatına verin. Telefonda demir alarmı kurun."
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "Demir tutmuyorsa"
+  },
+  {
+   "t": "p",
+   "x": "İki denemede tutmayan demiri üçüncü kez aynı yere atmayın. Yukarı alın ve tırnaklarına bakın: yosun topu, taş ya da naylon poşet demirin dibe girmesini engeller. Temizleyip 20-30 metre öteye, kum görünen yere geçin. Zincir titriyor ve elinizi koyduğunuzda tıkırtı geliyorsa demir taşın üstünde sürünüyordur. [Irgat](/kategori/tekne-demirleme-rihtim/irgat) çalışırken elinizi zincirden ve kavaletadan uzak tutun."
+  },
+  {
+   "t": "h2",
+   "x": "Takımın en zayıf parçası"
+  },
+  {
+   "t": "p",
+   "x": "Zincir ne kadar uzun olursa olsun hat, en zayıf bağlantı kadar sağlamdır. Demirle zincir arasındaki [kilitli fırdöndünün](/urun/osculati-firdondu-kilitli-mm-8-0136368) çalışma yükünü zincirinkiyle karşılaştırın, pimini emniyete alın. [Galvanizli kalibre zincirde](/urun/yerli-uretim-zincir-kalibre-galvanizli-kopma-yuku-kgf-1630-0136716) çapı kavaletaya göre seçin."
+  },
+  {
+   "t": "p",
+   "x": "Demirin kendisinde üretici tablosu yol gösterir. Örneğin [Lewmar Delta](/urun/lewmar-delta-cipa-agirlik-4-kg-0136821) serisinin 4 kiloluk modeli için 4-7 m tekne ve 6 mm zincir önerilir. Tekneniz aralığın üst ucundaysa bir büyük ağırlığa geçin. Tüm tipleri [çıpa](/kategori/tekne-demirleme-rihtim/cipa) sayfasında karşılaştırabilirsiniz."
+  },
+  {
+   "t": "p",
+   "x": "Son bir not: demiri deniz çayırının üstüne değil, açık renkli kum aralığına bırakın. Çayırda demir önce tutmuş gibi yapar, sonra kökleriyle birlikte sökülür. Üstelik o çayır yıllarca yerine gelmez."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "0136716",
+    "0136508M",
+    "0136821",
+    "0136368"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Zincirim yetmiyorsa ne yapmalıyım?",
+   "c": "Daha sığ ve korunaklı bir yer arayın ya da zincirin ucuna naylon çıpa halatı ekleyin. Halat hafif olduğu ve dibe yatmadığı için aynı koşulda daha uzun dökülmelidir."
+  },
+  {
+   "s": "Kalabalık koyda herkes kısa duruyorsa?",
+   "c": "Siz de 3-4 katla durmak zorunda kalıyorsanız hava raporuna, demir alarmına ve gece nöbetine daha çok önem verin. Rüzgâr artacaksa o koyda kalmayın."
+  },
+  {
+   "s": "Gelgit hesaba katılır mı?",
+   "c": "Evet. Duracağınız süredeki en yüksek su seviyesine göre hesaplayın. Türkiye kıyılarında fark azdır, ancak güçlü rüzgâr da su seviyesini değiştirebilir."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Yachting Monthly: How much anchor chain?",
+   "url": "https://www.yachtingmonthly.com/sailing-skills/how-much-anchor-chain-70603"
+  }
+ ]
+}

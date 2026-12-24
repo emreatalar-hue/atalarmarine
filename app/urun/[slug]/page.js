@@ -1,15 +1,14 @@
-import { payText } from '@/lib/pay-text.js';
+import { Fragment } from 'react';
 import { cardProvider } from '@/lib/payments/index.js';
 import { attrLabel } from '@/lib/attr-label.js';
 import { notFound, permanentRedirect } from 'next/navigation';
 import { feeText, priceNote, priceText, thresholdText } from '@/lib/ui-money.js';
 import { WITHDRAWAL_DAYS } from '@/lib/policy.js';
 import { headers } from 'next/headers';
-import { productBySlug, similarProducts, familyOf, subgroupName, slugRedirect } from '@/lib/catalog.js';
+import { productBySlug, similarProducts, familyOf, subgroupName, slugRedirect, row, COLS } from '@/lib/catalog.js';
 import { sellerInfo } from '@/lib/shop.js';
 import StickyBuy from '@/components/StickyBuy.js';
 import { telHref, waHref } from '@/lib/contact.js';
-import { Card } from '@/components/Vitrin.js';
 import { AddToCart } from '@/components/Cart.js';
 import { GaEvent } from '@/components/Analytics.js';
 import { gaItem } from '@/lib/analytics.js';
@@ -17,11 +16,10 @@ import Gallery from '@/components/Gallery.js';
 import groups from '@/lib/sync/groups.js';
 import { AlertForm, QuestionForm, QuoteActions } from '@/components/ProductForms.js';
 import { isQuoteOnly, quoteWhatsapp, quoteWhatsappText, shownCode, QUOTE_LABEL, QUOTE_BADGE } from '@/lib/quote-only.js';
-import { CompareToggle } from '@/components/Compare.js';
 import { FavToggle } from '@/components/Favorites.js';
 import { publicQuestions } from '@/lib/engage.js';
 import { productPageDescription } from '@/lib/meta.js';
-import { one } from '@/lib/db.js';
+import { many, one } from '@/lib/db.js';
 import { isShippingExtra, handlingText } from '@/lib/shipping.js';
 import Carriers from '@/components/Carriers.js';
 import { carrierLogos } from '@/lib/carrier-logos.js';
@@ -34,21 +32,30 @@ import { reviewJsonLd, ratingText, REVIEW_PAGE } from '@/lib/review-rules.js';
 import Stars from '@/components/Stars.js';
 import { ReviewList } from '@/components/Reviews.js';
 import SafeImg from '@/components/SafeImg.js';
-import { StackTable } from '@/components/CategoryView.js';
 import { SITE_NAME } from '@/lib/brand.js';
-import { descBlocks } from '@/lib/desc-blocks.js';
+import { descBlocks, photoParts } from '@/lib/desc-blocks.js';
 import { specBadges } from '@/lib/spec-badges.js';
 import { attrRows, NO_VALUE } from '@/lib/compare-rules.js';
 import { nbspTL } from '@/lib/ui-money.js';
 import { subgroupGuide } from '@/lib/category-content.js';
 import { variantOptions } from '@/lib/variants.js';
 import { VariantPick, VariantTable } from '@/components/Variants.js';
+import { SpecIcon, specIconFor } from '@/components/SpecIcon.js';
+import { ProductTools, AddOne } from '@/components/ProductTools.js';
+import { specGroups, specColumns } from '@/lib/spec-groups.js';
+import { togetherSkus } from '@/lib/together.js';
+import { brandLogos } from '@/lib/brand-logos.js';
+import { brandKey } from '@/lib/rows.js';
+import { infoLink } from '@/lib/marka-bilgi.js';
+import '../../urun.css';
 
 export const dynamic = 'force-dynamic';
 const labels = Object.fromEntries(groups.map((g) => [g.slug, g.name]));
 const plain = (html) => String(html || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 const load = (slug) => (/^[a-z0-9-]{1,160}$/.test(slug) ? productBySlug(slug) : null);
 
+// Marka logosunun adresi; logosu yoksa '' (ad yazıyla gösterilir).
+const brandLogo = (b) => (brandLogos().includes(brandKey(b)) ? `/ana/marka/${brandKey(b)}.webp` : '');
 const brandOf = (x, p) => (x.slug ? x.brand : p.brand) || '';
 
 // Aynı başlığı taşıyan başka görünür ürün var mı (Marintek'te onlarca "Menteşe" vardır)? Varsa <title>'a ürün kodu eklenir.
@@ -85,6 +92,10 @@ const ICONS = {
   back: 'M4 9h11a5 5 0 0 1 0 10H8M4 9l4-4M4 9l4 4',
   shield: 'M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6zM9 12l2 2 4-4',
   chat: 'M4 19l1.4-4A8 8 0 1 1 9 18.6zM9 10h6M9 13h4',
+  star: 'M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z',
+  list: 'M4 5h16M4 12h16M4 19h16M9 5v14',
+  bank: 'M3 9l9-5 9 5zM5 9v8M10 9v8M14 9v8M19 9v8M3 20h18',
+  out: 'M14 4h6v6M20 4l-9 9M18 14v6H4V6h6',
   phone: 'M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z',
 };
 function Icon({ d }) {
@@ -93,6 +104,43 @@ function Icon({ d }) {
       <path d={d} />
     </svg>
   );
+}
+
+// Satın alma kutusunun onay satırı: yeşil tik (ya da stokta yoksa çarpı), kalın başlık, altında küçük açıklama.
+function Check({ ok, title, children }) {
+  return (
+    <li className={ok ? '' : 'is-yok'}>
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={ok ? 'M4 12.5l5.5 5.5L20 6.5' : 'M6 6l12 12M18 6L6 18'} /></svg>
+      <strong>{title}</strong>
+      <span>{children}</span>
+    </li>
+  );
+}
+
+// "Şu an baktığınız" ve benzer ürün kartı (referans düzen: marka üstte, fotoğraf, ad, sağa dayalı onay satırları, fiyat).
+function Mini({ p, on = false }) {
+  const logo = brandLogo(p.brand);
+  return (
+    <div className={`ur-mini ${on ? 'is-bu' : ''}`}>
+      <p className="ur-mini-m">{logo ? <img src={logo} width="110" height="50" alt={p.brand} loading="lazy" decoding="async" /> : p.brand}</p>
+      <SafeImg src={p.thumb} alt="" width="300" height="300" widths={[240, 400]} sizes="(max-width: 760px) 60vw, 280px" loading="lazy" decoding="async" />
+      <h3>{on ? p.name : <a href={`/urun/${p.slug}`}>{p.name}</a>}</h3>
+      {p.rc > 0 && <p className="ur-mini-y"><Stars value={p.ra} size="sm" /> ({p.rc})</p>}
+      <ul className={p.inStock ? '' : 'is-yok'}>
+        <li>{p.quote ? QUOTE_BADGE : p.inStock ? 'Stokta' : 'Stokta yok'}</li>
+        {!p.quote && p.inStock && isPriced(p.price) && !isShippingExtra(p.price) && <li>Kargo ücretsiz</li>}
+      </ul>
+      <p className="ur-mini-f">{p.quote ? QUOTE_LABEL : isPriced(p.price) ? <><strong>{priceText(p.price)}</strong> KDV dahil</> : 'Bize sorun'}</p>
+    </div>
+  );
+}
+
+// Fotoğrafsız bölümler ikişer ikişer yan yana durur; art arda gelen fotoğrafsızların tek kalan sonuncusu tam genişlik olur.
+function soloAt(list, i) {
+  let start = i;
+  while (start > 0 && !list[start - 1].img) start--;
+  const last = i === list.length - 1 || Boolean(list[i + 1].img);
+  return last && (i - start) % 2 === 0;
 }
 
 export default async function ProductPage({ params }) {
@@ -104,7 +152,15 @@ export default async function ProductPage({ params }) {
     if (to) permanentRedirect(`/urun/${to}`);
   }
   if (!p) notFound();
-  const [similar, family] = await Promise.all([similarProducts(p).catch(() => []), familyOf(p).catch(() => [])]);
+  // Birlikte alınabilecekler: yalnız kuralı yazılmış uyumlu aksesuarlar (lib/together.js), stokta ve fiyatlı olanlar.
+  const withSkus = togetherSkus(p);
+  const [similar, family, extras] = await Promise.all([
+    similarProducts(p).catch(() => []),
+    familyOf(p).catch(() => []),
+    withSkus.length
+      ? many(`SELECT ${COLS} FROM products WHERE sku = ANY($1) AND in_stock AND NOT pending AND price > 0`, [withSkus]).then((r) => r.map(row).sort((a, b) => withSkus.indexOf(a.sku) - withSkus.indexOf(b.sku)), () => [])
+      : [],
+  ]);
   const related = similar;
   // Soru-cevap tablosu okunamazsa (ör. şema henüz uygulanmadıysa) ürün sayfası yine açılır.
   const questions = await publicQuestions(p.id).catch(() => []);
@@ -150,28 +206,24 @@ export default async function ProductPage({ params }) {
   const quoteWa = quote ? waHref(quoteWhatsapp(seller), quoteWhatsappText(p, `${base}/urun/${p.slug}`)) : '';
   const jsonLd = productJsonLd(p, base, plain(p.short_html) || plain(p.description_html).slice(0, 500), reviewJsonLd(reviewStats, reviews));
   const images = [...new Set((p.images?.length ? p.images : [p.thumb]).filter(Boolean))];
-  const specs = Object.entries(p.attrs || {}).map(([k, v]) => [attrLabel(k), [].concat(v).join(', ')]).filter(([, v]) => v);
-  const badges = specBadges(p.attrs);
-  // Açıklama blokları: her blok bir fotoğrafla dönüşümlü gösterilir. İlk fotoğraf galeride büyük durduğu için sıra ikinciden başlar; fotoğraf
-  // tekrar etmez, biterse blok tek sütun kalır.
+  const badges = specBadges(p.attrs, 12, 48);
+  // Açıklama bölümleri: ilk fotoğraf galeride büyük durduğu için sıra ikinciden başlar; fotoğraf tekrar etmez, biterse bölüm fotoğrafsız kalır.
   const blocks = descBlocks(p.description_html);
   const blockPhotos = images.slice(1);
   // Aynı ürünün çeşitleri: değeri değişen özellikler sütun olur; kısa olanlar üstte seçim düğmesi olarak da gösterilir.
   const opts = variantOptions(family, p.id);
   // "Bu grupta nasıl seçilir?": alt kategori rehberi (data/kategori) ve ilgili karşılaştırma tablosu.
   const how = subName ? subgroupGuide(p.group_slug, p.subgroup, subName) : null;
-  // Karşılaştırma tablosu: bu ürün + en yakın 3 ürün. Satır: ürün; sütun: fiyat, stok ve en az iki üründe aynı adla (aynı birimle) bulunan,
-  // bu üründe de yazılı ilk 5 özellik. Bu üründen farklı değerler belirgin yazılır.
-  // Yalnız aynı alt kategoriden aynı tür ürünler (similarProducts near); uygun aday yoksa bölüm gösterilmez.
+  // "Karşılaştırmayı göster" tablosu: bu ürün + en yakın 3 ürün yan yana. Satırlar: fiyat, stok, marka ve en az iki üründe aynı adla (aynı birimle)
+  // bulunan, bu üründe de yazılı ilk 8 özellik. Bu üründen farklı değerler belirgin yazılır. Yalnız aynı alt kategoriden aynı tür ürünler (near).
   const near = similar.filter((r) => r.near).slice(0, 3);
-  const cmp = near.length ? [{ slug: '', name: p.name, thumb: p.thumb || images[0], price, quote, inStock: p.in_stock, attrs: p.attrs || {} }, ...near] : [];
+  const cmp = near.length ? [{ slug: '', name: p.name, price, quote, inStock: p.in_stock, attrs: p.attrs || {} }, ...near] : [];
   const cmpAttrs = attrRows(cmp).map((r) => ({ ...r, n: r.values.filter((v) => v !== NO_VALUE).length })).filter((r) => r.n >= 2 && r.values[0] !== NO_VALUE && r.values.every((v) => v.length <= 60) && !/^model$|kod/i.test(r.key))
-    .sort((x, y) => y.n - x.n || Number(y.differs) - Number(x.differs)).slice(0, 5);
+    .sort((x, y) => y.n - x.n || Number(y.differs) - Number(x.differs)).slice(0, 8);
   const cmpBrand = new Set(cmp.map((x) => brandOf(x, p)).filter(Boolean)).size > 1;
   // Ortak özellik yoksa her ürünün kendi öne çıkan özellikleri tek sütunda yazılır.
   const cmpNote = cmpAttrs.length ? [] : cmp.map((x) => specBadges(x.attrs, 3, 30).map((b) => `${attrLabel(b.k)}: ${b.v}`).join(', '));
   const cmpPrice = !cmp.every((x) => x.quote); // hepsi teklif ürünüyse fiyat sütunu yazılmaz
-  const cmpHead = ['Ürün', ...(cmpPrice ? ['Fiyat'] : []), ...(cmpBrand ? ['Marka'] : []), ...cmpAttrs.map((r) => r.key), ...(cmpNote.some(Boolean) ? ['Öne çıkan özellik'] : []), 'Stok'];
   // Yazım farkı fark sayılmaz: "1000W" = "1000 Watt" = "1000" (biri yalın sayıysa sayılar karşılaştırılır; sütun aynı özelliktir).
   const flat = (v) => v.toLocaleLowerCase('tr-TR').replace(/\s+|\.$/g, '').replace(/(\d)(watt|volt|mt|litre|lt)$/, (m, d, u) => d + { watt: 'w', volt: 'v', mt: 'm', litre: 'l', lt: 'l' }[u]);
   const same = (x, y) => {
@@ -179,200 +231,319 @@ export default async function ProductPage({ params }) {
     const bare = /^[\d.,]+$/;
     return a === b || ((bare.test(a) || bare.test(b)) && a.replace(/[a-z]+$/, '') === b.replace(/[a-z]+$/, ''));
   };
-  const cmpRows = cmp.map((x, i) => [
-    <span key="u" className="am-cmp-p"><SafeImg src={x.thumb} alt="" width="72" height="72" widths={[240]} sizes="72px" loading="lazy" decoding="async" />{x.slug ? <a href={`/urun/${x.slug}`}>{x.name}</a> : <span>{x.name} <small>Bu ürün</small></span>}</span>,
-    ...(cmpPrice ? [x.quote ? QUOTE_LABEL : isPriced(x.price) ? <span key="f"><strong>{priceText(x.price)}</strong>{i > 0 && priced && !quote && Math.abs(x.price - price) >= 1 && <small className="am-gap">{priceText(Math.abs(x.price - price))} {x.price < price ? 'daha uygun' : 'daha yüksek'}</small>}</span> : 'Bize sorun'] : []),
-    ...(cmpBrand ? [brandOf(x, p)] : []),
-    ...cmpAttrs.map((r) => {
-      // Kısa değerde sayı ile birim ayrı satıra düşmez ("2 kW").
-      const raw = r.values[i] === NO_VALUE ? '' : r.values[i];
-      const v = raw.length <= 12 ? raw.replace(/(\d) (?=\S+$)/, '$1\u00a0') : raw;
-      return i > 0 && v && r.values[0] !== NO_VALUE && !same(v, r.values[0]) ? <b key={r.key} className="am-diff">{v}</b> : v;
-    }),
-    ...(cmpNote.some(Boolean) ? [cmpNote[i]] : []),
-    x.inStock ? (x.quote ? QUOTE_BADGE : 'Stokta') : 'Stokta yok',
-  ]);
-  // Benzer ürünler: tabloda olmayanlar.
-  const rest = similar.filter((r) => !near.includes(r)).slice(0, 4);
-  const others = rest.length >= 2 ? rest : [];
-  const nav = [opts.rows.length > 0 && ['#secenekler', 'Seçenekler'], specs.length > 1 && ['#ozellikler', 'Teknik özellikler'], blocks.length && ['#aciklama', 'Açıklama'], how && ['#nasil-secilir', 'Nasıl seçilir?'], cmp.length && ['#karsilastirma', 'Karşılaştırma'], ['#yorumlar', 'Yorumlar'], ['#sorular', 'Soru ve cevap']].filter(Boolean);
+  const cmpRows = [
+    ...(cmpPrice ? [{ key: 'Fiyat', cells: cmp.map((x, i) => (x.quote ? QUOTE_LABEL : isPriced(x.price) ? <><strong>{priceText(x.price)}</strong>{i > 0 && priced && !quote && Math.abs(x.price - price) >= 1 && <small className="am-gap">{priceText(Math.abs(x.price - price))} {x.price < price ? 'daha uygun' : 'daha yüksek'}</small>}</> : 'Bize sorun')) }] : []),
+    { key: 'Stok', cells: cmp.map((x) => (x.inStock ? (x.quote ? QUOTE_BADGE : 'Stokta') : 'Stokta yok')) },
+    ...(cmpBrand ? [{ key: 'Marka', cells: cmp.map((x) => brandOf(x, p) || NO_VALUE) }] : []),
+    ...cmpAttrs.map((r) => ({
+      key: r.key,
+      cells: r.values.map((raw, i) => {
+        // Kısa değerde sayı ile birim ayrı satıra düşmez ("2 kW").
+        const v = raw.length <= 12 ? raw.replace(/(\d) (?=\S+$)/, '$1\u00a0') : raw;
+        return i > 0 && raw !== NO_VALUE && !same(raw, r.values[0]) ? <b className="am-diff">{v}</b> : v;
+      }),
+    })),
+    ...(cmpNote.some(Boolean) ? [{ key: 'Öne çıkan özellik', cells: cmpNote.map((t) => t || NO_VALUE) }] : []),
+  ];
   const wa = seller.mobile ? waHref(seller.mobile, `Merhaba, ${p.name} (Kod: ${shownCode(p)}) hakkında bilgi almak istiyorum.`) : '';
+  // Çizelgeler: hızlı özellikler (simgeli), gruplanmış teknik tablolar.
+  const catName = subName || labels[p.group_slug] || '';
+  const code = shownCode(p);
+  // Üretici parça numarası yalnız ürün ya da model kodundan farklıysa ayrıca yazılır.
+  const mpn = p.mpn && !code.includes(p.mpn) && ![].concat(p.attrs?.['Model kodu'] ?? []).includes(p.mpn) ? p.mpn : '';
+  const quick = badges.length ? [...(p.brand ? [{ k: 'Marka', v: p.brand }] : []), ...badges].slice(0, 12) : [];
+  const groupsOf = specGroups(p.attrs, [['Marka', p.brand], ['Kategori', catName], ['Ürün kodu', code], ['EAN', p.gtin], ['MPN', mpn]]);
+  const [left, right] = specColumns(groupsOf);
+  const logo = brandLogo(p.brand);
+  const brandUrl = `/ara?q=${encodeURIComponent(p.brand || '')}`;
+  const info = infoLink(p);
+  const buyable = p.in_stock && priced;
+  const hero = p.thumb || images[0];
+  // "Şu an baktığınız" + benzerler: karşılaştırma tablosundaki ürünler önde.
+  const cards = [...near, ...similar.filter((r) => !near.includes(r))];
+  // Açıklama: fotoğrafı olan parçalar tam genişlik (solda metin, sağda fotoğraf), olmayanlar yan yana. İlk 4 parçadan uzunu katlanır.
+  // Kısa tanıtım ilk parçanın başındadır. Metinler eşitleme sırasında sanitize-html ile temizlenerek kaydedilir.
+  const parts = photoParts(blocks.length ? blocks : p.short_html ? [{ title: '', html: '' }] : [], blockPhotos);
+  const shownParts = parts.length > 4 ? parts.slice(0, 3) : parts;
+  const moreParts = parts.slice(shownParts.length);
+  const part = (b, i, list) => {
+    const n = parts.indexOf(b);
+    return (
+      <article key={n} className={`ur-kutu ur-bolum ${b.img ? 'has-img' : soloAt(list, i) ? 'is-tek' : ''}`}>
+        <div>
+          {b.blocks.map((x, j) => {
+            const title = x.title || (n === 0 && j === 0 ? p.name : '');
+            return (
+              <Fragment key={j}>
+                {title && <h3>{title}</h3>}
+                {n === 0 && j === 0 && p.short_html && <div className="ur-ozet" dangerouslySetInnerHTML={{ __html: p.short_html }} />}
+                {x.html && <div className="pk-prose" dangerouslySetInnerHTML={{ __html: x.html }} />}
+              </Fragment>
+            );
+          })}
+        </div>
+        {b.img && <figure><SafeImg src={b.img} alt={`${p.name}, fotoğraf ${n + 2}`} width="800" height="600" widths={[400, 800]} sizes="(max-width: 900px) 100vw, 560px" loading="lazy" decoding="async" /></figure>}
+      </article>
+    );
+  };
   return (
-    <div className="pk-product">
+    <div className="pk-product ur">
       {/* JSON içindeki "<" kaçırılır; ürün metni betik etiketini kapatamaz. */}
       {jsonLd && <script type="application/ld+json" suppressHydrationWarning nonce={nonce} dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />}
       <script type="application/ld+json" suppressHydrationWarning nonce={nonce} dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd).replace(/</g, '\\u003c') }} />
       <div className="pk-wrap">
         <nav className="pk-crumbs" aria-label="Konum">
-          <a href="/">Ana sayfa</a> / <a href={`/kategori/${p.group_slug}`}>{labels[p.group_slug]}</a>{subName && <> / <a href={`/kategori/${p.group_slug}/${p.subgroup}`}>{subName}</a></>}<span className="pk-crumb-current" aria-current="page"> / {p.name}</span>
+          <a href="/">Ana sayfa</a> &gt; <a href={`/kategori/${p.group_slug}`}>{labels[p.group_slug]}</a>{subName && <> &gt; <a href={`/kategori/${p.group_slug}/${p.subgroup}`}>{subName}</a></>}<span className="pk-crumb-current" aria-current="page"> &gt; {p.name}</span>
         </nav>
-        <div className="pk-product-top">
-          <div className="am-pgal">
+
+        {/* 1. Üstte iki kutu: ad ve yorum özeti; kod, marka, garanti */}
+        <div className="ur-iki">
+          <header className="ur-kutu ur-ad">
+            <h1>{p.name}</h1>
+            <ul>
+              <li>
+                <a href="#yorumlar">
+                  {reviewStats.count > 0
+                    ? <><Stars value={p.review_avg} /> <strong>{ratingText(p.review_avg)}</strong> <span>{reviewStats.count} değerlendirme</span></>
+                    : <><Icon d={ICONS.star} /><span>Alıcı yorumları</span></>}
+                </a>
+              </li>
+              <li><a href="#sorular"><Icon d={ICONS.chat} /><span>Soru ve cevap{questions.length > 0 ? ` (${questions.length})` : ''}</span></a></li>
+              <li><a href="#ozellikler"><Icon d={ICONS.list} /><span>Teknik özellikler</span></a></li>
+            </ul>
+          </header>
+          <div className="ur-kutu ur-kod">
+            <p className="ur-kodlar"><span>Ürün kodu: <strong>{code}</strong></span>{p.gtin && <span>EAN: <strong>{p.gtin}</strong></span>}{mpn && <span>MPN: <strong>{mpn}</strong></span>}</p>
+            <div className="ur-marka">
+              {!p.brand && catName && <a href={`/kategori/${p.group_slug}${subName ? `/${p.subgroup}` : ''}`}><strong>{catName}</strong><span>Bu gruptaki ürünler</span></a>}
+              {p.brand && (
+                <a href={brandUrl} aria-label={`${p.brand} ürünlerinin tümü`}>
+                  {logo ? <img src={logo} width="220" height="100" alt="" decoding="async" /> : <strong>{p.brand}</strong>}
+                  <span>{p.brand} ürünleri</span>
+                </a>
+              )}
+              {warranty && <p className="ur-garanti"><Icon d={ICONS.shield} /><span><strong>{warranty.strong}</strong> garantili</span></p>}
+            </div>
+            {info && <a className="ur-bilgi" href={info.href} target="_blank" rel="noopener">{info.label}<Icon d={ICONS.out} /><span className="pk-sr"> (yeni sekmede açılır)</span></a>}
+          </div>
+        </div>
+
+        <div className="ur-ana">
+          {/* 2. Galeri ve satın alma kutusu */}
+          <div className="ur-kutu ur-foto">
             <Gallery images={images} name={p.name} />
             {/* Katalogda fotoğrafın başka modelden / temsili olduğu belirtilmiş (teklif kataloğu). */}
             {p.meta?.representativeImage && <p className="am-small">Görsel temsilidir.</p>}
           </div>
-          <div className="am-phead">
-            {p.brand && <a className="am-pbrand" href={`/ara?q=${encodeURIComponent(p.brand)}`}>{p.brand}</a>}
-            <h1>{p.name}</h1>
-            <p className="am-pcode">Ürün kodu: <span>{shownCode(p)}</span></p>
-            {reviewStats.count > 0 && (
-              <p className="pk-rv-sum">
-                <a href="#yorumlar"><Stars value={p.review_avg} /> <strong>{ratingText(p.review_avg)}</strong> <span>({reviewStats.count} değerlendirme)</span></a>
-              </p>
-            )}
-            {/* Açıklamalar eşitleme sırasında sanitize-html ile temizlenerek kaydedilir. */}
-            {p.short_html && <div className="pk-prose pk-lead" dangerouslySetInnerHTML={{ __html: p.short_html }} />}
-            {opts.rows.length > 0 && <VariantPick opts={opts} />}
-          </div>
-          <div className="pk-summary">
-            <div className={`pk-pricebox ${quote ? 'pk-pricebox-quote' : ''}`} id="pk-pricebox">
+          <div className="ur-sag">
+            <section className="ur-kutu pk-pricebox" id="pk-pricebox" aria-label="Satın alma">
+              <ul className="ur-onay">
+                {quote ? (
+                  <>
+                    <Check ok={p.in_stock} title={p.in_stock ? QUOTE_BADGE : 'Şu an satışta değil'}>Güncel fiyatı ve teslim süresini size özel bildiriyoruz.</Check>
+                    <Check ok title="Teklif ücretsizdir">Sizi hiçbir yükümlülük altına sokmaz.</Check>
+                  </>
+                ) : (
+                  <>
+                    <Check ok={buyable} title={buyable ? 'Stokta' : 'Stokta yok'}>{buyable ? (shipBy ? `${shipBy.lead} ${shipBy.date} ${shipBy.tail}` : `${handlingText()} içinde kargoda.`) : 'Gelince haber verelim: aşağıdan e-postanızı bırakın.'}</Check>
+                    {priced && <Check ok title={shipExtra ? `Kargo ${feeText()}` : 'Kargo ücretsiz'}>{shipExtra ? `${thresholdText()} ve üzeri ürünlerde ücretsizdir.` : 'Kargo ücreti fiyata dahildir.'}</Check>}
+                    <Check ok title={`${WITHDRAWAL_DAYS} gün cayma hakkı`}><a href="/iade-ve-cayma">İade ve cayma koşulları</a></Check>
+                  </>
+                )}
+              </ul>
+              {opts.rows.length > 0 && <VariantPick opts={opts} />}
               {quote ? (
                 <>
-                  <div className="am-pline">
-                    <div className="pk-price pk-price-quote-lg"><span>{QUOTE_LABEL}</span></div>
-                    <span className={`pk-pb-stock ${p.in_stock ? 'is-in' : 'is-out'}`}>{p.in_stock ? QUOTE_BADGE : 'Şu an satışta değil'}</span>
-                  </div>
-                  <p className="pk-pb-sub">Güncel fiyatı ve teslim süresini size özel bildiriyoruz. Formu doldurun ya da WhatsApp'tan, telefonla bize ulaşın.</p>
+                  <p className="ur-fiyat is-teklif"><strong>{QUOTE_LABEL}</strong></p>
                   <QuoteActions slug={p.slug} wa={quoteWa} tel={seller.phone ? telHref(seller.phone) : ''} phone={seller.phone || ''} />
                 </>
               ) : (
                 <>
-                  <div className="am-pline">
-                    {priced && <div className="pk-price pk-price-lg"><span>{priceText(price)}</span></div>}
-                    <span className={`pk-pb-stock ${p.in_stock && priced ? 'is-in' : 'is-out'}`}>{p.in_stock && priced ? 'Stokta' : 'Stokta yok'}</span>
-                  </div>
                   {priced ? (
                     <>
-                      <p className="pk-pb-sub">{p.price_label ? `${p.price_label}, ` : ''}{shipExtra ? `KDV dahil. Kargo için sepette ${feeText()} eklenir.` : 'KDV ve kargo dahil.'}</p>
+                      <p className="ur-fiyat"><strong>{priceText(price)}</strong> <span>{p.price_label ? `${p.price_label}, ` : ''}KDV dahil</span></p>
                       <AddToCart sku={p.sku} inStock={p.in_stock} info={addedInfo} ga={ga} />
                       {ga && <GaEvent name="view_item" items={[gaItem(ga)]} />}
                     </>
-                  ) : <p className="pk-pb-sub">Fiyat bilgisi için bize ulaşın.</p>}
+                  ) : <p className="ur-fiyat is-teklif"><strong>Fiyat bilgisi için bize ulaşın</strong></p>}
+                  <div className="ur-odeme">
+                    <ul aria-label="Ödeme yöntemleri">
+                      {cardProvider() && <li><Icon d={ICONS.card} />Kredi kartı</li>}
+                      <li><Icon d={ICONS.bank} />Havale / EFT</li>
+                    </ul>
+                    <small>{cardProvider() ? 'Kart bilgileriniz sitemizde saklanmaz.' : 'Hesap bilgisi siparişten sonra bildirilir.'}</small>
+                  </div>
+                  {(wa || seller.phone) && (
+                    <div className="pk-pb-help">
+                      {wa && <a className="pk-pb-wa" href={wa} target="_blank" rel="noopener noreferrer"><Icon d={ICONS.chat} />WhatsApp'tan sorun</a>}
+                      {seller.phone && <a className="pk-pb-tel" href={telHref(seller.phone)}><Icon d={ICONS.phone} />{seller.phone}</a>}
+                    </div>
+                  )}
                 </>
               )}
-              <ul className="pk-pb-trust">
-                {!quote && priced && (
-                  <li><Icon d={ICONS.truck} /><span><strong>{shipExtra ? `Kargo ${feeText()}` : 'Kargo ücretsiz'}</strong>{shipExtra ? `${thresholdText()} ve üzeri ürünlerde ücretsizdir.` : 'Fiyata kargo ücreti dahildir.'}</span></li>
-                )}
-                {!quote && priced && p.in_stock && (
-                  <li><Icon d={ICONS.clock} /><span><strong>{handlingText()} içinde kargoda</strong>{shipBy ? `${shipBy.lead} ${shipBy.date} ${shipBy.tail}` : 'Süre, ödemeniz onaylanınca başlar.'}</span></li>
-                )}
-                {!quote && <li><Icon d={ICONS.card} /><span><strong>{payText()}</strong>{cardProvider() ? 'Kart bilgileriniz sitemizde saklanmaz.' : 'Hesap bilgisi siparişten sonra bildirilir.'}</span></li>}
-                {!quote && <li><Icon d={ICONS.back} /><span><strong>{WITHDRAWAL_DAYS} gün cayma hakkı</strong><a href="/iade-ve-cayma">İade ve cayma koşulları</a></span></li>}
-                {quote && <li><Icon d={ICONS.chat} /><span><strong>Teklif ücretsizdir</strong>Sizi hiçbir yükümlülük altına sokmaz.</span></li>}
-                {warranty && <li><Icon d={ICONS.shield} /><span><strong>{warranty.strong} garantili</strong></span></li>}
+              <div className="pk-pb-more">
+                <FavToggle id={p.id} name={p.name} inline />
+                {!quote && <AlertForm slug={p.slug} inStock={buyable} />}
+                {!quote && <p className="pk-meta pk-b2b"><a className="pk-b2b-link" href={`/teklif?urun=${encodeURIComponent(p.slug)}`}>Toplu alım teklifi</a></p>}
+              </div>
+            </section>
+
+            <section className="ur-kutu ur-hizmet" aria-labelledby="hizmet-baslik">
+              <h2 id="hizmet-baslik">Hizmetlerimiz</h2>
+              <ul>
+                {!quote && <li><Icon d={ICONS.truck} /><p><strong>Kargo</strong>{`${handlingText()} içinde kargoya verilir. ${thresholdText()} ve üzeri ürünlerde ücretsizdir.`}</p></li>}
+                <li><Icon d={ICONS.back} /><p><strong>İade</strong><a href="/iade-ve-cayma">{WITHDRAWAL_DAYS} gün içinde cayma hakkı</a></p></li>
+                {warranty && <li><Icon d={ICONS.shield} /><p><strong>Garanti</strong>{warranty.strong} garantili ürün.</p></li>}
+                <li><Icon d={ICONS.chat} /><p><strong>Destek</strong><a href="/iletisim">Satış öncesi ve sonrası bize yazın</a></p></li>
               </ul>
-              {!quote && (seller.mobile || seller.phone) && (
-                <div className="pk-pb-help">
-                  {wa && <a className="pk-pb-wa" href={wa} target="_blank" rel="noopener noreferrer"><Icon d={ICONS.chat} />WhatsApp'tan sorun</a>}
-                  {seller.phone && <a className="pk-pb-tel" href={telHref(seller.phone)}><Icon d={ICONS.phone} />{seller.phone}</a>}
-                </div>
-              )}
-              {!quote && priced && <Carriers logos={carrierLogos()} className="pk-carriers-pb" />}
-            </div>
-            <div className="pk-pb-more">
-              <FavToggle id={p.id} name={p.name} inline />
-              {!quote && <CompareToggle slug={p.slug} name={p.name} inline />}
-              {!quote && <AlertForm slug={p.slug} inStock={p.in_stock && priced} />}
-              {!quote && <p className="pk-meta pk-b2b"><a className="pk-b2b-link" href={`/teklif?urun=${encodeURIComponent(p.slug)}`}>Toplu alım teklifi</a></p>}
-            </div>
+              {!quote && priced && <Carriers logos={carrierLogos()} />}
+            </section>
           </div>
-          {badges.length > 0 && (
-            <dl className="am-badges" aria-label="Öne çıkan özellikler">
-              {badges.map((x) => <div key={x.k}><dt>{attrLabel(x.k)}</dt><dd>{nbspTL(x.v)}</dd></div>)}
-            </dl>
-          )}
-        </div>
-      </div>
-      {!quote && <StickyBuy sku={p.sku} inStock={p.in_stock && priced} price={priceText(price)} note={priceNote(price)} info={addedInfo} ga={ga} />}
 
-      <nav className="am-pnav" aria-label="Sayfa bölümleri"><ul className="pk-wrap">{nav.map(([h, t]) => <li key={h}><a href={h}>{t}</a></li>)}</ul></nav>
-
-      {opts.rows.length > 0 && <VariantTable opts={opts} quote={quote} />}
-      {specs.length > 1 && (
-        <section className="pk-wrap am-psec" id="ozellikler">
-          <h2>Teknik özellikler</h2>
-          <dl className="am-specs">{specs.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
-        </section>
-      )}
-      {blocks.length > 0 && (
-        <section className="pk-wrap am-psec am-blocks" id="aciklama" aria-label="Ürün açıklaması">
-          {blocks.map((b, i) => {
-            const img = blockPhotos[i];
-            return (
-              <article key={i} className={img ? (i % 2 ? 'has-img is-flip' : 'has-img') : ''}>
-                <div>
-                  <h2>{b.title || (i === 0 ? 'Ürün açıklaması' : p.name)}</h2>
-                  <div className="pk-prose" dangerouslySetInnerHTML={{ __html: b.html }} />
+          {/* 3. Hızlı özellikler, araçlar; 4. gruplanmış teknik tablolar */}
+          <div className="ur-alt">
+          <section className="ur-kutu ur-teknik" id="ozellikler" aria-labelledby="ozellik-baslik">
+            <h2 id="ozellik-baslik" className="pk-sr">Teknik özellikler</h2>
+            {quick.length > 0 && (
+              <dl className="ur-hizli">
+                {quick.map((x) => (
+                  <div key={x.k}><SpecIcon name={specIconFor(x.k)} size={38} /><dt>{attrLabel(x.k)}</dt><dd>{nbspTL(x.v)}</dd></div>
+                ))}
+              </dl>
+            )}
+            <ProductTools slug={p.slug} compare={!quote && priced} />
+            <div className={`ur-tablolar ${right.length ? '' : 'is-tek'}`}>
+              {[left, right].filter((c) => c.length).map((col, i) => (
+                <div key={i}>
+                  {col.map((g) => (
+                    <div key={g.key} className="ur-grup">
+                      <h3>{g.title}</h3>
+                      <dl>{g.rows.map(([k, v]) => <div key={k}><dt>{attrLabel(k)}</dt><dd>{nbspTL(v)}</dd></div>)}</dl>
+                    </div>
+                  ))}
                 </div>
-                {img && <figure><SafeImg src={img} alt={`${p.name}, fotoğraf ${i + 2}`} width="800" height="600" widths={[400, 800]} sizes="(max-width: 900px) 100vw, 640px" loading="lazy" decoding="async" /></figure>}
-              </article>
-            );
-          })}
-        </section>
-      )}
-      {how && (
-        <section className="pk-wrap am-psec am-how" id="nasil-secilir">
-          <h2>Bu grupta nasıl seçilir?</h2>
-          <div>
-            {how.giris.map((t, i) => <p key={i}>{nbspTL(t)}</p>)}
-            <p className="am-how-links">
-              {how.table ? <a className="am-more" href={`/kategori/${p.group_slug}#tablo-${how.table.n}`}>Karşılaştırma tablosu: {how.table.baslik}</a> : how.guide && <a className="am-more" href={`/kategori/${p.group_slug}#rehber`}>{labels[p.group_slug]} seçim rehberi</a>}
-              <a className="am-more" href={`/kategori/${p.group_slug}/${p.subgroup}`}>Bütün ürünler: {subName}</a>
-            </p>
-          </div>
-        </section>
-      )}
-      {cmp.length > 0 && (
-        <section className="am-band" id="karsilastirma">
-          <div className="pk-wrap am-cmp-block">
-            <h2>Benzerleriyle karşılaştırın</h2>
-            <p>{subName || labels[p.group_slug]} içinden bu ürüne en yakın seçenekler.{cmpAttrs.some((r) => r.values.slice(1).some((v) => v !== NO_VALUE && !same(v, r.values[0]))) && ' Renkli yazılan değerler bu üründen farklıdır.'}</p>
-            <StackTable head={cmpHead} rows={cmpRows} caption="Benzer ürünlerin karşılaştırması" />
-          </div>
-        </section>
-      )}
-      <div className="pk-wrap am-talk">
-        <section id="yorumlar">
-          <h2>Alıcı yorumları</h2>
-          {reviewStats.count > 0 ? (
-            <>
-              <p className="pk-rv-sum"><Stars value={p.review_avg} /> <strong>{ratingText(p.review_avg)}</strong> <span>{reviewStats.count} değerlendirme. Yalnız bu ürünü satın alıp teslim alan müşterilerimiz yazabilir.</span></p>
-              <ReviewList
-                slug={p.slug}
-                total={reviewStats.count}
-                initial={reviews.map((r) => ({ id: Number(r.id), rating: r.rating, title: r.title, body: r.body, name: r.display_name, reply: r.reply, date: new Date(r.shown_at).toISOString(), edited: Boolean(r.edited_at) }))}
-              />
-            </>
-          ) : (
-            <p>Bu ürün için henüz yayınlanmış değerlendirme yok. Değerlendirmeleri yalnız ürünü bizden satın alıp teslim alan müşterilerimiz, sipariş sayfalarından yazabilir.</p>
-          )}
-        </section>
-        <section id="sorular">
-          <h2>Soru ve cevaplar</h2>
-          {questions.length ? (
-            <ul className="pk-qa-list">
-              {questions.map((q) => (
-                <li key={q.id}>
-                  <p className="pk-qa-q"><strong>Soru:</strong> {q.question}</p>
-                  <p className="pk-qa-meta">{q.display_name || 'Ziyaretçi'}, {new Date(q.created_at).toLocaleDateString('tr-TR', { timeZone: 'Europe/Istanbul', day: 'numeric', month: 'long', year: 'numeric' })}</p>
-                  <p className="pk-qa-a"><strong>Cevap:</strong> {q.answer}</p>
-                </li>
               ))}
-            </ul>
-          ) : (
-            <p>Bu ürün hakkında henüz yayınlanmış soru yok. İlk soruyu siz sorun.</p>
-          )}
-          <details className="am-ask"><summary className="am-btn is-line">Soru sorun</summary><QuestionForm slug={p.slug} /></details>
+            </div>
+          </section>
+          {how && (
+              <section className="ur-kutu ur-nasil" id="nasil-secilir">
+                <h2>Nasıl seçilir?</h2>
+                <p>{nbspTL(how.giris[0])}</p>
+                {how.table ? <a className="am-more" href={`/kategori/${p.group_slug}#tablo-${how.table.n}`}>Karşılaştırma tablosu: {how.table.baslik}</a> : how.guide && <a className="am-more" href={`/kategori/${p.group_slug}#rehber`}>{labels[p.group_slug]} seçim rehberi</a>}
+                <a className="am-more" href={`/kategori/${p.group_slug}/${p.subgroup}`}>Bütün ürünler: {subName}</a>
+              </section>
+            )}
+          </div>
+        </div>
+
+        {opts.rows.length > 0 && <VariantTable opts={opts} quote={quote} />}
+
+        {/* 5. Birlikte alınabilecekler */}
+        {extras.length > 0 && (
+          <section className="ur-bolge" aria-labelledby="birlikte-baslik">
+            <h2 id="birlikte-baslik">Birlikte alınabilecekler</h2>
+            <div className="ur-kutu ur-birlikte">
+              <div className="ur-bu"><SafeImg src={hero} alt="" width="240" height="240" widths={[240, 400]} sizes="200px" loading="lazy" decoding="async" /><p>{p.name}</p>{priced && <strong>{priceText(price)}</strong>}</div>
+              <span className="ur-arti" aria-hidden="true">+</span>
+              <ul>
+                {extras.map((x) => (
+                  <li key={x.sku}>
+                    <a href={`/urun/${x.slug}`}><SafeImg src={x.thumb} alt="" width="160" height="160" widths={[240]} sizes="140px" loading="lazy" decoding="async" /><span>{x.name}</span></a>
+                    <strong>{priceText(x.price)}</strong>
+                    <AddOne sku={x.sku} name={x.name} info={{ name: x.name, thumb: x.thumb || '', price: x.price, note: priceNote(x.price) }} ga={{ sku: x.sku, name: x.name, price: x.price, brand: p.brand || '', category: labels[x.group] || '' }} />
+                  </li>
+                ))}
+              </ul>
+              <p className="ur-birlikte-not">Bu modelle uyumlu aksesuarlar. Her birini ayrı ayrı sepetinize ekleyebilirsiniz.</p>
+            </div>
+          </section>
+        )}
+
+        {/* 6. Şu an baktığınız ve benzerleri */}
+        {cards.length > 0 && (
+          <section className="ur-bolge ur-benzer" id="karsilastirma" aria-labelledby="benzer-baslik">
+            <div className="ur-raf">
+              <div className="ur-raf-bu">
+                <h2>Şu an baktığınız</h2>
+                <Mini p={{ name: p.name, thumb: hero, price, quote, inStock: p.in_stock, rc: reviewStats.count, ra: p.review_avg, brand: p.brand }} on />
+              </div>
+              <div className="ur-raf-diger">
+                <h2 id="benzer-baslik">Benzer ürünler</h2>
+                <ul tabIndex={0} aria-labelledby="benzer-baslik">{cards.map((r) => <li key={r.id}><Mini p={r} /></li>)}</ul>
+              </div>
+            </div>
+            {cmp.length > 0 && (
+              <details className="ur-kars ur-ac">
+                <summary><span className="ur-kapali">Karşılaştırmayı göster</span><span className="ur-acik">Karşılaştırmayı gizle</span></summary>
+                <div className="ur-kars-in" role="region" aria-label="Karşılaştırma tablosu" tabIndex={0}>
+                  <table>
+                    <caption className="pk-sr">Benzer ürünlerin karşılaştırması</caption>
+                    <thead><tr><td />{cmp.map((x) => <th key={x.slug || 'bu'} scope="col">{x.slug ? <a href={`/urun/${x.slug}`}>{x.name}</a> : <>{x.name} <small>Bu ürün</small></>}</th>)}</tr></thead>
+                    <tbody>{cmpRows.map((r) => <tr key={r.key}><th scope="row">{r.key}</th>{r.cells.map((c, i) => <td key={i}>{c}</td>)}</tr>)}</tbody>
+                  </table>
+                </div>
+              </details>
+            )}
+          </section>
+        )}
+
+        {/* 7. Açıklama */}
+        {(parts.length > 0 || info) && (
+          <section className="ur-bolge" id="aciklama" aria-labelledby="aciklama-baslik">
+            <h2 className="ur-bant is-turuncu" id="aciklama-baslik">Açıklama</h2>
+            <div className="ur-bolumler">{shownParts.map(part)}</div>
+            {moreParts.length > 0 && (
+              <details className="ur-ac ur-daha">
+                <summary>Tüm ayrıntıları göster</summary>
+                <div className="ur-bolumler">{moreParts.map(part)}</div>
+              </details>
+            )}
+            {info && <p className="ur-kutu ur-bilgi-son">Bu ürünün Türkçe tanıtım sayfası da var. <a href={info.href} target="_blank" rel="noopener">{info.label}<Icon d={ICONS.out} /><span className="pk-sr"> (yeni sekmede açılır)</span></a></p>}
+          </section>
+        )}
+
+        {/* 8. Yorumlar, soru ve cevap */}
+        <section className="ur-bolge" id="yorumlar" aria-labelledby="yorum-baslik">
+          <h2 className="ur-bant" id="yorum-baslik">Yorumlar</h2>
+          <div className="ur-kutu ur-yorum">
+            {reviewStats.count > 0 ? (
+              <>
+                <div className="ur-puan"><strong>{ratingText(p.review_avg)}</strong><Stars value={p.review_avg} /><span>{reviewStats.count} değerlendirme. Yalnız bu ürünü satın alıp teslim alan müşterilerimiz yazabilir.</span></div>
+                <ReviewList
+                  slug={p.slug}
+                  total={reviewStats.count}
+                  initial={reviews.map((r) => ({ id: Number(r.id), rating: r.rating, title: r.title, body: r.body, name: r.display_name, reply: r.reply, date: new Date(r.shown_at).toISOString(), edited: Boolean(r.edited_at) }))}
+                />
+              </>
+            ) : (
+              <>
+                <h3>Henüz yorum yok</h3>
+                <p>Bu ürün için yayınlanmış değerlendirme bulunmuyor. Değerlendirmeleri yalnız ürünü bizden satın alıp teslim alan müşterilerimiz, sipariş sayfalarından yazabilir.</p>
+              </>
+            )}
+          </div>
+        </section>
+        <section className="ur-bolge" id="sorular" aria-labelledby="soru-baslik">
+          <h2 className="ur-bant" id="soru-baslik">Soru ve cevap</h2>
+          <div className="ur-kutu ur-soru">
+            {questions.length ? (
+              <ul className="pk-qa-list">
+                {questions.map((q) => (
+                  <li key={q.id}>
+                    <p className="pk-qa-q"><strong>Soru:</strong> {q.question}</p>
+                    <p className="pk-qa-meta">{q.display_name || 'Ziyaretçi'}, {new Date(q.created_at).toLocaleDateString('tr-TR', { timeZone: 'Europe/Istanbul', day: 'numeric', month: 'long', year: 'numeric' })}</p>
+                    <p className="pk-qa-a"><strong>Cevap:</strong> {q.answer}</p>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <><h3>Henüz soru yok</h3><p>Ürünle ilgili merak ettiğinizi yazın; cevabı e-postanıza gelir, onaylanınca burada yayınlanır.</p></>
+            )}
+            <details className="am-ask"><summary className="am-btn">Soru sorun</summary><QuestionForm slug={p.slug} /></details>
+          </div>
         </section>
       </div>
-      {others.length > 0 && (
-        <section className="pk-wrap am-psec">
-          <h2>Benzer ürünler</h2>
-          <ul className="pk-grid">{others.map((r) => <Card key={r.id} p={r} label={labels[r.group] || ''} />)}</ul>
-        </section>
-      )}
+      {!quote && <StickyBuy sku={p.sku} inStock={buyable} price={priceText(price)} note={priceNote(price)} info={addedInfo} ga={ga} />}
     </div>
   );
 }

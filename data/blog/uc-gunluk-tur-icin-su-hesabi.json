@@ -1,0 +1,193 @@
+{
+ "slug": "uc-gunluk-tur-icin-su-hesabi",
+ "baslik": "Üç günlük tekne turu için kaç litre su? Tank ve hidrofor",
+ "aciklama": "Dört kişi üç gün için gereken tatlı suyu kişi başı hesaplayın. Tank hacmini, hidrofor debisini ve sızıntı testini örneklerle planlayın.",
+ "tarih": "2026-12-26T17:00:00+03:00",
+ "kategori": "tekne-tatli-su",
+ "ozet": "Dört kişilik bir aile aynı tankla üç gün de geçirebilir, bir günde de bitirebilir. Farkı yaratan tankın hacmi değil, duşun süresidir.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "1735826"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Tatlı su, teknede bittiğinde en çok şikâyet edilen, önceden en az hesaplanan şeydir. \"150 litre yeter mi?\" sorusunun cevabı kaç kişi olduğunuza değil, nasıl yaşadığınıza bağlıdır. Aynı mürettebat iki farklı alışkanlıkla iki katı su harcar."
+  },
+  {
+   "t": "h2",
+   "x": "Kişi başına günde kaç litre?"
+  },
+  {
+   "t": "p",
+   "x": "Uzun süre teknede yaşayan yazarların verdiği aralık çok geniştir: yalnız içmek için 4 litre, tutumlu ama rahat bir düzen için 25 litre, evdeki gibi yaşamak için 150 litre. Üç günlük bir tur için gerçekçi hedef 12 ile 25 litre arasıdır."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Kişi başına günlük örnek bütçe",
+   "sutunlar": [
+    "İş",
+    "Tutumlu",
+    "Rahat"
+   ],
+   "satirlar": [
+    [
+     "İçme ve yemek",
+     "4 L",
+     "4 L"
+    ],
+    [
+     "El, yüz, diş",
+     "2 L",
+     "4 L"
+    ],
+    [
+     "Bulaşık payı",
+     "3 L",
+     "5 L"
+    ],
+    [
+     "Duş",
+     "3 L, yalnız tuz alma",
+     "12 L, iki dakikalık duş"
+    ],
+    [
+     "Toplam",
+     "12 L",
+     "25 L"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Dört kişi, üç gün için tutumlu düzende 144, rahat düzende 300 litre çıkar. Üzerine beşte bir pay koyun: 173 ve 360 litre. Hava bozar da bir gün fazla kalırsanız bu pay işinizi görür."
+  },
+  {
+   "t": "p",
+   "x": "İçme suyunu tankla aynı kefeye koymayın. Kişi başına günde 3 litreden üç günlük içme suyunu kapalı şişede ayrıca taşıyın. Tank kirlenir ya da hortum patlarsa turunuz değil, yalnız duşunuz iptal olur."
+  },
+  {
+   "t": "h2",
+   "x": "Tankı büyütmek mi, ikinci tank mı?"
+  },
+  {
+   "t": "p",
+   "x": "Bir litre su bir kilogramdır. 360 litre, teknede fazladan beş yetişkin demektir ve bu ağırlık yalpada hareket eder. Bu yüzden tankı mümkün olduğunca alçağa ve ortaya koyun."
+  },
+  {
+   "t": "p",
+   "x": "Mevcut tankın yanına ek hacim gerekiyorsa iki yol vardır. [56 litrelik Nuova Rade su tankı](/urun/nuova-rade-su-tanki-1735826) 65 × 35 × 30 cm ölçüsüyle düz bir dolaba yerleşir ve sert gövdesi yıllarca biçimini korur. [70 litrelik Vetus esnek tank](/urun/vetus-esnek-icme-suyu-tanki-model-tankw70-1766982) 78 × 78 cm yer kaplar, dolunca yaklaşık 27 cm yükselir ve eğimli bölmeye uyar. Altında vida ucu ya da keskin kenar bırakmayın."
+  },
+  {
+   "t": "p",
+   "x": "İki tankı ayrı vanayla kullanmak ayrıca bedava bir göstergedir. Birincisi bittiğinde yarısını harcadığınızı bilirsiniz."
+  },
+  {
+   "t": "h2",
+   "x": "Hidrofor: hızlı mı, tutumlu mu?"
+  },
+  {
+   "t": "p",
+   "x": "[Hidrofor](/kategori/tekne-tatli-su/hidrofor) debisi, aynı anda açılacak muslukların toplamıdır. Duş başlığı dakikada 6, mutfak musluğu 4 litre akıtıyorsa ikisi birden 10 litre ister. [Jabsco PAR-Max 3](/urun/jabsco-par-max-3-hidrofor-model-31395-4012-3a-1620525) dakikada 11 litreyle bu işe yeter. Üçüncü musluk ya da kıç duşu da aynı anda açılacaksa dakikada 15 litre veren [PAR-Max HD4](/urun/jabsco-par-max-hd4-hidrofor-model-q401j-112s-3a-1620572) sınıfına çıkın."
+  },
+  {
+   "t": "p",
+   "x": "Büyük pompanın gizli bir bedeli var: musluk açık kaldığında su da o hızla gider. 15 litre akıtan bir hatta iki dakikalık dalgınlık 30 litredir. Debiyi pompada değil, duş başlığında kısın. Düğmeli başlık bunu kendiliğinden yapar."
+  },
+  {
+   "t": "p",
+   "x": "Elektrik tarafı ise sanıldığı kadar ağır değildir. HD4 modeli 8 amper çeker. 100 litreyi 7 dakikadan kısa sürede basar ve bütün bu iş aküden 1 Ah'den az alır. Akünüzü boşaltan hidrofor değil, sızdıran bir ek yüzünden gece boyu açılıp kapanan hidrofordur."
+  },
+  {
+   "t": "h2",
+   "x": "Sızıntıyı yakalayan gece testi"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Bütün muslukları kapatın, hattın basınca gelmesini bekleyin.",
+    "Hidroforun sigortasını açık bırakıp ortalığı sessizleştirin.",
+    "Bir saat dinleyin. Hiç su kullanılmadığı halde pompa tıklıyorsa hat kaçırıyordur.",
+    "Her rakorun altına kuru peçete koyun. Sabah ıslak olan peçete size yeri gösterir.",
+    "Hiçbiri ıslak değilse su boilerin emniyet valfinden ya da pompanın içindeki valften geri kaçıyor olabilir."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Teknede kimse yokken hidroforun sigortasını kapatın. Patlayan bir hortum bütün tankı sintineye boşaltır."
+  },
+  {
+   "t": "h2",
+   "x": "Küçük ama işe yarayan parçalar"
+  },
+  {
+   "t": "p",
+   "x": "Süzgeç. Pompanın emiş tarafına takılan [Jabsco pompa filtresi](/urun/jabsco-pompa-filtresi-model-46400-0000-1620753) tanktaki plastik talaşı ve tortuyu tutar. Bağlantı ölçüsüne dikkat: bu süzgeç 19 mm, PAR-Max 3 ise 13 mm hortum içindir. Arada uygun bir redüksiyon gerekir."
+  },
+  {
+   "t": "p",
+   "x": "Basınç tankı. [1 litrelik basınç tankı](/urun/osculati-basinc-tanki-hacim-litre-1-1636601) bile pompanın her bardakta açılıp kapanmasını azaltır. Gece tuvalete kalkanın bütün tekneyi uyandırmamasını sağlar."
+  },
+  {
+   "t": "p",
+   "x": "Solar duş. Tuz almayı güvertede [solar duşla](/urun/osculati-solar-dus-1736010) yapmak kabin tankını korur. Sabah doldurun, öğleden sonra ılık olur. Çocuk kullanacaksa sıcaklığı önce elinizle deneyin."
+  },
+  {
+   "t": "h2",
+   "x": "Üç günü takip eden küçük plan"
+  },
+  {
+   "t": "p",
+   "x": "İlk akşam kalan suya bakın. Rahat düzende 100 litreden fazlası gittiyse ikinci gün duşları kısaltın, çünkü son güne kalan su her zaman beklenenden azdır. Sıcak su kullanıyorsanız [boilerin](/kategori/tekne-tatli-su/boiler) içindeki litreyi de tanktan düşün: boş sistemi doldurmak için gereken su, ilk gün göstergede kayıp gibi görünür."
+  },
+  {
+   "t": "p",
+   "x": "Dönüş günü tankı tamamen boşaltmayın. Pompa hava çekmesin, limanda gecikirseniz el yıkayacak su kalsın."
+  },
+  {
+   "t": "h2",
+   "x": "Yola çıkmadan önce son kontrol"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Dolum hortumundan ilk bir dakikayı denize değil, güverteye akıtın. Güneşte bekleyen hortumun suyu tanka girmesin.",
+    "Kapağı açıp koklayın. Kötü kokan tanka yeni su eklemek kokuyu seyreltir, gidermez. Boşaltıp temizleyin.",
+    "Konuklara tek cümle söyleyin: \"Musluk açıkken elinizi sabunlamayın.\" Bu cümle 50 litrelik tanka bedeldir."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "İlk turda her akşam göstergeyi ya da kalan suyu not edin. İkinci turda tablodaki örnek sayıların yerine kendi ailenizinkiler geçer."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "1735826",
+    "1766982",
+    "1620525",
+    "1620753"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Bulaşığı deniz suyuyla yıkayabilir miyim?",
+   "c": "Açık ve temiz suda ön yıkama için kullanan çoktur, son durulamayı tatlı suyla yapın. Liman, marina ve kalabalık koylarda deniz suyunu mutfağa sokmayın."
+  },
+  {
+   "s": "Hidrofor kuru çalışırsa bozulur mu?",
+   "c": "Diyaframlı modellerin çoğu kısa süre dayanır, yine de tank bitince sigortayı kapatın. Kuru çalışma sırasında hatta giren havayı bütün muslukları sırayla açarak atın."
+  },
+  {
+   "s": "Tank suyu kaç gün içilebilir?",
+   "c": "Kesin bir gün sayısı yoktur. Suyun kaynağına, sıcaklığa ve tankın temizliğine bağlıdır. İçmek için kapalı şişe suyu ayırmak en güvenli düzendir."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "The Boat Galley: How much water?",
+   "url": "https://theboatgalley.com/how-much-water/"
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "slug": "tutya-ne-zaman-degisir",
+ "baslik": "Tutya ne zaman değişir? Teraziyle ölçüm ve montaj sırası",
+ "aciklama": "Tutyanın yarısı eridi mi, gözle değil teraziyle karar verin. Ölçü aletiyle temas testi, su tipine göre alaşım ve değişim adımları yazıda.",
+ "tarih": "2026-12-28T13:00:00+03:00",
+ "kategori": "tekne-motor-aksami",
+ "ozet": "Hiç erimeyen tutya iyi haber değildir, büyük olasılıkla çalışmıyordur. Bir mutfak terazisi ve ölçü aletiyle gerçeği öğrenebilirsiniz.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "5236702"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Tekne karaya çıktığında iki tür tutya görürsünüz. Biri delik deşik, kemirilmiş gibidir. Öteki iki yıldır pırıl pırıldır. Birçok kişi ikincisine sevinir. Oysa işini yapan birincisidir."
+  },
+  {
+   "t": "p",
+   "x": "[Tutya](/kategori/tekne-motor-aksami/tutya), motorun ve şaftın metalinden daha kolay çözünen bir parçadır. Deniz suyu farklı metalleri bir pil gibi birbirine bağladığında önce o erir, pahalı parça yerinde kalır. Erimiyorsa ya teknenizde akım yoktur ya da daha sık görüldüğü gibi, tutya metalle temas etmiyordur."
+  },
+  {
+   "t": "h2",
+   "x": "Yarı kuralını teraziyle uygulayın"
+  },
+  {
+   "t": "p",
+   "x": "Motor üreticileri, malzemenin yaklaşık yarısı gittiğinde parçanın değiştirilmesini ister. Göz bu konuda kötü bir hakemdir: tutya çoğu zaman biçimini koruyarak süngerleşir. Tartmak daha dürüst sonuç verir."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Yeni ağırlığı bilinen tutyalarda değişim sınırı",
+   "sutunlar": [
+    "Tutya",
+    "Yeni ağırlık",
+    "Yarısı"
+   ],
+   "satirlar": [
+    [
+     "Sabun tip, küçük",
+     "550 g",
+     "275 g"
+    ],
+    [
+     "Ufo tip, 11 cm",
+     "660 g",
+     "330 g"
+    ],
+    [
+     "Vetus ZINK15, 150 mm gövde tutyası",
+     "1.000 g",
+     "500 g"
+    ],
+    [
+     "Oval gövde tutyası, 250 × 65 × 30 mm",
+     "2.400 g",
+     "1.200 g"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Tartmadan önce gevşek kabuğu tel fırçayla alın, yoksa oksidi de metal sanırsınız. Tablodaki [Vetus ZINK15](/urun/vetus-tutya-model-zink15-5266015) ve [oval gövde tutyası](/urun/osculati-oval-govde-tutyasi-ebat-250x65x30-mm-5236201) gibi vidalı modellerde bağlantı laması varsa ağırlığı tartıya girer, erimeyen bu parçayı hesaba katın. Yeni aldığınız her tutyayı takmadan tartıp ağırlığını ve tarihi deftere yazın. Bir yıl sonra kaç gram gittiğini bilirseniz ömrünü de bilirsiniz."
+  },
+  {
+   "t": "p",
+   "x": "Örnek: [550 gramlık sabun tip tutya](/urun/osculati-sabun-tip-tutya-agirlik-550g-5236702) altı ayda 400 grama indi. Ayda 25 g kaybediyor. 275 grama inmesine beş ay var. Tekne sekiz ay daha suda kalacaksa onu bugün değiştirin. Kural yalnız yarısı değildir, bir sonraki karaya çıkışa yetip yetmeyeceğidir."
+  },
+  {
+   "t": "h2",
+   "x": "Temas testi: bir dakikalık ölçüm"
+  },
+  {
+   "t": "p",
+   "x": "Tutya ne kadar iyi olursa olsun, korunacak metale elektrik yolu yoksa çalışmaz. Ölçü aletini en düşük direnç kademesine alın, uçlarını birbirine değdirip kablonun kendi direncini not edin. Sonra bir ucu tutyanın temizlenmiş yüzeyine, ötekini korunan metale bastırın."
+  },
+  {
+   "t": "ul",
+   "x": [
+    "1 ohm dolayı ya da altı: Bağlantı iyi.",
+    "Birkaç ohm ve üzeri: Boya, pas ya da oksit var. Söküp temas yüzeyini temizleyin.",
+    "Değer sürekli oynuyor: Vida gevşek ya da bağlantı kablosu kopmak üzere."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Bu testi tekne karadayken yapın. Suda ölçüm, deniz suyu da akım taşıdığı için yanıltır."
+  },
+  {
+   "t": "h2",
+   "x": "Hangi suda hangi alaşım?"
+  },
+  {
+   "t": "p",
+   "x": "Tuzlu suda çinko ve alüminyum tutya kullanılır. Alüminyum, nehir ağzı gibi acı sularda da çalışmayı sürdürür. Çinko böyle yerlerde ve tatlı suda sert bir kabuk bağlayıp uykuya geçebilir. Tatlı suda magnezyum tercih edilir, ama denize getirildiğinde çok hızlı erir."
+  },
+  {
+   "t": "p",
+   "x": "Tekneyi göle götürüp sonra denize indiriyorsanız hangi alaşımın takılı olduğunu bilmek bu nedenle önemlidir. Aynı teknede farklı alaşımları karıştırmayın, biri diğerinin yükünü de üstlenir."
+  },
+  {
+   "t": "h2",
+   "x": "Dıştan takmada değişim sırası"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Motorun kılavuzundan bütün tutyaların yerini çıkarın. Kuyruktaki görünür, bağlantı braketinin altındaki ve bloğun içindekiler unutulur. Küçük bir trim kanadı da çoğu motorda aynı zamanda tutyadır.",
+    "Anahtarı ya da akü bağlantısını kapatın. Pervane çevresinde çalışırken motor yanlışlıkla dönmemeli.",
+    "Trim kanadı biçimindeki tutyanın açısını işaretleyin. Yanlış açı dümeni bir yana çeker.",
+    "Eskiyi sökün. Vida sıkışmışsa zorlamayın, pas sökücü sıkıp bekleyin. Alüminyum gövdede kopan vida pahalıya mal olur.",
+    "Temas yüzeyini ince kumla parlak metale kadar temizleyin. Toz ve boya kalmasın.",
+    "Yenisini takın, kılavuzdaki torkla sıkın. Araya boya, silikon ya da kalın gres sürmeyin.",
+    "Temas testini tekrarlayın, tarihi yazın."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Tutyayı boyamayın. Zehirli boya yaparken üstünü bantlayın ve bandı suya inmeden çıkarın, unutulan bant bir sezonluk korumayı sıfırlar."
+  },
+  {
+   "t": "h2",
+   "x": "Doğru parçayı sipariş etmek"
+  },
+  {
+   "t": "p",
+   "x": "Dıştan takma motorlarda tutya setleri modele özeldir. Yamaha için [4 zamanlı set](/urun/osculati-yamaha-4-zamanli-tutya-seti-5236403) ile [60-90 HP seti](/urun/osculati-yamaha-60-90-hp-icin-tutya-seti-5236401) ayrı ürünlerdir. Motor etiketindeki model kodunu parça listesiyle karşılaştırın."
+  },
+  {
+   "t": "p",
+   "x": "İçten takma teknede ölçü şafttan gelir. [Şaft tutyasını](/urun/osculati-saft-tutyasi-saft-mm-35-5236435) şaft çapına göre seçin: örnekteki model 35 mm içindir. Kumpasla ölçün, \"otuz küsur\" demeyin. İki yarımı şaftı tam sarmalı, altında boya kalmamalı ve pervaneyle yatağın arasında dönerken hiçbir yere değmemelidir."
+  },
+  {
+   "t": "p",
+   "x": "Gövde tutyalarında [ufo tip](/urun/osculati-tutya-ufo-tip-11-cm-5236110) gibi modelleri ağırlık ve bağlantı ölçüsüne göre eşleştirin. Daha ağır tutya daha güçlü koruma değil, çoğunlukla daha uzun ömür demektir."
+  },
+  {
+   "t": "h2",
+   "x": "Tutya beklenenden hızlı bitiyorsa"
+  },
+  {
+   "t": "p",
+   "x": "Geçen yıl on iki ay dayanan tutya bu yıl üç ayda eridiyse suçu tutyada aramayın."
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Marinada sahil elektriğine sürekli bağlı mısınız? Komşu teknelerle ortak toprak hattı tutyanızı onlar için de çalıştırabilir. Galvanik izolatör konusunu bir marin elektrikçiyle konuşun.",
+    "Sintinede suya değen bir artı kablo var mı? Kaçak akım metali tutyadan çok daha hızlı yer.",
+    "Yeni takılan bronz ya da paslanmaz bir parça oldu mu? Korunacak yüzey büyümüştür.",
+    "Pervane çıplak mı kaldı? Boyalı pervane, tutyanın korumak zorunda olduğu alanı azaltır."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Kaçak akım şüphesi varsa tekneye yüzerek yaklaşmayın ve suya girmeyin. Önce sahil elektriğini kesin, sonra uzman çağırın."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "5236702",
+    "5236110",
+    "5236403",
+    "5236435"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Tutya hiç erimemişse değiştirmem gerekir mi?",
+   "c": "Önce temas testini yapın. Yüzeyi kabuk bağlamışsa tel fırçayla açın, bağlantıyı temizleyin. Birkaç ay sonra yine değişiklik yoksa alaşımın suyunuza uygunluğunu sorgulayın."
+  },
+  {
+   "s": "Tutyayı tel fırçayla temizlemek yeterli mi?",
+   "c": "Kabuğu almak çalışmasını geri getirebilir, eksilen metali getirmez. Ağırlığı yarıya yaklaştıysa temizlemek yerine yenileyin."
+  },
+  {
+   "s": "Tekne karadayken tutya erir mi?",
+   "c": "Hayır, galvanik olay için iletken su gerekir. Yine de motorda kalan tuzlu su iç yüzeylerde korozyona yol açar, karaya alınca tatlı suyla yıkayın."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Mercury Marine: How to replace sacrificial anodes",
+   "url": "https://www.mercurymarine.com/af/en/lifestyle/dockline/how-to-replace-sacrificial-anodes-on-an-outboard-motor"
+  },
+  {
+   "ad": "Yachting Monthly: Boat anodes",
+   "url": "https://www.yachtingmonthly.com/gear/boat-anodes-everything-you-need-to-know-70157"
+  }
+ ]
+}

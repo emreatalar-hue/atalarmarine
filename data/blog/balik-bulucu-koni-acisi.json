@@ -1,0 +1,221 @@
+{
+ "slug": "balik-bulucu-koni-acisi",
+ "baslik": "Balık bulucu ekranı nasıl okunur? Koni açısı ve derinlik",
+ "aciklama": "Balık bulucu teknenin altında ne kadar geniş bir alanı görür, balık neden yay çizer, dip neden yanıltır? Koni tablosu ve ayar sırası yazıda.",
+ "tarih": "2026-12-27T13:00:00+03:00",
+ "kategori": "tekne-elektronik",
+ "ozet": "Ekranda gördüğünüz balık tam altınızda olmayabilir. Koni açısını derinlikle çarpınca hangi alana baktığınız ve neyi kaçırdığınız ortaya çıkar.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "2624202"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Ekranda kalın bir yay belirir, yem suya iner, hiçbir şey olmaz. Cihaz yalan söylemiyordur. Siz ekrana fotoğraf gibi bakıyorsunuzdur, oysa balık bulucu bir zaman çizelgesi gösterir ve gördüğü alan düşündüğünüzden geniştir."
+  },
+  {
+   "t": "h2",
+   "x": "Ekranın sağı şimdi, solu geçmiş"
+  },
+  {
+   "t": "p",
+   "x": "Gönderici dibe ses yollar, dönen yankıyı en sağdaki sütuna yazar. Bir sonraki ses geldiğinde eski sütun sola kayar. Yani ekranın solu birkaç saniye ya da dakika önce geçtiğiniz yerdir, teknenin solu değildir."
+  },
+  {
+   "t": "p",
+   "x": "Buradan iki sonuç çıkar. Tekne duruyorsa altınızdaki tek balık ekran boyunca uzun bir çizgi çizer. Bu sürü değildir. Hızlı gidiyorsanız koca bir kayalık daracık görünür."
+  },
+  {
+   "t": "h2",
+   "x": "Cihaz ne kadar geniş bir alana bakar?"
+  },
+  {
+   "t": "p",
+   "x": "Ses bir koni halinde yayılır. Dipte gördüğü dairenin çapı derinlikle birlikte büyür. Açı biliniyorsa hesap kısadır: 20 derecelik koni derinliğin kabaca üçte biri, 60 derecelik koni ise derinliğin biraz fazlası kadar geniştir."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Koninin dipte gördüğü dairenin çapı",
+   "sutunlar": [
+    "Derinlik",
+    "16°",
+    "20°",
+    "28°",
+    "60°"
+   ],
+   "satirlar": [
+    [
+     "5 m",
+     "1,4 m",
+     "1,8 m",
+     "2,5 m",
+     "5,8 m"
+    ],
+    [
+     "10 m",
+     "2,8 m",
+     "3,5 m",
+     "5 m",
+     "11,5 m"
+    ],
+    [
+     "20 m",
+     "5,6 m",
+     "7,1 m",
+     "10 m",
+     "23,1 m"
+    ],
+    [
+     "40 m",
+     "11,2 m",
+     "14,1 m",
+     "19,9 m",
+     "46,2 m"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "[Humminbird Helix 5 CHIRP GPS G3](/urun/humminbird-helix-5-chirp-gps-g3-balik-bulucu-2624202) 83 ve 200 kHz ile 60 ve 20 derecelik iki koni sunar. Geniş koni 20 metrede 23 metrelik daireye bakar. Yayını gördüğünüz balık yemin 10 metre uzağında olabilir. Dar koni ise tam altınızı gösterir ama çevreyi kaçırır."
+  },
+  {
+   "t": "p",
+   "x": "Pratik kullanım şöyledir: geniş koniyle arayın, balığı bulunca dar koniye geçin. Dar konide de görüyorsanız balık gerçekten altınızdadır."
+  },
+  {
+   "t": "h2",
+   "x": "Balık neden yay çizer?"
+  },
+  {
+   "t": "p",
+   "x": "Tekne ilerlerken balık koninin kenarına girer. O anda cihaza olan uzaklığı biraz fazladır. Tam altına gelince uzaklık azalır, çıkarken yeniden artar. Uzak, yakın, uzak: ekrandaki çizgi yay olur."
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Yayın yarısı görünüyorsa balık koninin yalnız kenarından geçmiştir.",
+    "Yay yok, düz çizgi varsa balık ya da tekne duruyordur.",
+    "Yayın uzunluğu balığın boyunu değil, konide kaldığı süreyi gösterir. Boy için çizginin kalınlığına bakın."
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "Dip neden olduğundan derin ya da sığ görünür?"
+  },
+  {
+   "t": "p",
+   "x": "Eğimli dipte geniş koni ilk olarak yamacın yüksek kenarından yankı alır ve ekrana sığ olan değeri yazar. Dibin hemen üstündeki balık da kenar yankısının altında kaybolabilir. Düz zeminde bile koninin kenarı merkeze göre daha uzaktır:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "Koninin kenarı ile merkezi arasındaki uzaklık farkı",
+   "sutunlar": [
+    "Derinlik",
+    "20° koni",
+    "60° koni"
+   ],
+   "satirlar": [
+    [
+     "10 m",
+     "0,15 m",
+     "1,5 m"
+    ],
+    [
+     "20 m",
+     "0,3 m",
+     "3,1 m"
+    ],
+    [
+     "40 m",
+     "0,6 m",
+     "6,2 m"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Dip balığı arıyorsanız dar koni bu yüzden işe yarar. 40 metrede taşın üstüne yapışmış bir balık geniş konide dibe karışır, darda ayrı bir iz bırakma şansı yüksektir."
+  },
+  {
+   "t": "h2",
+   "x": "Aşağı görüntüleme ne ekler?"
+  },
+  {
+   "t": "p",
+   "x": "Klasik sonar balığı yay olarak, dibi renk kalınlığı olarak gösterir. Aşağı görüntüleme ise tekne altındaki ince bir şeridi tarar ve ağaç, batık, kaya gibi yapıları biçimiyle çizer. [Helix 5 CHIRP DI GPS G3](/urun/humminbird-helix-5-chirp-di-gps-g3-balik-bulucu-down-imaging-2624203) ikisini bölünmüş ekranda yan yana verir. Görüntüleme 100 metreye, klasik sonar 180 metreye kadar çalışır."
+  },
+  {
+   "t": "p",
+   "x": "Derin suda sadece dip ve balık arayan biri için GPS'li klasik model daha uzağa iner. Kayalık ve batık çevresinde avlanan için görüntüleme daha çok şey anlatır. Konum kaydetmeyecekseniz [Helix 5 DI G2](/urun/humminbird-helix-5-di-g2-balik-bulucu-down-imaging-2624201) GPS'siz ve daha sade bir seçenektir."
+  },
+  {
+   "t": "h2",
+   "x": "İlk çıkışta ayar sırası"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Birim ve dil. Metre ve santigrat seçin. Fit değerini metre sanmak sığ suda karaya oturtur.",
+    "Derinliği doğrulayın. Sakin suda, tekne dururken [el iskandiliyle](/urun/osculati-el-iskandili-2636510) dibi ölçün. Ekrandaki değer daha azsa göndericinin su altındaki payı eklenmemiştir. Bunu menüdeki derinlik ofsetine yazın.",
+    "Aralık. Otomatikte bırakın, dibi ekranın alt üçte birinde tutsun.",
+    "Hassasiyet. Ekranda benekler çıkana kadar yükseltin, sonra bir iki kademe düşürün.",
+    "Kayma hızı. Tekne hızınız arttıkça artırın. Rölantide yüksek kayma hızı balığı uzatır.",
+    "Balık simgesi. Kapatın. Cihaz yosunu ve kabarcığı da balık simgesiyle gösterebilir. Yayı okumayı öğrenmek birkaç çıkış sürer, sonra simge aramazsınız."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Balık bulucu bir seyir haritası değildir. Yalnız altınızı gösterir, önünüzdeki taşı göstermez. Sığlığa yaklaşırken harita ve gözcü kullanın."
+  },
+  {
+   "t": "h2",
+   "x": "Bilinen bir yerde alıştırma yapın"
+  },
+  {
+   "t": "p",
+   "x": "Ekranı öğrenmenin en kısa yolu, ne olduğunu bildiğiniz bir dibin üstünden geçmektir. Yanaştığınız iskelenin ayakları, bilinen bir taş ya da kendi attığınız bir kurşun iyi hedeftir. Aynı hattı iki farklı hızda ve iki farklı koniyle geçin, görüntülerin nasıl değiştiğini not edin."
+  },
+  {
+   "t": "h2",
+   "x": "Görüntü bozuksa önce buraya bakın"
+  },
+  {
+   "t": "p",
+   "x": "Hız artınca ekran kararıyorsa göndericinin altından hava geçiyordur. Yerini birkaç santim aşağı ya da pervaneden uzağa alın. Motor çalışınca benek yağıyorsa besleme kablosunu motor tesisatından ayırıp kendi sigortasıyla aküye bağlayın. Her hızda zayıf görüntü ise çoğu zaman göndericiyi saran yosundur. Yumuşak bezle silin, kazımayın."
+  },
+  {
+   "t": "p",
+   "x": "Diğer ekran boyları ve aksesuarlar [Humminbird balık bulucu](/kategori/tekne-elektronik/humminbird-balik-bulucu) sayfasında."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "2624202",
+    "2624203",
+    "2624201",
+    "2636510"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Hangi frekansla başlamalıyım?",
+   "c": "20 metreye kadar kıyı avında 200 kHz daha ayrıntılı görüntü verir. Derinleştikçe ya da geniş alan ararken 83 kHz'e geçin. İkisini birlikte izlemek de mümkündür."
+  },
+  {
+   "s": "Balık bulucu balığın türünü gösterir mi?",
+   "c": "Hayır. Büyüklük, derinlik ve sürü düzeni hakkında ipucu verir. Türü bölge bilgisi, mevsim ve oltadaki balık söyler."
+  },
+  {
+   "s": "Gönderici takmadan kullanabilir miyim?",
+   "c": "Harita ve GPS çalışabilir ama derinlik ve balık bilgisi göndericiden gelir. Yazıdaki Helix modellerinde uygun gönderici kodu ürün sayfasında yazar."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Game & Fish: Secrets your fishfinder is trying to reveal",
+   "url": "https://www.gameandfishmag.com/editorial/secrets-your-fishfinder-is-trying-to-reveal/376251"
+  }
+ ]
+}

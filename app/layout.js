@@ -100,7 +100,7 @@ export default async function RootLayout({ children }) {
           </div>
           {depts.length > 0 && (
             <nav className="pk-catnav" aria-label="Kategoriler">
-              <DeptMenu depts={depts} />
+              <DeptMenu depts={depts} blog />
             </nav>
           )}
         </header>
@@ -132,6 +132,7 @@ export default async function RootLayout({ children }) {
                 <h2 id="alt-2">{SITE_NAME}</h2>
                 <ul>
                   <li><a href="/hakkimizda">Hakkımızda</a></li>
+                  <li><a href="/blog">Blog</a></li>
                   <li><a href="/iletisim">İletişim</a></li>
                   <li><a href="/iade-ve-cayma">İade ve cayma</a></li>
                 </ul>

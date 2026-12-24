@@ -1,8 +1,13 @@
+import './blog/blog.css';
+import BlogCard from '@/components/BlogCard.js';
+import { livePosts } from '@/lib/blog.js';
+import { postImage, postProducts } from '@/lib/blog-data.js';
 import { headers } from 'next/headers';
 import ProductTile from '@/components/ProductTile.js';
 import RouteMap from '@/components/RouteMap.js';
 import Tabs from '@/components/Tabs.js';
 import { menuGroups } from '@/lib/catalog.js';
+import { catThumb } from '@/lib/kategori-gorsel.js';
 import { waHref, telHref } from '@/lib/contact.js';
 import { toDepartments } from '@/lib/departments.js';
 import { homeData, heroProducts, TOP_CATEGORIES } from '@/lib/home.js';
@@ -62,6 +67,8 @@ export default async function HomePage() {
   const depts = toDepartments(menu);
   const names = Object.fromEntries(menu.map((c) => [c.slug, c.name]));
   const seller = sellerInfo();
+  const posts = livePosts().slice(0, 3);
+  const blogProducts = await postProducts(posts).catch(() => new Map());
   const nonce = (await headers()).get('x-nonce') || undefined;
   const siteLd = websiteJsonLd(process.env.APP_URL || 'https://atalarmarine.com');
   // Bağlantı: listedeki ilk stoklu kategori ([slug, metin, alt adres]).
@@ -126,7 +133,7 @@ export default async function HomePage() {
         <nav className="am-balloons pk-wrap" aria-label="Ürün türleri">
           <ul>
             {balloons.map(([img, t, href]) => (
-              <li key={img}><a href={href}><img src={`/ana/balon-${img}-320.webp`} width="320" height="320" alt="" loading="lazy" decoding="async" /><span>{t}</span></a></li>
+              <li key={img}><a href={href}><img src={`/ana/tur-${img}-320.webp`} width="320" height="320" alt="" loading="lazy" decoding="async" /><span>{t}</span></a></li>
             ))}
           </ul>
         </nav>
@@ -214,10 +221,10 @@ export default async function HomePage() {
       {depts.length > 0 && (
         <section className="pk-wrap am-sec" id="kategoriler">
           <h2>Kategoriler</h2>
-          {/* En çok aranan 12 kategori fotoğrafla; tamamı başlıklar altında, istenince açılır. */}
+          {/* En çok aranan 12 kategori büyük görselle; tamamı başlıklar altında, küçük görselle, istenince açılır. Görseller tek settir (lib/kategori-gorsel.js). */}
           <ul className="am-topcats">
             {TOP_CATEGORIES.map((k) => menu.find((c) => c.slug === k)).filter(Boolean).map((c) => (
-              <li key={c.slug}><a href={`/kategori/${c.slug}`}><img src={`/ana/kat-${c.slug}-320.webp`} width="320" height="320" alt="" loading="lazy" decoding="async" /><span>{c.name.replace('/', '/\u200b')}</span><small>{nf(c.n)} ürün</small></a></li>
+              <li key={c.slug}><a href={`/kategori/${c.slug}`}><img src={catThumb(c.slug)} srcSet={`${catThumb(c.slug)} 320w, ${catThumb(c.slug, 640)} 640w`} sizes="(max-width: 760px) 30vw, (max-width: 999px) 23vw, 230px" width="320" height="320" alt="" loading="lazy" decoding="async" /><span>{c.name.replace('/', '/\u200b')}</span><small>{nf(c.n)} ürün</small></a></li>
             ))}
           </ul>
           <details className="am-allcats">
@@ -225,8 +232,8 @@ export default async function HomePage() {
             <div className="am-cats">
               {depts.map((d) => (
                 <div key={d.key}>
-                  <h3>{d.items.length === 1 ? <a href={`/kategori/${d.items[0].slug}`}>{d.name}</a> : d.name}</h3>
-                  <ul>{d.items.map((c) => <li key={c.slug}><a href={`/kategori/${c.slug}`}>{c.name}</a></li>)}</ul>
+                  <h3>{d.name}</h3>
+                  <ul>{d.items.map((c) => <li key={c.slug}><a href={`/kategori/${c.slug}`}>{catThumb(c.slug) && <img src={catThumb(c.slug)} width="56" height="56" alt="" loading="lazy" decoding="async" />}<span>{c.name.replace('/', '/\u200b')}</span></a></li>)}</ul>
                 </div>
               ))}
             </div>
@@ -241,6 +248,13 @@ export default async function HomePage() {
             {logos.map((b) => <li key={b.key}><a href={`/ara?q=${encodeURIComponent(b.name)}`}><img src={`/ana/marka/${b.key}.webp`} width="220" height="100" alt={b.name} loading="lazy" decoding="async" /></a></li>)}
             {words.map((b) => <li key={b.key}><a href={`/ara?q=${encodeURIComponent(b.name)}`}>{b.name}</a></li>)}
           </ul>
+        </section>
+      )}
+
+      {posts.length > 0 && (
+        <section className="pk-wrap am-blog" aria-labelledby="am-blog-b">
+          <div className="am-blog-h"><h2 id="am-blog-b">Blogdan</h2><a className="am-more" href="/blog">Bütün yazılar</a></div>
+          <ul className="bl-list">{posts.map((p) => <BlogCard key={p.slug} post={p} img={postImage(p, blogProducts)} category={names[p.kategori]} h="h3" />)}</ul>
         </section>
       )}
 
