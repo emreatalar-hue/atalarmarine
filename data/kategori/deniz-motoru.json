@@ -133,7 +133,7 @@
    "giris": "Elektrikli motorun aksesuarı marka ve seriye bağlıdır, bu yüzden önce motorun tam model adını bulun. Yedek batarya menzili ikiye katlar ama yanında taşınacak bir ağırlık daha demektir. Şarj cihazlarında üç yol vardır: marinada şebekeden standart ya da hızlı şarj, teknede 12 V sistemden şarj ve güneş panelinden şarj. Teknede sık geceleyen için ikinci ve üçüncü yol, günübirlik çıkan için standart cihaz mantıklıdır. Yeke ve gaz kolu ise kumandanın nereden yapılacağına göre seçilir, konsollu düzende uzaktan gaz kolu gerekir."
   },
   "elektrikli": {
-   "kisa": "Sessiz ve egzozsuz dıştan takma motorlar. Servis botundan 40 kW'lık günübirlik tekneye kadar.",
+   "kisa": "Sessiz ve egzozsuz dıştan takma motorlar. Servis botu için 0,5 kW'tan gezi teknesi için 40 kW'a kadar.",
    "giris": "Bataryası motorun üstünde gelen modeller parça parça taşınır, bot sahibi için en pratik düzen budur. Harici bataryayla çalışan modellerde kapasiteyi siz belirlersiniz ama kablo, sigorta ve sabitleme işi doğar. Güç sınıfını seçerken botun boyunu ve en sık yaptığınız mesafeyi düşünün: kıyıya gidip gelmek için küçük bir motor bol bol yeter, rüzgâra karşı uzun yol için kapasite güçten daha değerlidir. Bazı modeller yelken altında pervaneden bataryayı doldurabilir. Şaft boyunu benzinli motor ölçüsüyle karıştırmayın, üreticinin ayna yüksekliği tablosuna bakın."
   },
   "benzinli": {
