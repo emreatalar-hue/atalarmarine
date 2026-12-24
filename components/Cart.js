@@ -3,6 +3,7 @@ import { useEffect, useState, useCallback, useRef } from 'react';
 import { feeText, nbspTL, priceNote, priceText, thresholdText } from '@/lib/ui-money.js';
 import SafeImg from './SafeImg.js';
 import { shownCode } from '@/lib/quote-only.js';
+import { excludedNote } from '@/lib/marka-bilgi.js';
 import Carriers from './Carriers.js';
 import SafePay from './SafePay.js';
 import { showAdded } from './AddedDialog.js';
@@ -198,6 +199,7 @@ function Lines({ q, setQty, editable }) {
           <div className="pk-line-main">
             <a href={`/urun/${l.slug}`}>{l.name}</a>
             <small>Kod: {shownCode(l)} · {l.unpriced ? (l.quote ? <>Fiyatı teklifle verilir; sepetten çıkarıp <a href={`/urun/${l.slug}#teklif`}>fiyat teklifi alın</a></> : 'Fiyat bilgisi için bize ulaşın') : <>{priceText(l.price)} · {l.shippingFee > 0 ? `KDV dahil, +${priceText(l.shippingFee)} kargo` : l.auto ? (Number(q.shippingAuto?.fee) > 0 ? 'KDV dahil · otomotiv parçası (sepete tek kargo)' : 'KDV dahil · otomotiv parçası, kargo ücretsiz') : priceNote(l.price)}</>}</small>
+            {excludedNote(l) && <small>{excludedNote(l)}</small>}
             {!l.inStock && !l.quote && <strong className="pk-warn">Bu ürün şu an stokta yok; siparişe eklenemez.</strong>}
           </div>
           {editable ? (

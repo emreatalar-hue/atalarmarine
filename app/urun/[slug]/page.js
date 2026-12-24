@@ -46,7 +46,7 @@ import { specGroups, specColumns } from '@/lib/spec-groups.js';
 import { togetherSkus } from '@/lib/together.js';
 import { brandLogos } from '@/lib/brand-logos.js';
 import { brandKey } from '@/lib/rows.js';
-import { confirmDelivery, infoLink } from '@/lib/marka-bilgi.js';
+import { confirmDelivery, excludedNote, infoLink } from '@/lib/marka-bilgi.js';
 import '../../urun.css';
 
 export const dynamic = 'force-dynamic';
@@ -360,6 +360,7 @@ export default async function ProductPage({ params }) {
                   {priced ? (
                     <>
                       <p className="ur-fiyat"><strong>{priceText(price)}</strong> <span>{p.price_label ? `${p.price_label}, ` : ''}KDV dahil</span></p>
+                      {excludedNote(p) && <p className="ur-haric">{excludedNote(p)}</p>}
                       {buyable && <AddToCart sku={p.sku} inStock info={addedInfo} ga={ga} />}
                       {ga && <GaEvent name="view_item" items={[gaItem(ga)]} />}
                     </>

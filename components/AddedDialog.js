@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import { priceText } from '@/lib/ui-money.js';
+import { excludedNote } from '@/lib/marka-bilgi.js';
 import SafeImg from './SafeImg.js';
 
 
@@ -74,6 +75,7 @@ export default function AddedDialog() {
                   {info.qty > 1 ? `${info.qty} adet × ` : ''}<strong>{priceText(info.price)}</strong>{info.note ? <small> {info.note}</small> : null}
                 </p>
               )}
+              {excludedNote(info) && <p className="pk-added-price"><small>{excludedNote(info)}</small></p>}
             </div>
             <div className="pk-added-acts">
               <a className="pk-btn pk-added-go" href="/sepet">Sepete git</a>

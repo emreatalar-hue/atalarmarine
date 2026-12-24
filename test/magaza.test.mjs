@@ -4,8 +4,9 @@ import { parseMagaza, fetchMagaza, applyMagaza, pagePrice } from '../lib/sync/ma
 import { roundRetail } from '../lib/sync/sualti.js';
 import { MAGAZA_KOD } from '../lib/magaza-kod.js';
 import { shownCode } from '../lib/quote-only.js';
-import { confirmDelivery, infoLink } from '../lib/marka-bilgi.js';
+import { confirmDelivery, excludedNote, excludedShort, infoLink } from '../lib/marka-bilgi.js';
 import { magazaExtras } from '../lib/sync/magaza-ek.js';
+import { buildFacets } from '../lib/spec-badges.js';
 import { isProxyableRemote } from '../lib/img-src.js';
 import { readFileSync } from 'node:fs';
 
@@ -51,8 +52,18 @@ test('yalnız mağazada satılan ePropulsion X serisi: kod, fotoğraf, metin, te
     assert.ok(specs[it.sku]['Güç'] && /ayrı/.test(texts[it.sku].short), 'bataryanın ayrı olduğu yazar');
     assert.equal(infoLink(it).href, it.url);
     assert.ok(confirmDelivery(it));
+    assert.match(excludedNote(it), /^Batarya.*dahil değildir/);
+    assert.match(excludedShort({ name: it.name, attrs: { 'Güç': [specs[it.sku]['Güç']] } }), /^\d+ kW, batarya ayrı$/);
   }
-  assert.ok(!confirmDelivery({ brand: 'ePropulsion', name: 'ePropulsion Spirit 2 Uzun Şaft' }));
+  const spirit = { brand: 'ePropulsion', name: 'ePropulsion Spirit 2 Uzun Şaft' };
+  assert.deepEqual([confirmDelivery(spirit), excludedNote(spirit), excludedShort(spirit)], [false, '', '']);
   const out = applyMagaza(items, new Map([['ATALARX12', { price: 715422.28, inStock: true }]]), roundRetail);
   assert.deepEqual(out.map((i) => [i.price, i.inStock]), [[715995, true], [0, false], [0, false]]);
+});
+
+test('X serisi şaft süzgeci: ürünün bütün şaft seçenekleri', () => {
+  const specs = JSON.parse(readFileSync(new URL('../data/ozellik/su.json', import.meta.url), 'utf8'));
+  const rows = ['ATALARX12', 'ATALARX20', 'ATALARX40'].map((k) => ({ id: k, family: k, attrs: specs[k] }));
+  const f = buildFacets([...rows, { id: 'k', family: 'k', attrs: { 'Şaft boyu': 'Kısa (62,5 cm)' } }], 20).find((x) => x.name === 'Şaft boyu');
+  assert.deepEqual(rows.map((r) => [...f.by.get(r.id)].sort()), [['kisa-s', 'uzun-l'], ['ekstra-uzun-x', 'uzun-l'], ['ekstra-uzun-x', 'uzun-l']]);
 });

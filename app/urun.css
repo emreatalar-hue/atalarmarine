@@ -44,6 +44,7 @@ body:has(.ur) .pk-footer{margin-top:0;background:#fff}
 .ur .am-vpick{margin:0;padding-top:14px;border-top:1px solid var(--pk-line)}.ur .am-vpick-more{margin:0}.am-vpick-more .am-btn{width:100%}
 .ur .pk-pricebox .ur-fiyat{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin:4px 0 0;font-size:16px}
 .ur-fiyat strong{font:400 clamp(32px,2.9vw,44px)/1.1 var(--bas)}.ur-fiyat.is-teklif strong{font-size:clamp(23px,2vw,30px)}
+.ur .pk-pricebox .ur-haric{margin:6px 0 0;padding-left:10px;border-left:3px solid var(--pk-accent,#E07A3F);font-size:15px;line-height:1.45}
 .ur .pk-pricebox .pk-addcart .pk-btn,.ur .pk-quote-main{min-height:60px;font-size:20px}.ur .pk-pricebox .pk-qty select{min-height:60px}
 .ur .ur-haber{min-height:60px;border-color:var(--pk-accent);background:var(--pk-accent);color:var(--pk-ink);font-size:20px;font-weight:700}.ur .ur-haber:hover{border-color:var(--pk-ink);background:var(--pk-ink);color:#fff}
 .ur-odeme ul{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:8px}

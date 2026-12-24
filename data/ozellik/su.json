@@ -437,7 +437,7 @@
  "ATALARX12": {
   "Güç": "12 kW",
   "Batarya": "Ayrı alınır (G102-100, 96 V, 10.240 Wh)",
-  "Şaft boyu": "Kısa 38,1 cm ya da uzun 50,8 cm",
+  "Şaft boyu": "Kısa (38,1 cm) / Uzun (50,8 cm)",
   "Motor ağırlığı": "48 kg (kısa), 50 kg (uzun)",
   "Nominal gerilim": "96 V DC",
   "Soğutma": "Doğal",
@@ -453,7 +453,7 @@
  "ATALARX20": {
   "Güç": "20 kW",
   "Batarya": "Ayrı alınır (G102-100, 96 V, 10.240 Wh)",
-  "Şaft boyu": "Uzun 50,8 cm ya da ekstra uzun 63,5 cm",
+  "Şaft boyu": "Uzun (50,8 cm) / Ekstra uzun (63,5 cm)",
   "Motor ağırlığı": "79 kg (uzun), 81 kg (ekstra uzun)",
   "Nominal gerilim": "96 V DC",
   "Soğutma": "Doğal",
@@ -469,11 +469,11 @@
  "ATALARX40": {
   "Güç": "40 kW",
   "Batarya": "Ayrı alınır (G102-100, 96 V, 10.240 Wh)",
-  "Şaft boyu": "Uzun 50,8 cm ya da ekstra uzun 63,5 cm",
-  "Motor ağırlığı": "99 kg (uzun), 101,5 kg (ekstra uzun)",
+  "Şaft boyu": "Uzun (50,8 cm) / Ekstra uzun (63,5 cm)",
+  "Motor ağırlığı": "99 kg (uzun), 101,5 kg (ekstra uzun), kumanda hariç",
   "Nominal gerilim": "96 V DC",
   "Soğutma": "Kapalı devre sıvı",
-  "Pervane devri": "1.500-2.000 d/dk",
+  "Pervane devri": "1.500-2.100 d/dk",
   "Trim ve kaldırma": "Elektrikli, -4° ile 61° arası",
   "Dümen": "Entegre elektrikli, ±45°",
   "Ölçülen hız": "35,9 km/sa (6 m alüminyum tekne, 2 kişi)",
