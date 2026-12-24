@@ -1,3 +1,4 @@
+import { attrLabel } from '@/lib/attr-label.js';
 import { priceText } from '@/lib/ui-money.js';
 
 const SHOWN = 10; // tabloda ilk açılışta görünen çeşit; kalanı <details> içinde
@@ -24,11 +25,11 @@ function Table({ keys, rows }) {
   return (
     <table className="am-var">
       <caption className="pk-sr">Aynı ürünün diğer ölçü ve seçenekleri</caption>
-      <thead><tr>{keys.map((k) => <th key={k} scope="col">{k}</th>)}<th scope="col">Ürün kodu</th><th scope="col">Fiyat</th><th scope="col">Stok</th><th scope="col"><span className="pk-sr">Bağlantı</span></th></tr></thead>
+      <thead><tr>{keys.map((k) => <th key={k} scope="col">{attrLabel(k)}</th>)}<th scope="col">Ürün kodu</th><th scope="col">Fiyat</th><th scope="col">Stok</th><th scope="col"><span className="pk-sr">Bağlantı</span></th></tr></thead>
       <tbody>
         {rows.map((r) => (
           <tr key={r.slug} className={r.on ? 'is-on' : ''}>
-            {r.cells.map((c, i) => <td key={keys[i]} className="am-var-a" data-l={keys[i]}>{c || 'Belirtilmemiş'}</td>)}
+            {r.cells.map((c, i) => <td key={keys[i]} className={`am-var-a${c ? '' : ' is-bos'}`} data-l={attrLabel(keys[i])}>{c || 'Belirtilmemiş'}</td>)}
             <td className="am-var-a" data-l="Kod">{r.code}</td>
             <td className="am-var-f">{r.price > 0 ? priceText(r.price) : 'Bize sorun'}</td>
             <td className="am-var-s"><span className={`pk-stock ${r.inStock ? 'is-in' : 'is-out'}`}>{r.inStock ? 'Stokta' : 'Stokta yok'}</span></td>

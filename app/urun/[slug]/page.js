@@ -1,3 +1,4 @@
+import { attrLabel } from '@/lib/attr-label.js';
 import { notFound, permanentRedirect } from 'next/navigation';
 import { feeText, priceNote, priceText, thresholdText } from '@/lib/ui-money.js';
 import { WITHDRAWAL_DAYS } from '@/lib/policy.js';
@@ -147,7 +148,7 @@ export default async function ProductPage({ params }) {
   const quoteWa = quote ? waHref(quoteWhatsapp(seller), quoteWhatsappText(p, `${base}/urun/${p.slug}`)) : '';
   const jsonLd = productJsonLd(p, base, plain(p.short_html) || plain(p.description_html).slice(0, 500), reviewJsonLd(reviewStats, reviews));
   const images = [...new Set((p.images?.length ? p.images : [p.thumb]).filter(Boolean))];
-  const specs = Object.entries(p.attrs || {}).map(([k, v]) => [k, [].concat(v).join(', ')]).filter(([, v]) => v);
+  const specs = Object.entries(p.attrs || {}).map(([k, v]) => [attrLabel(k), [].concat(v).join(', ')]).filter(([, v]) => v);
   const badges = specBadges(p.attrs);
   // Açıklama blokları: her blok bir fotoğrafla dönüşümlü gösterilir. İlk fotoğraf galeride büyük durduğu için sıra ikinciden başlar; fotoğraf
   // tekrar etmez, biterse blok tek sütun kalır.
@@ -166,7 +167,7 @@ export default async function ProductPage({ params }) {
     .sort((x, y) => y.n - x.n || Number(y.differs) - Number(x.differs)).slice(0, 5);
   const cmpBrand = new Set(cmp.map((x) => brandOf(x, p)).filter(Boolean)).size > 1;
   // Ortak özellik yoksa her ürünün kendi öne çıkan özellikleri tek sütunda yazılır.
-  const cmpNote = cmpAttrs.length ? [] : cmp.map((x) => specBadges(x.attrs, 3, 30).map((b) => `${b.k}: ${b.v}`).join(', '));
+  const cmpNote = cmpAttrs.length ? [] : cmp.map((x) => specBadges(x.attrs, 3, 30).map((b) => `${attrLabel(b.k)}: ${b.v}`).join(', '));
   const cmpPrice = !cmp.every((x) => x.quote); // hepsi teklif ürünüyse fiyat sütunu yazılmaz
   const cmpHead = ['Ürün', ...(cmpPrice ? ['Fiyat'] : []), ...(cmpBrand ? ['Marka'] : []), ...cmpAttrs.map((r) => r.key), ...(cmpNote.some(Boolean) ? ['Öne çıkan özellik'] : []), 'Stok'];
   // Yazım farkı fark sayılmaz: "1000W" = "1000 Watt" = "1000" (biri yalın sayıysa sayılar karşılaştırılır; sütun aynı özelliktir).
@@ -277,7 +278,7 @@ export default async function ProductPage({ params }) {
           </div>
           {badges.length > 0 && (
             <dl className="am-badges" aria-label="Öne çıkan özellikler">
-              {badges.map((x) => <div key={x.k}><dt>{x.k}</dt><dd>{nbspTL(x.v)}</dd></div>)}
+              {badges.map((x) => <div key={x.k}><dt>{attrLabel(x.k)}</dt><dd>{nbspTL(x.v)}</dd></div>)}
             </dl>
           )}
         </div>

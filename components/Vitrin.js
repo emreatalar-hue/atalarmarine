@@ -57,6 +57,8 @@ export default function Vitrin({ rows: firstRows, moreUrl = null, total = null, 
   // server: { base, filters } verilirse (sayfalı kategoriler) fiyat aralığı, arama ve sıralama sunucuda tüm kategoriye
   // uygulanır: araçlar adres parametreleriyle (?fiyat=&sirala=&q=) çalışır, liste istemcide yeniden süzülmez.
   const sf = server ? { ...DEFAULT_FILTERS, ...(server.filters || {}) } : null;
+  // Listede fiyatlı ürün yoksa (yalnız teklifle satılan motorlar) fiyat aralığı ve fiyat sıralaması gösterilmez.
+  const noPrice = Boolean(server) && !sf.fiyat && firstRows.length > 0 && firstRows.every((p) => !(p.price > 0));
   // Sayfa ilk ürünlerle açılır; moreUrl verilmişse kalan ürünler arka planda yüklenip listenin sonuna eklenir.
   // Yükleme bitene kadar sayılar sunucunun verdiği toplamlardan gösterilir; böylece sayılar sonradan zıplamaz.
   const [rows, setRows] = useState(firstRows);
@@ -223,16 +225,16 @@ export default function Vitrin({ rows: firstRows, moreUrl = null, total = null, 
                 {sf.marka?.length > 0 && <a className="pk-brand-clear" href={pageHref(server.base, 1, { ...sf, marka: [] })}>Marka seçimini temizle</a>}
               </details>
             )}
-            <div className="pk-bands" role="group" aria-label="Fiyat aralığı">
+            {!noPrice && <div className="pk-bands" role="group" aria-label="Fiyat aralığı">
               {BANDS.map(([v, t]) => (
                 <a key={v} className={`pk-band ${sf.fiyat === v ? 'is-on' : ''}`} aria-current={sf.fiyat === v ? 'true' : undefined} href={pageHref(server.base, 1, { ...sf, fiyat: v })}>{t}</a>
               ))}
-            </div>
+            </div>}
             <label className="pk-sort">Sırala
               <select name="sirala" defaultValue={sf.sirala} onChange={(e) => e.currentTarget.form?.requestSubmit()}>
                 <option value="rec">{mixedLabel}</option>
-                <option value="asc">Fiyat: düşükten yükseğe</option>
-                <option value="desc">Fiyat: yüksekten düşüğe</option>
+                {!noPrice && <option value="asc">Fiyat: düşükten yükseğe</option>}
+                {!noPrice && <option value="desc">Fiyat: yüksekten düşüğe</option>}
                 <option value="az">Ada göre (A-Z)</option>
               </select>
             </label>
