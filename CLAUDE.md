@@ -12,7 +12,7 @@ Site adı **Atalar Marine**. "peşin kaça", "pesinkaca", "Zentra", tarım/bilgi
 - 320–1920 px'te taşma, üst üste binme, okunmayan yazı olmaz. Dokunma hedefi ≥ 44 px, metin kontrastı ≥ 4,5. Gövde ≥ 16 px, yardımcı metin ≥ 14 px.
 
 ## Fiyat, stok, kaynak
-- Yalnız TL gösterilir, KDV dahil. Marintek: döviz fiyatı × 1,20 × TCMB efektif satış; indirim yok. Sublue, Suex, Asiwo, ePropulsion: fiyat, stok ve gösterilen kod magaza.atalarmakina.com'dan (`lib/magaza-kod.js`, `lib/sync/magaza.js`); orada karşılığı olmayanlar ve Highfield sualtiscooter.com'dan. İkisinde de TL fiyat yukarı yuvarlanır (≥10.000 → …995, altı → …95).
+- Yalnız TL gösterilir, KDV dahil. Marintek: döviz fiyatı × 1,20 × TCMB efektif satış; indirim yok. Sublue, Suex, Asiwo, ePropulsion: fiyat, stok ve gösterilen kod magaza.atalarmakina.com'dan (`lib/magaza-kod.js`, `lib/sync/magaza.js`); orada karşılığı olmayanlar ve Highfield sualtiscooter.com'dan. Yalnız mağazada olan ePropulsion X12, X20, X40 `lib/sync/magaza-ek.js`'ten eklenir; batarya, gaz kolu ve ekranın ayrı olduğu her zaman yazılır. İkisinde de TL fiyat yukarı yuvarlanır (≥10.000 → …995, altı → …95).
 - Sublue ürün sayfaları sublue.com.tr'ye, ePropulsion ürün sayfaları epropulsionmotor.com'a "ayrıntılı bilgi" bağlantısı verir (`lib/marka-bilgi.js`).
 - Dıştan takma motorlar (Honda, Yamaha, Tohatsu, Parsun, Suzuki) fiyatsızdır: "Fiyat teklifi al" + WhatsApp + telefon.
 - Fiyat ve stok her gün 15.30'da (İstanbul) denetlenir.

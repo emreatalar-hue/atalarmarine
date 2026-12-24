@@ -433,5 +433,53 @@
   "Gerilim": "14,8 V",
   "Ağırlık": "Yaklaşık 1,1 kg",
   "Şarj süresi": "Yaklaşık 3,5 saat"
+ },
+ "ATALARX12": {
+  "Güç": "12 kW",
+  "Batarya": "Ayrı alınır (G102-100, 96 V, 10.240 Wh)",
+  "Şaft boyu": "Kısa 38,1 cm ya da uzun 50,8 cm",
+  "Motor ağırlığı": "48 kg (kısa), 50 kg (uzun)",
+  "Nominal gerilim": "96 V DC",
+  "Soğutma": "Doğal",
+  "Pervane devri": "1.100-2.000 d/dk",
+  "Trim ve kaldırma": "Elektrikli, -4° ile 61° arası",
+  "Dümen": "Entegre elektrikli, ±45°",
+  "Ölçülen hız": "30 km/sa (3 m şişme bot, 1 kişi)",
+  "Tam güçte süre": "Yaklaşık 50 dakika (1 batarya)",
+  "Boyutlar": "560 x 266 x 978 mm (kısa), 1.105 mm yükseklik (uzun)",
+  "Koruma sınıfı": "IP67",
+  "Kumanda": "Uzaktan (gaz kolu ve ekran ayrı alınır)"
+ },
+ "ATALARX20": {
+  "Güç": "20 kW",
+  "Batarya": "Ayrı alınır (G102-100, 96 V, 10.240 Wh)",
+  "Şaft boyu": "Uzun 50,8 cm ya da ekstra uzun 63,5 cm",
+  "Motor ağırlığı": "79 kg (uzun), 81 kg (ekstra uzun)",
+  "Nominal gerilim": "96 V DC",
+  "Soğutma": "Doğal",
+  "Pervane devri": "1.200-1.800 d/dk",
+  "Trim ve kaldırma": "Elektrikli, -4° ile 61° arası",
+  "Dümen": "Entegre elektrikli, ±45°",
+  "Ölçülen hız": "26 km/sa (4,3 m alüminyum tekne, 2 kişi)",
+  "Tam güçte süre": "Yaklaşık 1 saat (2 batarya)",
+  "Boyutlar": "674 x 360 x 1.229 mm (uzun), 1.356 mm yükseklik (ekstra uzun)",
+  "Koruma sınıfı": "IP67",
+  "Kumanda": "Uzaktan (gaz kolu ve ekran ayrı alınır)"
+ },
+ "ATALARX40": {
+  "Güç": "40 kW",
+  "Batarya": "Ayrı alınır (G102-100, 96 V, 10.240 Wh)",
+  "Şaft boyu": "Uzun 50,8 cm ya da ekstra uzun 63,5 cm",
+  "Motor ağırlığı": "99 kg (uzun), 101,5 kg (ekstra uzun)",
+  "Nominal gerilim": "96 V DC",
+  "Soğutma": "Kapalı devre sıvı",
+  "Pervane devri": "1.500-2.000 d/dk",
+  "Trim ve kaldırma": "Elektrikli, -4° ile 61° arası",
+  "Dümen": "Entegre elektrikli, ±45°",
+  "Ölçülen hız": "35,9 km/sa (6 m alüminyum tekne, 2 kişi)",
+  "Tam güçte süre": "Yaklaşık 1 saat (4 batarya)",
+  "Boyutlar": "757 x 360 x 1.233 mm (uzun), 1.360 mm yükseklik (ekstra uzun)",
+  "Koruma sınıfı": "IP67",
+  "Kumanda": "Uzaktan (gaz kolu ve ekran ayrı alınır)"
  }
 }

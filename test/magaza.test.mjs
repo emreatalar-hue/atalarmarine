@@ -4,7 +4,10 @@ import { parseMagaza, fetchMagaza, applyMagaza, pagePrice } from '../lib/sync/ma
 import { roundRetail } from '../lib/sync/sualti.js';
 import { MAGAZA_KOD } from '../lib/magaza-kod.js';
 import { shownCode } from '../lib/quote-only.js';
-import { infoLink } from '../lib/marka-bilgi.js';
+import { confirmDelivery, infoLink } from '../lib/marka-bilgi.js';
+import { magazaExtras } from '../lib/sync/magaza-ek.js';
+import { isProxyableRemote } from '../lib/img-src.js';
+import { readFileSync } from 'node:fs';
 
 const urun = (code, fiyat, ind, pb, stok, n = 1) => `<urun><stok_kodu><![CDATA[${code}]]></stok_kodu><fiyat>${fiyat}</fiyat><indirimli_fiyat>${ind}</indirimli_fiyat><pb>${pb}</pb><kdv>20</kdv><stok>${stok}</stok><durum>${n}</durum><url>https://magaza.atalarmakina.com/${code}</url></urun>`;
 const ALL = Object.values(MAGAZA_KOD);
@@ -36,4 +39,20 @@ test('üretici bilgi bağlantısı', () => {
   assert.equal(infoLink({ brand: 'Sublue', name: 'Sublue WhiteShark MixPro Batarya' }).href, 'https://sublue.com.tr/whiteshark-mixpro/');
   assert.equal(infoLink({ brand: 'ePropulsion', name: 'ePropulsion Spirit 2 Uzun Şaft Elektrikli Dıştan Takma Motor 2 kW' }).href, 'https://epropulsionmotor.com/urun/spirit-2');
   assert.equal(infoLink({ brand: 'Suex', name: 'Suex XK' }), null);
+});
+
+test('yalnız mağazada satılan ePropulsion X serisi: kod, fotoğraf, metin, teknik değer ve bilgi bağlantısı', () => {
+  const [specs, texts] = ['ozellik', 'urun-metin'].map((d) => JSON.parse(readFileSync(new URL(`../data/${d}/su.json`, import.meta.url), 'utf8')));
+  const items = magazaExtras();
+  assert.deepEqual(items.map((i) => i.sku), ['ATALARX12', 'ATALARX20', 'ATALARX40']);
+  for (const it of items) {
+    assert.equal(MAGAZA_KOD[it.sku], it.sku);
+    assert.ok(it.images.length >= 3 && it.images.every(isProxyableRemote));
+    assert.ok(specs[it.sku]['Güç'] && /ayrı/.test(texts[it.sku].short), 'bataryanın ayrı olduğu yazar');
+    assert.equal(infoLink(it).href, it.url);
+    assert.ok(confirmDelivery(it));
+  }
+  assert.ok(!confirmDelivery({ brand: 'ePropulsion', name: 'ePropulsion Spirit 2 Uzun Şaft' }));
+  const out = applyMagaza(items, new Map([['ATALARX12', { price: 715422.28, inStock: true }]]), roundRetail);
+  assert.deepEqual(out.map((i) => [i.price, i.inStock]), [[715995, true], [0, false], [0, false]]);
 });
