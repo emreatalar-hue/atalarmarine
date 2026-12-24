@@ -1,23 +1,16 @@
 // Kapsayıcı başlangıcı: şemayı uygular, eşitleme işçisini ve web sunucusunu başlatır.
 import { spawn } from 'node:child_process';
+import { loadKeys, createKeys } from './anahtar.mjs';
 import { migrate } from './migrate.mjs';
 import { seedCatalog } from './tohum.mjs';
-import { pool } from '../lib/db.js';
+import { pool, one } from '../lib/db.js';
 import { encrypt, blindIndex } from '../lib/crypto.js';
 
-for (const name of ['DATABASE_URL', 'DATA_KEYS', 'INDEX_KEY', 'APP_URL']) {
+for (const name of ['DATABASE_URL', 'APP_URL']) {
   if (!process.env[name]) {
     console.error(`Eksik ortam değişkeni: ${name}`);
     process.exit(1);
   }
-}
-// Anahtarlar hatalıysa site yarım çalışmasın: açılışta denenir.
-try {
-  encrypt('x', 'selftest');
-  blindIndex('x', 'selftest');
-} catch (err) {
-  console.error(err.message);
-  process.exit(1);
 }
 try {
   new URL(process.env.APP_URL);
@@ -35,6 +28,19 @@ for (let i = 0; ; i++) {
     console.error(`Veritabanı bekleniyor: ${err.message}`);
     await new Promise((r) => setTimeout(r, 3000));
   }
+}
+// Anahtarlar: ortamdan ya da kalıcı birimdeki dosyadan; ilk kurulumda bir kez üretilir. Hatalıysa site yarım çalışmasın.
+try {
+  if (!loadKeys()) {
+    const { x } = await one('SELECT (EXISTS (SELECT 1 FROM orders) OR EXISTS (SELECT 1 FROM users)) AS x');
+    createKeys({ hasData: x });
+    console.log('Şifreleme anahtarları üretildi ve kalıcı birime yazıldı; yedekleyin.');
+  }
+  encrypt('x', 'selftest');
+  blindIndex('x', 'selftest');
+} catch (err) {
+  console.error(err.message);
+  process.exit(1);
 }
 await seedCatalog().catch((err) => console.error(`Başlangıç kataloğu yüklenemedi: ${err.message}`));
 await pool().end();

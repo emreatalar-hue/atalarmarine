@@ -3,6 +3,7 @@
 //   node scripts/admin-password.mjs <kullanıcı adı>     → o yöneticinin parolasını yeniler
 // Parola komut satırına yazılmaz; gizli sorulur (ekranda görünmez) ve iki kez istenir.
 // Yenilemede o yöneticinin tüm oturumları kapanır ve giriş kilitleri temizlenir.
+import './anahtar.mjs';
 import { pool, many, one, query } from '../lib/db.js';
 import { hashPassword, passwordProblem } from '../lib/password.js';
 import { askHidden, closeInput } from './hidden-input.mjs';

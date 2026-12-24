@@ -1,5 +1,6 @@
 // Yönetici hesabı oluşturur:  node scripts/create-admin.mjs <kullanıcı adı>
 // Parola komut satırına yazılmaz (kabuk geçmişine düşmesin diye); sorulur ya da ADMIN_PASSWORD ortam değişkeninden okunur.
+import './anahtar.mjs';
 import { pool } from '../lib/db.js';
 import { createAdmin } from '../lib/accounts.js';
 import { passwordProblem } from '../lib/password.js';
