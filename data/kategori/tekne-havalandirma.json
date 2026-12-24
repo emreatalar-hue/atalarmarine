@@ -120,7 +120,7 @@
    ]
   },
   {
-   "baslik": "Sık görülen yanlışlar",
+   "baslik": "Havalandırmayı boşa çıkaran yanlışlar",
    "paragraflar": [
     "Aşağıdakiler hem rahatı hem güvenliği bozar."
    ],
@@ -140,7 +140,7 @@
   },
   {
    "s": "Solar fan bulutlu havada çalışır mı?",
-   "c": "Yalnız panelle çalışan model güneş kesilince yavaşlar ya da durur. Pilli modeller gündüz dolar, gece de çalışabilir; süreyi ürün sayfasındaki bilgiden kontrol edin."
+   "c": "Yalnız panelle çalışan model güneş kesilince yavaşlar ya da durur. Pilli modeller gündüz dolar, gece de çalışabilir; süreyi ürün sayfasından okuyun."
   },
   {
    "s": "Dizel motorda blower gerekir mi?",
@@ -173,7 +173,7 @@
    "giris": "Sabit lomboz ışık verir, açılan lomboz havayı da getirir; bordaya yakın ve su kesimine alçak yerde açılan model dikkat ister, seyirde mutlaka kapalı tutulmalıdır. Çerçevede paslanmaz ve alüminyum uzun ömürlü, plastik hafif ve korozyondan uzaktır. Ölçü alırken duvar kalınlığını atlamayın: iç çerçevenin vidaları belirli bir aralığa göre gelir. Dışarıda suyu akıtan bir eğim ya da kanal olması çerçevede birikmeyi önler. Güneş alan taraf için katlanır perde, sinekli koylar için tel takılabilen modeller konforu ucuza artırır."
   },
   "manika": {
-   "kisa": "Rüzgârı yakalayıp kamaraya veren çevrilebilir baca ve su ayırıcı kutular. Elektriksiz, sürekli hava ister misiniz diye soran çözüm.",
+   "kisa": "Rüzgârı yakalayıp kamaraya veren çevrilebilir baca ve su ayırıcı kutular. Elektriksiz, sürekli hava değişimi sağlar.",
    "giris": "Manika ağzını rüzgâra çevirirseniz hava basar, ters çevirirseniz emer; bir çift hâlinde kullanıldığında kamara kendi kendine havalanır. PVC gövde esnektir, ıskota takılınca eğilip geri gelir ve ayağı acıtmaz. Paslanmaz model görünümü güçlendirir, çarpmaya karşı ise sert kalır. Su ayırıcı kutu (dorade) havayı geçirirken suyu güverteye geri akıtır; yağmurda ve serpintide açık bırakmak istiyorsanız aradığınız budur. Boru çapını yalnız delik ölçüsüne göre değil, kamaranın hacmine göre seçin. Ağır havada takılacak kapağın yanınızda olduğundan emin olun."
   },
   "solar-havalandirma": {

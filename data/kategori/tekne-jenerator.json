@@ -1,11 +1,11 @@
 {
  "h1": "Marin Jeneratörler",
- "title": "Marin Jeneratör Seçimi: Vetus ve Whisper Power",
+ "title": "Marin Jeneratör Seçimi: Whisper Power Modelleri",
  "description": "Tekneniz için kaç kVA jeneratör gerekir? Tüketici tablosu, 1.500 ve 3.000 devir karşılaştırması, montaj ve bakım notlarıyla seçim rehberi.",
  "giris": [
   "Marinadan ayrıldığınız anda klima, ocak, su ısıtıcı ve şarj cihazının tek kaynağı teknenin kendisidir. Marin jeneratör, bu yükü deniz suyuyla soğutulan ve ses kabini içinde çalışan bir dizel motorla karşılar.",
   "Seçimde büyük olanı almak güvenli görünür ama dizel motor boşta çalışmayı sevmez. Az yükte uzun süre dönen jeneratör kurumlanır. Doğru güç, aynı anda çalışan cihazların toplamından çıkar.",
-  "Vetus ve Whisper Power jeneratörler ile kumanda paneli, montaj tabanı, yakıt kiti ve yedek parça setleri bu kategoride. Büyük cihazların bir bölümü teklif üzerinden sunulur."
+  "Whisper Power jeneratörler ile kumanda paneli, montaj tabanı, yakıt kiti ve yedek parça setleri bu kategoride yer alır."
  ],
  "karsilastirma": [
   {
@@ -49,7 +49,7 @@
   {
    "baslik": "kVA ile kW aynı şey mi?",
    "paragraflar": [
-    "Değil. kVA görünür gücü, kW işe dönüşen gücü anlatır. Aradaki oran güç faktörüdür. 0,8 güç faktörü verilen 10 kVA jeneratör 8 kW iş yapar. Teklifleri karşılaştırırken bütün değerleri aynı birime çevirin."
+    "Değil. kVA görünür gücü, kW işe dönüşen gücü anlatır. Aradaki oran güç faktörüdür. 0,8 güç faktörü verilen 10 kVA jeneratör 8 kW iş yapar. Modelleri karşılaştırırken bütün değerleri aynı birime çevirin."
    ]
   },
   {
@@ -89,17 +89,17 @@
   {"s": "Jeneratörü bütün gece çalıştırabilir miyim?", "c": "Marin tip cihazlar uzun çalışmaya göre üretilir, yine de kılavuzdaki sürekli güç değerini aşmayın. Kamarada çalışan karbonmonoksit alarmı olmadan geceye girmeyin ve komşu tekneleri düşünün."},
   {"s": "Egzozdan su gelmesi normal mi?", "c": "Islak egzozlu marin jeneratörde evet, soğutma suyu egzozla birlikte atılır. Suyun azalması ya da kesilmesi impeller ve deniz suyu filtresini kontrol etmeniz gerektiğini gösterir."},
   {"s": "Yedek parça seti almak gerekir mi?", "c": "Uzun seyre çıkıyorsanız yararlıdır. Filtre, impeller ve kayış gibi parçaların aynı kutuda ve doğru modelde olması limanda parça arama derdini kaldırır."},
-  {"s": "Uzaktan kumanda paneli standart mı?", "c": "Modele göre değişir. Bazı jeneratörlerde panel, montaj tabanı ve yakıt kiti ayrı satılır. Ürün içeriğini siparişten önce kontrol edin."},
-  {"s": "Fiyatı neden göremiyorum?", "c": "Bazı jeneratörler tekneye göre donanımla sunulduğu için teklif istenir. Gücü, tekne tipini ve montaj yerinin ölçülerini yazmanız yeterlidir."}
+  {"s": "Uzaktan kumanda paneli standart mı?", "c": "Modele göre değişir. Bazı jeneratörlerde panel, montaj tabanı ve yakıt kiti ayrı satılır. Ürün içeriğini siparişten önce satır satır okuyun."},
+  {"s": "Jeneratör çalışırken aküler de dolar mı?", "c": "Jeneratörün ürettiği elektrikle beslenen bir akü şarj cihazı varsa evet. Bu cihazın gücünü de aynı anda çalışan yüklere ekleyin, çünkü aküler boşken en yüksek akımı çeker."}
  ],
  "altlar": {
   "vetus-jenerator": {
-   "kisa": "Vetus marin dizel jeneratörler. Teknesinde Vetus ekipmanı kullanan ve yüksek güç arayan yat sahipleri için.",
-   "giris": "Vetus, motor, egzoz, yakıt ve baş pervanesi tarafında da ürün veren bir marka olduğu için jeneratörün su kilidi, hortum ve filtre gibi çevre parçalarını aynı katalogdan tamamlamak kolaydır. Güçlü modeller klima ve ocak gibi yükleri birlikte taşıyan orta ve büyük tekneler içindir. Karar vermeden önce makine dairesinde cihazın dış ölçüsüne servis payı ekleyin ve yatağın taşıyacağı ağırlığı kontrol edin. Teklif isterken aynı anda çalışacak cihazların listesini göndermeniz, kVA değerini tahminle seçmekten çok daha iyi sonuç verir."
+   "kisa": "Vetus marin dizel jeneratörlerde güç, ölçü ve çevre parçası seçimi.",
+   "giris": "Vetus, motor, egzoz ve yakıt tarafında da parça üreten bir marka olduğu için jeneratörün su kilidi, hortum ve filtre gibi çevre parçalarını aynı ölçü düzeninde tamamlamak kolaydır. Karar vermeden önce makine dairesinde cihazın dış ölçüsüne servis payı ekleyin ve yatağın taşıyacağı ağırlığı hesaplayın. Aynı anda çalışacak cihazların listesini çıkarmak, kVA değerini tahminle seçmekten çok daha iyi sonuç verir."
   },
   "whisper-power-jenerator": {
    "kisa": "Whisper Power marin jeneratörler, kumanda panelleri, montaj kitleri ve yedek parça setleri.",
-   "giris": "Bu grupta kompakt seri ile daha büyük seri yan yana durur. Küçük teknede belirleyici olan genellikle yer ve ağırlıktır, büyük teknede ise sürekli yükte sessiz çalışma öne geçer. Jeneratörün yanında uzaktan panel, montaj tabanı, yakıt kiti ve motordan güç alma kiti gibi parçalar ayrı listelenir, bu yüzden iki teklifi karşılaştırırken içeriğin aynı olduğundan emin olun. Yedek parça setleri modele göre hazırlanır. Sipariş verirken jeneratörün etiketindeki tip adını ve varsa çalışma saatini yazarsanız doğru seti ayırabiliriz."
+   "giris": "Bu grupta kompakt seri ile daha büyük seri yan yana durur. Küçük teknede belirleyici olan genellikle yer ve ağırlıktır, büyük teknede ise sürekli yükte sessiz çalışma öne geçer. Jeneratörün yanında uzaktan panel, montaj tabanı, yakıt kiti ve motordan güç alma kiti gibi parçalar ayrı listelenir, bu yüzden iki seçeneği karşılaştırırken içeriğin aynı olduğundan emin olun. Yedek parça setleri modele göre hazırlanır. Sipariş verirken jeneratörün etiketindeki tip adını ve varsa çalışma saatini yazarsanız doğru seti ayırabiliriz."
   }
  }
 }

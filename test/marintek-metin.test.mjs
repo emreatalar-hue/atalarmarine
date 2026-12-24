@@ -54,3 +54,26 @@ test('kaynaktan gelen her değer HTML olarak kaçırılır', () => {
   }
   assert.match(t.html, /&lt;script&gt;1&lt;\/script&gt; &amp; 2/);
 });
+
+test('metinde yer / grup cümlesi yoktur; tür, marka, değer, çeşit ve seçim cümlesi vardır', () => {
+  const vs = [variant({ sku: 'A1', cur: 'EUR', attrs: [['Boy', '14cm'], ['Renk', 'BEYAZ']] }), variant({ sku: 'A2', cur: 'EUR', attrs: [['Boy', '16cm'], ['Renk', 'BEYAZ']] })];
+  const p = product({ brand: 'Nuova Rade', title: 'Esnek klips', variants: vs });
+  const t = marintekText(p, vs[0], 'Nuova Rade Esnek klips - Boy 14 cm', { group: 'tekne-guverte', subgroup: 'klips' });
+  assert.doesNotMatch(t.html, /bölümü|grubunda|listelenir|yer alır/);
+  assert.match(t.html, /[Bb]oyu 14 cm, rengi beyaz/);
+  assert.match(t.html, /boyları/);
+  assert.match(t.html, /<h2>Seçerken<\/h2><p>/);
+  assert.equal(t.short, '<p>Nuova Rade klips: boyu 14 cm, rengi beyaz.</p>');
+});
+
+test('seçim cümleleri: her alt grup için 3 farklı, kısa cümle; aksesuara ana ürünün öğüdü verilmez', async () => {
+  const { SUBGROUPS } = await import('../lib/sync/subgroups.js');
+  const { default: S } = await import('../data/alt-secim.json', { with: { type: 'json' } });
+  for (const [g, list] of Object.entries(SUBGROUPS)) for (const s of list) assert.ok(S[`${g}/${s.slug}`], `${g}/${s.slug}`);
+  const all = Object.values(S).flatMap((x) => x.cumle);
+  assert.equal(new Set(all).size, all.length, 'tekrar yok');
+  for (const [k, x] of Object.entries(S)) assert.ok(x.tur && x.cumle.length === 3, k);
+  for (const c of all) assert.ok(c.split(/\s+/).length <= 22 && c.endsWith('.') && !c.includes('—'), c);
+  const t = marintekText(product({ title: 'Masa braketi' }), variant(), 'Masa braketi', { group: 'tekne-guverte', subgroup: 'masa-ve-sandalye' });
+  assert.ok(!S['tekne-guverte/masa-ve-sandalye'].cumle.some((c) => t.html.includes(c)));
+});

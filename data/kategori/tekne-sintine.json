@@ -131,9 +131,9 @@
    ]
   },
   {
-   "baslik": "Sık yapılan yanlışlar",
+   "baslik": "Sintine pompasını işe yaramaz kılan yanlışlar",
    "paragraflar": [
-    "Batan küçük teknelerin birçoğunda pompa vardır, çalışmıyordur."
+    "Çalışmayan pompa, pompa olmaması kadar tehlikelidir."
    ],
    "liste": [
     "Flatörü pompadan daha alçak ya da yan duvara bitişik takmak",
@@ -184,7 +184,7 @@
   },
   "sintine-alarmi": {
    "kisa": "Su belirlenen seviyeyi geçince sesli ve ışıklı uyaran cihaz. Pompanın yetişmediğini erkenden bildirir.",
-   "giris": "Alarmı pompanın kopyası olarak değil, onun bekçisi olarak yerleştirin: algılayıcısı normal çalışma seviyesinin birkaç parmak üstünde durmalı ve ayrı sigortadan beslenmeli. Sesin hem dümende hem yatılan kamarada duyulması gerekir, motor gürültüsünde fark edilmeyen uyarı yok hükmündedir. Susturma düğmesi olan model paniği azaltır, ancak durum sürdükçe ışığı yanık kalmalı. 12 V ve 24 V uyumunu kontrol edin. Kendi flatörüyle gelip gelmediğini sorun. Ayda bir algılayıcıyı elle kaldırarak deneyin. Birden fazla su geçirmez bölmesi olan teknede her bölme ayrı izlenmelidir."
+   "giris": "Alarmı pompanın kopyası olarak değil, onun bekçisi olarak yerleştirin: algılayıcısı normal çalışma seviyesinin birkaç parmak üstünde durmalı ve ayrı sigortadan beslenmeli. Sesin hem dümende hem yatılan kamarada duyulması gerekir, motor gürültüsünde fark edilmeyen uyarı yok hükmündedir. Susturma düğmesi olan model paniği azaltır, ancak durum sürdükçe ışığı yanık kalmalı. 12 V ve 24 V uyumunu etiketten okuyun. Kendi flatörüyle gelip gelmediğini sorun. Ayda bir algılayıcıyı elle kaldırarak deneyin. Birden fazla su geçirmez bölmesi olan teknede her bölme ayrı izlenmelidir."
   },
   "sintine-flatoru": {
    "kisa": "Su yükselince pompayı çalıştıran mekanik ve elektronik seviye anahtarları.",

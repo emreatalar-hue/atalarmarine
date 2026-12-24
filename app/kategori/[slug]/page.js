@@ -1,8 +1,9 @@
 import { notFound } from 'next/navigation';
 import CategoryView from '@/components/CategoryView.js';
 import { headers } from 'next/headers';
-import { categoryPage, categoryMeta, groupThumbs } from '@/lib/catalog.js';
-import { categoryContent, categoryImage, faqLd } from '@/lib/category-content.js';
+import { categoryPage, categoryMeta, groupThumbs, hasStock, menuGroups } from '@/lib/catalog.js';
+import { DEPARTMENTS } from '@/lib/departments.js';
+import { categoryContent, categoryPhoto, faqLd } from '@/lib/category-content.js';
 import { categoryDescription, categoryCrumbLd } from '@/lib/seo.js';
 import groups from '@/lib/sync/groups.js';
 import { parsePage, pageHref, parseCatFilters, isFiltered } from '@/lib/rows.js';
@@ -28,6 +29,7 @@ export async function generateMetadata({ params, searchParams }) {
     title: `${content.title || `${name} fiyatları`}${suffix}`,
     description: page === 1 && content.description ? content.description : categoryDescription(cat?.description_html, fallback),
     alternates: { canonical: pageHref(`/kategori/${slug}`, page) },
+    ...((await hasStock(slug).catch(() => true)) ? {} : { robots: { index: false, follow: true } }),
   };
 }
 
@@ -39,6 +41,9 @@ export default async function CategoryPage({ params, searchParams }) {
   const data = page && /^[a-z0-9-]{1,60}$/.test(slug) ? await categoryPage(slug, null, page, filters) : null;
   if (!data) notFound();
   const content = categoryContent(slug);
+  // Ürünü olmayan kategori: aynı başlıktaki dolu kategorilere bağlantı.
+  const mates = data.stock > 0 ? [] : DEPARTMENTS.find((d) => d.groups.includes(slug))?.groups || [];
+  const near = mates.length ? (await menuGroups().catch(() => [])).filter((c) => mates.includes(c.slug)).map((c) => ({ href: `/kategori/${c.slug}`, name: c.name })) : [];
   const thumbs = await groupThumbs(slug).catch(() => ({}));
   const nonce = (await headers()).get('x-nonce') || undefined;
   // Sorular yalnız sayfada görünüyorsa (1. sayfa, süzgeçsiz) yapılandırılmış veriye yazılır.
@@ -46,7 +51,7 @@ export default async function CategoryPage({ params, searchParams }) {
   return (
     <>
       {ld.map((x) => <script key={x['@type']} type="application/ld+json" suppressHydrationWarning nonce={nonce} dangerouslySetInnerHTML={{ __html: JSON.stringify(x).replace(/</g, '\\u003c') }} />)}
-      <CategoryView data={data} content={content} image={categoryImage(slug)} thumbs={thumbs} />
+      <CategoryView data={data} content={content} image={categoryPhoto(slug)} thumbs={thumbs} near={near} />
     </>
   );
 }

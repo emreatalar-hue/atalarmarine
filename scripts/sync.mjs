@@ -66,8 +66,8 @@ async function marintekScan() {
 }
 
 if (once && process.argv.includes('--marintek') && process.env.MARINTEK !== '0') await marintekScan();
-await run();
 if (once) {
+  await run();
   await pool().end();
 } else {
   let running = false;
@@ -76,22 +76,29 @@ if (once) {
     running = true;
     try {
       await run();
+    } catch (err) {
+      console.error(`[sync ${stamp()}] ${err.message}`);
     } finally {
       running = false;
     }
   };
-  // Dakikada bir saat kontrol edilir; her zaman dilimi günde bir kez çalışır.
+  // Dakikada iki kez bakılır: bugünün saati gelmiş her dilim günde bir kez çalışır. Başka bir eşitleme sürüyorsa dilim kaybolmaz,
+  // biter bitmez çalışır. Açılıştaki ilk tur, saati geçmiş dilimleri de karşılar.
   const done = new Set();
-  setInterval(() => {
-    const hhmm = istanbulHHMM();
-    const slot = `${istanbulDay()} ${hhmm}`;
-    // Başka bir eşitleme sürüyorsa bu zaman dilimi 30 sn sonra yeniden denenir (aynı dakika içinde).
-    if (TIMES.includes(hhmm) && !done.has(slot) && !running) {
-      done.add(slot);
-      if (done.size > 50) done.delete(done.values().next().value);
-      guarded();
-    }
-  }, 30_000);
+  const dueSlots = () => TIMES.filter((t) => t <= istanbulHHMM()).map((t) => `${istanbulDay()} ${t}`).filter((x) => !done.has(x));
+  const mark = (slots) => {
+    for (const x of slots) done.add(x);
+    while (done.size > 50) done.delete(done.values().next().value);
+  };
+  const tick = () => {
+    const due = dueSlots();
+    if (!due.length || running) return;
+    mark(due);
+    guarded();
+  };
+  mark(dueSlots());
+  guarded(); // beklenmez: takvim ve sipariş işleri ilk turu (fotoğraf indirme dahil) beklemesin
+  setInterval(tick, 30_000);
   // marintek.store taraması: dakikada bir takvime bakılır (her gün 15:30 İstanbul; kaçırılan dilim açılışta bir kez). Tarama
   // bitince sonucu ürünlere uygulamak için eşitleme çalışır (başka eşitleme sürüyorsa bitmesi beklenir).
   let mtBusy = false;

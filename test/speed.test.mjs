@@ -188,8 +188,8 @@ test('statik görseller bir hafta önbellekte; güvenlik başlıkları yerinde',
   const list = await cfg.headers();
   const sec = list.find((h) => h.source === '/:path*');
   assert.ok(sec.headers.some((h) => h.key === 'Strict-Transport-Security'));
-  const kbk = list.find((h) => h.source.includes('kbk'));
-  assert.equal(kbk.headers[0].value, 'public, max-age=604800');
+  const pub = list.find((h) => h.source.includes('marka'));
+  assert.equal(pub.headers[0].value, 'public, max-age=604800');
   const logo = list.find((h) => h.source.includes('logo'));
   assert.equal(logo.headers[0].value, 'public, max-age=604800');
 });

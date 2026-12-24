@@ -77,7 +77,7 @@
    ]
   },
   {
-   "baslik": "En sık yapılan hatalar",
+   "baslik": "Çekilen sporlarda kazaya yol açan hatalar",
    "paragraflar": [
     "Kazaların çoğu hızdan önce dikkatsizlikten doğar."
    ],
@@ -99,7 +99,7 @@
  "altlar": {
   "banana": {
    "kisa": "Birden çok kişinin arka arkaya bindiği şişme çekme botu. Kalabalık aile ve gruplar için.",
-   "giris": "Banana, ringodan farklı olarak düz gider ve hep birlikte dengeyi tutmayı gerektirir. Kişi sayısı arttıkça çeken teknenin gücü de artmalıdır, dolu bir banana suda ciddi direnç yaratır. Yan basamakları olan model ayak bastırdığı için daha güvenlidir. Şişirmek için hacimli pompa gerekir, el pompasıyla iş uzar. Çekme halatının toplam kişi yüküne uygun olduğunu kontrol edin. Ağırı öne değil, ortaya oturtun ve dönüşleri geniş alın, devrilme çoğu zaman keskin dönüşte olur. Bindirmeden önce herkesin yüzebildiğini ve yeleğinin bağlı olduğunu görün."
+   "giris": "Banana, ringodan farklı olarak düz gider ve hep birlikte dengeyi tutmayı gerektirir. Kişi sayısı arttıkça çeken teknenin gücü de artmalıdır, dolu bir banana suda ciddi direnç yaratır. Yan basamakları olan model ayak bastırdığı için daha güvenlidir. Şişirmek için hacimli pompa gerekir, el pompasıyla iş uzar. Çekme halatının etiketindeki kişi sınırını toplam yükle karşılaştırın. Ağırı öne değil, ortaya oturtun ve dönüşleri geniş alın, devrilme çoğu zaman keskin dönüşte olur. Bindirmeden önce herkesin yüzebildiğini ve yeleğinin bağlı olduğunu görün."
   },
   "kneeboard": {
    "kisa": "Diz üstünde binilen, öğrenmesi kolay tahtalar. Ayakta durmaya hazır olmayanlar için iyi bir ilk adım.",
@@ -115,11 +115,11 @@
   },
   "sportif-yelkenli": {
    "kisa": "ILCA ve benzeri tek kişilik yelkenliler ile yelken, direk, bumba, yeke gibi yedek parçaları.",
-   "giris": "ILCA, eski adıyla Laser, tek gövdeye farklı büyüklükte yelken takılabilen bir sınıftır. Yelkenci hafifse 4.7, orta kiloda radial, ağırsa standart donanım tercih edilir, böylece gençlikten yetişkinliğe aynı tekneyle devam edilir. Alt direk her donanımda farklıdır, yelken alırken direk parçalarını da kontrol edin. Yarışacaksanız parçaların sınıf kurallarına uygun olması gerekir, yalnız antrenman ve gezinti için eşdeğer parçalar yeterli olabilir. Karbon yeke ve uzatması elinize daha az esneme verir. Tekneyi arabasında, yelkeni rulo yapıp gölgede saklayın."
+   "giris": "ILCA, eski adıyla Laser, tek gövdeye farklı büyüklükte yelken takılabilen bir sınıftır. Yelkenci hafifse ILCA 4 (eski adı 4.7), orta kiloda ILCA 6 (Radial), ağırsa ILCA 7 (Standart) donanımı tercih edilir, böylece gençlikten yetişkinliğe aynı tekneyle devam edilir. Alt direk her donanımda farklıdır, yelken alırken direk parçalarını da ölçün. Yarışacaksanız parçaların sınıf kurallarına uygun olması gerekir, yalnız antrenman ve gezinti için eşdeğer parçalar yeterli olabilir. Karbon yeke ve uzatması elinize daha az esneme verir. Tekneyi arabasında, yelkeni rulo yapıp gölgede saklayın."
   },
   "su-kayagi": {
-   "kisa": "Kombo ve slalom kayakları, kayak ipi, çeki üçgeni ve ayna.",
-   "giris": "İlk takım çoğu zaman kombo kayaktır: iki geniş kayakla öğrenir, hazır olduğunuzda arka bağlaması olan tek kayağa geçersiniz. Slalom kayağı dar ve hızlıdır, kilonuza ve kayacağınız hıza göre boylandırılır. Geniş gövdeli slalom kayağı düşük hızda da su üstünde kalır, geçiş dönemini kolaylaştırır. Kalkışta kolları düz, dizleri göğse yakın tutun, tekneyi kendiniz çekmeyin. Yedek kanat ve bağlama vidalarını her sezon gözden geçirin. Çeki üçgeni halatı pervaneden uzaklaştırır ve yükü iki yana böler, kayak aynası ise sürücünün işini kolaylaştırır."
+   "kisa": "Kombo ve slalom kayakları, kayak ipi ve çeki üçgeni.",
+   "giris": "İlk takım çoğu zaman kombo kayaktır: iki geniş kayakla öğrenir, hazır olduğunuzda arka bağlaması olan tek kayağa geçersiniz. Slalom kayağı dar ve hızlıdır, kilonuza ve kayacağınız hıza göre boylandırılır. Geniş gövdeli slalom kayağı düşük hızda da su üstünde kalır, geçiş dönemini kolaylaştırır. Kalkışta kolları düz, dizleri göğse yakın tutun, tekneyi kendiniz çekmeyin. Yedek kanat ve bağlama vidalarını her sezon gözden geçirin. Çeki üçgeni halatı pervaneden uzaklaştırır ve yükü iki yana böler."
   },
   "tekne": {
    "kisa": "Su sporu ve antrenman amacıyla kullanılan küçük tekneler.",
@@ -135,11 +135,11 @@
   },
   "yuzdurme-yardimcisi": {
    "kisa": "Spor yaparken harekete izin veren yüzdürme yelekleri ve kemerleri. Yüzme bilenler için.",
-   "giris": "Yüzdürme yardımcısı, suda aktif olan ve yardım uzakta olmayan kişi içindir. 50N sınıfındaki yelek omuzları serbest bırakır, kürekte, kayakta ve yelkende rahat eder. Bilinci kapalı kişiyi sırtüstü çevirmesi beklenmez, açık deniz ve kötü hava için 150N can yeleği gerekir. Beden seçimini kilo ve göğüs çevresine göre yapın, fermuarı kapatıp omuzlardan yukarı çektiğinizde çenenize dayanmamalıdır. Çekilen sporlarda darbeye uygun ve tokaları sağlam model arayın. Çocuk için büyüsün diye büyük almak tehlikelidir, yelek suda üzerinden kayar."
+   "giris": "Yüzdürme yardımcısı, suda aktif olan ve yardım uzakta olmayan kişi içindir. 50 N sınıfındaki yelek omuzları serbest bırakır, kürekte, kayakta ve yelkende rahat eder. Bilinci kapalı kişiyi sırtüstü çevirmesi beklenmez, açık deniz ve kötü hava için 150 N can yeleği gerekir. Beden seçimini kilo ve göğüs çevresine göre yapın, fermuarı kapatıp omuzlardan yukarı çektiğinizde çenenize dayanmamalıdır. Çekilen sporlarda darbeye uygun ve tokaları sağlam model arayın. Çocuk için büyüsün diye büyük almak tehlikelidir, yelek suda üzerinden kayar."
   },
   "yuzme-dalis-malzemesi": {
-   "kisa": "Maske ve şnorkel setleri ile su altı el fenerleri. Koyda dibi izlemek isteyenler için.",
-   "giris": "Maskeyi yüzünüze kayışsız dayayıp burnunuzdan hafifçe nefes çekin, bırakınca düşmüyorsa oturmuştur. Silikon etek plastikten daha iyi sızdırmazlık sağlar ve uzun süre yumuşak kalır. Şnorkelde altta boşaltma valfi olan model içeri giren suyu kolay attırır. Çocuk için ayrı boy alın, yetişkin maskesi küçük yüze oturmaz. Su altı fenerinde derinlik sınırını ve pil yuvasının contasını kontrol edin, sıradan su geçirmez fener yalnız sıçramaya dayanır. Kullanımdan sonra takımı tatlı suyla yıkayıp gölgede kurutun, güneş kremi silikonu sarartır."
+   "kisa": "Maske ve şnorkel setleri. Su altı el fenerleri Elektrik, Dış Aydınlatma bölümündedir.",
+   "giris": "Maskeyi yüzünüze kayışsız dayayıp burnunuzdan hafifçe nefes çekin, bırakınca düşmüyorsa oturmuştur. Silikon etek plastikten daha iyi sızdırmazlık sağlar ve uzun süre yumuşak kalır. Şnorkelde altta boşaltma valfi olan model içeri giren suyu kolay attırır. Çocuk için ayrı boy alın, yetişkin maskesi küçük yüze oturmaz. Su altı feneri alacaksanız derinlik sınırını ürün bilgisinden okuyun, sıradan su geçirmez fener yalnız sıçramaya dayanır. Kullanımdan sonra takımı tatlı suyla yıkayıp gölgede kurutun, güneş kremi silikonu sarartır."
   }
  }
 }

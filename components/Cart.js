@@ -213,7 +213,7 @@ function Lines({ q, setQty, editable }) {
           ) : (
             <span className="pk-line-qty">{l.qty} adet</span>
           )}
-          {l.unpriced ? <span className="pk-line-sum">—</span> : <strong className="pk-line-sum">{priceText(l.price * l.qty)}</strong>}
+          {l.unpriced ? <span className="pk-line-sum">Fiyat teklifi</span> : <strong className="pk-line-sum">{priceText(l.price * l.qty)}</strong>}
         </li>
       ))}
     </ul>

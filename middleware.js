@@ -21,7 +21,9 @@ export function middleware(request) {
   const g = googleCspSources(analyticsConfig({ GA4_ID: process.env.GA4_ID, GOOGLE_ADS_ID: process.env.GOOGLE_ADS_ID }));
   const add = (list) => (list.length ? ` ${list.join(' ')}` : '');
   // Kart formu PayTR'de sayfa içinde açılır; yalnız PayTR seçiliyken izin verilir.
-  const frames = [...g.frame, ...(process.env.ODEME_SAGLAYICI === 'paytr' ? ['https://www.paytr.com'] : [])];
+  // 3D Secure adımında çerçeve kartın bankasına gider (adresi önceden bilinmez); bu yüzden yalnız kart ödeme sayfasında https izinlidir.
+  const payFrame = process.env.ODEME_SAGLAYICI === 'paytr' && pathname.startsWith('/odeme/kart/');
+  const frames = payFrame ? ['https:'] : [...g.frame];
   const csp = [
     "default-src 'self'",
     `script-src 'self' 'nonce-${nonce}' 'strict-dynamic'${add(g.script)}${dev ? " 'unsafe-eval'" : ''}`,
@@ -30,7 +32,8 @@ export function middleware(request) {
     "font-src 'self'",
     `connect-src 'self'${add(g.connect)}`,
     frames.length ? `frame-src ${frames.join(' ')}` : "frame-src 'none'",
-    "frame-ancestors 'none'",
+    // PayTR dönüşü çerçevenin içinde açılabilir: yalnız bu adres kendi sitemizin çerçevesinde açılır ve üst pencereye geçer.
+    pathname === '/odeme/donus' ? "frame-ancestors 'self'" : "frame-ancestors 'none'",
     "base-uri 'self'",
     "form-action 'self'",
     "object-src 'none'",

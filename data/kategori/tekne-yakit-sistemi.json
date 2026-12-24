@@ -64,7 +64,7 @@
    ],
    "liste": [
     "Portatif tankı tekneden çıkarıp yere koyarak doldurun, tabanca ağza değsin.",
-    "Motoru, ocağı ve elektrikli cihazları kapatın, kapakları ve lumbozları kapayın.",
+    "Motoru, ocağı ve elektrikli cihazları kapatın, kapakları ve lombozları kapayın.",
     "Tankı ağzına kadar doldurmayın, ısınan yakıta genleşme payı bırakın.",
     "Dolum bitince havalandırın, benzinli içten takmada sintine fanını çalıştırıp öyle marş yapın."
    ]
@@ -92,7 +92,7 @@
  "sss": [
   {"s": "Portatif tankın havalandırma vidası ne zaman açılır?", "c": "Motor çalışırken açık, taşırken ve motor dururken kapalı olmalıdır. Kapalı unutulursa tank vakum yapar ve motor birkaç dakika sonra durur. Bazı yeni tanklar kendiliğinden havalanır."},
   {"s": "Filtre kaç mikron olmalı?", "c": "Motorun kılavuzundaki değer geçerlidir. Ön filtreyi gereğinden ince seçmek çabuk tıkanmaya yol açar."},
-  {"s": "Mazot kokusu neden geçmiyor?", "c": "Kaynak çoğu zaman kaçak değil, havalandırma hattıdır. Önce hortum ve kelepçeleri kontrol edin, sorun yoksa havalandırma hattına koku filtresi ekleyin."},
+  {"s": "Mazot kokusu neden geçmiyor?", "c": "Kaynak çoğu zaman kaçak değil, havalandırma hattıdır. Önce hortum ve kelepçeleri elle yoklayın, sorun yoksa havalandırma hattına koku filtresi ekleyin."},
   {"s": "Eski yakıt hortumunu ne zaman değiştirmeliyim?", "c": "Üzerinde çatlak, yapışkanlık, şişme varsa ya da bezle sildiğinizde yakıt kokusu geliyorsa bekletmeyin. Üretim tarihi çoğu deniz tipi hortumun üzerinde yazar."},
   {"s": "Tank topraklaması ne işe yarar?", "c": "Dolum sırasında oluşan durgun elektriği denize ya da teknenin toprak hattına iletir. Kıvılcım riskini azaltır, özellikle benzin için önemlidir."},
   {"s": "Dıştan takma motor için tank kapasitesi nasıl hesaplanır?", "c": "Kılavuzdaki tam gaz tüketimini planladığınız saatle çarpın. Üçte birini gidişe, üçte birini dönüşe, kalanı yedeğe ayırın."}
@@ -108,7 +108,7 @@
   },
   "gosterge": {
    "kisa": "Tanktaki yakıt seviyesini konsoldan gösteren analog ve sensörlü göstergeler.",
-   "giris": "Kadranı beğenmeden önce tankın içindeki göndericiyi tanıyın. Gösterge Avrupa ya da Amerikan direnç aralığına göre çalışır ve ikisi karışınca yanlış okur. İkisini birlikte değiştirmek en temiz yoldur. Ultrasonik sistemde yakıta değen kol yoktur, bu da takılma ve aşınma derdini azaltır, buna karşılık ilk ayarı özen ister. Delik çapını, çerçeve rengini ve 12 ya da 24 V beslemeyi kontrol edin. Tekne dalgada yattıkça ibre oynar, bu normaldir. Göstergeyi son damlaya kadar güvenilecek bir ölçü saymayın, çalışma saatini de yazın."
+   "giris": "Kadranı beğenmeden önce tankın içindeki göndericiyi tanıyın. Gösterge Avrupa ya da Amerikan direnç aralığına göre çalışır ve ikisi karışınca yanlış okur. İkisini birlikte değiştirmek en temiz yoldur. Ultrasonik sistemde yakıta değen kol yoktur, bu da takılma ve aşınma derdini azaltır, buna karşılık ilk ayarı özen ister. Delik çapını ölçün, çerçeve rengini ve 12 ya da 24 V beslemeyi karşılaştırın. Tekne dalgada yattıkça ibre oynar, bu normaldir. Göstergeyi son damlaya kadar güvenilecek bir ölçü saymayın, çalışma saatini de yazın."
   },
   "hortum": {
    "kisa": "Yakıt besleme ve dolum hortumları ile benzin puarları.",
@@ -124,11 +124,11 @@
   },
   "samandira": {
    "kisa": "Yakıt ve su tankının seviyesini göstergeye ileten şamandıra ve sensörler.",
-   "giris": "Buradaki şamandıra denizde yüzen değil, tankın içinde seviyeyle inip çıkan göndericidir. Sipariş için önce tankın iç derinliğini ölçün, dikey tip şamandırada boy buna göre seçilir ve tabana değmemelidir. Sonra göstergenin direnç aralığını kontrol edin. Paslanmaz çelik gövdeli tipler hem su hem yakıtta kullanılabilir, yine de ürün bilgisinden doğrulayın. Kollu tip ucuzdur ama geniş hareket alanı ister, içinde bölme olan tankta takılabilir. Ultrasonik sensör yukarıdan ölçer, sıvıya değmez. Contayı yakıta dayanıklı seçin ve vidaları çaprazlama sıkın."
+   "giris": "Buradaki şamandıra denizde yüzen değil, tankın içinde seviyeyle inip çıkan göndericidir. Sipariş için önce tankın iç derinliğini ölçün, dikey tip şamandırada boy buna göre seçilir ve tabana değmemelidir. Sonra göstergenin direnç aralığını etiketten okuyun. Paslanmaz çelik gövdeli tipler hem su hem yakıtta kullanılabilir, yine de ürün bilgisinden doğrulayın. Kollu tip ucuzdur ama geniş hareket alanı ister, içinde bölme olan tankta takılabilir. Ultrasonik sensör yukarıdan ölçer, sıvıya değmez. Contayı yakıta dayanıklı seçin ve vidaları çaprazlama sıkın."
   },
   "tank-havalandirma": {
-   "kisa": "Tankın dolarken ve boşalırken nefes almasını sağlayan bordo çıkışları ve sifonlu ağızlar.",
-   "giris": "Yakıt motora giderken yerine hava girmelidir. Havalandırma tıkalıysa tank içine çöker, motor yakıtsız kalır, dolumda ise tabanca sürekli atar. Bağlantı çapı tankın çıkışıyla aynı ya da daha büyük olmalıdır. Paslanmaz çelik ağız bordoda uzun ömürlüdür, plastik olan hafif ve ekonomiktir. Dalga alan bordoda sifonlu ya da su girişini kesen model seçin. Yakıt tutuculu tipler dolumun sonunda denize taşmayı azaltır. Ağzı böcek teliyle birlikte takın ve sezon başında kontrol edin, arılar ve tuz kabuğu bu küçük deliği kapatmayı sever."
+   "kisa": "Tankın dolarken ve boşalırken nefes almasını sağlayan borda çıkışları ve sifonlu ağızlar.",
+   "giris": "Yakıt motora giderken yerine hava girmelidir. Havalandırma tıkalıysa tank içine çöker, motor yakıtsız kalır, dolumda ise tabanca sürekli atar. Bağlantı çapı tankın çıkışıyla aynı ya da daha büyük olmalıdır. Paslanmaz çelik ağız bordada uzun ömürlüdür, plastik olan hafif ve ekonomiktir. Dalga alan bordada sifonlu ya da su girişini kesen model seçin. Yakıt tutuculu tipler dolumun sonunda denize taşmayı azaltır. Ağzı böcek teliyle birlikte takın ve sezon başında kontrol edin, arılar ve tuz kabuğu bu küçük deliği kapatmayı sever."
   },
   "esnek-tanklar": {
    "kisa": "Düzensiz boşluklara yerleşen, dolunca şekil alan tanklar ve bağlantıları.",
@@ -136,7 +136,7 @@
   },
   "plastik-tanklar": {
    "kisa": "Güverte altına sabitlenen, paslanmayan yakıt tankları ve bağlantı kitleri.",
-   "giris": "Sabit plastik tank paslanmaz, dikişsiz gövdesi sayesinde sızıntı noktası azdır. Seçime litreyle değil, yerin ölçüsüyle başlayın: en, boy ve yükseklikten hortum bağlantıları için pay düşün. Dolum, besleme, dönüş, havalandırma ve şamandıra girişlerinin hangi yüzde olduğuna bakın. Mazot ve benzin için aynı tankın uygun olup olmadığını ürün bilgisinden kontrol edin. Dolu tank ağırdır, 100 litre yakıt yaklaşık 75-85 kilo eder. Sabitleme braketlerini bu yüke göre seçin ve plastiğin doldukça biraz genişleyeceğini hesaba katıp kayışları aşırı sıkmayın."
+   "giris": "Sabit plastik tank paslanmaz, dikişsiz gövdesi sayesinde sızıntı noktası azdır. Seçime litreyle değil, yerin ölçüsüyle başlayın: en, boy ve yükseklikten hortum bağlantıları için pay düşün. Dolum, besleme, dönüş, havalandırma ve şamandıra girişlerinin hangi yüzde olduğuna bakın. Mazot ve benzin için aynı tankın uygun olup olmadığını ürün bilgisinden okuyun. Dolu tank ağırdır, 100 litre yakıt yaklaşık 75-85 kilo eder. Sabitleme braketlerini bu yüke göre seçin ve plastiğin doldukça biraz genişleyeceğini hesaba katıp kayışları aşırı sıkmayın."
   },
   "portatif-tanklar": {
    "kisa": "Dıştan takma motorlar için elde taşınan yakıt tankları. Bot ve küçük tekne sahipleri için.",
@@ -148,7 +148,7 @@
   },
   "topraklama": {
    "kisa": "Metal tank ve dolum ağzındaki durgun elektriği güvenle boşaltan bağlantılar.",
-   "giris": "Yakıt hortumdan akarken elektrik yükü biriktirir. Metal dolum ağzı ile tank birbirine ve teknenin toprak hattına bağlı değilse bu yük küçük bir kıvılcımla boşalabilir. Topraklama parçası bu bağı kurar, ucuzdur ve montajı kısa sürer. Bağlantı yüzeyindeki boyayı ve oksidi temizleyin, kalaylı bakır kablo kullanın, ucu paslanmaz cıvatayla sıkın. Plastik tankta tankın kendisi değil, metal ağız ve rekorlar düşünülür. Yılda bir ölçü aletiyle devamlılığı kontrol edin. Göz önünde olmadığı için unutulur, oysa yakıt hattının en ucuz güvenlik adımıdır."
+   "giris": "Yakıt hortumdan akarken elektrik yükü biriktirir. Metal dolum ağzı ile tank birbirine ve teknenin toprak hattına bağlı değilse bu yük küçük bir kıvılcımla boşalabilir. Topraklama parçası bu bağı kurar, ucuzdur ve montajı kısa sürer. Bağlantı yüzeyindeki boyayı ve oksidi temizleyin, kalaylı bakır kablo kullanın, ucu paslanmaz cıvatayla sıkın. Plastik tankta tankın kendisi değil, metal ağız ve rakorlar düşünülür. Yılda bir ölçü aletiyle devamlılığı ölçün. Göz önünde olmadığı için unutulur, oysa yakıt hattının en ucuz güvenlik adımıdır."
   },
   "vana": {
    "kisa": "Yakıtı elle ya da elektrikle kesen vanalar. Bakım ve acil durum için.",

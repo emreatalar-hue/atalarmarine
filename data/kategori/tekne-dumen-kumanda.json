@@ -69,17 +69,17 @@
   {
    "baslik": "Bakım ve güvenlik",
    "paragraflar": [
-    "Dümen teknede yedeği en az bulunan sistemdir, küçük bakımlar bu yüzden değerlidir. Tel uçlarını ve silindir milini tatlı suyla silin, deniz tipi gresle yağlayın. Havuz körüğünü çatlak için kontrol edin, yırtık körük havuza su alır.",
+    "Dümen teknede yedeği en az bulunan sistemdir, küçük bakımlar bu yüzden değerlidir. Tel uçlarını ve silindir milini tatlı suyla silin, deniz tipi gresle yağlayın. Havuz körüğünde çatlak arayın, yırtık körük havuza su alır.",
     "Hidrolik sistemde yalnız üreticinin istediği yağı kullanın. Fren hidroliği keçeleri bozar. Bağlantı cıvatalarında emniyetli somun olmalı, tek kullanımlık somunu yeniden takmayın."
    ]
   }
  ],
  "sss": [
-  {"s": "Telli sistemi hidroliğe çevirebilir miyim?", "c": "Çoğu dıştan takma motorlu teknede mümkündür. Pompa için konsolda yer, silindir için motorun önünde ya da yanında boşluk ve hortum yolu gerekir. Motor modelinizle silindirin uyumunu kontrol edin."},
+  {"s": "Telli sistemi hidroliğe çevirebilir miyim?", "c": "Çoğu dıştan takma motorlu teknede mümkündür. Pompa için konsolda yer, silindir için motorun önünde ya da yanında boşluk ve hortum yolu gerekir. Motor modelinizi silindirin uyum listesiyle karşılaştırın."},
   {"s": "Hidrolik dümenin havası nasıl alınır?", "c": "Pompadan yağ verilirken direksiyon uçtan uca yavaşça çevrilir ve silindirdeki hava alma vidaları sırayla açılır. İşlem iki kişiyle kolaydır, kabarcık bitene kadar sürer."},
   {"s": "Gaz ve vites teli aynı mı?", "c": "Çoğu sistemde aynı tipte iki tel kullanılır, uç bağlantıları ve ayarları farklı olabilir. İkisini aynı anda değiştirmek işi bir kez yapmanızı sağlar."},
   {"s": "Kumanda kolu her motora bağlanır mı?", "c": "Hayır. Kolun telleri çekme ve itme yönü, strok ve uç ölçüsüyle motora uymalıdır. Gerekirse bağlantı kiti kullanılır. Elektronik kumandalı motorda ise motor üreticisinin sistemi gerekebilir."},
-  {"s": "Vitesteyken marş basılmaması nasıl sağlanır?", "c": "Birçok kumanda kolunda boş vites anahtarı vardır ve marş devresini yalnız boşta tamamlar. Yeni kol takarken bu bağlantıyı atlamayın."}
+  {"s": "Motorun viteste marş alması nasıl önlenir?", "c": "Birçok kumanda kolunda boş vites anahtarı vardır ve marş devresini yalnız boşta tamamlar. Yeni kol takarken bu bağlantıyı atlamayın."}
  ],
  "altlar": {
   "direksiyon-ekipmani": {
@@ -108,7 +108,7 @@
   },
   "kumanda-kolu": {
    "kisa": "Gaz ve vitesi tek ya da çift kolla yöneten, yandan veya üstten montajlı kumandalar.",
-   "giris": "Montaj yeri seçimi yarıya indirir. Yandan montajlı kol açık teknede bordoya, üstten montajlı kol konsola bağlanır. Tek kol hem vitesi hem gazı yönetir ve manevrada karışıklığa yer bırakmaz, çift kollu düzende ikisi ayrıdır. Motorunuzda elektrikli trim varsa düğmesi kolun üzerinde olan model elinizi kaldırmadan ayar yaptırır. Boş vites kilidi ve marş koruması arayacağınız iki güvenlik özelliğidir. Kullanacağınız tel serisinin kolla uyuştuğunu kontrol edin, aynı marka içinde bile farklı tel ailesi isteyen kollar vardır."
+   "giris": "Montaj yeri seçimi yarıya indirir. Yandan montajlı kol açık teknede bordaya, üstten montajlı kol konsola bağlanır. Tek kol hem vitesi hem gazı yönetir ve manevrada karışıklığa yer bırakmaz, çift kollu düzende ikisi ayrıdır. Motorunuzda elektrikli trim varsa düğmesi kolun üzerinde olan model elinizi kaldırmadan ayar yaptırır. Boş vites kilidi ve marş koruması arayacağınız iki güvenlik özelliğidir. Kullanacağınız tel serisinin kolla uyuştuğunu kontrol edin, aynı marka içinde bile farklı tel ailesi isteyen kollar vardır."
   },
   "kumanda-teli": {
    "kisa": "Gaz ve vites için itme çekme telleri, adaptörler ve koruyucu spiraller.",

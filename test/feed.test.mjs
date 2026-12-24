@@ -114,7 +114,17 @@ test('feed: kategori yolu ve taban adres', () => {
   assert.equal(F.productType('sisme-bot', 'diger'), 'Şişme Botlar');
   assert.equal(F.productType('sisme-bot', 'ahsap'), 'Şişme Botlar > Ahşap tabanlı');
   assert.equal(F.productType('yok-boyle', 'x'), '');
-  assert.equal(F.baseUrl(undefined), 'https://atalarmarine.com');
+  // Varsayılan yalnız APP_URL yokken geçerlidir; testin çalıştığı ortamdan bağımsız denenir.
+  const saved = process.env.APP_URL;
+  try {
+    delete process.env.APP_URL;
+    assert.equal(F.baseUrl(undefined), 'https://atalarmarine.com');
+    process.env.APP_URL = 'https://ortam.example.com/';
+    assert.equal(F.baseUrl(undefined), 'https://ortam.example.com');
+  } finally {
+    if (saved === undefined) delete process.env.APP_URL;
+    else process.env.APP_URL = saved;
+  }
   assert.equal(F.baseUrl('https://test.example.com/'), 'https://test.example.com');
 });
 

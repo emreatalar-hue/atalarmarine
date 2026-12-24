@@ -15,9 +15,11 @@ export default {
   async headers() {
     return [
       { source: '/:path*', headers: securityHeaders },
-      // public/ altındaki sabit görseller (varsayılan max-age=0): KBK fotoğrafları, banka / kargo logoları, site logosu ve simgeler bir
+      // Kart ödemesinden dönüş PayTR çerçevesinin içinde açılabilir (yalnız kendi sitemizin çerçevesinde).
+      { source: '/odeme/donus', headers: [{ key: 'X-Frame-Options', value: 'SAMEORIGIN' }] },
+      // public/ altındaki sabit görseller (varsayılan max-age=0): sahne fotoğrafları, banka / kargo logoları, site logosu ve simgeler bir
       // hafta önbellekte kalır. Ad değiştirmeden güncellenebildikleri için immutable değildir; en geç bir haftada tazelenir.
-      { source: '/:dir(kbk|banka|kargo|marka|ana)/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800' }] },
+      { source: '/:dir(sahne|banka|kargo|marka|ana)/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800' }] },
       { source: '/:file(logo\\.png|icon-192\\.png|icon-512\\.png|icon-maskable-512\\.png)', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800' }] },
       // Yazı tipleri (adı değişmeden içeriği değişmez).
       { source: '/yazi/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },

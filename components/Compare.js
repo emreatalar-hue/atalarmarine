@@ -4,7 +4,7 @@ import { priceNote, priceText } from '@/lib/ui-money.js';
 import { usePathname } from 'next/navigation';
 
 
-import { COMPARE_MAX, attrRows, cleanSlugs, differs, toggleSlug } from '@/lib/compare-rules.js';
+import { COMPARE_MAX, attrRows, cleanSlugs, differs, toggleSlug, NO_VALUE } from '@/lib/compare-rules.js';
 import { renameList } from '@/lib/rename-rules.js';
 import { AddToCart } from './Cart.js';
 import SafeImg from './SafeImg.js';
@@ -177,11 +177,11 @@ export function CompareView() {
   const products = list.map((s) => data[s]).filter(Boolean);
   if (list.some((s) => !(s in data)) && !products.length) return <p className="pk-meta">Ürün bilgileri yükleniyor…</p>;
 
-  const cat = (p) => [p.groupName, p.subgroupName].filter(Boolean).join(', ') || 'Belirtilmemiş';
+  const cat = (p) => [p.groupName, p.subgroupName].filter(Boolean).join(', ') || NO_VALUE;
   const base = [
     { key: 'Fiyat (KDV\u00a0dahil)', cells: products.map((p) => <><strong className="pk-cmp-price">{priceText(p.price)}</strong>{p.priceLabel && <small> {p.priceLabel}</small>}<small className="pk-cmp-ship"> {priceNote(p.price, { auto: p.auto === true })}</small></>), values: products.map((p) => p.price) },
     { key: 'Stok', cells: products.map((p) => <span className={`pk-stock pk-static ${p.inStock ? 'is-in' : 'is-out'}`}>{p.inStock ? 'Stokta' : 'Stokta yok'}</span>), values: products.map((p) => p.inStock) },
-    { key: 'Marka', values: products.map((p) => p.brand || 'Belirtilmemiş') },
+    { key: 'Marka', values: products.map((p) => p.brand || NO_VALUE) },
     { key: 'Kategori', values: products.map(cat) },
   ];
   const rows = [...base.map((r) => ({ ...r, differs: differs(r.values.map(String)) })), ...attrRows(products)];
@@ -189,7 +189,7 @@ export function CompareView() {
     <>
       <p className="pk-meta">
         <strong>{products.length}</strong> ürün karşılaştırılıyor (en fazla {COMPARE_MAX}). Birbirinden farklı değerler vurgulanır.{' '}
-        <button type="button" className="pk-link" onClick={clear}>Listeyi temizle</button>
+        <button type="button" className="pk-link pk-cmp-clear" onClick={clear}>Listeyi temizle</button>
       </p>
       {products.length === 1 && <p className="pk-note">Karşılaştırmak için en az bir ürün daha ekleyin. <a href="/">Ürünlere göz atın</a></p>}
       <div className="pk-cmp-scroll" role="region" aria-label="Karşılaştırma tablosu" tabIndex={0}>

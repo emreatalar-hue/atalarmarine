@@ -86,12 +86,12 @@
     "Akü voltajını yük altında ölçün.",
     "Sigortaya ve yuvasındaki oksite bakın.",
     "Cihazın artı ucundaki voltajı ölçün.",
-    "Eksi dönüş hattını kontrol edin, arızaların büyük payı buradadır.",
+    "Eksi dönüş hattını ölçün, arızaların büyük payı buradadır.",
     "Son olarak cihazı aküye doğrudan bağlayıp deneyin."
    ]
   },
   {
-   "baslik": "Sık yapılan hatalar",
+   "baslik": "Tesisata cihaz eklerken yapılan hatalar",
    "paragraflar": [
     "Sonradan eklenen her cihaz eski tesisata biraz daha yük bindirir."
    ],
@@ -130,7 +130,7 @@
   },
   "fis-ve-priz": {
    "kisa": "USB soket, marin fiş ve priz, adaptör ve römork fişleri.",
-   "giris": "Priz seçerken önce hangi voltajı taşıyacağını ayırın. 12 ve 24 V tüketiciler için kilitli düşük voltaj fişleri, kabin içi şebeke elektriği için ayrı prizler kullanılır ve bu ikisi asla birbirine takılabilir olmamalıdır. USB soketlerde toplam akıma bakın, tablet ve telefonu birlikte doldurmak için güçlü çıkış gerekir. Boşta akım çeken modellerde küçük bir anahtar aküyü korur. Açık alanda kapaklı ve sızdırmaz, içeride sade tip yeter. Marina adaptörü iki farklı fişi buluşturur ama gücü arttırmaz, zayıf olan tarafın amper sınırı geçerlidir."
+   "giris": "Priz seçerken önce hangi voltajı taşıyacağını ayırın. 12 ve 24 V tüketiciler için kilitli düşük voltaj fişleri, kabin içi şebeke elektriği için ayrı prizler kullanılır ve bu ikisi asla birbirine takılabilir olmamalıdır. USB soketlerde toplam akıma bakın, tablet ve telefonu birlikte doldurmak için güçlü çıkış gerekir. Boşta akım çeken modellerde küçük bir anahtar aküyü korur. Açık alanda kapaklı ve sızdırmaz, içeride sade tip yeter. Marina adaptörü iki farklı fişi buluşturur ama gücü artırmaz, zayıf olan tarafın amper sınırı geçerlidir."
   },
   "ic-aydinlatma": {
    "kisa": "Tavan lambası, spot, şerit LED ve merdiven lambaları. Kabin ve havuzluk için.",
@@ -150,7 +150,7 @@
   },
   "korna": {
    "kisa": "Elektrikli, havalı ve spreyli tekne kornaları. Uyarı ve sis işareti için.",
-   "giris": "Korna denizde nezaket değil, işaret aracıdır: manevranızı ve sisteki varlığınızı duyurur. Gömme elektrikli model yer kaplamaz ve küçük tekneye yeter. Trompet tipi daha uzağa duyurur, güvertede montaj yeri ister. Kompresörlü havalı korna büyük teknede tercih edilir ve sesi en güçlü olandır, kompresör için besleme hattını ayrı düşünün. Sprey korna elektrik istemez, elektrik kesildiğinde yedek olur, tüpünün ağırlığını sezon başında kontrol edin. Trompeti hafif aşağı bakacak biçimde bağlayın ki içinde su birikmesin. Hattı kendi sigortasıyla ve kısa kabloyla kurun."
+   "giris": "Korna denizde nezaket değil, işaret aracıdır: manevranızı ve sisteki varlığınızı duyurur. Gömme elektrikli model yer kaplamaz ve küçük tekneye yeter. Trompet tipi daha uzağa duyurur, güvertede montaj yeri ister. Kompresörlü havalı korna büyük teknede tercih edilir ve sesi en güçlü olandır, kompresör için besleme hattını ayrı düşünün. Sprey korna elektrik istemez, elektrik kesildiğinde yedek olur, tüpünü sezon başında tartın. Trompeti hafif aşağı bakacak biçimde bağlayın ki içinde su birikmesin. Hattı kendi sigortasıyla ve kısa kabloyla kurun."
   },
   "olcum-ekipmanlari": {
    "kisa": "Voltmetre, ampermetre, pens multimetre ve panel göstergeleri.",

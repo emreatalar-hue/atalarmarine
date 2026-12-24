@@ -33,7 +33,7 @@ export default async function SharedCartPage({ params }) {
                 {!l.inStock && !l.quote && <strong className="pk-warn">Bu ürün şu an stokta yok; sepete eklenmez.</strong>}
               </div>
               <span className="pk-line-qty">{l.qty} adet</span>
-              {l.unpriced ? <span className="pk-line-sum">—</span> : <strong className="pk-line-sum">{priceText(l.price * l.qty)}</strong>}
+              {l.unpriced ? <span className="pk-line-sum">Fiyat teklifi</span> : <strong className="pk-line-sum">{priceText(l.price * l.qty)}</strong>}
             </li>
           ))}
         </ul>

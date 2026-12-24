@@ -484,7 +484,7 @@ test('ürün karşılaştırma: liste, istek ve tablo satırları', async () => 
   assert.deepEqual(toggleSlug(['a', 'b', 'c', 'd'], 'd'), { list: ['a', 'b', 'c'], full: false });
   const rows = attrRows([{ attrs: { Güç: '3 kW', Renk: ['Sarı', 'Siyah'] } }, { attrs: { Güç: '3  KW', Ağırlık: '12 kg' } }]);
   assert.deepEqual(rows.map((r) => r.key), ['Güç', 'Renk', 'Ağırlık']);
-  assert.deepEqual(rows[1].values, ['Sarı, Siyah', '—']);
+  assert.deepEqual(rows[1].values, ['Sarı, Siyah', 'Belirtilmemiş']);
   assert.equal(rows[0].differs, false, 'büyük-küçük harf ve boşluk farkı fark sayılmaz');
   assert.equal(rows[1].differs, true);
   assert.equal(differs(['1']), false, 'tek ürün varken fark vurgulanmaz');
@@ -770,9 +770,9 @@ test('kargo: 1.500 TL altındaki her satıra 300 TL, adet çoğaltmaz, eşik dah
   assert.equal(shippingFor([]).total, 0);
   assert.equal(shippingFor(null).total, 0);
   // Ortam değişkenleri doğrulanır; geçersizse varsayılan.
-  assert.deepEqual(shippingConfig({ KARGO_ESIK: '2.000', KARGO_UCRETI: '349,90' }), { threshold: 2000, fee: 349.9, autoFee: 349.9 });
-  assert.deepEqual(shippingConfig({ KARGO_ESIK: '', KARGO_UCRETI: undefined }), { threshold: 1500, fee: 300, autoFee: 300 });
-  assert.deepEqual(shippingConfig({ KARGO_ESIK: '-5', KARGO_UCRETI: 'yüz' }), { threshold: 1500, fee: 300, autoFee: 300 });
+  assert.deepEqual(shippingConfig({ KARGO_ESIK: '2.000', KARGO_UCRETI: '349,90' }), { threshold: 2000, fee: 349.9 });
+  assert.deepEqual(shippingConfig({ KARGO_ESIK: '', KARGO_UCRETI: undefined }), { threshold: 1500, fee: 300 });
+  assert.deepEqual(shippingConfig({ KARGO_ESIK: '-5', KARGO_UCRETI: 'yüz' }), { threshold: 1500, fee: 300 });
   assert.equal(parseAmount('1e9', 7), 7);
   assert.equal(parseAmount('Infinity', 7), 7);
   const zero = shippingConfig({ KARGO_UCRETI: '0' });

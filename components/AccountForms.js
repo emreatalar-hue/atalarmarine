@@ -26,6 +26,7 @@ export function RegisterForm() {
       <label>Ad soyad<input name="name" autoComplete="name" required minLength={2} maxLength={120} /></label>
       <label>E-posta<input name="email" type="email" autoComplete="email" required /></label>
       <label>Parola (en az 10 karakter)<input name="password" type="password" autoComplete="new-password" required minLength={10} /></label>
+      <p className="pk-meta">Hesap oluşturarak <a href="/uyelik-sozlesmesi" target="_blank">üyelik sözleşmesini</a> kabul edersiniz. Kişisel verileriniz <a href="/kvkk" target="_blank">KVKK aydınlatma metninde</a> açıklandığı şekilde işlenir.</p>
       <button disabled={busy}>Hesap oluştur</button>
     </form>
   );

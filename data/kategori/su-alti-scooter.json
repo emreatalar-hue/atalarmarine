@@ -39,7 +39,7 @@
    "satirlar": [
     ["100 Wh ve altı", "Hafif cihaz, kısa seanslar", "Yolcu beraberinde kabul edilir, yedek batarya kabinde taşınır"],
     ["100-160 Wh arası", "Daha uzun kullanım, orta ve üst sınıf", "Havayolunun önceden onayı gerekir"],
-    ["160 Wh üzeri", "Dalış scooterı sınıfı", "Yolcu bagajında taşınmaz, kargo koşulları geçerlidir"]
+    ["160 Wh üzeri", "Dalış scooterları ve güçlü elde tutulan modeller (ör. Sublue Vapor, Asiwo U1)", "Yolcu bagajında taşınmaz, kargo koşulları geçerlidir"]
    ],
    "not": "Son söz havayolunundur. Bilet almadan önce batarya etiketinin fotoğrafıyla teyit isteyin."
   }
@@ -66,7 +66,7 @@
    ],
    "liste": [
     "Derinlik: Yalnız yüzeyde yüzecekseniz derinlik için para ödemeyin. Serbest dalış yapıyorsanız kendi sınırınızın üzerinde pay bırakın.",
-    "Süre: Kutudaki en uzun süre düşük kademe ve aralıklı kullanım içindir. Sürekli yüksek hız değerini ayrıca kontrol edin.",
+    "Süre: Kutudaki en uzun süre düşük kademe ve aralıklı kullanım içindir. Sürekli yüksek hızdaki süreyi ayrıca karşılaştırın.",
     "Batarya yapısı: Çıkarılabilen batarya, yedek alıp günü uzatmanızı sağlar. Gömülü bataryada şarj süresini beklersiniz.",
     "Yüzerlik: Elden kaçan cihazın yüzeye çıkması mı, asılı kalması mı istendiğine karar verin.",
     "Kullanıcı yaşı: Üreticinin yaş ve gözetim koşulunu ürün sayfasından okuyun."
@@ -88,13 +88,13 @@
    "baslik": "Bakım ve saklama",
    "paragraflar": [
     "Her deniz kullanımından sonra cihazı tatlı suya batırıp birkaç saniye düşük kademede çalıştırın, sonra gölgede kurutun. Pervaneye sarılmış misina ya da yosun varsa bataryayı ayırmadan elinizi uzatmayın.",
-    "Batarya yuvasının contasını her takışta silin. Tek bir kum tanesi su almaya yeter. Kış için bataryayı boş ya da tam dolu değil, yarı dolu ve serin yerde bekletin, birkaç ayda bir kontrol edin."
+    "Batarya yuvasının contasını her takışta silin. Tek bir kum tanesi su almaya yeter. Kış için bataryayı boş ya da tam dolu değil, yarı dolu ve serin yerde bekletin, birkaç ayda bir doluluğuna bakın."
    ]
   },
   {
-   "baslik": "Sık yapılan hatalar",
+   "baslik": "Scooterı ve bataryayı bozan alışkanlıklar",
    "paragraflar": [
-    "İade ve arıza konuşmalarının çoğu aynı birkaç alışkanlığa dayanır."
+    "Aşağıdaki alışkanlıklar cihazın ömrünü kısaltır."
    ],
    "liste": [
     "Tuzlu cihazı çantada bırakmak: Şarj uçları kısa sürede oksitlenir.",
@@ -107,8 +107,8 @@
  "sss": [
   {"s": "Yüzme bilmeyen biri su altı scooter kullanabilir mi?", "c": "Kullanmamalıdır. Cihaz yüzmeyi kolaylaştırır ama kişiyi su üstünde tutma garantisi vermez. Yüzmesi zayıf olanlar boyunu aşmayan suda, uygun can yeleği ve gözetimle yüzme tahtası tipini deneyebilir."},
   {"s": "Kutuda yazan süreye neden ulaşamıyorum?", "c": "Azami süre düşük hız kademesinde ve dur kalk kullanımda ölçülür. Akıntıya karşı, yüksek kademede ya da soğuk suda süre belirgin biçimde kısalır."},
-  {"s": "Tüplü dalışta elde tutulan küçük model yeterli olur mu?", "c": "Derinlik sınırına uyulduğu sürece kısa dalışlarda iş görür. Tüp ve ekipman direnci arttırdığı için hız düşer. Uzun mesafe ve akıntılı bölge için dalış scooterı daha doğru seçimdir."},
-  {"s": "Yedek batarya almak mantıklı mı?", "c": "Tekneyle günü birlik çıkıyor ya da cihazı birkaç kişi paylaşıyorsanız evet. Bataryanın cihazdan çıkarılabildiğini ve yedeğin model adıyla birebir uyduğunu kontrol edin."},
+  {"s": "Tüplü dalışta elde tutulan küçük model yeterli olur mu?", "c": "Derinlik sınırına uyulduğu sürece kısa dalışlarda iş görür. Tüp ve ekipman direnci artırdığı için hız düşer. Uzun mesafe ve akıntılı bölge için dalış scooterı daha doğru seçimdir."},
+  {"s": "Yedek batarya almak mantıklı mı?", "c": "Tekneyle günübirlik çıkıyor ya da cihazı birkaç kişi paylaşıyorsanız evet. Bataryanın cihazdan çıkarılabildiğini ve yedeğin model adıyla birebir uyduğunu etiketten doğrulayın."},
   {"s": "Havuzda kullanmak zarar verir mi?", "c": "Üretici havuz kullanımına izin veriyorsa sorun olmaz. Klorlu sudan sonra da tatlı suyla durulayın ve contaları kurulayın."},
   {"s": "Aksiyon kamerası takılabilir mi?", "c": "Birçok elde tutulan modelde kamera yuvası ya da ayrı satılan bir platform vardır. Ürün sayfasında bağlantının kutuya dahil olup olmadığını kontrol edin."}
  ],
@@ -123,7 +123,7 @@
   },
   "scooter": {
    "kisa": "Şnorkelle gezintiden tüplü dalışa kadar pervaneli su altı scooterları. Hem yüzeyde hem su altında ilerlemek isteyenler için.",
-   "giris": "Bu gruptaki cihazları ayıran ilk çizgi derinliktir. Giriş sınıfı sığ suda ve şnorkelle gezerken rahattır, güçlü elde tutulan modeller serbest dalış ve çekim için daha fazla hız kademesi sunar. Dalış scooterı ise gövdesi ve bataryasıyla ayrı bir sınıftır, dalgıç onu tutmaz, kayışla arkasına bağlanır. Seçim yaparken en çok gideceğiniz derinliği, tek seferde suda kalacağınız süreyi ve cihazı kıyıya kaç metre taşıyacağınızı yazın. Bu üç satır çoğu zaman seçeneği bire ya da ikiye indirir."
+   "giris": "Bu gruptaki cihazları ayıran ilk çizgi derinliktir. Giriş sınıfı sığ suda ve şnorkelle gezerken rahattır, güçlü elde tutulan modeller serbest dalış ve çekim için daha fazla hız kademesi sunar. Dalış scooterı ise gövdesi ve bataryasıyla ayrı bir sınıftır, önde gider, çekme halatıyla dalgıcın donanımına bağlanır ve dalgıcı arkasından çeker; dalgıç tutamaktan yön ve hız verir. Seçim yaparken en çok gideceğiniz derinliği, tek seferde suda kalacağınız süreyi ve cihazı kıyıya kaç metre taşıyacağınızı yazın. Bu üç satır çoğu zaman seçeneği bire ya da ikiye indirir."
   }
  }
 }

@@ -1,4 +1,4 @@
--- pesinkaca.com veritabanı şeması (PostgreSQL 14+). scripts/migrate.mjs her açılışta çalıştırır; tekrar çalıştırmak güvenlidir.
+-- atalarmarine.com veritabanı şeması (PostgreSQL 14+). scripts/migrate.mjs her açılışta çalıştırır; tekrar çalıştırmak güvenlidir.
 -- "_enc" ile biten sütunlar uygulama tarafında AES-256-GCM ile şifrelenir; veritabanında açık hâlleri yoktur.
 
 CREATE TABLE IF NOT EXISTS users (
@@ -757,3 +757,20 @@ ALTER TABLE products ADD COLUMN IF NOT EXISTS family text GENERATED ALWAYS AS (
        ELSE source || ':' || sku END) STORED;
 CREATE INDEX IF NOT EXISTS products_family ON products (family);
 CREATE INDEX IF NOT EXISTS products_group_family ON products (group_slug, subgroup, family);
+
+ALTER TABLE orders ADD COLUMN IF NOT EXISTS overpaid_mail_at timestamptz;
+
+-- İptal edilen siparişin kupon hakkı geri verilir; sipariş yeniden açılırsa yeniden kullanılır.
+CREATE OR REPLACE FUNCTION orders_coupon_release() RETURNS trigger LANGUAGE plpgsql AS $$
+BEGIN
+  IF NEW.coupon_code IS NOT NULL AND NEW.status IS DISTINCT FROM OLD.status THEN
+    IF NEW.status = 'iptal' THEN
+      UPDATE coupons SET used_count = greatest(used_count - 1, 0) WHERE code = NEW.coupon_code;
+    ELSIF OLD.status = 'iptal' THEN
+      UPDATE coupons SET used_count = used_count + 1 WHERE code = NEW.coupon_code;
+    END IF;
+  END IF;
+  RETURN NEW;
+END $$;
+DROP TRIGGER IF EXISTS orders_coupon_release ON orders;
+CREATE TRIGGER orders_coupon_release AFTER UPDATE OF status ON orders FOR EACH ROW EXECUTE FUNCTION orders_coupon_release();

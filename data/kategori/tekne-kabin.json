@@ -157,7 +157,7 @@
    ]
   },
   {
-   "baslik": "Kabinde sık yapılan hatalar",
+   "baslik": "Kabin donanımında pişman eden tercihler",
    "paragraflar": [
     "Konfor uğruna yapılan bu tercihler genellikle ilk uzun gezide belli olur."
    ],
@@ -218,7 +218,7 @@
    "giris": "Yelkenlide yalpalıklı ayaklı fırın alın; pim yuvaları ve salınım boşluğu için iki yanda yer ayırın. Motoryatta gömme model mobilyayla bir hizada durur. Kaç gözlü ocak istediğinizi tencere çapınızla deneyin: iki büyük tencere, üç gözlü küçük ocağa sığmayabilir. Izgaralı fırın ekmek ve balıkta işe yarar, buna karşılık gaz tüketimi artar. Her bekte alev emniyeti olması, kapı kilidinin seyirde açılmaması vazgeçilmezdir. Eski modeli yenilerken düğme ve bek kapağı gibi parçaların model koduyla alındığını unutmayın. Montajı gaz tesisatını bilen birine bırakın."
   },
   "isitici": {
-   "kisa": "Dizel yakan, motor suyuyla çalışan ya da elektrikli kabin ısıtıcıları. Bahar ve sonbahar gezilerini uzatır.",
+   "kisa": "Motor suyuyla çalışan kalorifer, elektrikli ısıtıcı ve dizel ısıtıcılar için montaj kitleri.",
    "giris": "Nerede uyuduğunuz cevabı verir. Marinada elektrikli ısıtıcı yeterli ve ucuzdur; demirde geceleyen tekne için dizel hava ısıtıcısı, az elektrikle kuru ısı sağlar. Motor suyundan beslenen kalorifer yolda çok iyidir, ama motor susunca ısı da biter. Gücü kamara hacmi, cam alanı ve yalıtıma göre seçin; gereğinden büyük dizel ısıtıcı kısıkta çalıştıkça kurum bağlar. Egzoz çıkışı su almayacak yükseklikte, açılan lomboz ve hatchlerden uzak olmalıdır. Montaj kitinin cihazla birlikte gelip gelmediğini sorun."
   },
   "izgara": {
@@ -239,7 +239,7 @@
   },
   "kucuk-mutfak-aleti": {
    "kisa": "Torba dağıtıcı ve çöp torbası braketi gibi küçük mutfak düzeni ürünleri. Uçuşan poşeti ve dolan tezgâhı toparlar.",
-   "giris": "Teknede çöp, evdekinden hızlı birikir ve rüzgârda denize gitmesi bir saniye sürer. Braketli torba tutucu kapak içine ya da vardavelaya takılır, yer kaplamadan ağzı açık durur. Kutulu dağıtıcı torba rulosunu nemden korur; yedek rulosunun bulunup bulunmadığını önceden kontrol edin. Seçimde vida mı yapışkan mı istediğinize ve torba ölçüsüne bakın. Organik atık ile ambalajı ayırmak kokuyu azaltır, marinadaki ayrı kaplara atmayı kolaylaştırır. Plastik, izmarit ve ambalaj hiçbir mesafede denize bırakılmaz; limana dönene kadar kapalı torbada saklayın."
+   "giris": "Teknede çöp, evdekinden hızlı birikir ve rüzgârda denize gitmesi bir saniye sürer. Braketli torba tutucu kapak içine ya da vardavelaya takılır, yer kaplamadan ağzı açık durur. Kutulu dağıtıcı torba rulosunu nemden korur; yedek rulosunun bulunup bulunmadığını önceden sorun. Seçimde vida mı yapışkan mı istediğinize ve torba ölçüsüne bakın. Organik atık ile ambalajı ayırmak kokuyu azaltır, marinadaki ayrı kaplara atmayı kolaylaştırır. Plastik, izmarit ve ambalaj hiçbir mesafede denize bırakılmaz; limana dönene kadar kapalı torbada saklayın."
   },
   "kulluk": {
    "kisa": "Külü ve izmariti rüzgârdan koruyan kapaklı küllükler. Güverteyi yanık izinden, denizi izmaritten korur.",
@@ -247,7 +247,7 @@
   },
   "lavabo-eviye": {
    "kisa": "Paslanmaz eviye, köşe lavabo, ocaklı birleşik modeller ve giderler. Küçük tezgâhta bulaşığı mümkün kılar.",
-   "giris": "Teknede derin ve dar eviye, geniş ve sığ olandan iyidir; yatınca su taşmaz. Köşe modeli ölü alanı değerlendirir. Ocakla birleşik ve cam kapaklı takım kapanınca tezgâh olur, yer sıkıntısı çeken mutfak için biçilmiştir. Kesim ölçüsünü ve alttaki gider hortumunun çapını kontrol edin, musluk deliğinin eviyede mi tezgâhta mı olduğunu öğrenin. Gider su kesimine yakınsa vana koyun ve seyirde kapatın. Eviye mastiğinde küf dirençli ürün seçin, taşanı hemen silin. Paslanmazı tel süngerle değil yumuşak yüzeyle, damar yönünde temizleyin."
+   "giris": "Teknede derin ve dar eviye, geniş ve sığ olandan iyidir; yatınca su taşmaz. Köşe modeli ölü alanı değerlendirir. Ocakla birleşik ve cam kapaklı takım kapanınca tezgâh olur, yer sıkıntısı çeken mutfak için biçilmiştir. Kesim ölçüsünü ve alttaki gider hortumunun çapını kumpasla alın, musluk deliğinin eviyede mi tezgâhta mı olduğunu öğrenin. Gider su kesimine yakınsa vana koyun ve seyirde kapatın. Eviye mastiğinde küf dirençli ürün seçin, taşanı hemen silin. Paslanmazı tel süngerle değil yumuşak yüzeyle, damar yönünde temizleyin."
   },
   "mangal-aksesuari": {
    "kisa": "Izgara montaj braketi, gaz vanası ve tüp adaptörleri gibi tamamlayıcı parçalar. Mevcut mangalı tekneye uydurur.",
@@ -271,7 +271,7 @@
   },
   "sarap-dolabi": {
    "kisa": "Şişeyi yatay ve titreşimden uzak, ayarlı sıcaklıkta tutan soğutucular. Misafir ağırlayan büyük tekneler için.",
-   "giris": "Şarap dolabı buzdolabından farklı bir sıcaklık aralığında çalışır; beyaz ve kırmızıyı birlikte saklayacaksanız iki bölgeli olup olmadığına bakın. Şişe kapasitesi genellikle ince şişeye göre verilir, geniş tabanlı şişede bu sayı düşer. Rafın seyirde şişeyi tutan bir kenarı ve kapağın kilidi olmalı. Besleme voltajını kontrol edin, uzun süre demirde kalıyorsanız günlük tüketimini ana dolabınızın yanına ekleyin. Camlı kapağa doğrudan güneş gelmesin. Küçük teknede ayrı dolap yerine buzdolabının ılık rafı çoğu zaman yeter; bu ürün yer ve enerji bol olduğunda anlam kazanır."
+   "giris": "Şarap dolabı buzdolabından farklı bir sıcaklık aralığında çalışır; beyaz ve kırmızıyı birlikte saklayacaksanız iki bölgeli olup olmadığına bakın. Şişe kapasitesi genellikle ince şişeye göre verilir, geniş tabanlı şişede bu sayı düşer. Rafın seyirde şişeyi tutan bir kenarı ve kapağın kilidi olmalı. Besleme voltajını etiketten okuyun, uzun süre demirde kalıyorsanız günlük tüketimini ana dolabınızın yanına ekleyin. Camlı kapağa doğrudan güneş gelmesin. Küçük teknede ayrı dolap yerine buzdolabının ılık rafı çoğu zaman yeter; bu ürün yer ve enerji bol olduğunda anlam kazanır."
   },
   "tekstil": {
    "kisa": "Denizci desenli yastık gibi kamara tekstilleri. Salonu ve kokpiti sıcak bir köşeye çevirir.",

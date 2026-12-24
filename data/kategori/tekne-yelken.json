@@ -1,6 +1,6 @@
 {
  "h1": "Yelken Donanımı",
- "title": "Yelken Donanımı: Makara, Cem Kilit, Halat, Liftin",
+ "title": "Yelken Donanımı: Makara, Cem Kilit, Liftin, Flok Arabası",
  "description": "Mandar ve ıskota halatı, makara yatakları, cem kilit, liftin, flok arabası ve vinç kolu karşılaştırması. Dingi ve yat için ölçü ve seçim bilgisi.",
  "giris": [
   "İyi donatılmış bir yelkenlide ıskotayı tek elle boşlar, tek elle doldurursunuz. Bunu sağlayan kol gücü değil, sürtünmesi düşük makaralar ile halatı bırakmayan ama istediğinizde hemen çözen kilitlerdir.",
@@ -161,7 +161,7 @@
    ]
   },
   {
-   "baslik": "Donanımda sık yapılan hatalar",
+   "baslik": "Yelken donanımını erken yıpratan hatalar",
    "paragraflar": [
     "Bunların çoğu ilk sert havada fark edilir."
    ],
@@ -180,7 +180,7 @@
   },
   {
    "s": "Cem kilit kayıyor, yaylar mı bitti?",
-   "c": "Önce halat çapını ve çenelerdeki aşınmayı kontrol edin. Dişler yuvarlanmışsa kilit değişir, halat kilidin alt sınırından inceyse sorun kilitte değildir."
+   "c": "Önce halat çapını ölçün, çenelerdeki aşınmaya bakın. Dişler yuvarlanmışsa kilit değişir, halat kilidin alt sınırından inceyse sorun kilitte değildir."
   },
   {
    "s": "Vinç kolları her vince uyar mı?",
@@ -218,7 +218,7 @@
   },
   "guverte-aksesuarlari": {
    "kisa": "Balon gönderi başlıkları, düşük sürtünmeli halkalar, direk oturağı, ıskota koruyucu ve yelken dikiş ipi gibi tamamlayıcılar.",
-   "giris": "Bu raf yelkenli güvertesindeki boşlukları doldurur, seçim de işe göre yapılır. Gönder başlığında boru iç çapını ve pimin hangi yönden açıldığını kontrol edin; tek elle açılabilen model kavançada hız kazandırır. Düşük sürtünmeli halka, küçük açı değişiminde makaranın işini hafif ve bozulmadan görür, 180° dönüşte ise makara daha iyidir. Şok kordonu ipi toplar, yük taşımaz. Direk tırmanma oturağında emniyet noktası ve kenar kayışları olmalı, ikinci bir mandarla yedekleyin. İnce mumlu dikiş ipi halat ucunu piyanlamak ve küçük yelken söküğü için her teknede bulunmalıdır."
+   "giris": "Bu raf yelkenli güvertesindeki boşlukları doldurur, seçim de işe göre yapılır. Gönder başlığında boru iç çapını ve pimin hangi yönden açıldığını not edin; tek elle açılabilen model kavançada hız kazandırır. Düşük sürtünmeli halka, küçük açı değişiminde makaranın işini hafif ve bozulmadan görür, 180° dönüşte ise makara daha iyidir. Şok kordonu ipi toplar, yük taşımaz. Direk tırmanma oturağında emniyet noktası ve kenar kayışları olmalı, ikinci bir mandarla yedekleyin. İnce mumlu dikiş ipi halat ucunu piyanlamak ve küçük yelken söküğü için her teknede bulunmalıdır."
   },
   "halat": {
    "kisa": "Mandar, ıskota ve kontrol için örgü polyester ile yüksek performanslı halatlar; dingi ve yat çapları.",

@@ -72,7 +72,7 @@ test('satıcı bilgileri: KEP / oda ortamdan, güvensiz adres atılır', async (
   for (const k of ['SATICI_MERSIS=', 'SATICI_KEP=', 'SATICI_ODA=', 'SATICI_ODA_URL=']) assert.ok(env.split('\n').includes(k), `${k} değersiz`);
 });
 
-test('KVKK: formlarda onay kutusu yok, hukuki sebep 5/2-c, Bizimhesap alıcı grubunda', async () => {
+test('KVKK: formlarda onay kutusu yok, hukuki sebep 5/2-c, e-fatura sağlayıcısı alıcı grubunda', async () => {
   const all = await read('components/ProductForms.js');
   // İstisna yalnız ürün fiyat teklifi formu (QuoteActions; Emre'nin kararı, 2026-12-23): orada KVKK onay kutusu zorunludur.
   const qa = all.slice(all.indexOf('export function QuoteActions'), all.indexOf('/** Bildirim iptali'));
@@ -88,7 +88,7 @@ test('KVKK: formlarda onay kutusu yok, hukuki sebep 5/2-c, Bizimhesap alıcı gr
   const rules = await read('lib/engage-rules.js');
   assert.doesNotMatch(rules, /KVKK aydınlatma metnini onaylayın/);
   const kvkk = await read('app/kvkk/page.js');
-  assert.match(kvkk, /muhasebe ve e-fatura hizmet sağlayıcısı \(Bizimhesap\)/);
+  assert.match(kvkk, /muhasebe ve e-fatura hizmet sağlayıcısı/);
   assert.match(kvkk, /kurumsal teklif formlarında talebinizin yanıtlanması; m\. 5\/2-c/);
   assert.doesNotMatch(kvkk, /teklif formları ile analiz çerezlerinde ise açık rızanıza/);
 });

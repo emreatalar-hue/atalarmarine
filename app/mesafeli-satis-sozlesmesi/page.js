@@ -2,7 +2,7 @@ import { sellerInfo } from '@/lib/shop.js';
 import { PAY_DAYS } from '@/lib/shop-rules.js';
 import { contractHtml } from '@/lib/legal-docs.js';
 
-export const metadata = { title: 'Mesafeli satış sözleşmesi', alternates: { canonical: '/mesafeli-satis-sozlesmesi' } };
+export const metadata = { title: 'Mesafeli satış sözleşmesi', description: 'Alıcı ve satıcının hak ve yükümlülükleri: ödeme, teslimat, cayma hakkı, ayıplı ürün ve uyuşmazlıkta başvuru yolları.', alternates: { canonical: '/mesafeli-satis-sozlesmesi' } };
 export const dynamic = 'force-dynamic';
 
 // Metnin tek kaynağı lib/legal-docs.js: ödeme adımında aynı metin siparişin bilgileriyle doldurulur.

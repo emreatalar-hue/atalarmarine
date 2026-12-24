@@ -14,7 +14,7 @@
    "satirlar": [
     ["Spin, at çek", "2,1-3 m, hafif ve hızlı", "Küçük, orta spinning", "Sert yem, kaşık, silikon"],
     ["Surf, kıyıdan uzağa", "Uzun, güçlü, çoğu 4 m dolayı", "Büyük makaralı surf", "Doğal yem, ağır kurşun"],
-    ["Bolo, şamandıralı", "Uzun, ince, teleskopik", "Küçük spinning", "Hamur, kurt, küçük iğne"],
+    ["Bolo, şamandıralı", "Uzun, ince, teleskopik", "Küçük spinning", "Hamur, kurt"],
     ["Jigging, tekneden dikey", "Kısa, sırtı güçlü", "Sağlam frenli spinning ya da çıkrık", "Metal jig"],
     ["Sırtı, seyir halinde", "Kısa, kalın, makaralı halka", "Çıkrık", "Dalıcı sert yem, tüy"]
    ]
@@ -70,7 +70,7 @@
     "Tuz makaranın düşmanıdır. Av dönüşü makineyi basınçlı suya tutmadan durulayın, frenini gevşetip kurutun."
    ],
    "liste": [
-    "Kamış halkalarındaki çatlağı pamukla kontrol edin, pamuk takılıyorsa halka misinayı keser.",
+    "Kamış halkalarındaki çatlağı pamukla arayın, pamuk takılıyorsa halka misinayı keser.",
     "Teleskopik kamışı içindeki tuzu akıtmadan kapatmayın.",
     "İğneleri ıslak kutuya koymayın, bir paslı iğne ötekileri de paslandırır.",
     "Misinanın son birkaç metresini her avdan sonra kesin."
@@ -83,7 +83,7 @@
    ]
   },
   {
-   "baslik": "Yeni başlayanların düştüğü hatalar",
+   "baslik": "Balığı kaçıran küçük takım hataları",
    "paragraflar": [
     "Çoğu birkaç dakikada düzeltilebilir."
    ],
@@ -150,7 +150,7 @@
   },
   "livar-ve-livar-pompasi": {
    "kisa": "Canlı yem ve balık için su devridaimi sağlayan pompa, sprey başlığı, filtre ve lambalar.",
-   "giris": "Yemi yaşatan tankın kendisi değil, içinden geçen taze sudur. Pompayı seçerken livarın hacmini saatte birkaç kez yenileyebilecek debiyi hedefleyin. Hortum yükseldikçe gerçek debi düşer, kutudaki değer sıfır yükseklik içindir. Sprey başlığı suyu havayla karıştırıp oksijeni arttırır, giriş filtresi yosunu tutar ve pompayı korur. Köşeli livarda yem köşeye sıkışır, yuvarlak kenarlı olan daha iyidir. Kartuşu sökülebilen pompa, arızada gövdeyi yerinden çıkarmadan değişir. Pompayı su hattının altına takın, kuru çalıştırmayın ve kendi sigortasıyla besleyin."
+   "giris": "Yemi yaşatan tankın kendisi değil, içinden geçen taze sudur. Pompayı seçerken livarın hacmini saatte birkaç kez yenileyebilecek debiyi hedefleyin. Hortum yükseldikçe gerçek debi düşer, kutudaki değer sıfır yükseklik içindir. Sprey başlığı suyu havayla karıştırıp oksijeni artırır, giriş filtresi yosunu tutar ve pompayı korur. Köşeli livarda yem köşeye sıkışır, yuvarlak kenarlı olan daha iyidir. Kartuşu sökülebilen pompa, arızada gövdeyi yerinden çıkarmadan değişir. Pompayı su hattının altına takın, kuru çalıştırmayın ve kendi sigortasıyla besleyin."
   },
   "makineler": {
    "kisa": "Spinning, surf, jigging ve serbest makaralı olta makineleri.",
@@ -166,7 +166,7 @@
   },
   "sert-yem": {
    "kisa": "Dalıcı balık taklitleri ve metal jigler. Spin, sırtı ve tekneden dikey av için.",
-   "giris": "Bu grupta iki aile var. Dilli plastik yem çekildikçe dalar, dili uzun olan derine, kısa olan yüzeye yakın gider. Yüzen tipi taşlık kıyıda takılmayı azaltır, batan tipi derinde ve akıntıda kalır. Metal jig ise ağırlığıyla iner, kolu ve kamışı ritimle çalıştırarak canlandırılır. Uzun ve dar jig hızlı düşer, geniş olan süzülerek iner ve nazlı balığa daha iyi gelir. Ağırlık için pratik başlangıç, sakin akıntıda her metre derinlik için bir gramdan biraz fazlasıdır. Yemin düz yüzdüğünü teknenin yanında gözle kontrol edin."
+   "giris": "Bu grupta iki aile var. Dilli plastik yem çekildikçe dalar, dili uzun olan derine, kısa olan yüzeye yakın gider. Yüzen tipi taşlık kıyıda takılmayı azaltır, batan tipi derinde ve akıntıda kalır. Metal jig ise ağırlığıyla iner, kolu ve kamışı ritimle çalıştırarak canlandırılır. Uzun ve dar jig hızlı düşer, geniş olan süzülerek iner ve nazlı balığa daha iyi gelir. Ağırlık için pratik başlangıç, sakin akıntıda her metre derinlik için bir gramdan biraz fazlasıdır. Yemin düz yüzdüğünü teknenin yanında gözle izleyin."
   },
   "samandira": {
    "kisa": "Oltanın derinliğini ayarlayan ve vuruşu gösteren olta şamandıraları.",

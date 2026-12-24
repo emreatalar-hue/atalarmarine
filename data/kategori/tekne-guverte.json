@@ -133,7 +133,7 @@
   {
    "baslik": "Yük taşıyan donanım nasıl bağlanır?",
    "paragraflar": [
-    "Koç boynuzu, tutamak ve merdiven sacdan vidayla değil, boydan boya geçen cıvata ve karşılık plakasıyla bağlanır. Plaka yükü yayar, böylece laminat ezilmez.",
+    "Koç boynuzu, tutamak ve merdiven sac vidasıyla değil, boydan boya geçen cıvata ve karşılık plakasıyla bağlanır. Plaka yükü yayar, böylece laminat ezilmez.",
     "Sandviç güvertede bir adım daha vardır: deliği geniş açın, çevresindeki dolguyu biraz boşaltın, epoksiyle doldurun ve ölçüsünde yeniden delin. Dolguya su girerse güverte yumuşar ve onarımı parçanın kendisinden kat kat pahalıya gelir."
    ]
   },
@@ -152,7 +152,7 @@
   {
    "baslik": "Usturmaçayı doğru yere asma",
    "paragraflar": [
-    "İlk temas noktası teknenin en geniş yeridir; oraya iki tane, baş omuzluğa bir, kıça bir tane konur. Alçak iskelede usturmaça suya değecek kadar, yüksek iskelede ise küpeşteye yakın bağlanır. Vardavela teline değil, puntele dibine ya da koç boynuzuna asın; tel yan yük için tasarlanmamıştır. Aşırı şişirilmiş usturmaça sıçratır, bastırınca hafif esneyecek kadar hava bırakın."
+    "İlk temas noktası teknenin en geniş yeridir; oraya iki tane, baş omuzluğa bir, kıça bir tane konur. Alçak iskelede usturmaça suya değecek kadar, yüksek iskelede ise küpeşteye yakın bağlanır. Vardavela teline değil, puntel dibine ya da koç boynuzuna asın; tel yan yük için tasarlanmamıştır. Aşırı şişirilmiş usturmaça sıçratır, bastırınca hafif esneyecek kadar hava bırakın."
    ]
   },
   {
@@ -170,7 +170,7 @@
   {
    "baslik": "Sipariş öncesi ölçü listesi",
    "paragraflar": [
-    "İade edilen parçaların çoğu yanlış ölçüden döner. Kumpas ve bir fotoğraf çoğu sorunu baştan çözer."
+    "Yanlış ölçü, parçanın geri gönderilmesine yol açar. Kumpas ve bir fotoğraf çoğu sorunu baştan çözer."
    ],
    "liste": [
     "Boru dış çapı (22 mm ile 25 mm sık karıştırılır)",
@@ -222,7 +222,7 @@
   },
   "bayrak-ve-bayrak-diregi": {
    "kisa": "Türk bayrağı, ülke ve işaret bayrakları ile paslanmaz ya da tik direk ve soketleri.",
-   "giris": "Bayrağın boyu tekneyle orantılı olmalı; küçük kalan okunmaz, büyük olan denize değer ve uçları erken sökülür. Kıçta taşınan millî bayrak için kıç pasarella ve dümen görüşünü kapatmayan bir direk boyu seçin. Tik direk klasik teknede şıktır ve vernik ister, paslanmaz olan bakımda kolaydır. Soketin açısını kontrol edin: eğimli soket bayrağı küpeşteden uzak tutar. Dikişi çift olan ve dış kenarı sağlamlaştırılmış kumaş rüzgârda uzun dayanır. Yabancı sulara giderken nezaket bayrağını ve asılacağı yeri önceden hazırlayın."
+   "giris": "Bayrağın boyu tekneyle orantılı olmalı; küçük kalan okunmaz, büyük olan denize değer ve uçları erken sökülür. Kıçta taşınan millî bayrak için kıç pasarella ve dümen görüşünü kapatmayan bir direk boyu seçin. Tik direk klasik teknede şıktır ve vernik ister, paslanmaz olan bakımda kolaydır. Soketin açısına bakın: eğimli soket bayrağı küpeşteden uzak tutar. Dikişi çift olan ve dış kenarı sağlamlaştırılmış kumaş rüzgârda uzun dayanır. Yabancı sulara giderken nezaket bayrağını ve asılacağı yeri önceden hazırlayın."
   },
   "cikartma": {
    "kisa": "Tekne ismi, uyarı ve süsleme için dış mekâna uygun çıkartmalar. Boya yapmadan görünüm yenilemenin kolay yolu.",
@@ -233,15 +233,15 @@
    "giris": "En pahalı hata su deposuna mazot basmaktır; bu yüzden kapağı ayrı işaretli ve mümkünse ayrı renkli olan ağzı seçin. Hortum çapını hortumun iç çapından okuyun, sık görülen ölçüler 38 ve 50 mm çevresindedir. Benzin için üretilmemiş ağzı benzin hattında kullanmayın; yakıt ağzının topraklaması ayrıca gerekir. Paslanmaz gövde darbeye dayanır, plastik olan elektrolizden uzak durur. Kapağın zincirle bağlı olması denize düşmesini engeller, contası ise yağmur suyunu depodan uzak tutar. Güverte eğimine göre açılı boyunlu modeller hortumu kırmadan döner."
   },
   "dosemelik": {
-   "kisa": "Oturma minderleri için marin vinil ve güverte için tik görünümlü ya da kaymaz kaplamalar.",
-   "giris": "Marin vinili ev döşemesinden ayıran üç özellik vardır: güneşe karşı renk tutması, küfe karşı işlem görmesi ve tuzlu terden sertleşmemesi. Kumaşın arkasındaki örgü ne kadar sıkıysa dikiş o kadar az yırtılır; dikişte de polyester ya da daha dayanıklı dış mekân ipliği kullandırın. Koyu renk yazın oturmayı zorlaştırır. Güverte kaplaması seçerken yapıştırıcının ürünle birlikte belirtilip belirtilmediğine bakın ve fazladan pay hesaplayın; dönen köşelerde fire çıkar. Minderlerin altına su akıtan file ya da delikli taban koymak sünger ömrünü uzatır."
+   "kisa": "Oturma minderleri için marin vinil.",
+   "giris": "Marin vinili ev döşemesinden ayıran üç özellik vardır: güneşe karşı renk tutması, küfe karşı işlem görmesi ve tuzlu terden sertleşmemesi. Kumaşın arkasındaki örgü ne kadar sıkıysa dikiş o kadar az yırtılır; dikişte de polyester ya da daha dayanıklı dış mekân ipliği kullandırın. Koyu renk yazın oturmayı zorlaştırır. Metrajı hesaplarken fazladan pay bırakın; dönen köşelerde fire çıkar. Minderlerin altına su akıtan file ya da delikli taban koymak sünger ömrünü uzatır."
   },
   "fleto-bandi": {
    "kisa": "Bordadaki renk çizgisini çeken kendinden yapışkanlı şerit. Boyasız, tek kişiyle uygulanabilir.",
    "giris": "Şeridin genişliğini tekne boyuna göre düşünün: küçük teknede ince çizgi zarif durur, 50 mm gibi geniş bant uzun bordaya yakışır. Eski bandı ısıtarak dar açıyla kaldırın, altındaki yapışkanı uygun çözücüyle alın ve yüzeyi parlatın; solmuş jelkotta yeni bant eski izin rengini belli eder. Bandı germeyin, gerilen vinil sıcakta geri çekilir ve uçları açılır. Önce uzun kısmı ince bir maskeleme bandıyla hizalayın, sonra tek seferde serin. Uçları yuvarlak keserseniz yıkama fırçası kaldıramaz."
   },
   "halat": {
-   "kisa": "Bağlama, usturmaça ve genel güverte işleri için polyester ve elastik halatlar. Kontrol halatı isteyen dingi için de seçenek vardır.",
+   "kisa": "Polyester, elastik ve yüksek performanslı halatlar; mandar ve ıskota halatları da buradadır.",
    "giris": "İşe göre ayırın: tekneyi tutan halatta kopma yükü ve aşınma dayanımı, eşya bağlayan elastik halatta ise kancasının kaplaması ve lastiğin geri toplaması önemlidir. Elastik halatla asla tekne ya da insan bağlanmaz. Üç kollu polyester kolay kasa yapılır; örgü halat elde yumuşaktır ve kendi üstüne dolanmaz. Usturmaça için 8-10 mm aralığı elde rahat eder. Kesilen ucu eritmek geçici çözümdür, ıslak elde keser; ipekle piyan yapmak daha düzgün durur. Metreyle alırken bir babadan diğerine olan mesafeye bol pay ekleyin."
   },
   "kakic": {
@@ -254,11 +254,11 @@
   },
   "kampana": {
    "kisa": "Sis işareti ve gelenek için pirinç ya da kromajlı gemi çanları. Küçük teknede sesli işaret aracı olarak da yararlıdır.",
-   "giris": "Çanın sesi çapından ve dökümünden gelir; ağız çapı büyüdükçe ton kalınlaşır ve daha uzaktan duyulur. Yalnız süs için küçük model yeter, sis işareti için kullanacaksanız tekne boyunuza uygun çapı COLREG kurallarından kontrol edin. Pirinç zamanla koyulaşır, bazıları bunu sever, bazıları düzenli parlatır; koruyucu vernikli olan ise parlatıcı istemez. Asma braketinin titreşimde kendi kendine çalmaması için tokmağa ince bir ip bağlayın. Yer seçerken pusuladan uzak durmaya gerek yoktur, pirinç manyetik değildir; braket vidalarının malzemesine yine de bakın."
+   "giris": "Çanın sesi çapından ve dökümünden gelir; ağız çapı büyüdükçe ton kalınlaşır ve daha uzaktan duyulur. Yalnız süs için küçük model yeter, sis işareti için kullanacaksanız tekne boyunuza uygun çapı COLREG kurallarından okuyun. Pirinç zamanla koyulaşır, bazıları bunu sever, bazıları düzenli parlatır; koruyucu vernikli olan ise parlatıcı istemez. Asma braketinin titreşimde kendi kendine çalmaması için tokmağa ince bir ip bağlayın. Yer seçerken pusuladan uzak durmaya gerek yoktur, pirinç manyetik değildir; braket vidalarının malzemesine yine de bakın."
   },
   "kanca": {
    "kisa": "Giysi, halat, tente ve anahtar asmak için krom ya da paslanmaz kancalar.",
-   "giris": "İçeride giysi için geniş ve yuvarlak uçlu kanca kumaşı delmez; güvertede ise halatın kaçmaması için derin ağızlı model gerekir. Kromajlı parça iç mekânda uzun süre güzel kalır, dışarıda sürekli tuz alan yerde paslanmaz tercih edilir. Vida aralığını ve başın gövdeye gömülüp gömülmediğini kontrol edin, çıkıntılı vida ıslak mont yırtar. Dalgada sallanan eşya düşünülerek kancayı kapının açılma yoluna koymayın. Yük kaldırmak, bot asmak ya da insan bağlamak için askı kancası kullanılmaz; bu işin çalışma yükü belirtilmiş ürünleri paslanmaz malzeme rafındadır."
+   "giris": "İçeride giysi için geniş ve yuvarlak uçlu kanca kumaşı delmez; güvertede ise halatın kaçmaması için derin ağızlı model gerekir. Kromajlı parça iç mekânda uzun süre güzel kalır, dışarıda sürekli tuz alan yerde paslanmaz tercih edilir. Vida aralığını ölçün, başın gövdeye gömülüp gömülmediğine bakın, çıkıntılı vida ıslak mont yırtar. Dalgada sallanan eşya düşünülerek kancayı kapının açılma yoluna koymayın. Yük kaldırmak, bot asmak ya da insan bağlamak için askı kancası kullanılmaz; bu işin çalışma yükü belirtilmiş ürünleri paslanmaz malzeme rafındadır."
   },
   "kaymaz-malzeme": {
    "kisa": "Basamak plakası, kaymaz bant ve levha kaplamalar. Islak güvertede düşmeyi önlemenin en ucuz yolu.",
@@ -330,7 +330,7 @@
   },
   "semsiye": {
    "kisa": "Kokpit ve platformda gölge için tekneye bağlanabilen şemsiyeler. Tente kurmak istemeyen küçük tekneye uygundur.",
-   "giris": "Teknede şemsiye, plajdakinden farklı olarak sabit bir yuvaya bağlanır; elinizdeki boru çapı ve kamış yuvasıyla uyup uymadığını önce kontrol edin. Eğilen sap gölgeyi güneşle birlikte çevirir, öğleden sonra yeni yer aramazsınız. Kumaşta güneş dayanımı, telde ise esneklik arayın; cam elyaf tel ani esintide çelikten daha iyi toparlar. Seyirde şemsiye kapatılıp yerinden alınır, demirde de rüzgâr serpmeye başlayınca toplanır. Geniş ve kalıcı gölge istiyorsanız tente daha doğru yatırımdır; şemsiye birkaç kişilik, hızlı kurulan çözümdür."
+   "giris": "Teknede şemsiye, plajdakinden farklı olarak sabit bir yuvaya bağlanır; elinizdeki boru çapı ve kamış yuvasıyla uyup uymadığını önce ölçerek görün. Eğilen sap gölgeyi güneşle birlikte çevirir, öğleden sonra yeni yer aramazsınız. Kumaşta güneş dayanımı, telde ise esneklik arayın; cam elyaf tel ani esintide çelikten daha iyi toparlar. Seyirde şemsiye kapatılıp yerinden alınır, demirde de rüzgâr serpmeye başlayınca toplanır. Geniş ve kalıcı gölge istiyorsanız tente daha doğru yatırımdır; şemsiye birkaç kişilik, hızlı kurulan çözümdür."
   },
   "t-top": {
    "kisa": "Orta konsollu tekneye sabit gölgelik sağlayan alüminyum iskelet. Üzerine anten, lamba ve kamış yuvası da taşır.",

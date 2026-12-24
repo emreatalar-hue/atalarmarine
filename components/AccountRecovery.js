@@ -83,7 +83,7 @@ export function TrackForm() {
     <form className="pk-form" onSubmit={submit}>
       {error && <p className="pk-error" role="alert">{error}</p>}
       <label>Sipariş numarası
-        <input name="orderNo" required maxLength={20} placeholder="AM-261216-01234" autoComplete="off" autoCapitalize="characters" spellCheck={false} pattern="\s*[Pp][Kk]-?\d{6}-?\d{5}\s*" title="Sipariş numarası PK-YYAAGG-NNNNN biçimindedir." />
+        <input name="orderNo" required maxLength={20} placeholder="AM-261216-01234" autoComplete="off" autoCapitalize="characters" spellCheck={false} pattern="\s*[Aa][Mm]-?\d{6}-?\d{5}\s*" title="Sipariş numarası AM-YYAAGG-NNNNN biçimindedir." />
       </label>
       <label>Siparişte kullandığınız e-posta
         <input name="email" type="email" autoComplete="email" required maxLength={254} />

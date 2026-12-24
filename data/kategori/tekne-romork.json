@@ -120,9 +120,9 @@
    ]
   },
   {
-   "baslik": "Yola çıkış öncesi iki dakika",
+   "baslik": "Yola çıkmadan önce bakılacaklar",
    "paragraflar": [
-    "Yolda tekne kaybedenlerin çoğu tek bir kontrolü atlamıştır. Kaplin kilitli mi, emniyet zinciri bağlı mı, lambalar yanıyor mu, baş vincinin yanında ayrı bir bağ var mı, kıç kayışları gergin mi? Motoru desteğe alın, tahliye tapasını sökün ama kontağın yanına asın; indirme öncesi tekrar takılacak."
+    "Aşağıdaki kontroller iki dakikanızı alır. Kaplin kilitli mi, emniyet zinciri bağlı mı, lambalar yanıyor mu, baş vincinin yanında ayrı bir bağ var mı, kıç kayışları gergin mi? Motoru desteğe alın, tahliye tapasını sökün ama kontağın yanına asın; indirme öncesi tekrar takılacak."
    ]
   }
  ],
@@ -155,7 +155,7 @@
   },
   "romork-ekipmani": {
    "kisa": "Lamba kiti, fiş ve priz, adaptör, ön destek tekerleği ve kayışlı gergi. Yola uygun ve güvenli çekiş için parçalar.",
-   "giris": "Lamba kitinde suya dayanıklı LED gövde, rampaya giren römorkta ampullüden uzun yaşar; yeterli kablo boyunu ve fişin kutup sayısını kontrol edin. Ön destek tekerleği boş römorku çevirmeyi mümkün kılar: kaldırma yükünü ve boru çapını kapline uygun alın, seyirde mutlaka yukarı kilitleyin. Gergide mandallı kayış geniş ve kısa olmalı, küpeşteye değdiği yerde ped bulunmalı. Üzerinde çalışma yükü yazmayan kayışı tekneyi değil örtüyü bağlamakta kullanın. Fiş ve prizin içine ince elektrik gresi sürmek yeşil küfü önler. Yedek lamba ve bir çift sigortayı torpido gözüne koyun."
+   "giris": "Lamba kitinde suya dayanıklı LED gövde, rampaya giren römorkta ampullüden uzun yaşar; kablo boyunu ölçün ve fişin kutup sayısını sayın. Ön destek tekerleği boş römorku çevirmeyi mümkün kılar: kaldırma yükünü ve boru çapını kapline uygun alın, seyirde mutlaka yukarı kilitleyin. Gergide mandallı kayış geniş ve kısa olmalı, küpeşteye değdiği yerde ped bulunmalı. Üzerinde çalışma yükü yazmayan kayışı tekneyi değil örtüyü bağlamakta kullanın. Fiş ve prizin içine ince elektrik gresi sürmek yeşil küfü önler. Yedek lamba ve bir çift sigortayı torpido gözüne koyun."
   }
  }
 }

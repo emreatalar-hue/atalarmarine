@@ -144,7 +144,7 @@ export function QuoteActions({ slug, wa = '', tel = '', phone = '' }) {
         </button>
         {wa && (
           <a className="pk-btn pk-quote-wa" href={wa} target="_blank" rel="noopener noreferrer">
-            WhatsApp'tan sor
+            WhatsApp'tan sorun
           </a>
         )}
         {tel && (

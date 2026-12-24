@@ -77,3 +77,13 @@ test('fiyat ve takvim kuralları', () => {
   delete process.env.MARINTEK_SCHEDULE;
   assert.deepEqual(parseSchedule(), { days: [1, 2, 3, 4, 5, 6, 7], hour: 15, minute: 30 });
 });
+
+test('sipariş kurtarma alanı AM- numarasını kabul eder; kart ödemesi dönüşü çerçeveden çıkar', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const src = await readFile(new URL('../components/AccountRecovery.js', import.meta.url), 'utf8');
+  const pattern = new RegExp(`^(?:${src.match(/pattern="([^"]+)"/)[1]})$`);
+  assert.ok(pattern.test('AM-261224-00001'));
+  assert.ok(!pattern.test('PK-261224-00001'));
+  const donus = await readFile(new URL('../app/odeme/donus/route.js', import.meta.url), 'utf8');
+  assert.match(donus, /window\.top\.location\.replace/);
+});

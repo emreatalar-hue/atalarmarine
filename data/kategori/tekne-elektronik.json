@@ -70,7 +70,7 @@
    ]
   },
   {
-   "baslik": "Montajda sık görülen hatalar",
+   "baslik": "Ekran, gönderici ve anten montajında kaçınılacaklar",
    "paragraflar": [
     "Cihaz arızası sanılan çoğu şikâyet kurulumdan gelir."
    ],
@@ -84,9 +84,9 @@
   }
  ],
  "sss": [
-  {"s": "Balık bulucu aynı zamanda harita gösterir mi?", "c": "GPS'li modeller konumunuzu ve harita gösterir, yalnız sonarlı modeller göstermez. Ürün adında GPS ibaresini, içerikte de bölgenizin haritasını kontrol edin."},
+  {"s": "Balık bulucu aynı zamanda harita gösterir mi?", "c": "GPS'li modeller konumunuzu ve harita gösterir, yalnız sonarlı modeller göstermez. Ürün adında GPS ibaresini, içerikte de bölgenizin haritasını arayın."},
   {"s": "Eski göndericim yeni ekrana uyar mı?", "c": "Aynı markada bile her zaman değil. Fiş tipi, frekans ve görüntüleme özelliği uyuşmalıdır. Bazı durumlarda adaptör kablosu yeterlidir."},
-  {"s": "VHF kullanmak için izin gerekir mi?", "c": "Deniz telsizi cihazı ve kullanıcısı için izin ve belge kuralları vardır. Güncel koşulları almadan önce liman başkanlığından öğrenin."},
+  {"s": "VHF kullanmak için izin gerekir mi?", "c": "Deniz telsizi cihazı ve kullanıcısı için izin ve belge kuralları vardır. Güncel koşulları almadan önce Kıyı Emniyeti Genel Müdürlüğü'nden ve liman başkanlığından öğrenin."},
   {"s": "NMEA 2000 kabloları bütün markalarla çalışır mı?", "c": "Standart konnektör kullanan cihazlar aynı ağa bağlanabilir. Bazı markalar kendi fişini kullandığı için geçiş kablosu gerekir."},
   {"s": "Dynaplate nedir, neden gövde altına takılır?", "c": "Gözenekli bronz bir topraklama plakasıdır. Telsiz ve elektronik cihazlara deniz suyuyla iyi temas eden bir toprak yüzeyi sağlar."},
   {"s": "Radar küçük tekneye gerekir mi?", "c": "Gece ve siste sık seyir yapıyorsanız değerlidir. Yalnız gündüz ve açık havada çıkan tekne için önce iyi bir harita ekranı, VHF ve radar reflektörü düşünülmelidir."}
@@ -110,15 +110,15 @@
   },
   "gps": {
    "kisa": "Harici GPS alıcıları ve bağlantı aksesuarları. Ekranın konum bilgisini güçlendirmek için.",
-   "giris": "Birçok ekranın içinde GPS vardır, harici alıcı ise anteni gökyüzünü gören yere taşır. Köprüüstü metal çatılıysa ya da ekran kabin içinde kalıyorsa farkı hemen görürsünüz. Yön sensörü de içeren alıcı, tekne dururken bile pruvanın baktığı yeri gösterir, haritayı doğru çevirir ve trolling motorla yer tutarken işe yarar. Almadan önce ekranınızın modelini ve bağlantı biçimini kontrol edin, marka ağı ile NMEA 2000 girişleri aynı değildir. Alıcıyı radar demetinin ve büyük hoparlör mıknatıslarının uzağına, yatay bir yüzeye yerleştirin."
+   "giris": "Birçok ekranın içinde GPS vardır, harici alıcı ise anteni gökyüzünü gören yere taşır. Köprüüstü metal çatılıysa ya da ekran kabin içinde kalıyorsa farkı hemen görürsünüz. Yön sensörü de içeren alıcı, tekne dururken bile pruvanın baktığı yeri gösterir, haritayı doğru çevirir ve trolling motorla yer tutarken işe yarar. Almadan önce ekranınızın modelini ve bağlantı biçimini not edin, marka ağı ile NMEA 2000 girişleri aynı değildir. Alıcıyı radar demetinin ve büyük hoparlör mıknatıslarının uzağına, yatay bir yüzeye yerleştirin."
   },
   "hoparlor": {
    "kisa": "Neme ve güneşe dayanıklı marin hoparlör, subwoofer ve harici telsiz hoparlörleri.",
-   "giris": "İki ayrı ihtiyaç var. Müzik için çiftli hoparlör alınır, burada çap, derinlik ve ohm değeri önemlidir. Bordonun arkasındaki boşluğu ölçmeden derin mıknatıslı model seçmeyin. Telsiz için olan harici hoparlör ise konuşma sesini motor gürültüsünde anlaşılır kılar, müzik için uygun değildir. Çalıcının çıkış gücü ile hoparlörün sürekli gücü birbirine yakın olmalı, kutudaki tepe değeriyle kıyaslama yapmayın. Açık havada bas kaybolur, dolgun ses isteyen subwoofer ekler ve besleme kablosunu ona göre kalınlaştırır. Pusuladan uzak tutmayı unutmayın."
+   "giris": "İki ayrı ihtiyaç var. Müzik için çiftli hoparlör alınır, burada çap, derinlik ve ohm değeri önemlidir. Bordanın arkasındaki boşluğu ölçmeden derin mıknatıslı model seçmeyin. Telsiz için olan harici hoparlör ise konuşma sesini motor gürültüsünde anlaşılır kılar, müzik için uygun değildir. Çalıcının çıkış gücü ile hoparlörün sürekli gücü birbirine yakın olmalı, kutudaki tepe değeriyle kıyaslama yapmayın. Açık havada bas kaybolur, dolgun ses isteyen subwoofer ekler ve besleme kablosunu ona göre kalınlaştırır. Pusuladan uzak tutmayı unutmayın."
   },
   "humminbird-balik-bulucu": {
    "kisa": "Humminbird ekranlar, göndericiler, uzatma kabloları, braket ve koruyucu kılıflar.",
-   "giris": "Humminbird ekranlarda model adı size çok şey söyler: ekran boyu, sonar türü ve GPS bulunup bulunmadığı adın içindedir. Kıyıda ve gölde yem balığı arıyorsanız CHIRP ve aşağı görüntüleme yeterlidir, geniş kırma taşlık alan tarayacaksanız yan görüntülemeli modele geçin. Göndericiyi ekranla birlikte düşünün. Kıç aynaya takılan plastik model kolay kurulur, gövdeden geçen model hızlı seyirde daha temiz okur. Uzatma kablosu ve braket alırken fiş kuşağını kontrol edin. Güneşte kalan ekran için kılıf, en ucuz ve en çok işe yarayan aksesuardır."
+   "giris": "Humminbird ekranlarda model adı size çok şey söyler: ekran boyu, sonar türü ve GPS bulunup bulunmadığı adın içindedir. Kıyıda ve gölde yem balığı arıyorsanız CHIRP ve aşağı görüntüleme yeterlidir, geniş kırma taşlık alan tarayacaksanız yan görüntülemeli modele geçin. Göndericiyi ekranla birlikte düşünün. Kıç aynaya takılan plastik model kolay kurulur, gövdeden geçen model hızlı seyirde daha temiz okur. Uzatma kablosu ve braket alırken fiş kuşağını karşılaştırın. Güneşte kalan ekran için kılıf, en ucuz ve en çok işe yarayan aksesuardır."
   },
   "kamera": {
    "kisa": "Karanlıkta seyir ve yanaşma için marin gece görüş kamerası.",
@@ -130,7 +130,7 @@
   },
   "oto-pilot": {
    "kisa": "Hidrolik dümenle çalışan oto pilotlar için elektro hidrolik pompa ve ekipman.",
-   "giris": "Oto pilot üç parçadan oluşur: yönü ölçen pusula, kararı veren beyin ve dümeni çeviren güç ünitesi. Hidrolik dümende bu son işi elektrikle çalışan pompa yapar. Pompanın debisi silindir hacmine göre seçilir, küçük kalırsa dalgada dümen geç kalır, büyük kalırsa sert ve sinirli düzeltir. Silindirin hacmini etiketinden okuyup pompanın verdiği aralıkla karşılaştırın, voltajı da kontrol edin. Telli dümende bu pompa kullanılmaz, mekanik tahrik gerekir. Oto pilot devredeyken gözcülük bitmez, devreden çıkarma düğmesinin yerini herkes bilmelidir."
+   "giris": "Oto pilot üç parçadan oluşur: yönü ölçen pusula, kararı veren beyin ve dümeni çeviren güç ünitesi. Hidrolik dümende bu son işi elektrikle çalışan pompa yapar. Pompanın debisi silindir hacmine göre seçilir, küçük kalırsa dalgada dümen geç kalır, büyük kalırsa sert ve sinirli düzeltir. Silindirin hacmini etiketinden okuyup pompanın verdiği aralıkla karşılaştırın, voltajı da etiketten okuyun. Telli dümende bu pompa kullanılmaz, mekanik tahrik gerekir. Oto pilot devredeyken gözcülük bitmez, devreden çıkarma düğmesinin yerini herkes bilmelidir."
   },
   "radar": {
    "kisa": "Radar ve ekran bağlantıları, ağ modülleri ve kablolar.",
@@ -142,7 +142,7 @@
   },
   "vhf-aksesuarlari": {
    "kisa": "VHF telsiz için harici hoparlör ve bant ayırıcı gibi tamamlayıcı parçalar.",
-   "giris": "Telsizin kendisi çalışıyor ama kanal 16 motor sesinde duyulmuyorsa harici hoparlör sorunu çözer. Dümenin yakınına, kulağınıza bakacak biçimde takın, watt değerinin telsizin çıkışına uyduğunu kontrol edin. Bant ayırıcı ise tek antenden telsiz ve radyoyu birlikte beslemenizi sağlar, direkte ikinci antene yer yoksa kullanışlıdır. Karşılığında az da olsa sinyal kaybı getirir. Güvenlik iletişimi önce gelir diyorsanız VHF için ayrı anten bırakın. Her iki parçada da bağlantı uçlarını nemden koruyun, telsiz kontrolünü sezon başında yapın."
+   "giris": "Telsizin kendisi çalışıyor ama kanal 16 motor sesinde duyulmuyorsa harici hoparlör sorunu çözer. Dümenin yakınına, kulağınıza bakacak biçimde takın, watt değerini telsizin çıkışıyla karşılaştırın. Bant ayırıcı ise tek antenden telsiz ve radyoyu birlikte beslemenizi sağlar, direkte ikinci antene yer yoksa kullanışlıdır. Karşılığında az da olsa sinyal kaybı getirir. Güvenlik iletişimi önce gelir diyorsanız VHF için ayrı anten bırakın. Her iki parçada da bağlantı uçlarını nemden koruyun, telsiz kontrolünü sezon başında yapın."
   }
  }
 }

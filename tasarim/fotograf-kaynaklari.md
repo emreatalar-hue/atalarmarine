@@ -12,7 +12,7 @@ Son güncelleme: 24.12.2026. Tüm dosyalar kendi sunucumuzda durur; dış adrest
 
 | Dosya | Konu (alt metin için) | Kaynak | Fotoğrafçı | Lisans | İşlem |
 |---|---|---|---|---|---|
-| public/kategori/su-alti-scooter.webp | Teknenin altında yüzen dalgıç (elinde kamera, scooter yok) | https://pxhere.com/en/photo/1137662 | belirtilmemiş | CC0 1.0 | kırpma |
+| public/kategori/su-alti-scooter.webp, su-alti-scooter-genis.webp | Sublue Navbow ile dalan maskeli yüzücü (sitenin kendi ürün fotoğrafı, public/ana/sualti-1500.webp) | Sublue ürün görseli | belirtilmemiş | ürün görseli | boş su alanı uzatıldı |
 | public/kategori/deniz-motoru.webp | Alüminyum tekneye takılı dıştan takma motor | https://pxhere.com/en/photo/678568 | belirtilmemiş | CC0 1.0 | marka yazısı rötuşla silindi |
 | public/kategori/sisme-bot.webp | Kumsalda dıştan takma motorlu şişme bot | https://pxhere.com/en/photo/362130 | belirtilmemiş | CC0 1.0 | marka ve kayıt numarası rötuşla silindi |
 | public/kategori/tekne-balikcilik.webp | Teknenin kamış yuvalarında olta makineleri | https://pxhere.com/en/photo/491355 | belirtilmemiş | CC0 1.0 | kırpma |
@@ -30,17 +30,17 @@ Son güncelleme: 24.12.2026. Tüm dosyalar kendi sunucumuzda durur; dış adrest
 | public/kategori/tekne-hediyelik.webp | Ahşap kutuda pirinç dürbün | https://pxhere.com/en/photo/1232632 | belirtilmemiş | CC0 1.0 | kırpma |
 | public/kategori/tekne-hobi.webp | Sakin denizde kano burnu | https://pxhere.com/en/photo/872701 | belirtilmemiş | CC0 1.0 | kırpma |
 | public/kategori/tekne-jenerator.webp | Büyük elektrik jeneratörü (sanayi tipi) | https://pxhere.com/en/photo/1118012 | belirtilmemiş | CC0 1.0 | kırpma |
-| public/kategori/tekne-kabin.webp | Tekne kabininde mutfak tezgâhı | https://pxhere.com/en/photo/362175 | belirtilmemiş | CC0 1.0 | kırpma |
+| public/kategori/tekne-kabin.webp | Gemi kabininde perdeli lomboz ve deniz | https://pxhere.com/en/photo/1073232 | belirtilmemiş | CC0 1.0 | kırpma |
 | public/kategori/tekne-kitap.webp | Açık atlas ve gözlük | https://pxhere.com/en/photo/840726 | belirtilmemiş | CC0 1.0 | kırpma |
 | public/kategori/tekne-minn-kota-aksesuar.webp | Küçük kayıkta oltasıyla balığa çıkan kişi, arkadan | https://pxhere.com/en/photo/1207542 | belirtilmemiş | CC0 1.0 | kırpma |
 | public/kategori/tekne-motor-aksami.webp | Kapağı açık dıştan takma motor | https://pxhere.com/en/photo/1295258 | belirtilmemiş | CC0 1.0 | kırpma |
 | public/kategori/tekne-navigasyon.webp | Eski harita üzerinde pirinç pusula | https://pxhere.com/en/photo/1335382 | belirtilmemiş | CC0 1.0 | kırpma |
 | public/kategori/tekne-pis-su.webp | Atık su borusu ve dirsek | https://pxhere.com/en/photo/1336851 | belirtilmemiş | CC0 1.0 | kırpma |
 | public/kategori/tekne-romork.webp | Römork üstünde sürat teknesi | https://pxhere.com/en/photo/720996 | belirtilmemiş | CC0 1.0 | kırpma |
-| public/kategori/tekne-sintine.webp | Lacivert su pompası | https://pxhere.com/en/photo/1072794 | belirtilmemiş | CC0 1.0 | etiket kapatıldı, zemin açık maviye çevrildi |
+| public/kategori/tekne-sintine.webp, tekne-sintine-genis.webp | Ahşap iskelede sintine pompası | zemin: https://pxhere.com/en/photo/63; pompa: katalog ürün görseli | belirtilmemiş | zemin CC0 1.0 | ürün kesiti zemine yerleştirildi, zemin bulanıklaştırıldı |
 | public/kategori/tekne-su-sporu.webp | Dalgada rüzgâr sörfü | https://pxhere.com/en/photo/754157 | belirtilmemiş | CC0 1.0 | kırpma |
 | public/kategori/tekne-su-yapici.webp | Mavi suya düşen damlalar | https://pxhere.com/en/photo/1167139 | belirtilmemiş | CC0 1.0 | kırpma |
-| public/kategori/tekne-tatli-su.webp | Evye ve krom musluk | https://pxhere.com/en/photo/946633 | belirtilmemiş | CC0 1.0 | kırpma |
+| public/kategori/tekne-tatli-su.webp, tekne-tatli-su-genis.webp | Evye ve krom musluk | https://pxhere.com/en/photo/946633 | belirtilmemiş | CC0 1.0 | kırpma, düz duvar yukarı uzatıldı |
 | public/kategori/tekne-vetus-motor.webp | Dizel motorun üst kapak düzeni | https://pxhere.com/en/photo/1045450 | belirtilmemiş | CC0 1.0 | kırpma |
 | public/kategori/tekne-yakit-sistemi.webp | Yakıt tabancası ve depo ağzı | https://pxhere.com/en/photo/518533 | belirtilmemiş | CC0 1.0 | kırpma |
 | public/kategori/tekne-yelken.webp | Yelkenleri açık tekne | https://pxhere.com/en/photo/554610 | belirtilmemiş | CC0 1.0 | kırpma |

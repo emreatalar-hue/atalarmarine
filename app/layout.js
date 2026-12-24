@@ -34,6 +34,11 @@ export const viewport = { themeColor: '#0B2545' };
 
 export const dynamic = 'force-dynamic';
 
+// Yavaş bağlantıda paketler önbellekten hemen çalışıp sayfa verisinin kalanı gelmeden etkileşimi başlatınca React #418 (hydration) hatası oluşuyordu.
+// Next.js başlamadan önce self.__next_s sırasını bekler (next/dist/client/app-bootstrap.js): sıra, HTML tamamen okununca biter.
+// next/script "beforeInteractive" de aynı sırayı kullanır; eklenirse bu satır gözden geçirilmelidir.
+const WAIT_FOR_DOM = "self.__next_s={length:1,reduce:function(){return new Promise(function(r){document.readyState==='loading'?document.addEventListener('DOMContentLoaded',function(){r()},{once:true}):r()})}}";
+
 export default async function RootLayout({ children }) {
   // Her parça bağımsız: biri hata verirse (ör. veritabanı henüz hazır değilse) diğerleri ve sayfa yine açılır.
   const [updated, menu, customer] = await Promise.all([
@@ -65,6 +70,7 @@ export default async function RootLayout({ children }) {
   return (
     <html lang="tr">
       <head>
+        <script nonce={nonce} suppressHydrationWarning dangerouslySetInnerHTML={{ __html: WAIT_FOR_DOM }} />
         <link rel="preload" href="/yazi/righteous-latin-400-normal.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <link rel="preload" href="/yazi/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
       </head>
@@ -134,6 +140,8 @@ export default async function RootLayout({ children }) {
                 <ul>
                   <li><a href="/on-bilgilendirme">Ön bilgilendirme formu</a></li>
                   <li><a href="/mesafeli-satis-sozlesmesi">Mesafeli satış sözleşmesi</a></li>
+                  <li><a href="/uyelik-sozlesmesi">Üyelik sözleşmesi</a></li>
+                  <li><a href="/gizlilik">Gizlilik ve ödeme güvenliği</a></li>
                   <li><a href="/kvkk">KVKK aydınlatma metni</a></li>
                   <li><a href="/cerez-politikasi">Çerez politikası</a></li>
                   <li><CookieSettingsLink /></li>
@@ -143,7 +151,7 @@ export default async function RootLayout({ children }) {
             <div className="am-foot-end">
               <p><strong>Ödeme:</strong> {PAY_TEXT}</p>
               <p>Fiyatlara KDV dahildir. {thresholdText()} ve üzeri ürünlerde kargo ücretsizdir; altındaki her ürün için {feeText()} kargo ücreti eklenir.{updated && <> Fiyat ve stok bilgisi {shortStamp(updated)} itibarıyla günceldir.</>}</p>
-              <p>© {new Date().getFullYear()} {SITE_NAME}</p>
+              <p>© {new Date().getFullYear()} {SITE_NAME}{seller.title && <>. Satıcı: {seller.title}. <a href="/iletisim">Şirket bilgileri</a></>}</p>
             </div>
           </div>
         </footer>

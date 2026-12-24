@@ -326,8 +326,8 @@ test('marintek katalog: ad, açıklama ve kaynak ürünü (gerçek kod, kategori
   assert.equal(M.baseName({ title: 'Minnkota E0-24 elektrikli dıştan takma motor', brand: 'Minn Kota' }), 'Minnkota E0-24 elektrikli dıştan takma motor', 'marka zaten başlıkta');
   assert.equal(M.baseName({ title: 'Hella UPL150 çalışma lambası', brand: 'Hella Marine' }), 'Hella UPL150 çalışma lambası', 'marka tekrarı yok');
   assert.equal(M.baseName({ title: 'PIS SU TANKI SEVIYE GÖSTERGESI', brand: 'Osculati' }), 'Osculati Pis Su Tankı Seviye Göstergesi', 'BÜYÜK harfli başlık: Türkçe başlık düzeni');
-  assert.equal(M.baseName({ title: 'HORTUM KELEPÇESİ AISI316 12MM', brand: 'Osculati' }), 'Osculati Hortum Kelepçesi AISI316 12MM', 'model kodları korunur');
-  assert.equal(M.baseName({ title: 'Pis su tankı seviye göstergesi.24V', brand: 'Osculati' }), 'Osculati Pis su tankı seviye göstergesi. 24V');
+  assert.equal(M.baseName({ title: 'HORTUM KELEPÇESİ AISI316 12MM', brand: 'Osculati' }), 'Osculati Hortum Kelepçesi AISI316 12 mm', 'model kodları korunur');
+  assert.equal(M.baseName({ title: 'Pis su tankı seviye göstergesi.24V', brand: 'Osculati' }), 'Osculati Pis su tankı seviye göstergesi. 24 V');
   assert.equal(M.fixDots('M.WHEEL KOD 101027, M2.13, marintek.store'), 'M.WHEEL KOD 101027, M2.13, marintek.store', 'kısaltma, sayı ve adres bozulmaz');
   assert.equal(C.joinNames(['Makara', 'Stoper ve Kilit', 'Vinç Kolu']), 'Makara, Stoper ve Kilit, Vinç Kolu');
   assert.equal(C.joinNames(['İngilizce', 'Türkçe']), 'İngilizce ve Türkçe');
@@ -573,6 +573,42 @@ test('marintek katalog: fotoğraflar gösterildikçe iner (toplu indirme / hafta
 
 // Gerçek veritabanıyla tarama + eşitleme denemesi (runMarintekScan + syncAll): sualtiscooter benzeri liste (X-Cape ve marintek koduyla
 // çakışan bir ürün), sahte marintek (X-Cape + katalog örnekleri), TCMB; diğer kaynaklar kapalı.
+test('dilimden önce başlamış yarım tarama sürdürülmez: aynı dilimde ikinci tam tarama başlamaz', async () => {
+  const S = await import('../lib/sync/marintek-schedule.js');
+  const sched = S.parseSchedule('1,2,3,4,5,6,7@15:30');
+  const now = new Date('2026-12-24T12:31:00Z'); // 15.31
+  assert.equal(S.canResume('2026-12-24T11:00:00Z', now, sched), false, '14.00 taraması 15.30 diliminde bırakılır');
+  assert.equal(S.canResume('2026-12-24T12:30:30Z', now, sched), true);
+  assert.equal(S.canResume('2026-12-24T07:00:00Z', new Date('2026-12-24T08:00:00Z'), sched), true, 'dilim gelmeden sürer');
+  assert.equal(S.canResume('2026-12-23T13:00:00Z', new Date('2026-12-24T08:00:00Z'), sched), false, '12 saatten eski');
+  // Yarım tarama bırakılıp dilimde yeni tarama biter: yeniden başlamaz.
+  const scans = [{ started_at: '2026-12-24T12:31:00Z', status: 'done' }, { started_at: '2026-12-24T11:00:00Z', status: 'invalid' }];
+  assert.equal(S.marintekDue(new Date('2026-12-24T14:30:00Z'), scans, sched).due, false);
+});
+
+test('şüpheli fiyat: ikinci farklı tam taramada kaynak fiyatı aynıysa kabul edilir', async () => {
+  const { planMarintek } = await import('../lib/sync/marintek.js');
+  const v = { sku: 'K1', slug: 's', cur: 'EUR', fx: 100, tl: 6000, inStock: true };
+  const plan = (odd, scanId, x = v) => planMarintek({ ours: [{ sku: 'K1', name: 'K', source: 'marintek', price: 1000, in_stock: true, odd }], variants: [x], rates: { EUR: 50 }, indirim: 0, scanId });
+  const first = plan(null, 1);
+  assert.equal(first.prices.get('K1').price, 1000, 'ilk turda dokunulmaz');
+  assert.deepEqual(first.odd.get('K1'), { scan: 1, cur: 'EUR', fx: 100 });
+  const again = plan(first.odd.get('K1'), 1);
+  assert.equal(again.prices.get('K1').price, 1000, 'aynı taramanın yeniden uygulanması onay sayılmaz');
+  const second = plan(first.odd.get('K1'), 2);
+  assert.equal(second.prices.get('K1').price, 6000);
+  assert.equal(second.odd.size, 0);
+  const other = plan(first.odd.get('K1'), 2, { ...v, fx: 200, tl: 12000 });
+  assert.equal(other.prices.get('K1').price, 1000, 'fiyat yine değiştiyse beklenir');
+  assert.deepEqual(other.odd.get('K1'), { scan: 2, cur: 'EUR', fx: 200 });
+});
+
+test('"AAA" yer tutucusu marka sayılmaz', async () => {
+  const { realBrand, baseName } = await import('../lib/sync/marintek.js');
+  assert.deepEqual([realBrand('AAA'), realBrand('3M'), realBrand(null)], ['', '3M', '']);
+  assert.equal(baseName({ title: 'Menteşe', brand: realBrand('AAA') }), 'Menteşe');
+});
+
 const dbUrl = process.env.TEST_DATABASE_URL;
 test('marintek katalog: tarama + eşitleme (gerçek PostgreSQL)', { skip: !dbUrl && 'TEST_DATABASE_URL yok' }, async () => {
   const env = { DATABASE_URL: dbUrl, TEKLIF: '0', SU_FEED: 'https://su.test/feed' };

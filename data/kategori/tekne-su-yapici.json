@@ -4,7 +4,7 @@
  "description": "Su yapıcı nasıl çalışır, enerji geri kazanımlı ve yüksek basınçlı sistem farkı, membran temizliği, koruyucu uygulama ve sezon sonu bakımı.",
  "giris": [
   "Deniz suyundan içme suyu çıkarmak, basit bir ilkeye ama titiz bir bakıma dayanır. Cihazın kalbi olan membran, kullanılmadığı günlerde çalıştığı günlerden daha çok yıpranır.",
-  "Bu bölümde su yapıcı sistemler için bakım kimyasalları bulunur: membrandaki yağlı kiri çözen alkali temizleyici (Safha 1), kireci alan asitli temizleyici (Safha 2) ve sezon arasında bakteri oluşumunu önleyen koruyucu. Hangisini ne zaman kullanacağınızı ve yeni sistem düşünüyorsanız neye bakacağınızı aşağıda topladık."
+  "Bu bölümde yağlı kiri çözen alkali temizleyici (Safha 1) ve sezon arasında bakteri oluşumunu önleyen koruyucu bulunur. Kireci alan asitli temizleyici (Safha 2) şu an mağazamızda yoktur. Hangisini ne zaman kullanacağınızı ve yeni sistem düşünüyorsanız neye bakacağınızı aşağıda topladık."
  ],
  "karsilastirma": [
   {
@@ -121,7 +121,7 @@
  "sss": [
   {
    "s": "Kitler her marka su yapıcıya uyar mı?",
-   "c": "Çoğu ters ozmos membranı benzer temizlik ilkesiyle bakılır, ancak derişim ve süre üreticiye göre değişir. Cihazınızın kılavuzunda izin verilen kimyasalı kontrol edin."
+   "c": "Çoğu ters ozmos membranı benzer temizlik ilkesiyle bakılır, ancak derişim ve süre üreticiye göre değişir. Cihazınızın kılavuzunda izin verilen kimyasalı okuyun."
   },
   {
    "s": "Çeşme suyuyla membran yıkanır mı?",

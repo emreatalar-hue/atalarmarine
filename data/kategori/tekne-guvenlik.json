@@ -9,14 +9,14 @@
  ],
  "karsilastirma": [
   {
-   "baslik": "Can yeleği sınıfları: 50N, 100N, 150N, 275N",
+   "baslik": "Can yeleği sınıfları: 50 N, 100 N, 150 N, 275 N",
    "aciklama": "N harfi Newton'dur ve kaldırma kuvvetini gösterir. Sayı büyüdükçe yelek daha çok kaldırır, ama hacmi de artar.",
    "sutunlar": ["Sınıf", "Bilinci kapalı kişiyi çevirir mi", "Nerede kullanılır", "Kime uygun"],
    "satirlar": [
-    ["50N", "Hayır, yüzdürme yardımcısıdır", "Kıyıya yakın su sporları", "Yüzebilen ve kendini kurtarabilen"],
-    ["100N", "Sakin suda yardımcı olur", "Korunaklı su, yardımın yakın olduğu yer", "Kıyı seyri, çocuklar"],
-    ["150N", "Çevirmek üzere tasarlanmıştır", "Kıyı ötesi ve açık deniz", "Yelkenli ve gezi teknesi"],
-    ["275N", "Ağır giysiyle bile en yüksek kaldırma", "Sert açık deniz koşulları", "Ağır kıyafet ve ekipman taşıyan"]
+    ["50 N", "Hayır, yüzdürme yardımcısıdır", "Kıyıya yakın su sporları", "Yüzebilen ve kendini kurtarabilen"],
+    ["100 N", "Sakin suda yardımcı olur", "Korunaklı su, yardımın yakın olduğu yer", "Kıyı seyri, çocuklar"],
+    ["150 N", "Çevirmek üzere tasarlanmıştır", "Kıyı ötesi ve açık deniz", "Yelkenli ve gezi teknesi"],
+    ["275 N", "Ağır giysiyle bile en yüksek kaldırma", "Sert açık deniz koşulları", "Ağır kıyafet ve ekipman taşıyan"]
    ],
    "not": "Ağır ve içinde hava tutan giysi çevirme yeteneğini azaltabilir. Beden ve kilo aralığı yanlışsa sınıfın önemi kalmaz."
   },
@@ -39,12 +39,12 @@
    "satirlar": [
     ["Can yeleği", "Seyirdeki kişi sayısı kadar, çocuk için çocuk boyu", "Aynı"],
     ["Can simidi", "1 adet at nalı tipi", "Ayrıca ışıklı ve 20 m salvolu 1 adet"],
-    ["Yangın", "İçten takma makine başına, her kamarada ve kuzine yanında 2 kg söndürücü, kuzinede yangın battaniyesi", "Kapalı mahalli teknede ayrıca 6 kg söndürücü ve yangın baltası"],
+    ["Yangın", "İçten takma makine başına, her kamarada ve kuzine yanında 2 kg söndürücü, kuzinede yangın battaniyesi", "Kapalı mahalli teknede ayrıca 6 kg söndürücü ve en az 30 cm yangın baltası"],
     ["İşaret ve gözlem", "En az 8 kat dürbün, ayna, düdük, fener", "Aynı"],
     ["Konum ve seyir", "GPS konumu veren cihaz ya da telefon", "Liman sefer bölgesi dışına çıkana pusula ve harita ya da elektronik harita"],
     ["İlk yardım", "Su geçirmez kapta, tarihi geçmemiş set", "Aynı"]
    ],
-   "not": "15 metreyi geçen tekneler için VHF ve kişisel konum belirleyici (PLB) ayrıca ve süreye bağlı olarak istenir. Ticari teknelerin kuralları farklıdır. Kesin bilgi için liman başkanlığına danışın."
+   "not": "15 metreyi geçen tekneler için VHF ve kişisel konum belirleyici (PLB) ayrıca ve süreye bağlı olarak istenir. Sabit AIS Klas B cihazı olan tekneler PLB'den muaftır. 10 metreyi geçen teknelerde ayrıca denize çöp atılmasının yasak olduğunu belirten en az A4 boyutunda poster, Denizde Canlı Kalma El Kitabı, Amatör Denizci El Kitabı ve Can Kurtarma İşaretleri Tablosu bulunur. Ticari teknelerin kuralları farklıdır. Kesin bilgi için liman başkanlığına danışın."
   }
  ],
  "bloklar": [
@@ -83,7 +83,7 @@
    ]
   },
   {
-   "baslik": "Sık görülen yanlışlar",
+   "baslik": "Acil anda donanımı işe yaramaz kılan alışkanlıklar",
    "paragraflar": [
     "Donanım eksikliğinden çok, donanıma ulaşamamak sorun olur."
    ],
@@ -97,11 +97,11 @@
  ],
  "sss": [
   {"s": "Teknede kaç can yeleği olmalı?", "c": "Seyirde bulunan kişi sayısı kadar. Çocuk ve bebek varsa onların bedenine uygun yelek ayrıca bulunur. Birkaç yedek, beklenmeyen konuk için iyi olur."},
-  {"s": "Can yeleğinde hangi onay aranıyor?", "c": "Özel tekneler için güncel liste, can yeleklerinde IMO, TSE ya da dümen işareti (wheel mark) istiyor. Bu işaretin ürün üzerinde bulunduğunu almadan önce kontrol edin."},
+  {"s": "Can yeleğinde hangi onay aranıyor?", "c": "Özel tekneler için güncel liste, can yeleklerinde IMO, TSE ya da dümen işareti (wheel mark) istiyor. Almadan önce bu işareti ürünün etiketinde arayın."},
   {"s": "Can salı zorunlu mu?", "c": "Özel tekneler listesinde zorunlu değil, önerilen donanım arasında sayılıyor. Kıyıdan uzağa ve geceye çıkıyorsanız listede yazmasa da ciddi biçimde düşünün."},
   {"s": "10 beygirin altındaki botta yelek gerekmez mi?", "c": "Bu tekneler zorunlu listenin dışında tutulsa da risk aynıdır. Küçük bot kolay devrilir, yeleği üzerinizde taşıyın."},
   {"s": "Şişen yelek uçağa alınır mı?", "c": "Tüp nedeniyle havayolunun onayı gerekir. Kurallar şirkete göre değiştiğinden bilet almadan önce sorun."},
-  {"s": "Radar reflektörü gerçekten işe yarar mı?", "c": "Fiber ve ahşap tekne radarda zayıf görünür. Reflektör görülme olasılığını arttırır ama garanti etmez, gözcülüğün yerine geçmez."},
+  {"s": "Radar reflektörü gerçekten işe yarar mı?", "c": "Fiber ve ahşap tekne radarda zayıf görünür. Reflektör görülme olasılığını artırır ama garanti etmez, gözcülüğün yerine geçmez."},
   {"s": "Yangın söndürücüyü kim kontrol etmeli?", "c": "İbreyi ve pimi siz her ay görebilirsiniz. Dolum ve periyodik bakım yetkili firmanın işidir, tarihi etikette yazar."}
  ],
  "altlar": {
@@ -118,8 +118,8 @@
    "giris": "Suya düşene ilk ulaşan şey can simididir, bu yüzden dümenden tek hamlede alınabilmelidir. At nalı tipi kollarının altına kolay girer ve özel tekne listesinde istenen biçimdir. Halka tipi sağlam ve klasiktir, 10 metreyi geçen tekneler için ayrıca ışıklı ve 20 metre salvolu bir simit gerekir. Braketi vardavela çapına göre alın, simidi bağlayıp düğümlemeyin. Yüzen ip seçin, batan ip pervaneye dolaşır. Işıklı şamandırayı simide bağlayın ve pilini sezon başında deneyin. Atma talimini sakin havada bir kez yapmak çok şey öğretir."
   },
   "can-yelegi": {
-   "kisa": "100N, 150N ve üzeri can yelekleri, şişen modeller, yelek ışığı ve emniyet kemerleri.",
-   "giris": "Kıyıya yakın ve sakin suda 100N köpüklü yelek yeterli olabilir, konuklar için de en anlaşılır seçenektir. Yelkenlide ya da kıyıdan uzakta 150N sınıfı şişen yelek ince durduğu için gün boyu üzerinizde kalır. Emniyet kemeri bağlantısı olan model sizi tekneye bağlar, düşmeyi baştan önler. IMO onaylı yelekler hacimlidir, terk durumunda kullanılmak üzere saklanır. Alırken kilo aralığını, onay işaretini, düdüğü ve ışığı kontrol edin. Şişen yelekte yedek tüp ve tetik takımını birlikte sipariş edin, bir kez şişen yelek yenilenmeden kullanılamaz."
+   "kisa": "100 N, 150 N ve üzeri can yelekleri, şişen modeller, yelek ışığı ve emniyet kemerleri.",
+   "giris": "Kıyıya yakın ve sakin suda 100 N köpüklü yelek yeterli olabilir, konuklar için de en anlaşılır seçenektir. Yelkenlide ya da kıyıdan uzakta 150 N sınıfı şişen yelek ince durduğu için gün boyu üzerinizde kalır. Emniyet kemeri bağlantısı olan model sizi tekneye bağlar, düşmeyi baştan önler. IMO onaylı yelekler hacimlidir, terk durumunda kullanılmak üzere saklanır. Alırken kilo aralığını, onay işaretini, düdüğü ve ışığı kontrol edin. Şişen yelekte yedek tüp ve tetik takımını birlikte sipariş edin, bir kez şişen yelek yenilenmeden kullanılamaz."
   },
   "gaz-alarmi": {
    "kisa": "Tüp gazı, propan ve benzin buharı için dedektörler. Ocaklı ve benzinli tekneler için.",
@@ -131,7 +131,7 @@
   },
   "radar-reflektoru": {
    "kisa": "Küçük tekneleri radarda daha görünür kılan pasif yansıtıcılar ve montaj kitleri.",
-   "giris": "Büyük gemi sizi gözle değil, çoğu zaman radarla arar. Fiber gövde bu ekranda zayıf bir nokta bırakır, reflektör ise gelen dalgayı kaynağına geri yansıtır. Yüzeyi büyük olan genellikle daha güçlü yansıtır, kompakt boru tipi ise rüzgâr yükünü ve ağırlığı azaltır ama etkisi daha sınırlıdır. Yükseğe takmak menzili arttırır. Yelkenlide direğe ya da gurcata altına, motoryatta üst yapıya uygun kit seçin. Yatma açısında yansımanın nasıl değiştiği ürün bilgisinde yazar, yelkenli için bu veriye bakın. Katlanır acil durum modeli yedek olarak ambarda durabilir."
+   "giris": "Büyük gemi sizi gözle değil, çoğu zaman radarla arar. Fiber gövde bu ekranda zayıf bir nokta bırakır, reflektör ise gelen dalgayı kaynağına geri yansıtır. Yüzeyi büyük olan genellikle daha güçlü yansıtır, kompakt boru tipi ise rüzgâr yükünü ve ağırlığı azaltır ama etkisi daha sınırlıdır. Yükseğe takmak menzili artırır. Yelkenlide direğe ya da gurcata altına, motoryatta üst yapıya uygun kit seçin. Yatma açısında yansımanın nasıl değiştiği ürün bilgisinde yazar, yelkenli için bu veriye bakın. Katlanır acil durum modeli yedek olarak ambarda durabilir."
   },
   "yangin-sondurucu-ve-yuvasi": {
    "kisa": "Kuru tozlu ve otomatik söndürücüler, yuvalar ve yangın portları.",

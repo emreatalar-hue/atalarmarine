@@ -81,7 +81,7 @@ test('teslimde tek teşekkür e-postası: değerlendirme ricası ve ?k=…#deger
   const { buildCustomerMail, REVIEW_ASK_ONCE_NOTE, MAIL_KINDS } = await import('../lib/customer-mail.js');
   const o = { order_no: 'AM-261217-12345', user_id: null, status: 'teslim-edildi', created_at: '2026-12-10T09:00:00Z', total: '2500', shipping: '0' };
   const m = buildCustomerMail('teslim-edildi', { o, c: { name: 'Ayşe <b>' }, items: [{ name: 'Pompa <x>', unit_price: '2500', quantity: 1 }], key: 'KEY123', base: 'https://pesinkaca.com', seller: { email: 'destek@x.com' } });
-  assert.equal(m.subject, 'Teşekkür ederiz — siparişiniz teslim edildi (AM-261217-12345)');
+  assert.equal(m.subject, 'Teşekkür ederiz, siparişiniz teslim edildi (AM-261217-12345)');
   assert.match(m.text, /teşekkür ederiz/i);
   assert.match(m.text, /14 gün/, 'cayma bilgisi korunur');
   assert.match(m.text, /ÜRÜNLERİNİZİ DEĞERLENDİRİR MİSİNİZ\?/);

@@ -14,7 +14,7 @@ export default function CardPayment({ no, k, orderUrl, label }) {
       else if (r.type === 'iframe') setState({ s: 'frame', url: r.url });
       else {
         setState({ s: 'go' });
-        window.location.assign(r.url);
+        window.location.replace(r.url); // geri tuşu yeni ödeme açmasın
       }
     } catch {
       setState({ s: 'error', error: 'Sunucuya ulaşılamadı. Bağlantınızı denetleyip yeniden deneyin.' });
@@ -34,7 +34,7 @@ export default function CardPayment({ no, k, orderUrl, label }) {
           <button type="button" className="pk-btn" onClick={start}>Yeniden dene</button>
         </>
       )}
-      {state.s === 'frame' && <iframe className="pk-payframe" src={state.url} title={`${label} güvenli ödeme formu`} allow="payment" />}
+      {state.s === 'frame' && <div className="pk-payframe"><iframe src={state.url} title={`${label} güvenli ödeme formu`} allow="payment" /></div>}
       <p className="pk-meta">Kart bilgilerinizi {label || 'ödeme kuruluşu'} güvenli ödeme ekranına yazarsınız; bilgiler bize ulaşmaz ve sitemizde saklanmaz. <a href={orderUrl}>Sipariş sayfasına dön</a></p>
     </div>
   );

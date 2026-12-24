@@ -78,7 +78,7 @@
    ]
   },
   {
-   "baslik": "Sık yapılan hatalar",
+   "baslik": "Parça değişiminde montaj hataları",
    "paragraflar": [
     "Parça doğru olsa da montajı yanlışsa sonuç değişmez."
    ],
@@ -126,7 +126,7 @@
   },
   "gosterge": {
    "kisa": "Devir, hararet, yağ basıncı, voltaj, amper ve sürat göstergeleri. Konsolunu yenileyenler için.",
-   "giris": "Bir göstergenin doğru okuması için arkasındaki göndericiyle aynı dili konuşması gerekir. Avrupa ve Amerika tipi göndericilerin direnç aralıkları farklıdır, yanlış eşleşmede ibre ters ya da eksik gösterir. Önce teknedeki göndericiyi belirleyin, sonra kadranı alın. Ayrıca pano deliği çapını, 12 ya da 24 V beslemeyi ve gece aydınlatmasını kontrol edin. Yalnız bir gösterge ekleyecekseniz hararet ve yağ basıncı, ampermetreden önce gelir. Aynı seriden seçmek konsolun düzenini korur, ileride eklenecek parçayı bulmak da kolaylaşır."
+   "giris": "Bir göstergenin doğru okuması için arkasındaki göndericiyle aynı dili konuşması gerekir. Avrupa ve Amerika tipi göndericilerin direnç aralıkları farklıdır, yanlış eşleşmede ibre ters ya da eksik gösterir. Önce teknedeki göndericiyi belirleyin, sonra kadranı alın. Ayrıca pano deliği çapını ölçün, 12 ya da 24 V beslemeyi ve gece aydınlatmasını karşılaştırın. Yalnız bir gösterge ekleyecekseniz hararet ve yağ basıncı, ampermetreden önce gelir. Aynı seriden seçmek konsolun düzenini korur, ileride eklenecek parçayı bulmak da kolaylaşır."
   },
   "hortum": {
    "kisa": "Motor soğutma suyu, silikon ve sintine hortumları. Sertleşen ya da çatlayan hattı yenileyenler için.",
@@ -138,7 +138,7 @@
   },
   "kaplin": {
    "kisa": "Şanzımanla pervane şaftını birleştiren, esnek ya da sabit bağlantı parçaları.",
-   "giris": "Sabit kaplin gücü doğrudan aktarır ama en küçük hiza hatasını titreşim olarak geri verir. Esnek kaplin araya bir yastık koyar, vites darbesini yumuşatır ve sesi azaltır. Esnek takozlu motorda esnek kaplin genellikle daha rahat bir seyir sağlar. Seçimde şaft çapı, milimetre ya da inç ölçüsü, şanzıman flanşı ve aktarılacak tork birlikte değerlendirilir. Yalnız çapa bakmak yetmez. Bazı esnek kaplinler elektriği de yalıtır, bu durumda şaft tutyasının motorla ilişkisini yeniden düşünmek gerekir. Montajdan sonra kısa bir seyir yapıp cıvataları tekrar kontrol edin."
+   "giris": "Sabit kaplin gücü doğrudan aktarır ama en küçük hiza hatasını titreşim olarak geri verir. Esnek kaplin araya bir yastık koyar, vites darbesini yumuşatır ve sesi azaltır. Esnek takozlu motorda esnek kaplin genellikle daha rahat bir seyir sağlar. Seçimde şaft çapı, milimetre ya da inç ölçüsü, şanzıman flanşı ve aktarılacak tork birlikte değerlendirilir. Yalnız çapa bakmak yetmez. Bazı esnek kaplinler elektriği de yalıtır, bu durumda şaft tutyasının motorla ilişkisini yeniden düşünmek gerekir. Montajdan sonra kısa bir seyir yapıp cıvataların sıkılığına yeniden bakın."
   },
   "motor-boyasi": {
    "kisa": "Motor markalarının renklerinde sprey boyalar. Çizik kapatmak ve pası durdurmak isteyenler için.",
@@ -154,7 +154,7 @@
   },
   "motor-kol-uzatma-aparati": {
    "kisa": "Yekeli motorun gaz kolunu uzatan boru. Kıçta oturmak istemeyen ve ağırlığı ortaya alan tekneciler için.",
-   "giris": "Tek kişi küçük botta kıça oturduğunda burun havaya kalkar, tekne dalgaya vurur. Uzatma kolu sizi ortaya alır, denge düzelir ve önünüzü daha iyi görürsünüz. Sabit boylu model daha rijittir, teleskopik olan farklı oturma yerlerine uyar ama kilidi iyi olmalıdır. Kolun iç çapını motorun gaz tutamağıyla karşılaştırın. Uzadıkça küçük el hareketi büyük dümen açısına dönüşür, ilk denemeyi yavaş yapın. Acil durdurma kordonunun yeni oturma yerinizden motora yettiğini mutlaka kontrol edin, yetmiyorsa kısa kordonla idare etmeyin."
+   "giris": "Tek kişi küçük botta kıça oturduğunda burun havaya kalkar, tekne dalgaya vurur. Uzatma kolu sizi ortaya alır, denge düzelir ve önünüzü daha iyi görürsünüz. Sabit boylu model daha rijittir, teleskopik olan farklı oturma yerlerine uyar ama kilidi iyi olmalıdır. Kolun iç çapını motorun gaz tutamağıyla karşılaştırın. Uzadıkça küçük el hareketi büyük dümen açısına dönüşür, ilk denemeyi yavaş yapın. Acil durdurma kordonunun yeni oturma yerinizden motora yettiğini mutlaka deneyin, yetmiyorsa kısa kordonla idare etmeyin."
   },
   "motor-takozu": {
    "kisa": "İçten takma motorun titreşimini gövdeden ayıran esnek takozlar.",
@@ -189,8 +189,8 @@
    "giris": "Tutya seçerken önce suya, sonra yere bakılır. Sürekli denizde olan tekne için çinko ya da alüminyum, tatlı suda duran için magnezyum uygundur. Gövde tutyası oval ya da ufo biçiminde geniş yüzeyi, şaft ve pervane tutyası kendi yakınındaki parçayı korur. Her biri yalnız metal bağıyla ulaşabildiği yeri savunur, gövdedeki tutya motorun içini korumaz. Bu nedenle kondanser tutyasını da unutmayın. Bağlantı aralığını ve cıvata ölçüsünü eskisinden alın. Marinada komşu tekneler ve sahil elektriği erimeyi hızlandırabilir, birkaç ayda bitiyorsa kaçak akım araştırın."
   },
   "yag": {
-   "kisa": "Şanzıman ve kuyruk yağı, marin gres ve koruyucu spreyler.",
-   "giris": "Motor yağı dışında kalan yağlama işleri burada toplanır. Kuyruk yağı değişiminde alttaki tapadan doldurmak havayı yukarıdan atar, üst tapadan taşınca iş tamamdır. Tapa pullarını her defasında yenileyin, kuyruğa su çoğunlukla oradan girer. Gres seçerken suyla yıkanmayan marin tipi alın, pervane mili ve dümen mafsalı için ortak kullanılabilir. Kışlama spreyi silindir içini, koruyucu sprey ise motorun dışını ve elektrik bağlantılarını nemden korur. Şanzıman yağında tek kural vardır: üreticinin istediği tip. Bazı şanzımanlar dişli yağı yerine ATF tipi yağla çalışır."
+   "kisa": "2 ve 4 zamanlı ile dizel motor yağları, şanzıman ve kuyruk yağı, marin gres ve koruyucu spreyler.",
+   "giris": "Motor yağları ile kuyruk yağı, gres ve koruyucu spreyler burada toplanır. Kuyruk yağı değişiminde alttaki tapadan doldurmak havayı yukarıdan atar, üst tapadan taşınca iş tamamdır. Tapa pullarını her defasında yenileyin, kuyruğa su çoğunlukla oradan girer. Gres seçerken suyla yıkanmayan marin tipi alın, pervane mili ve dümen mafsalı için ortak kullanılabilir. Kışlama spreyi silindir içini, koruyucu sprey ise motorun dışını ve elektrik bağlantılarını nemden korur. Şanzıman yağında tek kural vardır: üreticinin istediği tip. Bazı şanzımanlar dişli yağı yerine ATF tipi yağla çalışır."
   },
   "yag-bosaltma-pompasi": {
    "kisa": "Kirli motor yağını çubuk borusundan çeken elektrikli ve elle çalışan pompalar.",

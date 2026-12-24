@@ -176,7 +176,7 @@
    ]
   },
   {
-   "baslik": "Demirde sık yapılan yanlışlar",
+   "baslik": "Çıpayı taratan alışkanlıklar",
    "paragraflar": [
     "Çoğu tarama olayı donanım eksikliğinden değil, aceleden çıkar."
    ],
@@ -208,7 +208,7 @@
   },
   {
    "s": "Bağlama halatı naylon mu polyester mi olmalı?",
-   "c": "Dalga ve gemi sarkıntısı alan iskelede naylonun esnemesi rahatlatır. Korunaklı marinada polyester daha az esner, aşınmaya iyi dayanır. Polyester halata esnetici eklemek ikisinin arasını bulur."
+   "c": "Dalga ve geçen teknelerin dümen suyunu alan iskelede naylonun esnemesi rahatlatır. Korunaklı marinada polyester daha az esner, aşınmaya iyi dayanır. Polyester halata esnetici eklemek ikisinin arasını bulur."
   },
   {
    "s": "Elektrikli ırgatı akü kaldırır mı?",
@@ -230,7 +230,7 @@
   },
   "irgat": {
    "kisa": "Çıpa ve zinciri elektrikle indirip kaldıran makine. Yatay ve dikey gövde, tamburlu ve tambursuz seçenekleri vardır.",
-   "giris": "Üç ölçüyü yazmadan ırgat seçmeyin: zincir çapı ve standardı, demir takımının toplam ağırlığı, zincirliğin derinliği. Çekiş gücü toplam ağırlığın birkaç katı olmalı; sınırda alınan motor ilk sert havada ısınır. Derin zincirlik varsa dikey model güverteyi boş bırakır, sığsa yatay model daha az düşüşle çalışır. Kıçtankara bağlanıyorsanız halat alan tambur işinizi kolaylaştırır; yalnız zincir kullanıyorsanız tambursuz gövde alçak kalır. Teknenizin 12 V mu 24 V mu olduğunu ve elle acil kullanım olanağını da kontrol edin."
+   "giris": "Üç ölçüyü yazmadan ırgat seçmeyin: zincir çapı ve standardı, demir takımının toplam ağırlığı, zincirliğin derinliği. Çekiş gücü toplam ağırlığın birkaç katı olmalı; sınırda alınan motor ilk sert havada ısınır. Derin zincirlik varsa dikey model güverteyi boş bırakır, sığsa yatay model daha az düşüşle çalışır. Kıçtankara bağlanıyorsanız halat alan tambur işinizi kolaylaştırır; yalnız zincir kullanıyorsanız tambursuz gövde alçak kalır. Teknenizin 12 V mu 24 V mu olduğunu öğrenin, elle acil kullanım olanağını da sorun."
   },
   "irgat-ekipmani": {
    "kisa": "Ayak şalteri, kumanda, zincir sayacı, sigorta ve röle. Irgatı güvenli ve ölçülü kullanmayı sağlayan parçalar.",

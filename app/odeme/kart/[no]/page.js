@@ -2,7 +2,7 @@ import { notFound, redirect } from 'next/navigation';
 import { ORDER_NO_RE } from '@/lib/shop-rules.js';
 import { orderForPayment } from '@/lib/shop.js';
 import { currentCustomer } from '@/lib/auth.js';
-import { cardProvider, PROVIDER_LABEL } from '@/lib/payments/index.js';
+import { cardProvider, lastAttempt, PROVIDER_LABEL } from '@/lib/payments/index.js';
 import { priceText } from '@/lib/ui-money.js';
 import CardPayment from '@/components/CardPayment.js';
 
@@ -19,6 +19,7 @@ export default async function CardPage({ params, searchParams }) {
   if (!o) notFound();
   const orderUrl = `/siparis/${no}${key ? `?k=${encodeURIComponent(key)}` : ''}`;
   if (o.payment_method !== 'kart' || o.status !== 'odeme-bekleniyor') redirect(orderUrl);
+  if (['inceleme', 'odendi'].includes((await lastAttempt(o.id))?.status)) redirect(orderUrl);
   const p = cardProvider();
   return (
     <div className="pk-wrap pk-mid">

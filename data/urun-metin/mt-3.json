@@ -13,7 +13,7 @@
  },
  "@ac-kaynak-secme-paneli": {
   "short": "Teknedeki AC beslemenin hangi kaynaktan alınacağını seçmeye yarayan Blue Sea Systems paneli.",
-  "html": "<p>Teknede sahil elektriğinin yanında jeneratör ya da inverter gibi ikinci bir AC kaynağı varsa, hangisinin devreleri besleyeceğini kontrollü biçimde seçmek gerekir. AC kaynak seçme paneli bu geçiş noktasını oluşturur.</p><h2>Fişi elle değiştirmek yerine seçici panel</h2><p>Kaynakları kablo söküp takarak değiştirmek, iki beslemenin yanlışlıkla birleşmesine ve temas riskine yol açabilir. Panel üzerinden seçim yapıldığında geçiş tek yerden yönetilir. Çeşitler arasındaki farkları teknik tablodan inceleyin; bağlantıyı yetkin bir elektrikçiye yaptırın.</p>"
+  "html": "<p>Teknede sahil elektriğinin yanında jeneratör ya da invertör gibi ikinci bir AC kaynağı varsa, hangisinin devreleri besleyeceğini kontrollü biçimde seçmek gerekir. AC kaynak seçme paneli bu geçiş noktasını oluşturur.</p><h2>Fişi elle değiştirmek yerine seçici panel</h2><p>Kaynakları kablo söküp takarak değiştirmek, iki beslemenin yanlışlıkla birleşmesine ve temas riskine yol açabilir. Panel üzerinden seçim yapıldığında geçiş tek yerden yönetilir. Çeşitler arasındaki farkları teknik tablodan inceleyin; bağlantıyı yetkin bir elektrikçiye yaptırın.</p>"
  },
  "@apelo-aydinlatma-kontrolcusu": {
   "short": "Hella Marine Apelo lambaları uygulama veya anahtarla yöneten, Bluetooth bağlantılı RGB/W kontrolcü.",
@@ -25,7 +25,7 @@
  },
  "@blue-sea-systems-187-serisi-devre-kesici-sigorta-panele-montaj": {
   "short": "Yüksek akımlı DC hatlar için panele monte edilen Blue Sea Systems 187 serisi devre kesici.",
-  "html": "<p>Akü ana hattı, ırgat, baş pervanesi ya da büyük inverter beslemesi gibi yüksek akım çeken devreleri korumak için kullanılır. Panele gömülerek monte edildiğinden kolu elinizin altında kalır.</p><h2>Buşonlu sigorta yerine devre kesici</h2><p>Erimeli yüksek akım sigortası bir kez attığında değiştirilmelidir. Devre kesici ise arıza giderildikten sonra yeniden kurulur; denizde yedek aramak zorunda kalmazsınız. Aynı zamanda bakım sırasında hattı ayırmaya yarar.</p><h2>Seçerken bakılacaklar</h2><ul><li>En yüksek çalışma gerilimi 48 V DC</li><li>Akım değeri çeşide göre 70 A ile 200 A arasında</li></ul><p>Amper değerini yalnız tüketiciye göre değil, hattaki kablonun taşıyabileceği akıma göre belirleyin.</p>"
+  "html": "<p>Akü ana hattı, ırgat, baş pervanesi ya da büyük invertör beslemesi gibi yüksek akım çeken devreleri korumak için kullanılır. Panele gömülerek monte edildiğinden kolu elinizin altında kalır.</p><h2>Buşonlu sigorta yerine devre kesici</h2><p>Erimeli yüksek akım sigortası bir kez attığında değiştirilmelidir. Devre kesici ise arıza giderildikten sonra yeniden kurulur; denizde yedek aramak zorunda kalmazsınız. Aynı zamanda bakım sırasında hattı ayırmaya yarar.</p><h2>Seçerken bakılacaklar</h2><ul><li>En yüksek çalışma gerilimi 48 V DC</li><li>Akım değeri çeşide göre 70 A ile 200 A arasında</li></ul><p>Amper değerini yalnız tüketiciye göre değil, hattaki kablonun taşıyabileceği akıma göre belirleyin.</p>"
  },
  "@dc-10-pozisyonlu-sigorta-paneli-3-pozisyon-bos": {
   "short": "Voltmetre ve ampermetreli, yedi sigortası takılı, üç yeri boş 12 V DC dağıtım paneli.",
@@ -77,7 +77,7 @@
  },
  "@vetus-sigorta-paneli-2": {
   "short": "Standart veya otomatik sigortalı, 12 ve 24 V seçenekli Vetus P6 serisi sigorta paneli.",
-  "html": "<p>Teknedeki temel elektrik devrelerini düzenli biçimde dağıtmak ve korumak için hazırlanmış Vetus panelidir. Aydınlatma, pompa ve cihaz hatları ayrı ayrı yönetilir.</p><h2>Cam sigorta mı, otomatik sigorta mı?</h2><p>Seride iki yaklaşım bulunur. Standart sigortalı P6F modellerinde atan sigortanın yenisiyle değiştirilmesi gerekir; yanınızda yedek bulundurmalısınız. P6CB modellerindeki otomatik sigorta ise sorun giderildikten sonra tekrar kurulur.</p><h2>Gerilim ve model seçimi</h2><p>Her iki tipin 12 V ve 24 V karşılığı vardır. Akü sisteminizin gerilimini kontrol ederek model kodunu seçin; ayrıntıları teknik tabloda bulabilirsiniz.</p>"
+  "html": "<p>Teknedeki temel elektrik devrelerini düzenli biçimde dağıtmak ve korumak için hazırlanmış Vetus panelidir. Aydınlatma, pompa ve cihaz hatları ayrı ayrı yönetilir.</p><h2>Standart mı, otomatik sigorta mı?</h2><p>Seride iki yaklaşım bulunur. Standart sigortalı P6F modellerinde atan sigortanın yenisiyle değiştirilmesi gerekir; yanınızda yedek bulundurmalısınız. P6CB modellerindeki otomatik sigorta ise sorun giderildikten sonra tekrar kurulur.</p><h2>Gerilim ve model seçimi</h2><p>Her iki tipin 12 V ve 24 V karşılığı vardır. Akü sisteminizin gerilimini kontrol ederek model kodunu seçin; ayrıntıları teknik tabloda bulabilirsiniz.</p>"
  },
  "@vetus-sigorta-paneli-3": {
   "short": "Daha çok devreli kurulumlar için Vetus P12 serisi, 12 veya 24 V sigorta paneli.",
@@ -93,7 +93,7 @@
  },
  "@exalto-215bd-serileri-ld-silecek-motoru": {
   "short": "Silme açısı ayarlanabilen, çift hızlı ve kendinden parklı Exalto 215BD silecek motoru.",
-  "html": "<p>Motor yat ve yelkenlilerde ön camı açık tutmak için kullanılan, IP66 korumalı ve CE onaylı bir silecek motorudur.</p><h2>Cama göre ayar</h2><p>Silme açısı 40 ile 110 derece arasında 10'ar derecelik adımlarla belirlenir. Tek şaftlıdır; kutudan çıkan harici plaka ile pantograf kola uygun hale getirilebilir. Sabit açılı motorlara göre dar ya da geniş camlara uyarlanması daha kolaydır.</p><h2>Teknik veriler</h2><ul><li>Tork 15 Nm, şaft çapı 16 mm</li><li>Kol ve süpürge boyu en fazla 600 mm</li><li>25 mm şaft 15 mm'ye kadar, 50 mm şaft 15-40 mm, 75 mm şaft 40-65 mm panel için</li></ul><p>12 veya 24 V gerilimi ve şaft boyunu çeşit seçiminde belirleyin.</p>"
+  "html": "<p>Motor yat ve yelkenlilerde ön camı açık tutmak için kullanılan, IP66 korumalı ve CE onaylı bir silecek motorudur.</p><h2>Cama göre ayar</h2><p>Silme açısı 40 ile 110 derece arasında 10'ar derecelik adımlarla belirlenir. Tek şaftlıdır; pantograf koluyla verilen harici plaka takılarak pantograf düzene çevrilebilir. Sabit açılı motorlara göre dar ya da geniş camlara uyarlanması daha kolaydır.</p><h2>Teknik veriler</h2><ul><li>Tork 15 Nm, şaft çapı 16 mm</li><li>Kol ve süpürge boyu en fazla 600 mm</li><li>25 mm şaft 15 mm'ye kadar, 50 mm şaft 15-40 mm, 75 mm şaft 40-65 mm panel için</li></ul><p>12 veya 24 V gerilimi ve şaft boyunu çeşit seçiminde belirleyin.</p>"
  },
  "@silecek-motoru": {
   "short": "Büyük camlar için 100 W gücünde, çift hızlı ve kendinden parklı 24 V silecek motoru.",
@@ -261,7 +261,7 @@
  },
  "@kic-aynaya-montaj-plastik-gondericiler": {
   "short": "Humminbird cihaz serilerine göre seçilen, kıç aynaya takılan plastik göndericiler.",
-  "html": "<p>Dıştan takmalı ve küçük teknelerde en yaygın çözüm, sonar göndericisini kıç aynanın alt kenarına vidalamaktır. Bu seride farklı görüntüleme teknolojileri için ayrı modeller bulunur.</p><h2>Doğru kodu bulmak</h2><ul><li>XNT 9 20 T ve 9 28 T: klasik sonar</li><li>XNT 9 DI T: Down Imaging</li><li>XNT 9 SI 180 T ve XHS 9 HDSI 180 T: yana görüş</li><li>XNT 9 DB 74 T: XD derin su modelleri</li></ul><h2>Montaj notu</h2><p>Gövde içi ya da gömme tiplere göre sökülüp değiştirilmesi kolaydır. Gönderici yüzeyinin seyirde kesintisiz su görmesine ve pervane akımından uzak durmasına dikkat edin. Uyumlu ekran listesi çeşide göre değişir; cihaz adınızı teknik tablodan arayın.</p>"
+  "html": "<p>Dıştan takmalı ve küçük teknelerde en yaygın çözüm, sonar göndericisini kıç aynanın alt kenarına vidalamaktır. Bu seride farklı görüntüleme teknolojileri için ayrı modeller bulunur.</p><h2>Doğru kodu bulmak</h2><ul><li>XNT 9 20 T ve 9 28 T: klasik sonar</li><li>XNT 9 DI T: Down Imaging</li><li>XNT 9 SI 180 T ve XHS 9 HDSI 180 T: yana görüş</li><li>XNT 9 DB 74 T: XD derin su modelleri</li><li>XNT 9 HW T: CHIRP HELIX modelleri</li><li>XNT 9 HW MDI 75 T: MEGA Down Imaging</li><li>XNT 9 HW MSI 150 T ve XM 9 HW MSI T: MEGA Side Imaging</li><li>XNT 14 ve XT 14 kodları: SOLIX, ONIX ve ION (ION için ayrıca sonar modülü gerekir)</li></ul><h2>Montaj notu</h2><p>Gövde içi ya da gömme tiplere göre sökülüp değiştirilmesi kolaydır. Gönderici yüzeyinin seyirde kesintisiz su görmesine ve pervane akımından uzak durmasına dikkat edin. Uyumlu ekran listesi çeşide göre değişir; cihaz adınızı teknik tablodan arayın.</p>"
  },
  "@mega-360-universal": {
   "short": "HELIX MEGA G3N ve SOLIX MEGA cihazlarla kullanılan 360 derece görüntüleme ünitesi.",
@@ -273,7 +273,7 @@
  },
  "@plastik-gomme-gondericiler": {
   "short": "HELIX, SOLIX, ION ve Onix ekranlar için modele göre seçilen plastik gövde geçişli göndericiler.",
-  "html": "<p>Karinadan delik açılarak takılan bu göndericiler, kıç ayna altında temiz su akışı sağlayamayan teknelerde tercih edilir.</p><h2>Metal gövdeli tipe göre</h2><p>Plastik yapı fiberglas teknelerde yaygındır ve galvanik korozyon endişesi oluşturmaz. Ahşap gövdede şişme nedeniyle plastik dişlerin zorlanabileceğini unutmayın.</p><h2>Model aileleri</h2><ul><li>XTH 9 DB 74 P ve XD600P: derin su kullanımı</li><li>XPTH 14 74 HDSI T: yana görüş</li><li>XPTH 14 74 DI T: Down Imaging</li><li>XPTH 9 HW T: GPS donanımlı CHIRP HELIX modelleri</li><li>XDR99 2K: ayrı bir seçenek</li></ul><p>ION ve bazı SOLIX cihazlarında ayrıca sonar modülü gerekir. Uyumlu ekran listesini çeşidin satırından kontrol edin.</p>"
+  "html": "<p>Karinadan delik açılarak takılan bu göndericiler, kıç ayna altında temiz su akışı sağlayamayan teknelerde tercih edilir.</p><h2>Metal gövdeli tipe göre</h2><p>Plastik yapı fiberglas teknelerde yaygındır ve galvanik korozyon endişesi oluşturmaz. Ahşap gövdede şişme nedeniyle plastik dişlerin zorlanabileceğini unutmayın.</p><h2>Model aileleri</h2><ul><li>XTH 9 DB 74 P: XD modelleri ile HELIX 9, 10 ve 12</li><li>XPTH 14 74 HDSI T: yana görüş</li><li>XPTH 14 74 DI T: Down Imaging</li><li>XPTH 9 HW T: GPS donanımlı CHIRP HELIX modelleri</li><li>XPTH 9 HW MSI T: MEGA SI+ HELIX modelleri</li><li>XD600P ve XDR99 2K: uyumu sipariş öncesinde sorulmalıdır</li></ul><p>ION ve bazı SOLIX cihazlarında ayrıca sonar modülü gerekir. Uyumlu ekran listesini çeşidin satırından kontrol edin.</p>"
  },
  "@ram-d-111u": {
   "short": "Cihazı açılı konumlandırmaya yarayan alüminyum, mafsallı marin RAM Mounts bağlantı ayağı.",
@@ -289,7 +289,7 @@
  },
  "@xb-ssi-ion-onix-si-bronz-gonderici-seti-2-adet": {
   "short": "İçten takmalı teknelerde yana görüş için ikili bronz gömme Humminbird gönderici seti.",
-  "html": "<p>Büyük gövdeli ya da kıç aynaya sensör takmaya elverişli olmayan içten takma motorlu teknelerde Side Imaging kurmak için kullanılan XB SSI setidir.</p><h2>Neden iki parça?</h2><p>Gövde geçişli düzende karina omurgayı iki yana ayırdığından her bordaya bir eleman yerleştirilir; tek sensör karşı tarafı gölgede bırakabilir. Bronz malzeme deniz koşullarında gövde geçişleri için yerleşik bir seçimdir ve plastiğe göre darbeye dayanımlıdır.</p><h2>Montaj uyarısı</h2><p>Gövdeye iki delik açılacağından işi profesyonel bir kişiye yaptırmalısınız. ION ve Onix SI kullanımı için hazırlanmıştır; ekran modelinizi sipariş öncesi doğrulayın.</p><p>Delik yerleri pervane akımı, şaft ve karina ayakları hesaba katılarak seçilmelidir.</p>"
+  "html": "<p>Büyük gövdeli ya da kıç aynaya sensör takmaya elverişli olmayan içten takma motorlu teknelerde Side Imaging kurmak için kullanılan XB SSI setidir.</p><h2>Neden iki parça?</h2><p>Gövde geçişli düzende omurga karinayı iki yana ayırdığından her bordaya bir eleman yerleştirilir; tek sensör karşı tarafı gölgede bırakabilir. Bronz malzeme deniz koşullarında gövde geçişleri için yerleşik bir seçimdir ve plastiğe göre darbeye dayanımlıdır.</p><h2>Montaj uyarısı</h2><p>Gövdeye iki delik açılacağından işi profesyonel bir kişiye yaptırmalısınız. ION ve Onix SI kullanımı için hazırlanmıştır; ekran modelinizi sipariş öncesi doğrulayın.</p><p>Delik yerleri pervane akımı, şaft ve karina ayakları hesaba katılarak seçilmelidir.</p>"
  },
  "@vetus-elektro-hidrolik-pompa": {
   "short": "Otopilot ve hidrolik dümen için iki yöne çalışan, by-pass valfli Vetus elektro-hidrolik pompa.",
@@ -361,7 +361,7 @@
  },
  "@can-sali-montaj-braketi-2": {
   "short": "4-12 kişilik can sallarını AISI 316 ayarlı braketle sabitleyen üniversal montaj takımı.",
-  "html": "<p>Can salını güverteyi kalabalıklaştırmadan pulpite, kıç platforma ya da dik bir yüzeye yerleştirmek isteyenler için Osculati braketidir. Tenezzüh tipi sallara uygundur.</p><h2>Güverte beşiğine göre</h2><p>Güverteye oturan beşik ayak altında yer tutar ve salı kaldırıp atmayı gerektirir. Yan yüzeye ya da kıça takılan ayarlı braket ise kam kancası açıldığında salı hızla suya bırakır.</p><h2>Malzeme ve parçalar</h2><ul><li>AISI 316 paslanmaz braket</li><li>Döküm paslanmaz kelepçeler</li><li>Naylon kaplı paslanmaz kayış</li><li>Kam kancası ve asma kilit halkası</li></ul><p>Salınızın kutu ölçüsünü ve ağırlığını, bağlanacağı korkuluk ya da platformun dayanımıyla birlikte değerlendirin. Açma yönünde engel bırakmayın, kamayı elinizle deneyin.</p>"
+  "html": "<p>Can salını güverteyi kalabalıklaştırmadan pulpite, kıç platforma ya da dik bir yüzeye yerleştirmek isteyenler için Osculati braketidir. Tenezzüh tipi sallara uygundur.</p><h2>Güverte beşiğine göre</h2><p>Güverteye oturan beşik ayak altında yer tutar ve salı kaldırıp atmayı gerektirir. Yan yüzeye ya da kıça takılan ayarlı braket ise kam kancası açıldığında salı hızla suya bırakır.</p><h2>Malzeme ve parçalar</h2><ul><li>Ayarlanabilir braket, AISI 316</li><li>Döküm paslanmaz kelepçeler</li><li>Naylon kaplı paslanmaz kayış</li><li>Asma kilit halkası ve kam kancası</li></ul><p>Salınızın kutu ölçüsünü ve ağırlığını, bağlanacağı korkuluk ya da platformun dayanımıyla birlikte değerlendirin. Açma yönünde engel bırakmayın, kam kancasının rahat açıldığını elinizle deneyin.</p>"
  },
  "@can-sali-montaj-braketi-4": {
   "short": "Polyester kayış, paslanmaz toka ve kancalı ağır hizmet tipi üniversal can salı bağlantısı.",
@@ -457,7 +457,7 @@
  },
  "@mobella-surgu-kapi-kilidi-3": {
   "short": "Alüminyum, ahşap veya fiberglas sürgü kapılara 20,5 mm'den itibaren uyan Mobella Talon kilit.",
-  "html": "<p>İç ya da dış sürgü kapısını güvenceye almak isteyenler için Southco'nun Talon modelidir; farklı gövde malzemeleriyle çalışır.</p><h2>Daha kalın kapılara uyum</h2><p>Geniş kalınlık aralığı sayesinde aynı model ailesi hem ince iç kapıya hem daha gövdeli dış kapıya uyarlanır. İçeriden sürgülenen kilit, gerektiğinde dışarıdan açılabilir. Tutamak opsiyoneldir, kilit onsuz da kullanılır.</p><h2>Kalınlık ve yüzey seçimi</h2><ul><li>20,5-23 mm, 22,5-27 mm ve 27-34,5 mm kalınlık</li><li>Alüminyum veya krom yüzey</li></ul><p>Ölçünüz aralıkların kesiştiği değerdeyse usta görüşü alın.</p><p>Krom parlak bir çizgi verir, alüminyum ise daha sade durur. Karşılık yerini kapı tam kapalıyken işaretlemek kilidin zorlanmadan oturmasını sağlar.</p>"
+  "html": "<p>İç ya da dış sürgü kapısını güvenceye almak isteyenler için Southco'nun Talon modelidir; farklı gövde malzemeleriyle çalışır.</p><h2>Daha kalın kapılara uyum</h2><p>Geniş kalınlık aralığı sayesinde aynı model ailesi hem ince iç kapıya hem daha gövdeli dış kapıya uyarlanır. İçeriden sürgülenen kilit, gerektiğinde dışarıdan açılabilir. Tutamak opsiyoneldir, kilit onsuz da kullanılır.</p><h2>Kalınlık ve yüzey seçimi</h2><ul><li>20,5-23 mm, 22,5-27 mm, 27-34,5 mm ve 28,5-38 mm kalınlık</li><li>Alüminyum veya krom yüzey</li></ul><p>Ölçünüz aralıkların kesiştiği değerdeyse usta görüşü alın.</p><p>Krom parlak bir çizgi verir, alüminyum ise daha sade durur. Karşılık yerini kapı tam kapalıyken işaretlemek kilidin zorlanmadan oturmasını sağlar.</p>"
  },
  "@surgu-kapi-kilidi": {
   "short": "Krom kaplama, 160 x 15 mm ölçülü Osculati sürgü kapı kilidi.",
@@ -521,15 +521,15 @@
  },
  "@taco-marine-kupeste-fitili-kiti": {
   "short": "İç ve dış fitil, bitiş parçaları ve vidalarıyla komple vinil Taco Marine küpeşte kiti.",
-  "html": "<p>Aşınmış borda korumasını tek siparişle yenilemek isteyenler için gerekli bileşenleri bir arada sunan bir settir.</p><h2>Esnek vinilin kullanımı</h2><p>Profil hafif ısıtıldığında keskin dönüşleri alabilir ve temas anında yastık gibi davranır. Paslanmaz profile göre daha ekonomik şekil verilir, küçük ve orta boy teknelerde montajı da kolaydır.</p><h2>Kit seçenekleri</h2><ul><li>17 x 27 mm kesit, 15 m</li><li>24 x 32 mm kesit, 15 m</li><li>35 x 48 mm kesit, 21 m</li></ul><p>Dış fitil siyah, iç kısım beyazdır. Teknenizin borda hattını mezura ile ölçüp fire payı ekleyin.</p><p>Kesit büyüdükçe koruma yüzeyi artar; teknenizin boyuna göre orantılı seçin.</p>"
+  "html": "<p>Aşınmış borda korumasını tek siparişle yenilemek isteyenler için gerekli bileşenleri bir arada sunan bir settir.</p><h2>Esnek vinilin kullanımı</h2><p>Profil hafif ısıtıldığında keskin dönüşleri alabilir ve temas anında yastık gibi davranır. Paslanmaz profile göre daha kolay şekil alır, küçük ve orta boy teknelerde montajı da kolaydır.</p><h2>Kit seçenekleri</h2><ul><li>17 x 27 mm kesit, 15 m</li><li>24 x 32 mm kesit, 15 m</li><li>35 x 48 mm kesit, 21 m</li></ul><p>Dış fitil siyah, iç kısım beyazdır. Teknenizin borda hattını mezura ile ölçüp fire payı ekleyin.</p><p>Kesit büyüdükçe koruma yüzeyi artar; teknenizin boyuna göre orantılı seçin.</p>"
  },
  "@taco-marine-kupeste-fitili-ve-yumrusu": {
   "short": "Borda kenarını darbeye karşı korumak için Taco Marine küpeşte fitili ve yumrusu, iki seçenek.",
   "html": "<p>Küpeşte boyunca yumrulu bir profil, iskeleye yanaşırken gövdenin boyasına ve jelkotuna gelecek teması karşılamaya yardımcı olur.</p><h2>Usturmaçadan farkı</h2><p>Usturmaça yalnız bağlandığınızda astığınız noktayı korur ve manevrada yerinden kayabilir. Sabit küpeşte fitili ise tekne üzerinde sürekli durur; ikisini birlikte kullanmak en dengeli korumayı verir.</p><h2>Ölçü seçimi</h2><p>Ürün iki çeşit halinde sunulur. Kesit ve boy farklarını teknik tablodan okuyun, mevcut profilinizin vida aralığı ile borda eğrisini karşılaştırın. Uzun hatlarda ek yerlerini az görünen noktalara denk getirin.</p>"
  },
  "@lenco-hatch-kapak-kaldiraci": {
-  "short": "Ambar ve motor kapaklarını elektrikle kaldıran, 12 V Lenco doğrusal kaldırıcı.",
-  "html": "<p>Ağır motor kaportasını ya da güverte kapağını tek düğmeyle açmak isteyen tekne sahipleri için marin ortama göre tasarlanmış bir kaldıraçtır.</p><h2>Hidrolik yerine elektrikli</h2><p>Pompa, hortum ve yağ gerektiren sisteme karşı burada yalnız elektrik kablosu bağlanır. Kavramasız, bilyalı tasarım tam açık ya da kapalı konumda motorun sıkışıp kalmasını önler; paslanmaz strok mili ara konumda sabit kalabilir.</p><h2>Ortak değerler</h2><ul><li>12 V, 5 A tüketim</li><li>Kaldırma kuvveti 226,79 kg</li><li>Korozyon ve suya dayanıklı malzeme</li></ul><p>Strok 10,1 cm'den 61 cm'ye kadar modele göre değişir.</p><p>Menteşe noktasına uzaklık gereken kuvveti belirlediği için kapağın ağırlığını ölçüp bağlantı yerini ona göre hesaplayın.</p>"
+  "short": "Ambar ve motor kapaklarını elektrikle kaldıran, 12 V ve 24 V seçenekli Lenco doğrusal kaldırıcı.",
+  "html": "<p>Ağır motor kaportasını ya da güverte kapağını tek düğmeyle açmak isteyen tekne sahipleri için marin ortama göre tasarlanmış bir kaldıraçtır.</p><h2>Hidrolik yerine elektrikli</h2><p>Pompa, hortum ve yağ gerektiren sisteme karşı burada yalnız elektrik kablosu bağlanır. Kavramasız, bilyalı tasarım tam açık ya da kapalı konumda motorun sıkışıp kalmasını önler; paslanmaz strok mili ara konumda sabit kalabilir.</p><h2>Ortak değerler</h2><ul><li>Gerilim: 12 V veya 24 V; akım 5 A</li><li>Kaldırma kuvveti 226,79 kg</li><li>Korozyon ve suya dayanıklı malzeme</li></ul><p>Strok 10,1 cm'den 61 cm'ye kadar modele göre değişir.</p><p>Menteşe noktasına uzaklık gereken kuvveti belirlediği için kapağın ağırlığını ölçüp bağlantı yerini ona göre hesaplayın.</p>"
  },
  "@vetus-elektro-hidrolik-lift-sistemi": {
   "short": "12 V, 320 kgf kuvvetli, 500 mm açılan Vetus elektro-hidrolik kapak lifti.",
@@ -541,7 +541,7 @@
  },
  "@dudge-77-kare-elektrikli-aluminyum-masa-ayagi": {
   "short": "Yüksekliği elektrikle ayarlanan, kare kesitli alüminyum Dudge 77 masa ayağı.",
-  "html": "<p>Masa yüksekliğini elle pim ya da mandalla uğraşmadan düğmeyle değiştirmek isteyen motor yat ve katamaranlar için elektrikli bir ayaktır.</p><h2>Gazlı ayaktan farkı</h2><p>Gaz amortisörlü modellerde tablayı indirmek için bastırmanız gerekir. Elektrikli sistem dolu masayı da sabit hızla hareket ettirir, buna karşın besleme kablosu ve sigorta planlaması ister.</p><h2>Renk, gerilim ve akım</h2><ul><li>Gümüş veya siyah renk seçenekleri</li><li>12 V ya da 24 V</li><li>En yüksek akım çeşide göre 5-20 A</li></ul><p>Kablo kesitini ve sigortayı seçtiğiniz modelin azami amperine göre belirleyin.</p><p>Masanın altında minder ya da eşya kalmadığından emin olarak indirmek hem tablayı hem motoru korur.</p>"
+  "html": "<p>Masa yüksekliğini elle pim ya da mandalla uğraşmadan düğmeyle değiştirmek isteyen motor yat ve katamaranlar için elektrikli bir ayaktır.</p><h2>Gazlı ayaktan farkı</h2><p>Gaz amortisörlü modellerde tablayı indirmek için bastırmanız gerekir. Elektrikli sistem tablayı motor gücüyle indirip kaldırır, buna karşın besleme kablosu ve sigorta planlaması ister.</p><h2>Renk, gerilim ve akım</h2><ul><li>Gümüş veya siyah renk seçenekleri</li><li>12 V ya da 24 V</li><li>En yüksek akım çeşide göre 5-20 A</li></ul><p>Kablo kesitini ve sigortayı seçtiğiniz modelin azami amperine göre belirleyin.</p><p>Masanın altında minder ya da eşya kalmadığından emin olarak indirmek hem tablayı hem motoru korur.</p>"
  },
  "@giant-masa-ayagi": {
   "short": "Parlak alüminyum, paslanmaz sıkma kelepçeli, gazlı amortisörlü Giant teleskopik masa ayağı.",

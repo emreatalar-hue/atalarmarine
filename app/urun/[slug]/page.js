@@ -34,7 +34,7 @@ import { StackTable } from '@/components/CategoryView.js';
 import { SITE_NAME, PAY_TEXT } from '@/lib/brand.js';
 import { descBlocks } from '@/lib/desc-blocks.js';
 import { specBadges } from '@/lib/spec-badges.js';
-import { attrRows } from '@/lib/compare-rules.js';
+import { attrRows, NO_VALUE } from '@/lib/compare-rules.js';
 import { nbspTL } from '@/lib/ui-money.js';
 import { subgroupGuide } from '@/lib/category-content.js';
 import { variantOptions } from '@/lib/variants.js';
@@ -152,9 +152,10 @@ export default async function ProductPage({ params }) {
   const how = subName ? subgroupGuide(p.group_slug, p.subgroup, subName) : null;
   // Karşılaştırma tablosu: bu ürün + en yakın 3 ürün. Satır: ürün; sütun: fiyat, stok ve en az iki üründe aynı adla (aynı birimle) bulunan,
   // bu üründe de yazılı ilk 5 özellik. Bu üründen farklı değerler belirgin yazılır.
-  const near = similar.slice(0, 3);
+  // Yalnız aynı alt kategoriden aynı tür ürünler (similarProducts near); uygun aday yoksa bölüm gösterilmez.
+  const near = similar.filter((r) => r.near).slice(0, 3);
   const cmp = near.length ? [{ slug: '', name: p.name, thumb: p.thumb || images[0], price, quote, inStock: p.in_stock, attrs: p.attrs || {} }, ...near] : [];
-  const cmpAttrs = attrRows(cmp).map((r) => ({ ...r, n: r.values.filter((v) => v !== '—').length })).filter((r) => r.n >= 2 && r.values[0] !== '—' && r.values.every((v) => v.length <= 60) && !/^model$|kod/i.test(r.key))
+  const cmpAttrs = attrRows(cmp).map((r) => ({ ...r, n: r.values.filter((v) => v !== NO_VALUE).length })).filter((r) => r.n >= 2 && r.values[0] !== NO_VALUE && r.values.every((v) => v.length <= 60) && !/^model$|kod/i.test(r.key))
     .sort((x, y) => y.n - x.n || Number(y.differs) - Number(x.differs)).slice(0, 5);
   const cmpBrand = new Set(cmp.map((x) => brandOf(x, p)).filter(Boolean)).size > 1;
   // Ortak özellik yoksa her ürünün kendi öne çıkan özellikleri tek sütunda yazılır.
@@ -173,14 +174,17 @@ export default async function ProductPage({ params }) {
     ...(cmpPrice ? [x.quote ? QUOTE_LABEL : isPriced(x.price) ? <span key="f"><strong>{priceText(x.price)}</strong>{i > 0 && priced && !quote && Math.abs(x.price - price) >= 1 && <small className="am-gap">{priceText(Math.abs(x.price - price))} {x.price < price ? 'daha uygun' : 'daha yüksek'}</small>}</span> : 'Bize sorun'] : []),
     ...(cmpBrand ? [brandOf(x, p)] : []),
     ...cmpAttrs.map((r) => {
-      const v = r.values[i] === '—' ? '' : r.values[i];
-      return i > 0 && v && r.values[0] !== '—' && !same(v, r.values[0]) ? <b key={r.key} className="am-diff">{v}</b> : v;
+      // Kısa değerde sayı ile birim ayrı satıra düşmez ("2 kW").
+      const raw = r.values[i] === NO_VALUE ? '' : r.values[i];
+      const v = raw.length <= 12 ? raw.replace(/(\d) (?=\S+$)/, '$1\u00a0') : raw;
+      return i > 0 && v && r.values[0] !== NO_VALUE && !same(v, r.values[0]) ? <b key={r.key} className="am-diff">{v}</b> : v;
     }),
     ...(cmpNote.some(Boolean) ? [cmpNote[i]] : []),
     x.inStock ? (x.quote ? QUOTE_BADGE : 'Stokta') : 'Stokta yok',
   ]);
   // Benzer ürünler: tabloda olmayanlar.
-  const others = similar.slice(3).length >= 2 ? similar.slice(3) : [];
+  const rest = similar.filter((r) => !near.includes(r)).slice(0, 4);
+  const others = rest.length >= 2 ? rest : [];
   const nav = [opts.rows.length > 0 && ['#secenekler', 'Seçenekler'], specs.length > 1 && ['#ozellikler', 'Teknik özellikler'], blocks.length && ['#aciklama', 'Açıklama'], how && ['#nasil-secilir', 'Nasıl seçilir?'], cmp.length && ['#karsilastirma', 'Karşılaştırma'], ['#yorumlar', 'Yorumlar'], ['#sorular', 'Soru ve cevap']].filter(Boolean);
   const wa = seller.mobile ? waHref(seller.mobile, `Merhaba, ${p.name} (Kod: ${shownCode(p)}) hakkında bilgi almak istiyorum.`) : '';
   return (
@@ -314,7 +318,7 @@ export default async function ProductPage({ params }) {
         <section className="am-band" id="karsilastirma">
           <div className="pk-wrap am-cmp-block">
             <h2>Benzerleriyle karşılaştırın</h2>
-            <p>{subName || labels[p.group_slug]} içinden bu ürüne en yakın seçenekler.{cmpAttrs.some((r) => r.values.slice(1).some((v) => v !== '—' && !same(v, r.values[0]))) && ' Renkli yazılan değerler bu üründen farklıdır.'}</p>
+            <p>{subName || labels[p.group_slug]} içinden bu ürüne en yakın seçenekler.{cmpAttrs.some((r) => r.values.slice(1).some((v) => v !== NO_VALUE && !same(v, r.values[0]))) && ' Renkli yazılan değerler bu üründen farklıdır.'}</p>
             <StackTable head={cmpHead} rows={cmpRows} caption="Benzer ürünlerin karşılaştırması" />
           </div>
         </section>

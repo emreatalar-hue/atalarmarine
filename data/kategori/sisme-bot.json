@@ -5,7 +5,7 @@
  "giris": [
   "Botun karakteri tabanında gizlidir. İki botun hortumu, boyu, rengi aynı olabilir; biri dalgada kaskatı durur, öteki ayağınızın altında esner. Bu yüzden seçime renkten ya da boydan değil, tabandan başlamak gerekir.",
   "İkinci soru botun nerede duracağıdır. Güvertede söndürülüp ambara girecekse hafif ve katlanan bir taban işinizi görür. Mataforada asılı duracak ya da her gün motorla yol yapacaksa sert taban ağırlığını hak eder.",
-  "Aşağıda taban tiplerini, boya göre taşıma ve motor sınırlarını, son olarak da iki yaygın kumaşı yan yana koyduk. Pompa, kürek, tamir seti ve taşıma tekerleği gibi ekipman da aynı sayfadan seçilebilir."
+  "Aşağıda taban tiplerini, boya göre taşıma ve motor sınırlarını, son olarak da iki yaygın kumaşı yan yana koyduk. Pompa, valf, tamir seti ve taşıma tekerleği aynı sayfadadır; kürekler Güverte kategorisindedir."
  ],
  "karsilastirma": [
   {
@@ -26,10 +26,12 @@
    "aciklama": "Değerler mağazamızdaki tek parça alüminyum gövdeli botların kaynak verilerinden alınmıştır ve sınıflar arasında fikir verir.",
    "sutunlar": ["Bot boyu", "Boş ağırlık", "Kişi", "Azami yük", "Azami motor"],
    "satirlar": [
-    ["2,2-2,4 m", "30-33 kg", "3", "296 kg", "5-6 hp"],
-    ["2,6 m", "31 kg", "3", "340 kg", "6 hp"],
+    ["2,2 m", "Yaklaşık 30 kg", "3", "240 kg", "5 hp"],
+    ["2,4 m", "Etiketine bakın", "3", "296 kg", "6 hp"],
+    ["2,6 m", "Yaklaşık 32 kg", "3", "340 kg", "6 hp"],
     ["2,9 m", "39 kg", "4", "375 kg", "10 hp"],
-    ["3,1 m", "50 kg", "5+1", "585 kg", "15 hp"]
+    ["3,1 m", "50 kg", "5", "585 kg", "15 hp"],
+    ["3,4 m", "53 kg", "5+1", "663 kg", "20 hp"]
    ],
    "not": "Ahşap, şişme ve katlanır tabanlı botlarda sınırlar farklıdır. Botun kendi plakasındaki kişi, yük ve güç değeri her tablodan önce gelir."
   },
@@ -84,7 +86,7 @@
    ]
   },
   {
-   "baslik": "Sık yapılan hatalar",
+   "baslik": "Botu erken yıpratan alışkanlıklar",
    "paragraflar": [
     "Botların çoğu denizde değil, kıyıda ve depoda yıpranır."
    ],
@@ -102,13 +104,13 @@
   {"s": "Şişme taban ahşap kadar sert olur mu?", "c": "Doğru basınçta küçük botlarda ona yaklaşır. Bot boyu, yük ve hız arttıkça sert tabanın farkı ortaya çıkar."},
   {"s": "Bot her gün biraz hava kaybediyor, normal mi?", "c": "Akşam serinliğinde basıncın düşmesi olağandır. Aynı sıcaklıkta da iniyorsa valf ve birleşim yerlerine sabunlu su sürüp kabarcık arayın."},
   {"s": "Motor botla birlikte geliyor mu?", "c": "Ürün adında ya da içeriğinde set olduğu yazmıyorsa motor ayrı satılır. Pompa, kürek ve oturak gibi parçaların hangilerinin dahil olduğu ürün sayfasında belirtilir."},
-  {"s": "Kaç hava odası olmalı?", "c": "Birden fazla bağımsız oda, biri sönse de botun yüzmeye devam etmesini sağlar. Oda sayısını ürün özelliklerinden kontrol edin, tek odalı oyuncak botları deniz aracı yerine koymayın."},
+  {"s": "Kaç hava odası olmalı?", "c": "Birden fazla bağımsız oda, biri sönse de botun yüzmeye devam etmesini sağlar. Oda sayısını ürün özelliklerinden okuyun, tek odalı oyuncak botları deniz aracı yerine koymayın."},
   {"s": "Can yeleği botta da gerekir mi?", "c": "Kıyıya kısa bir geçiş bile olsa herkesin üzerinde uygun beden bir can yeleği olmalıdır. Zorunlu donanım teknenin türüne ve motor gücüne göre değiştiğinden güncel listeyi liman başkanlığından öğrenin."}
  ],
  "altlar": {
   "ekipman": {
-   "kisa": "Pompa, kürek, tamir seti, valf, oturak, tekerlek ve örtü. Botu olan herkesin er geç ihtiyaç duyduğu parçalar.",
-   "giris": "Botla birlikte alınması gereken ilk üç şey pompa, kürek ve tamir setidir. Pompada iki değere bakın: hacim, botu ne kadar çabuk şekle sokacağınızı; ulaşabildiği basınç ise şişme tabanı sertleştirip sertleştiremeyeceğinizi belirler. Tamir setinde yamanın kumaşla aynı cins olması şarttır. Taşıma tekerleği, motoru kıçta bırakıp kumsaldan geçen için büyük kolaylıktır, aynaya bağlandığı için delik ölçülerini kontrol edin. Valf ve kapak alırken eski parçayı sökün, çapını ve diş tipini karşılaştırın. Örtü ise botu kullanmadığınız her gün çalışan tek aksesuardır."
+   "kisa": "Pompa, valf, tamir seti, yapıştırıcı, taşıma tekerleği ve ıskarmoz yuvası.",
+   "giris": "Botla birlikte alınması gereken ilk üç şey pompa, kürek ve tamir setidir. Pompada iki değere bakın: hacim, botu ne kadar çabuk şekle sokacağınızı; ulaşabildiği basınç ise şişme tabanı sertleştirip sertleştiremeyeceğinizi belirler. Tamir setinde yamanın kumaşla aynı cins olması şarttır. Taşıma tekerleği, motoru kıçta bırakıp kumsaldan geçen için büyük kolaylıktır, aynaya bağlandığı için delik aralığını ölçün. Valf ve kapak alırken eski parçayı sökün, çapını ve diş tipini karşılaştırın. Örtü ise botu kullanmadığınız her gün çalışan tek aksesuardır."
   },
   "aluminyum": {
    "kisa": "Dalgada sert duran, motorla rahat yol alan botlar. Sık kullanan ve ağırlıkta ölçülü kalmak isteyenler için.",

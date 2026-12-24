@@ -100,4 +100,18 @@ test('kategori içeriği, açıklama blokları ve özellik rozetleri: eksik / bo
   const { specBadges, specLine } = await import('../lib/spec-badges.js');
   assert.deepEqual(specBadges({ Marka: ['X'], Renk: ['Mavi'], 'Güç': ['6 Hp'], 'Maksimum güç': ['4,4 kW'] }).map((x) => x.k), ['Güç', 'Renk']);
   assert.equal(specLine({ Marka: ['X'] }), '');
+  const { cardNote } = await import('../lib/spec-badges.js');
+  assert.equal(cardNote({ Boy: ['2,90 m'], 'Kişi': ['4'], 'Ağırlık': ['39 kg'] }).replace(/\u00a0/g, ' '), '2,90 m, 39 kg, 4 kişi');
+  assert.equal(cardNote({ 'Sonar Coverage': ['20° & 60° @ -10 db'], 'Çekilen Akım': ['850 mA'], 'En B cm': ['160'], 'Açık ebat': ['60cmx48cmx79cm h'] }), '', 'ölçü dizisi, açı ve akım yazılmaz');
+});
+
+test('karşılaştırma adayı: aynı alt kategori, aynı tür, yakın fiyat', async () => {
+  const { compareScore, kindOf } = await import('../lib/compare-rules.js');
+  const p = (name, price, subgroup = 's', attrs = {}, brand = '') => ({ name, price, subgroup, attrs, brand });
+  assert.equal(kindOf('ePropulsion Spirit 2 Uzun Şaft Elektrikli Dıştan Takma Motor 2 kW', 'ePropulsion'), kindOf('Tohatsu ALARIS 6.0 6 kW Elektrikli Dıştan Takma Deniz Motoru (9,9 Hp Muadili), Kısa', 'Tohatsu'));
+  assert.equal(compareScore(p('Highfield Ultralite 290 cm Alüminyum Taban Şişme Bot', 175995), p('Oceansouth Profesyonel Alüminyum T-Top', 68314)), null, 'bot ile T-Top karşılaştırılmaz');
+  assert.equal(compareScore(p('Osculati Can yeleği. EN ISO 12402-3. 150N.', 1581), p('Osculati Otomatik şişme can yeleği için tekrar kullanım kiti', 2247)), null, 'yelek ile yenileme kiti karşılaştırılmaz');
+  assert.ok(compareScore(p('Osculati Can yeleği. EN ISO 12402-3. 150N.', 1581), p('Osculati Can yeleği. EN ISO 12402-4. 100N.', 1041)) !== null);
+  assert.equal(compareScore(p('X Bot', 1000), p('Y Bot', 1100, 'baska')), null, 'başka alt kategori');
+  assert.equal(compareScore(p('X Şişme Bot', 1000), p('Y Şişme Bot', 9000)), null, 'fiyat bandı');
 });

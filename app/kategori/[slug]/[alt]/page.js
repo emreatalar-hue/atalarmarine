@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import CategoryView from '@/components/CategoryView.js';
 import { headers } from 'next/headers';
-import { categoryPage, groupThumbs, subgroupName } from '@/lib/catalog.js';
+import { categoryPage, groupThumbs, hasStock, subgroupName } from '@/lib/catalog.js';
 import { categoryContent } from '@/lib/category-content.js';
 import { categoryDescription, categoryCrumbLd } from '@/lib/seo.js';
 import groups from '@/lib/sync/groups.js';
@@ -29,6 +29,7 @@ export async function generateMetadata({ params, searchParams }) {
     title: `${name} fiyatları, ${group}${suffix}`,
     description: categoryDescription(own, `${group}, ${name}: KDV dahil güncel fiyatlar ve stok bilgisi.${page > 1 ? ` Sayfa ${page}.` : ''}`),
     alternates: { canonical: pageHref(`/kategori/${slug}/${alt}`, page) },
+    ...((await hasStock(slug, alt).catch(() => true)) ? {} : { robots: { index: false, follow: true } }),
   };
 }
 

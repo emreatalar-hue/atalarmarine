@@ -191,7 +191,7 @@
   },
   "dus-ve-dus-yuvasi": {
    "kisa": "Kıç platform için gömme kutulu duşlar, mikserli modeller ve başlıklar. Tuzdan kamaraya girmeden kurtulmak için.",
-   "giris": "Yalnız ayak yıkanacaksa tek soğuk su çıkışlı küçük yuva yeter; boiler varsa sıcak-soğuk mikserli model yazın dışında da kullanılır. Kesimden önce arkadaki derinliği ve hortumun toplanacağı boşluğu ölçün, hortum hareketli bir parçaya takılmamalı. Düğmeli başlık suyu yalnız basınca verir ve depoyu korur. Kapağı kendiliğinden kapanan yuva ayağa takılmaz. Dondurucu mevsimde su çıkışını boşaltacak vana ekleyin. Metal örgülü hortum şıktır, tuzda zamanla lekelenir; plastik örgülü olan esnek ve ucuz kalır. Başlık ile hortum dişinin aynı ölçüde olduğunu kontrol edin."
+   "giris": "Yalnız ayak yıkanacaksa tek soğuk su çıkışlı küçük yuva yeter; boiler varsa sıcak-soğuk mikserli model yazın dışında da kullanılır. Kesimden önce arkadaki derinliği ve hortumun toplanacağı boşluğu ölçün, hortum hareketli bir parçaya takılmamalı. Düğmeli başlık suyu yalnız basınca verir ve depoyu korur. Kapağı kendiliğinden kapanan yuva ayağa takılmaz. Dondurucu mevsimde su çıkışını boşaltacak vana ekleyin. Metal örgülü hortum şıktır, tuzda zamanla lekelenir; plastik örgülü olan esnek ve ucuz kalır. Başlık ile hortum dişini ölçerek karşılaştırın."
   },
   "filtre": {
    "kisa": "İçme hattına takılan, tat ve kokuyu azaltan karbonlu filtreler. Mutfak musluğunda ya da ana hatta kullanılır.",
@@ -215,11 +215,11 @@
   },
   "impeller": {
    "kisa": "Kauçuk çark değiştirmeyi kolaylaştıran çektirme aletleri ve impeller ürünleri. Motor soğutma pompası bakımında gerekir.",
-   "giris": "Dar motor bölmesinde çarkı penseyle çıkarmak kanat koparır ve pompa gövdesini çizer; çektirme düz çeker, pompayı yerinden sökmeyi gereksiz kılabilir. Aletin hangi impeller çapı ve mil tipine uyduğunu üreticinin listesinden kontrol edin. Yeni çark alırken eski parçanın numarası, kanat sayısı ve genişliği ölçüden daha güvenilirdir. Kopan kanat parçalarını eşanjöre gidene dek arayın, orada kalan küçük kauçuk motoru hararete sokar. Montajda gliserin bazlı ya da üreticinin verdiği yağlayıcıyı kullanın, petrol yağı kauçuğu şişirir. Teknede her zaman bir yedek çark ve kapak contası olsun."
+   "giris": "Dar motor bölmesinde çarkı penseyle çıkarmak kanat koparır ve pompa gövdesini çizer; çektirme düz çeker, pompayı yerinden sökmeyi gereksiz kılabilir. Aletin hangi impeller çapı ve mil tipine uyduğunu üreticinin listesinden okuyun. Yeni çark alırken eski parçanın numarası, kanat sayısı ve genişliği ölçüden daha güvenilirdir. Kopan kanat parçalarını eşanjöre gidene dek arayın, orada kalan küçük kauçuk motoru hararete sokar. Montajda gliserin bazlı ya da üreticinin verdiği yağlayıcıyı kullanın, petrol yağı kauçuğu şişirir. Teknede her zaman bir yedek çark ve kapak contası olsun."
   },
   "kelepce": {
    "kisa": "Tamamı AISI 316 paslanmaz hortum kelepçeleri. Hortum bağlantılarını sızdırmadan ve paslanmadan tutar.",
-   "giris": "Kelepçeyi hortumun iç çapına göre değil, rakora takıldıktan sonraki dış çapına göre alın ve ayar aralığının ortasında kalan ölçüyü seçin. Bant kenarı kıvrılmış olan hortumu kesmez. Vida ile gövdenin de 316 olduğunu kontrol edin, mıknatıslanan ucuz vida en erken kopan yerdir. Su altındaki hatlarda, rakor boyu izin veriyorsa iki kelepçeyi vidaları karşılıklı gelecek biçimde takın. Fazla sıkmak kauçuğu keser; dışarı taşan hortum bunun işaretidir. Sezon başında lokma anahtarla yoklayın ve pas izi bırakan her kelepçeyi değiştirin. Artan sivri uca koruyucu kılıf geçirin."
+   "giris": "Kelepçeyi hortumun iç çapına göre değil, rakora takıldıktan sonraki dış çapına göre alın ve ayar aralığının ortasında kalan ölçüyü seçin. Bant kenarı kıvrılmış olan hortumu kesmez. Vida ile gövdenin de 316 olduğunu ürün bilgisinden doğrulayın, mıknatıslanan ucuz vida en erken kopan yerdir. Su altındaki hatlarda, rakor boyu izin veriyorsa iki kelepçeyi vidaları karşılıklı gelecek biçimde takın. Fazla sıkmak kauçuğu keser; dışarı taşan hortum bunun işaretidir. Sezon başında lokma anahtarla yoklayın ve pas izi bırakan her kelepçeyi değiştirin. Artan sivri uca koruyucu kılıf geçirin."
   },
   "musluk": {
    "kisa": "Tek su ve mikserli armatürler, katlanır çıkışlar ve güverte yıkama bağlantıları. Dar tezgâha uygun ölçüler.",
@@ -243,7 +243,7 @@
   },
   "samandira": {
    "kisa": "Tatlı su ve yakıt tankı için paslanmaz ya da ultrasonik seviye algılayıcıları. Göstergenin gözüdür.",
-   "giris": "Paslanmaz tüp içinde yüzen tip kolay takılır ve dalgada okuma daha durgundur; boyu tank derinliğinden biraz kısa olmalıdır. Kollu model farklı derinliklere ayarlanabilir, dar tankta ise duvara takılabilir. Ultrasonik algılayıcı deliksiz ya da küçük delikle üstten ölçer, cihaz üreticisinin istediği boş mesafeyi bırakın. Flanş vida sayısını kontrol edin, beş delikli SAE düzeni yaygındır ve delikler yalnız tek konumda oturur. Direnç aralığını gösterge ile eşleştirmeden sipariş vermeyin. Su ile yakıt için aynı ürün önerilmiş olsa bile, yakıtta kullanılmış olanı içme deposuna taşımayın."
+   "giris": "Paslanmaz tüp içinde yüzen tip kolay takılır ve dalgada okuma daha durgundur; boyu tank derinliğinden biraz kısa olmalıdır. Kollu model farklı derinliklere ayarlanabilir, dar tankta ise duvara takılabilir. Ultrasonik algılayıcı deliksiz ya da küçük delikle üstten ölçer, cihaz üreticisinin istediği boş mesafeyi bırakın. Flanş vidalarını sayın, beş delikli SAE düzeni yaygındır ve delikler yalnız tek konumda oturur. Direnç aralığını gösterge ile eşleştirmeden sipariş vermeyin. Su ile yakıt için aynı ürün önerilmiş olsa bile, yakıtta kullanılmış olanı içme deposuna taşımayın."
   },
   "vana": {
    "kisa": "Küresel, üç yollu ve plastik vanalar. Tankları ayırır, bakımda suyu keser, akışı yönlendirir.",

@@ -1,10 +1,10 @@
 {
  "h1": "Tekne Boya ve Bakım Ürünleri",
- "title": "Tekne Boya ve Bakım: Zehirli Boya, Vernik, Pasta",
- "description": "Sert ve aşınan zehirli boya, vernik, mastik, pasta ve cila arasındaki farklar; yüzeye göre seçim, uygulama sırası ve sık yapılan hatalar.",
+ "title": "Tekne Boya ve Bakım: Vernik, Cila, Temizlik, Onarım",
+ "description": "Vernik, cila, temizlik ve onarım ürünleri ile pervane kaplaması: yüzeye göre seçim, uygulama sırası ve zehirli boya tipleri üzerine bilgi.",
  "giris": [
   "Karaya alınan teknede iş listesi hep aynı yerden açılır: karinada yosun, bordada matlaşmış jelkot, ahşapta kalkan vernik, bir iki noktada da sızdıran mastik. Bunların her biri ayrı kimya ister; yanlış sırayla ya da yanlış ürünle yapılan iş birkaç ay içinde yeniden önünüze gelir.",
-  "Bu bölümde temizlik, onarım, parlatma, yalıtım ve koruma ürünleri birlikte durur. Aşağıdaki tablolar yüzeyinizi ve tekneyi kullanma biçiminizi esas alarak seçim yapmanız için hazırlandı.",
+  "Bu bölümde temizlik, onarım, parlatma ve koruma ürünleri birlikte durur. Aşağıdaki tablolar yüzeyinizi ve tekneyi kullanma biçiminizi esas alarak seçim yapmanız için hazırlandı.",
   "Kural basit: önce yüzeyin ne olduğunu bilin (jelkot, boyalı, ahşap, alüminyum, akrilik), sonra ürünün teknik föyünde o yüzeyin adını arayın. Föyde yazmıyorsa küçük bir köşede denemeden devam etmeyin."
  ],
  "karsilastirma": [
@@ -43,7 +43,7 @@
      "Yüzey hazırlığı kusursuz değilse soyulur"
     ]
    ],
-   "not": "Alüminyum gövde ve kuyrukta bakır oksit içeren boya doğrudan kullanılmaz; galvanik korozyona yol açabilir. Alüminyuma uygun olduğu föyünde yazan ürünü seçin."
+   "not": "Alüminyum gövde ve kuyrukta bakır oksit içeren boya doğrudan kullanılmaz; galvanik korozyona yol açabilir. Alüminyuma uygun olduğu föyünde yazan ürünü seçin. Tablo bilgi içindir; mağazamızda şu an pervane ve su altı lambası kaplamaları bulunur."
   },
   {
    "baslik": "Mastik ve yapıştırıcı seçimi",
@@ -165,7 +165,7 @@
    ]
   },
   {
-   "baslik": "En çok pahalıya patlayan hatalar",
+   "baslik": "Boya ve cilada pahalıya patlayan hatalar",
    "paragraflar": [
     "Aşağıdakiler çekek yerinde her bahar yeniden görülür."
    ],
@@ -206,12 +206,12 @@
  ],
  "altlar": {
   "bakim-ve-onarim-urunleri": {
-   "kisa": "Jelkot, macun, renk canlandırıcı ve koruyucu kaplama gibi hasarı gideren ya da yüzeyi yenileyen ürünler. Kendi teknesine bakan herkes için temel raf.",
+   "kisa": "Epoksi ve polyester macun, tik koruyucu ve pasta makinesi adaptörü.",
    "giris": "Önce hasarı sınıflandırın. Renk solması canlandırıcı ve pasta işidir; yüzeysel çentik jelkotla dolar; metalde ya da derin boşlukta epoksi macun gerekir. Alüminyum ile paslanmaz bir arada çalışıyorsa araya yalıtım bileşiği sürmek, sonradan pul pul kabaran boyayla uğraşmaktan ucuzdur. Koruyucu polimer kaplama ise onarım değil son kattır; altındaki kusuru gizlemez, olduğu gibi kilitler. Karar verirken ürünün hangi yüzeye uygun olduğuna, kürlenme sıcaklığına ve üstüne boya tutup tutmadığına bakın."
   },
   "bantlar-ve-maskeleme-sistemleri": {
-   "kisa": "Düzgün boya çizgisi için maskeleme bandı, acil hortum ve kablo onarımı için silikon bant. İkisi birbirinin yerine geçmez.",
-   "giris": "Maskeleme bandında aranan şey yapışma gücü değil, temiz ayrılmadır. Dış mekâna uygun bant güneşte kuruyup iz bırakmaz; kâğıt esaslı ucuz bant ise jelkotta tek tek kazınır. Bandı boya tam sertleşmeden, geriye doğru dar açıyla çekin. Kendine kaynayan silikon bant bambaşka bir iştir: yapışkanı yoktur, gerilerek sarıldığında kendi üstüne tutunur, hortum sızıntısında ya da kablo ucunda zaman kazandırır. Geçici çözüm saymak ve limana dönünce parçayı yenilemek doğrusudur."
+   "kisa": "Düzgün boya çizgisi için maskeleme bandı.",
+   "giris": "Maskeleme bandında aranan şey yapışma gücü değil, temiz ayrılmadır. Dış mekâna uygun bant güneşte kuruyup iz bırakmaz; kâğıt esaslı ucuz bant ise jelkotta tek tek kazınır. Bandı boya tam sertleşmeden, geriye doğru dar açıyla çekin. Yapıştırmadan önce yüzeyi tozdan ve cila kalıntısından arındırın, yoksa boya bandın altına yürür. Kenarı tırnakla değil, yumuşak bir spatulayla bastırmak çizgiyi keskinleştirir. Kavisli bordada bandı kısa parçalar hâlinde, birbirinin üstüne bindirerek ilerletin."
   },
   "epoksi-fiber-tamir-kiti": {
    "kisa": "Reçine, sertleştirici ve cam elyafı bir arada sunan takımlar. Küçük delik, çatlak ve kopuk için iskelede yapılabilecek onarımlara uygundur.",
@@ -234,7 +234,7 @@
    "giris": "Kabın büyüklüğünü teknenin boyuna göre değil, kapalı hacim sayısına göre düşünün. Baş kamara, tuvalet ve dolaplar birbirinden ayrıysa birkaç küçük kap, ortadaki tek büyük kaptan daha çok işe yarar. Askılı modeller gardıropta, kubbeli kaplar masa üstünde kullanışlıdır. Kristaller çektikçe suya dönüşür; dolan kabı boşaltmaya kimse gelmeyecekse taşma riski olmayan sızdırmaz model seçin. Havalandırma tamamen açıkken nem alıcı dış havayla savaşır; giderek boşa çalışır. Sürekli elektrik varsa elektrikli cihaz daha çok su toplar."
   },
   "pastalar-parlaticilar-ve-cilalar": {
-   "kisa": "Jelkot, boya, metal, cam ve plastik için ayrı ayrı hazırlanmış aşındırıcı ve koruyucular. Matlaşmış bordaya parlaklığını geri verir.",
+   "kisa": "Seramik katkılı koruyucu cila.",
    "giris": "Etikette iki bilgi arayın: ne kadar aşındırıyor ve hangi yüzey için? En ince üründen başlayıp sonuç alamadıkça kalına geçmek, jelkotu korumanın yoludur. Metal parlatıcı paslanmazda çay lekesini alır; cam cilası suyun akmasını kolaylaştırır; akrilik hatch için yalnız plastik ürünleri kullanın. Seramik katkılı koruyucular klasik mumdan daha uzun ömürlü olabilir, fakat yüzey hazırlığında hata affetmez. Makineyle çalışıyorsanız düşük devirde ve pedi sürekli gezdirerek ilerleyin; köşede duran ped jelkotu yakar."
   },
   "sabun-sampuan": {
@@ -258,15 +258,15 @@
    "giris": "Parlak vernik dışarıda genellikle daha iyi korur; saten olanı iç mekânda göz yormaz, istenirse parlak katların üstüne son kat olarak sürülür. İlk katı ürüne uygun tinerle inceltmek ahşaba işlemesini sağlar, sonraki katlar giderek koyulaşır. Hızlı kat atılan ürünler zımpara aralığını azaltır, zamanı kısıtlı olan için iyidir. Yağlı ahşap olan tiki sürmeden önce solventle silin. Güneşli ve rüzgârlı öğle saatinden, çiy düşen akşamdan kaçının; tozsuz ve ılık bir sabah, pahalı fırçadan daha çok iş görür."
   },
   "yag": {
-   "kisa": "Motor yağı, kuyruk (şanzıman) yağı, marin gres ve teflonlu yağlayıcı. Dıştan takma ve içten motor bakımının sarf malzemeleri.",
-   "giris": "Burada marka değil motorun el kitabı konuşur: viskozite ve onay sınıfı orada yazar. Dört zamanlı deniz motoru yağı, otomobil yağından farklı olarak nemli ve yüksek devirli çalışmaya göre katkılanır. Kuyruk yağı bambaşka bir üründür; 80W90 gibi değerler motor karterine değil dişli kutusuna aittir. Boşalttığınız kuyruk yağı sütlü görünüyorsa keçeden su giriyor demektir, yalnız yağ değiştirmek sorunu çözmez. Suya dayanıklı gres mafsal, şaft kaması ve römork göbeğine; teflonlu ince yağ menteşe ve makaraya yakışır."
+   "kisa": "Kuyruk (şanzıman) yağı, teflonlu yağlayıcı ve hidrolik yağı. Motor yağları Motor Aksamı kategorisindedir.",
+   "giris": "Bu rafta motorun karterine değil, çevresindeki hareketli parçalara giden yağlar durur. Kuyruk yağında ölçü motorun el kitabıdır: 80W90 gibi değerler dişli kutusuna aittir, istenen sınıf orada yazar. Boşalttığınız kuyruk yağı sütlü görünüyorsa keçeden su giriyor demektir, yalnız yağ değiştirmek sorunu çözmez. Hidrolik yağı dümen gibi kapalı devreler içindir; farklı tipleri karıştırmadan, sistem üreticisinin istediği yağla tamamlayın. Teflonlu yağlayıcı ince bir film bırakır ve menteşe, makara, kilit gibi yerlere yakışır."
   },
   "yapistiricilar-ve-sizdirmazlik-saglayicilar": {
    "kisa": "Mastik, epoksi macun, yalıtım bileşiği ve kendine kaynayan bant. Suyu dışarıda, parçayı yerinde tutar.",
    "giris": "Kendinize iki soru sorun: bu parçayı bir daha sökecek miyim ve bağlantı su altında mı? Sökülecek güverte donanımına esnek, orta tutuculukta ürün; kalıcı birleşime poliüretan uygundur. Plastik ve akrilik yüzeyde ürün uyumunu özellikle doğrulayın. Epoksi macun boşluk doldurur ve taşır, ama esnemez; titreşen yerde çatlar. Farklı metalleri birleştirirken mastik yerine yalıtım bileşiği kullanın. Uygulamada yüzeyi temizleyip kenarları bantlayın, vidayı önce hafif sıkın, mastik conta kıvamına gelince son turu verin; hepsini baştan sıkarsanız araya ürün kalmaz."
   },
   "zehirli-boya": {
-   "kisa": "Yosun ve kabuklunun tutunmasını önleyen kaplamalar; pervane, kuyruk ve su altı lambasına özel ürünler dahil.",
+   "kisa": "Pervane ve su altı lambası için yosun ve kabuklunun tutunmasını zorlaştıran kaplamalar.",
    "giris": "Önce kaplanacak malzemeyi yazın: fiber karina, bronz pervane, alüminyum kuyruk ve lamba camı aynı ürünü kabul etmez. Alüminyum kuyrukta bakır oksitli boya kullanılmaz; bu iş için üretilmiş şeffaf ya da alüminyuma uygun sprey aranır. Pervane kaplamasında metal parlayana kadar temizlenir, astar ve son kat verilen süre içinde art arda sürülür. Su altı lambasında ışığı kesmeyen saydam ürün gerekir. Karina boyasında ise hız, oturma ve karada kalma süresi sert ile aşınan tip arasındaki kararı verdirir."
   },
   "zimparalar": {

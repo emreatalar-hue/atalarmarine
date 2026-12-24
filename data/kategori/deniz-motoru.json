@@ -4,7 +4,7 @@
  "description": "Dıştan takma deniz motorlarını güç, ağırlık, şaft boyu ve bakım ihtiyacıyla karşılaştırın. Teknenize uyan benzinli ya da elektrikli motoru bulun.",
  "giris": [
   "Aynı tekneye takılan iki motordan biri keyif, öteki dert olabilir. Fark çoğu zaman markada değil; ayna yüksekliğine uymayan şaftta, teknenin taşıyamadığı ağırlıkta ya da hiç kullanılmayacak beygirdedir.",
-  "Burada botla demir yerinden kıyıya çıkanın 2-3 beygirlik motoru da var, konsollu teknenin yüzlerce beygirlik motoru da. Yanlarında sessiz seyir isteyenler için elektrikli motorlar, balığın üstünde kıpırdamadan durmak isteyenler için trolling motorlar yer alıyor.",
+  "Burada botla demir yerinden kıyıya çıkanın 2-3 beygirlik motoru da var, konsollu tekneyi kaymaya kaldıran yüksek güçlü motor da. Yanlarında sessiz seyir isteyenler için elektrikli motorlar, balığın üstünde kıpırdamadan durmak isteyenler için trolling motorlar yer alıyor.",
   "Honda, Yamaha, Tohatsu, Parsun ve Suzuki dıştan takma motorlarda fiyat, teklif üzerinden verilir. Ürün sayfasından teklif isterken teknenizin boyunu, ayna yüksekliğini ve uygunluk plakasındaki azami gücü yazarsanız doğru modele daha çabuk varırız."
  ],
  "karsilastirma": [
@@ -137,7 +137,7 @@
    "giris": "Bataryası motorun üstünde gelen modeller parça parça taşınır, bot sahibi için en pratik düzen budur. Harici bataryayla çalışan modellerde kapasiteyi siz belirlersiniz ama kablo, sigorta ve sabitleme işi doğar. Güç sınıfını seçerken botun boyunu ve en sık yaptığınız mesafeyi düşünün: kıyıya gidip gelmek için küçük bir motor bol bol yeter, rüzgâra karşı uzun yol için kapasite güçten daha değerlidir. Bazı modeller yelken altında pervaneden bataryayı doldurabilir. Şaft boyunu benzinli motor ölçüsüyle karıştırmayın, üreticinin ayna yüksekliği tablosuna bakın."
   },
   "benzinli": {
-   "kisa": "2 beygirden yüzlerce beygire kadar benzinli dıştan takma motorlar ve dizel seçenekler. Hız, yük ve menzil isteyenler için.",
+   "kisa": "Servis botundan konsollu tekneye kadar benzinli dıştan takma motorlar ve dizel seçenekler. Hız, yük ve menzil isteyenler için.",
    "giris": "Yakıtını her limanda bulabildiğiniz, yükle ve mesafeyle başa çıkan motorlar bu grupta. Elle taşınacaksa 6 beygire kadar olan ipli ve yekeli modellere bakın. 8-20 beygir arası, yüklü botu ve balıkçı kayığını rahat yürütür ama ağırlığı nedeniyle söküp takmak iki kişi ister. Daha yukarısı sabit montaj, akü, harici depo ve çoğunlukla direksiyon sistemi demektir. İki model arasında kaldığınızda aynı bloktan üretilen farklı güçlerin ağırlığını karşılaştırın, ağırlık aynıysa üst güç tekneyi daha düşük devirde yürütür. Üst sınır her zaman teknenin plakasıdır."
   }
  }

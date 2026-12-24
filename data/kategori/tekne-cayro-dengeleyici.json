@@ -4,7 +4,7 @@
  "description": "Cayro dengeleyici yalpayı nasıl azaltır? Finli sistemlerle farkı, soğutma, yer, enerji ve hazırlık süresi karşılaştırmasıyla seçim rehberi.",
  "giris": [
   "Demirde, yan gelen ölü dalgada bardakların kayması yelkenliden çok motoryatın derdidir. Cayro dengeleyici, içinde yüksek devirde dönen ağır bir volanın direncini kullanarak bu yalpayı azaltır ve teknenin yol almasına ihtiyaç duymaz.",
-  "Quick MC² X serisi dengeleyiciler ile dokunmatik kontrol paneli bu kategoride yer alır. Dengeleyiciler teknenin ağırlığına ve makine dairesine göre seçildiği için fiyat teklif üzerinden verilir. Sayfanın amacı, teklif istemeden önce hangi soruları soracağınızı netleştirmek."
+  "Quick MC² X serisi dengeleyiciler ile dokunmatik kontrol paneli bu kategoride yer alır. Dengeleyici teknenin ağırlığına ve makine dairesine göre seçilir. Sayfanın amacı, sipariş vermeden önce hangi soruları soracağınızı netleştirmek."
  ],
  "karsilastirma": [
   {
@@ -36,14 +36,14 @@
   {
    "baslik": "Nasıl çalışır?",
    "paragraflar": [
-    "Bisiklet tekerleğini hızla döndürüp eksenini eğmeye çalışırsanız elinizde bir direnç hissedersiniz. Cayro dengeleyicide aynı ilke büyütülmüştür. Tekne yalpaya başladığında volan kendi çerçevesi içinde öne arkaya yatar ve yalpaya ters bir moment üretir.",
+    "Bisiklet tekerleğini hızla döndürüp eksenini eğmeye çalışırsanız elinizde bir direnç hissedersiniz. Cayro dengeleyicide aynı ilke büyütülmüştür. Tekne yalpaya başladığında volanın ekseni kendi çerçevesi içinde yön değiştirir ve yalpaya ters bir moment üretir.",
     "Baş kıç vurmayı düzeltmez, teknenin manevrasını da değiştirmez. Görevi yalnız sancak iskele sallantısıdır."
    ]
   },
   {
    "baslik": "Hazırlık süresi günlük kullanımı belirler",
    "paragraflar": [
-    "Volanın çalışma devrine çıkması zaman alır. Quick kılavuzunda dengelemeye hazır olma süresi yaklaşık yarım saat olarak verilir, kapatıldıktan sonra volanın tamamen durması bir saati bulabilir.",
+    "Volanın çalışma devrine çıkması da kapatıldıktan sonra tamamen durması da zaman alır. İki süre de modele göre değişir; değerleri cihazın kılavuzundan okuyup gününüzü buna göre planlayın.",
     "Koya varmadan önce çalıştırmak en iyi alışkanlıktır. Seyirde ve demirde sürekli elektrik gerektiğinden jeneratör ya da akü kapasitesi baştan hesaba katılmalıdır."
    ]
   },
@@ -70,7 +70,7 @@
   {
    "baslik": "Bakım ve güvenlik",
    "paragraflar": [
-    "Quick, periyodik bakımın yetkili serviste, 1.000 saatte bir ya da yılda bir yapılmasını ister. Dışını nemli bezle silmek ve hava çıkışlarını açık tutmak size düşen iştir.",
+    "Periyodik bakım yetkili servisin işidir, aralığı cihazın kılavuzunda yazar. Dışını nemli bezle silmek ve hava çıkışlarını açık tutmak size düşen iştir.",
     "Kapak volan durmadan açılmaz. Cihaz çalışırken enerjisini ana şalterden kesmek, kontrol sisteminin de kapanması demektir, kapatmayı her zaman panelden yapın."
    ]
   }
@@ -80,7 +80,7 @@
   {"s": "Motor kapalıyken çalışır mı?", "c": "Elektrik olduğu sürece çalışır. Demirde bu elektriği jeneratör ya da yeterli akü grubu sağlar."},
   {"s": "Sonradan takılabilir mi?", "c": "Uygun hacim ve sağlam yapı varsa evet. Finli sisteme göre gövde altında delik açılmaması artısıdır, buna karşılık içeride yer ve taşıyıcı yatak gerekir."},
   {"s": "Kabinde ses yapar mı?", "c": "Dönen bir kütle olduğu için hafif bir uğultusu vardır. Ses, montaj yatağının sertliğine ve bölmenin yalıtımına göre değişir."},
-  {"s": "Teklif için hangi bilgiler gerekir?", "c": "Tekne marka ve modeli, boy, en, yüklü ağırlık, elektrik sistemi ve düşünülen montaj yerinin ölçüleri. Makine dairesinden birkaç fotoğraf süreci hızlandırır."}
+  {"s": "Doğru modeli seçmek için hangi bilgiler gerekir?", "c": "Tekne marka ve modeli, boy, en, yüklü ağırlık, elektrik sistemi ve düşünülen montaj yerinin ölçüleri. Makine dairesinden birkaç fotoğraf süreci hızlandırır."}
  ],
  "altlar": {}
 }

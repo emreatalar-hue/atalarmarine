@@ -162,9 +162,9 @@
    ]
   },
   {
-   "baslik": "En sık yapılan hatalar",
+   "baslik": "Marin tuvaleti ve hattı yoran alışkanlıklar",
    "paragraflar": [
-    "Tıkanan tuvaleti sökmek zorunda kalanların çoğu bunlardan birini söyler."
+    "Tıkanmaya en çok bunlar yol açar."
    ],
    "liste": [
     "Islak mendil, tampon ya da pamuklu çubuk atmak",
@@ -212,7 +212,7 @@
   },
   "guverte-cikis-agzi": {
    "kisa": "Kıyı tesisinin vakum hortumunu bağladığı, kapaklı güverte ağzı. Depoyu denize değil karaya boşaltmanın kapısı.",
-   "giris": "Ağzın üzerinde pis su olduğunu belirten yazı bulunmalı ve su dolum ağzından uzağa, mümkünse karşı bordaya takılmalıdır; bir karışıklık bütün içme suyunu kirletir. Yaygın hortum ölçüsü 38 mm ise de deponuzun emme borusunu ölçün. Paslanmaz gövde anahtarla açılıp kapanmaya iyi dayanır, plastik hafif ve ucuzdur. Kare flanş bazı modern tekne serilerinde diğer kapaklarla görünüm birliği sağlar. Kapağın contası koku kaçağının ilk şüphelisidir. Emdirmeden önce tank havalandırmasının açık olduğunu kontrol edin, güçlü vakum tıkalı tankı içe çökertebilir."
+   "giris": "Ağzın üzerinde pis su olduğunu belirten yazı bulunmalı ve su dolum ağzından uzağa, mümkünse karşı bordaya takılmalıdır; bir karışıklık bütün içme suyunu kirletir. Yaygın hortum ölçüsü 38 mm ise de deponuzun emme borusunu ölçün. Paslanmaz gövde anahtarla açılıp kapanmaya iyi dayanır, plastik hafif ve ucuzdur. Kare flanş bazı modern tekne serilerinde diğer kapaklarla görünüm birliği sağlar. Kapağın contası koku kaçağının ilk şüphelisidir. Emdirmeden önce tank havalandırmasının açık olduğunu görün, güçlü vakum tıkalı tankı içe çökertebilir."
   },
   "hortum": {
    "kisa": "Koku geçirmeyen pis su hortumu, konnektör ve geri dönüşsüz valfler. Kokusuz bir teknenin asıl yatırımı.",
@@ -220,7 +220,7 @@
   },
   "koku-filtresi": {
    "kisa": "Tank havalandırma hattına bağlanan karbonlu filtreler ve yedekleri. Güvertedeki kokuyu tutar.",
-   "giris": "Filtre kokuyu tutar, kaynağını çözmez. Kamarada koku varsa önce hortum ve contaya, güvertede ya da kokpitte varsa filtreye bakın. Çapı havalandırma hortumuyla aynı olmalı; daraltan filtre tankın nefesini keser, emdirme sırasında da sorun çıkarır. Karbon ıslanırsa görevini yapamaz, bu yüzden tanktan yüksek ve taşma suyunun ulaşmayacağı bir noktaya takın. Değiştirilebilen elemanlı gövde uzun vadede ekonomiktir, yedeğinin bulunur olduğunu baştan kontrol edin. Üreticinin verdiği değişim süresini takvime yazın; koku başladıktan sonra değiştirmek hep bir gezi geç kalır."
+   "giris": "Filtre kokuyu tutar, kaynağını çözmez. Kamarada koku varsa önce hortum ve contaya, güvertede ya da kokpitte varsa filtreye bakın. Çapı havalandırma hortumuyla aynı olmalı; daraltan filtre tankın nefesini keser, emdirme sırasında da sorun çıkarır. Karbon ıslanırsa görevini yapamaz, bu yüzden tanktan yüksek ve taşma suyunun ulaşmayacağı bir noktaya takın. Değiştirilebilen elemanlı gövde uzun vadede ekonomiktir, yedeğinin bulunur olduğunu baştan sorun. Üreticinin verdiği değişim süresini takvime yazın; koku başladıktan sonra değiştirmek hep bir gezi geç kalır."
   },
   "pompa": {
    "kisa": "Macerator, diyafram ve manuel boşaltma pompaları. Depoyu ya da duş suyunu istenen yere taşır.",
@@ -228,7 +228,7 @@
   },
   "samandira": {
    "kisa": "Tank içindeki seviyeyi ölçen klasik kollu ve ultrasonik algılayıcılar. Göstergeyi besleyen parça.",
-   "giris": "Kollu şamandıra ucuzdur, pis suda ise atık ve kâğıt mafsalını tutabilir. Çubuk içinde kayan tip dar tanka girer, düzenli temizlik ister. Ultrasonik algılayıcı tankın tepesinden ölçtüğü için sıvıya değmez; montaj yeri düz, altı engelsiz ve havalandırma çıkışından uzak olmalıdır. Sipariş vermeden önce tank derinliğini ve üst yüzeydeki flanş deliği düzenini ölçün. Direnç aralığının göstergenizle uyuştuğunu kontrol edin. Pis su için onaylı malzemesi olmayan yakıt şamandırasını bu tanka takmayın. Söktüğünüzde contasını yeniden kullanmak yerine yenileyin, kokunun ince bir yolu orasıdır."
+   "giris": "Kollu şamandıra ucuzdur, pis suda ise atık ve kâğıt mafsalını tutabilir. Çubuk içinde kayan tip dar tanka girer, düzenli temizlik ister. Ultrasonik algılayıcı tankın tepesinden ölçtüğü için sıvıya değmez; montaj yeri düz, altı engelsiz ve havalandırma çıkışından uzak olmalıdır. Sipariş vermeden önce tank derinliğini ve üst yüzeydeki flanş deliği düzenini ölçün. Direnç aralığını göstergenizin etiketiyle karşılaştırın. Pis su için onaylı malzemesi olmayan yakıt şamandırasını bu tanka takmayın. Söktüğünüzde contasını yeniden kullanmak yerine yenileyin, kokunun ince bir yolu orasıdır."
   },
   "esnek-tank": {
    "kisa": "Biçimsiz dolap ve dar boşluğa uyan torba tanklar ile konnektörleri. Sabit deponun sığmadığı tekneye pratik çözüm.",

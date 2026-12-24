@@ -144,7 +144,8 @@ test('ölçüm: değişkenler boşsa hiçbir şey yüklenmez, CSP değişmez', a
   }
   const mw = read('middleware.js');
   // Çerçeve yalnız gerekli alanlara açılır: ölçüm ayarı ya da PayTR seçiliyse; aksi hâlde 'none'.
-  assert.match(mw, /const frames = \[\.\.\.g\.frame, \.\.\.\(process\.env\.ODEME_SAGLAYICI === 'paytr' \? \['https:\/\/www\.paytr\.com'\] : \[\]\)\];/);
+  assert.match(mw, /const frames = payFrame \? \['https:'\] : \[\.\.\.g\.frame\];/);
+  assert.match(mw, /ODEME_SAGLAYICI === 'paytr' && pathname\.startsWith\('\/odeme\/kart\/'\)/);
   assert.match(mw, /frames\.length \? `frame-src \$\{frames\.join\(' '\)\}` : "frame-src 'none'"/);
 });
 

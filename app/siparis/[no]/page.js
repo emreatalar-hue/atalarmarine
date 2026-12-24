@@ -104,6 +104,10 @@ export default async function OrderPage({ params, searchParams }) {
       )}
       {k && <p className="pk-note"><strong>Bu sayfayı kaydedin.</strong> Sipariş numaranızı ({o.orderNo}) ve bu sayfanın adresini not alın; sipariş durumunu bu adresten takip edebilirsiniz. Adres siparişinize özeldir, başkasıyla paylaşmayın.</p>}
 
+      {o.overpaid && (
+        <p className="pk-note" role="status"><strong>Bu sipariş için fazladan ödeme aldık.</strong> Sipariş iptal edilmiş ya da ödemesi daha önce alınmıştı; fazla tutarı kartınıza iade edeceğiz. Sorunuz varsa sipariş numaranızla bize yazın.</p>
+      )}
+
       {kart && unpaid && (
         <section className="pk-paystate" aria-labelledby="pk-card-title">
           <h2 id="pk-card-title">Kartla ödeme</h2>

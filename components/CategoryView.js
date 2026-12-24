@@ -30,7 +30,7 @@ function SubCard({ href, name, n, word, text, thumb }) {
 /** Karşılaştırma tablosu: geniş ekranda tablo, dar ekranda her satır bir kart (sütun adı hücrenin yanında yazar). */
 export function StackTable({ head, rows, caption }) {
   return (
-    <table className="am-stack">
+    <div className="am-stack-in"><table className="am-stack">
       {caption && <caption className="pk-sr">{caption}</caption>}
       <thead><tr>{head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
       <tbody>
@@ -38,15 +38,16 @@ export function StackTable({ head, rows, caption }) {
           <tr key={i}>{r.map((c, j) => (j === 0 ? <th key={j} scope="row">{c}</th> : <td key={j} data-l={head[j]}><span>{c || 'Belirtilmemiş'}</span></td>))}</tr>
         ))}
       </tbody>
-    </table>
+    </table></div>
   );
 }
 
 /**
  * Kategori ya da alt kategori sayfası: başlık ve giriş, alt kategori kartları, süzgeç ve ürünler, karşılaştırma tabloları, rehber, sorular.
- * content: lib/category-content.js; image: kategori görseli ya da ''; thumbs: { altSlug: fotoğraf, '': kategorinin fotoğrafı }.
+ * content: lib/category-content.js; image: kategori fotoğrafı (categoryPhoto) ya da null; thumbs: { altSlug: fotoğraf, '': kategorinin fotoğrafı }.
+ * near: kategori boşken önerilen yakın kategoriler [{ href, name }].
  */
-export default function CategoryView({ data, content, image = '', thumbs = {} }) {
+export default function CategoryView({ data, content, image = null, thumbs = {}, near = [] }) {
   const { category, subs, sub, rows, page = 1, pages = 1, filters = null } = data;
   // Fiyat teklifiyle satılan ürünler (lib/quote-only.js) "Satışta" rozetlidir: o kategoride sayılar "satışta" diye yazılır.
   const word = data.hasQuote ? 'satışta' : 'stokta';
@@ -68,7 +69,10 @@ export default function CategoryView({ data, content, image = '', thumbs = {} })
   // En çok ürünü olan alt kategori önce, ekipman ve aksesuar sonda: asıl gruplar ilk bakışta görünür.
   const cards = subs.filter((s) => s.slug !== 'diger').sort((a, b) => Number(isMinorSub(a.slug)) - Number(isMinorSub(b.slug)) || b.n - a.n);
   const card = (s) => <SubCard key={s.slug} href={`${groupUrl}/${s.slug}`} name={s.name} n={s.n} word={word} text={content.altlar[s.slug]?.kisa} thumb={thumbs[s.slug]} />;
-  const photo = sub ? thumbs[sub.slug] : image || thumbs[''];
+  const photo = sub ? thumbs[sub.slug] : image?.src || thumbs[''];
+  // Hiç ürünü olmayan sayfa: liste ve süzgeç yerine yakın gruplara bağlantı.
+  const empty = !(data.total > 0) && !isFiltered(filters);
+  const others = sub ? [...cards.filter((s) => s.slug !== sub.slug).slice(0, 6).map((s) => ({ href: `${groupUrl}/${s.slug}`, name: s.name })), { href: groupUrl, name: `Bütün ${category.name} ürünleri` }] : near;
   const guide = first && !sub;
   const jumps = guide ? [content.karsilastirma.length && ['#karsilastirma', 'Karşılaştırma'], content.bloklar.length && ['#rehber', 'Seçim rehberi'], content.sss.length && ['#sorular', 'Sık sorulanlar']].filter(Boolean) : [];
   return (
@@ -81,7 +85,7 @@ export default function CategoryView({ data, content, image = '', thumbs = {} })
               {sub && <> / <span aria-current="page">{sub.name}</span></>}
             </nav>
             <h1>{sub ? sub.name : content.h1 || category.name}</h1>
-            <p className="am-count"><strong>{nf.format(count)}</strong> ürün {word}{page > 1 ? `, sayfa ${page}` : ''}</p>
+            {!empty && <p className="am-count"><strong>{nf.format(count)}</strong> ürün {word}{page > 1 ? `, sayfa ${page}` : ''}</p>}
             {/* Giriş yalnız 1. sayfada: diğer sayfalar aynı metni tekrar etmez. */}
             {first && intro.length > 0 && <p>{nbspTL(intro[0])}</p>}
             {first && intro.length > 1 && <MoreText>{intro.slice(1).map((t, i) => <p key={i}>{nbspTL(t)}</p>)}</MoreText>}
@@ -90,7 +94,12 @@ export default function CategoryView({ data, content, image = '', thumbs = {} })
           {photo && (
             <div className={`am-cat-img ${!sub && image ? 'is-photo' : ''}`}>
               {!sub && image
-                ? <img src={image} width="800" height="800" alt="" fetchPriority="high" />
+                ? (
+                  <picture>
+                    {image.wide && <source media="(max-width: 760px)" srcSet={image.wide} />}
+                    <img src={image.src} width="800" height="800" alt="" fetchPriority="high" style={{ '--odak': image.pos || undefined, '--odak-dar': image.posWide || undefined }} />
+                  </picture>
+                )
                 : <SafeImg src={photo} alt="" width="600" height="600" widths={[400, 800]} sizes="(max-width: 760px) 40vw, 420px" />}
             </div>
           )}
@@ -109,7 +118,7 @@ export default function CategoryView({ data, content, image = '', thumbs = {} })
           )}
         </section>
       )}
-      {(sub || !first) && subs.length > 1 && (
+      {!empty && (sub || !first) && subs.length > 1 && (
         <nav className="pk-wrap pk-subnav" aria-label={`${category.name} alt kategorileri`}>
           <a href={groupUrl} className={!sub ? 'is-on' : ''} aria-current={!sub ? 'page' : undefined}>Tümü <small>{nf.format(data.stock ?? 0)}</small></a>
           {subs.map((s) => (
@@ -118,7 +127,14 @@ export default function CategoryView({ data, content, image = '', thumbs = {} })
         </nav>
       )}
 
-      <div id="urunler">
+      {empty && (
+        <section className="pk-wrap am-empty" id="urunler">
+          <h2>Bu grupta şu an ürün yok</h2>
+          <p>Aradığınız ürünü bize yazın, bulabilirsek haber verelim. İsterseniz yakın gruplara bakın:</p>
+          <ul>{others.map((x) => <li key={x.href}><a href={x.href}>{x.name}</a></li>)}<li><a href="/iletisim">Bize ulaşın</a></li></ul>
+        </section>
+      )}
+      {!empty && <div id="urunler">
         <Vitrin
           rows={rows}
           total={data.total ?? rows.length}
@@ -126,7 +142,7 @@ export default function CategoryView({ data, content, image = '', thumbs = {} })
           stockCount={data.stockCount ?? rows.filter((r) => r.inStock).length}
           server={{ base, filters, brands: data.brands }}
           labels={{ ...groupLabels, ...allLabels }} showGroups={false} showLabel={false} mixedLabel="Önerilen" stockWord={word} />
-      </div>
+      </div>}
       {pages > 1 && (
         // Taranabilir sayfa bağlantıları: kategorinin tüm ürünleri sayfalar boyunca gösterilir.
         <nav className="pk-wrap pk-pager" aria-label="Sayfalar">
@@ -137,7 +153,7 @@ export default function CategoryView({ data, content, image = '', thumbs = {} })
           {page < pages && <a href={pageHref(base, page + 1, filters)} rel="next">Sonraki</a>}
         </nav>
       )}
-      <p className="pk-wrap am-small am-ship-note">Fiyatlara KDV dahildir. {thresholdText()} ve üzeri ürünlerde kargo ücretsizdir; {thresholdText()} altındaki ürünlerde ürün başına {feeText()} kargo ücreti eklenir.</p>
+      {!empty && <p className="pk-wrap am-small am-ship-note">Fiyatlara KDV dahildir. {thresholdText()} ve üzeri ürünlerde kargo ücretsizdir; {thresholdText()} altındaki ürünlerde ürün başına {feeText()} kargo ücreti eklenir.</p>}
 
       {guide && content.karsilastirma.length > 0 && (
         <section className="am-band" id="karsilastirma">

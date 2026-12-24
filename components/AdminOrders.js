@@ -54,6 +54,7 @@ function Row({ o }) {
     <details className="pk-order">
       <summary>
         <strong>{o.orderNo}</strong> · {new Date(o.createdAt).toLocaleString('tr-TR', { timeZone: 'Europe/Istanbul', dateStyle: 'short', timeStyle: 'short' })} · {c.name} · <strong>{priceText(o.total)}</strong> · <span className={`pk-st pk-st-${state.status}`}>{state.statusLabel}</span>
+        {o.overpaid && <> <span className="pk-st pk-warn">İade gerekli: fazla ödeme</span></>}
         {o.receipts?.length > 0 && <> <span className="pk-st pk-st-dekont">Dekont yüklendi</span></>}
       </summary>
       <div className="pk-order-body">

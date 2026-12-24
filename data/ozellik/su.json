@@ -118,11 +118,8 @@
   "Malzeme": "Oxford kumaş"
  },
  "SAC-u1": {
-  "En yüksek hız": "3 m/s",
-  "Kullanım süresi": "80 dakikaya kadar (yavaş kademe)",
   "Derinlik sınırı": "50 m",
-  "Batarya": "180 Wh",
-  "Ağırlık": "6 kg"
+  "Batarya": "180 Wh"
  },
  "manta-beyaz": {
   "En yüksek hız": "1,5 m/s",

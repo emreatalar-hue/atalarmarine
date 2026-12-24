@@ -9,6 +9,8 @@ export default function HeroSlider({ labels, children }) {
   const [at, setAt] = useState(0);
   const [play, setPlay] = useState(false);
   const hold = useRef(false);
+  const now = useRef(0); // açık afiş (yeniden boyutlandırmada kullanılır)
+  now.current = at;
   const n = Children.count(children);
   const go = useCallback((i, smooth = true) => {
     const el = track.current;
@@ -27,9 +29,9 @@ export default function HeroSlider({ labels, children }) {
     let w = el.clientWidth;
     const ro = new ResizeObserver(() => {
       if (el.clientWidth === w) return;
-      const i = Math.round(el.scrollLeft / w);
       w = el.clientWidth;
-      el.scrollLeft = i * w;
+      // Tarayıcı bu sırada kaydırmayı kendisi oynatmış olabilir: konum yerine bilinen afiş esas alınır.
+      el.scrollTo({ left: now.current * w, behavior: 'instant' });
     });
     ro.observe(el);
     return () => {

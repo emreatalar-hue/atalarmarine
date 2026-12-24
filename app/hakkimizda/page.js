@@ -24,7 +24,7 @@ export default async function AboutPage() {
 
       <h2>Alışverişte bilmeniz gerekenler</h2>
       <ul>
-        <li><strong>Fiyat:</strong> Fiyatlar TL&apos;dir ve KDV dahildir. Honda, Yamaha, Tohatsu ve Parsun dıştan takma motorlarda fiyatı teklifle bildiririz.</li>
+        <li><strong>Fiyat:</strong> Fiyatlar TL&apos;dir ve KDV dahildir. Honda, Yamaha, Tohatsu, Parsun ve Suzuki dıştan takma motorlarda fiyatı teklifle bildiririz.</li>
         <li><strong>Ödeme:</strong> Kredi kartı ya da havale / EFT ile ödeyebilirsiniz. Kart bilgilerinizi ödeme kuruluşunun güvenli ekranına yazarsınız; sitemizde saklanmaz.</li>
         <li><strong>Kargo:</strong> Birim fiyatı {thresholdText()} ve üzeri olan ürünlerde ücretsizdir. {thresholdText()} altındaki her ürün için, adetten bağımsız {feeText()} eklenir ve sepette ayrı satırda gösterilir.</li>
         <li><strong>Gönderim:</strong> Siparişler, ödemeniz onaylandıktan sonra <span className="am-nowrap">{SHIP_WITHIN}</span> içinde kargoya verilir.</li>
