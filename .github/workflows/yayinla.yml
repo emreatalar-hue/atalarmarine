@@ -15,17 +15,28 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      surum: ${{ steps.surum.outputs.surum }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262   # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020   # v4
+        with:
+          node-version: 22
+      - id: surum
+        run: echo "surum=$(node scripts/surum.mjs)" >> "$GITHUB_OUTPUT"
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+
   yayinla:
+    needs: test
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
-      - run: npm test
       - name: Dağıtımı başlat
         env:
           DAGIT_URL: ${{ secrets.EASYPANEL_DAGIT_URL }}
@@ -38,14 +49,16 @@ jobs:
           KOD=$(curl -s -o /dev/null -w '%{http_code}' --max-time 60 -X POST "$DAGIT_URL" 2>/dev/null || true)
           echo "Easypanel yanıtı: $KOD"
           case "$KOD" in 2*) ;; *) echo "::error::Dağıtım isteği kabul edilmedi ($KOD)."; exit 1;; esac
-      - name: Canlı siteyi kontrol et
+      - name: Yeni sürüm canlıda mı
+        env:
+          BEKLENEN: ${{ needs.test.outputs.surum }}
         run: |
-          sleep 360
-          for i in 1 2 3 4 5 6; do
+          for i in $(seq 1 40); do
+            sleep 30
+            CANLI=$(curl -fsS --max-time 20 "https://atalarmarine.com/surum.txt?t=$i" 2>/dev/null | tr -d '[:space:]' | cut -c1-16 || true)
             A=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 https://atalarmarine.com/ || true)
             B=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 https://atalarmarine.com/blog || true)
-            echo "ana sayfa $A, blog $B"
-            [ "$A" = 200 ] && [ "$B" = 200 ] && exit 0
-            sleep 30
+            echo "sürüm $CANLI (beklenen $BEKLENEN), ana sayfa $A, blog $B"
+            if [ "$CANLI" = "$BEKLENEN" ] && [ "$A" = 200 ] && [ "$B" = 200 ]; then exit 0; fi
           done
-          echo "::error::Canlı site beklenen yanıtı vermiyor."; exit 1
+          echo "::error::Yeni sürüm canlıda görülmedi."; exit 1

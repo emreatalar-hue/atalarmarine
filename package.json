@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/surum.mjs --yaz && next build",
     "start": "node scripts/start.mjs",
     "migrate": "node scripts/migrate.mjs",
     "sync": "node scripts/sync.mjs --once",
