@@ -258,7 +258,7 @@ export default async function ProductPage({ params }) {
                 {!quote && priced && p.in_stock && (
                   <li><Icon d={ICONS.clock} /><span><strong>{handlingText()} içinde kargoda</strong>{shipBy ? `${shipBy.lead} ${shipBy.date} ${shipBy.tail}` : 'Süre, ödemeniz onaylanınca başlar.'}</span></li>
                 )}
-                {!quote && <li><Icon d={ICONS.card} /><span><strong>{payText()}</strong>{cardProvider() ? 'Kart bilgileriniz sitemizde saklanmaz.' : 'Hesap bilgisi siparişten sonra gösterilir.'}</span></li>}
+                {!quote && <li><Icon d={ICONS.card} /><span><strong>{payText()}</strong>{cardProvider() ? 'Kart bilgileriniz sitemizde saklanmaz.' : 'Hesap bilgisi siparişten sonra bildirilir.'}</span></li>}
                 {!quote && <li><Icon d={ICONS.back} /><span><strong>{WITHDRAWAL_DAYS} gün cayma hakkı</strong><a href="/iade-ve-cayma">İade ve cayma koşulları</a></span></li>}
                 {quote && <li><Icon d={ICONS.chat} /><span><strong>Teklif ücretsizdir</strong>Sizi hiçbir yükümlülük altına sokmaz.</span></li>}
                 {warranty && <li><Icon d={ICONS.shield} /><span><strong>{warranty.strong} garantili</strong></span></li>}

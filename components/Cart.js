@@ -249,7 +249,7 @@ export function CartView({ updated = false, logos = {} }) {
       <ShareCart items={items} />
       <ol className="pk-steps" aria-label="Sipariş nasıl tamamlanır">
         <li><strong>Siparişi oluşturun.</strong> Teslimat bilgilerinizi yazın, ödeme yöntemini seçin. Üye olmanız gerekmez.</li>
-        <li><strong>Ödeyin.</strong> Kartla güvenli ödeme ekranında ya da sipariş numaranızı yazarak havale / EFT ile.</li>
+        <li><strong>Ödeyin.</strong> Ödeme adımında seçtiğiniz yöntemle.</li>
         <li><strong>Kargoya verilir.</strong> Ödemeniz onaylanınca siparişiniz hazırlanır; durumunu sipariş sayfanızdan izlersiniz.</li>
       </ol>
     </>
