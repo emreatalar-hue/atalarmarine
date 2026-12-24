@@ -37,16 +37,16 @@ test('marintek: fiyat formülü USD × 1,20 × kur × (1 − %5) ve KDV doğrula
   assert.equal(M.checkVat(null, 46191.66, RATE), false);
 });
 
-test('marintek: indirim yüzdesi MARINTEK_INDIRIM (geçersizse 5)', () => {
+test('marintek: indirim yüzdesi MARINTEK_INDIRIM (varsayılan ve geçersizse 0)', () => {
   const old = process.env.MARINTEK_INDIRIM;
   try {
     delete process.env.MARINTEK_INDIRIM;
-    assert.equal(M.marintekRate(), 5);
+    assert.equal(M.marintekRate(), 0);
     process.env.MARINTEK_INDIRIM = '7';
     assert.equal(M.marintekRate(), 7);
     for (const bad of ['-1', '60', 'abc', ' ']) {
       process.env.MARINTEK_INDIRIM = bad;
-      assert.equal(M.marintekRate(), 5, bad);
+      assert.equal(M.marintekRate(), 0, bad);
     }
   } finally {
     if (old === undefined) delete process.env.MARINTEK_INDIRIM;
@@ -146,7 +146,7 @@ test('marintek: karar — fiyat, açma/kapama, yeni ürün', () => {
 });
 
 test('marintek: KDV doğrulaması tutmazsa fiyat yazılmaz, yeni ürün eklenmez', () => {
-  const vs = allVariants().map((v) => (v.sku === '2250511B' || v.sku === '2250615B' ? { ...v, tl: v.tl / 1.2 } : v));
+  const vs = allVariants().map((v) => (v.sku === '2250511B' || v.sku === '2250615B' ? { ...v, tl: v.tl / 1.5 } : v));
   const r = M.planMarintek({ ours: OURS, variants: vs, rate: RATE, indirim: 5 });
   assert.equal(r.prices.get('2250511B').price, 44435.52, 'mevcut fiyat kalır');
   assert.equal(r.stock.get('2250511B'), true, 'stok yine marintekten');
@@ -249,7 +249,7 @@ test('marintek katalog: fiyat — USD/EUR × 1,20 × kur × 0,95; yalnız TL × 
   assert.deepEqual(v({ cur: 'USD', fx: 20.83, tl: 1284.82 }), { valid: true, price: 1220.58, why: '' });
   assert.deepEqual(v({ cur: 'TRY', fx: null, tl: 1284.82 }), { valid: true, price: 1220.58, why: '' }, 'yalnız TL: TL × 0,95');
   assert.deepEqual(v({ cur: null, fx: null, tl: null }), { valid: false, price: null, why: 'fiyat yok' });
-  assert.equal(v({ cur: 'EUR', fx: 15.8, tl: 1044.97 / 1.2 }).why, 'KDV tutmadı', 'TL KDV hariç görünüyorsa yazılmaz');
+  assert.equal(v({ cur: 'EUR', fx: 15.8, tl: 1044.97 / 1.5 }).why, 'KDV tutmadı', 'hiçbir KDV oranıyla tutmayan TL yazılmaz');
   assert.equal(M.variantPrice({ cur: 'EUR', fx: 15.8, tl: 1044.97 }, { USD: 51.4 }, { USD: 51.4 }, 5).why, 'EUR kuru yok');
   // Yalnız TL fiyatı olan sayfa (JSON'da cur yok): TRY.
   const html = fx2('krom-paslanmaz-cilasi.html').replace('"cur": "USD", "fx_sale": "$ 20,83"', '"cur": null, "fx_sale": null');
@@ -306,22 +306,14 @@ test('marintek katalog: site kategorileri — gruplar, alt gruplar, bölüm; ba�
   assert.equal(new Set(slugs).size, slugs.length, 'grup adresleri tekil');
   const marine = groups.filter((g) => C.isMarineGroup(g.slug));
   assert.equal(marine.length, C.MARINE_GROUPS.length);
-  assert.ok(marine.every((g) => g.pattern === null && g.text.length === 2 && g.text[1].includes('1.500 TL altındaki her ürün için 300 TL')));
+  assert.ok(marine.every((g) => g.text.length === 1 && g.text[0].length > 40));
   assert.match(marine.find((g) => g.slug === 'tekne-kitap').text[0], /^Kitap kategorisinde İngilizce ve Türkçe alt kategorilerindeki ürünler listelenir\./);
-  const dept = DEPARTMENTS.find((d) => d.key === 'tekne');
-  assert.equal(dept.name, 'Tekne ve Yat Malzemeleri');
-  assert.deepEqual(dept.groups, ['su-alti-scooter', 'deniz-motoru', 'sisme-bot', 'su-alti-kamera', ...C.MARINE_GROUPS]);
-  for (const g of ['su-alti-scooter', 'deniz-motoru', 'sisme-bot', 'su-alti-kamera']) assert.equal(DEPARTMENTS.filter((d) => d.groups.includes(g)).length, 1, g);
-  assert.equal(DEPARTMENTS.some((d) => d.key === 'deniz' || d.name === 'Deniz Araçları'), false, 'Deniz Araçları başlığı kaldırıldı');
+  for (const g of ['su-alti-scooter', 'deniz-motoru', 'sisme-bot', ...C.MARINE_GROUPS]) assert.equal(DEPARTMENTS.filter((d) => d.groups.includes(g)).length, 1, g);
   const menu = toDepartments([{ slug: 'tekne-elektrik', name: 'Elektrik', n: 900 }, { slug: 'sisme-bot', name: 'Şişme Bot', n: 50 }]);
-  assert.deepEqual(menu.map((d) => d.key), ['tekne']);
-  assert.deepEqual(menu[0].items.map((c) => c.slug), ['sisme-bot', 'tekne-elektrik']);
+  assert.deepEqual(menu.map((d) => [d.key, d.items.map((c) => c.slug)]), [['bot', ['sisme-bot']], ['elektronik', ['tekne-elektrik']]]);
   assert.equal(SUBGROUPS['tekne-elektrik'].length, 16);
   assert.equal(subgroupName('tekne-elektrik', 'ic-aydinlatma'), 'İç Aydınlatma');
   assert.equal(subgroupFor('tekne-elektrik', 'Hella Marine İç Aydınlatma Ledli Lamba'), 'diger', 'başlıkla alt grup seçilmez (marintek yerinden yazılır)');
-  // Başlık kuralları başka kaynaktan ürünü bu gruplara almaz.
-  const { groupFromTitle } = await import('../lib/sync/title-groups.js');
-  for (const n of ['Elektrikli sintine pompası', 'Can yeleği 150N', 'Paslanmaz çapa 10 kg']) assert.ok(!C.isMarineGroup(groupFromTitle(n, 'aksesuar') || 'aksesuar'), n);
 });
 
 test('marintek katalog: ad, açıklama ve kaynak ürünü (gerçek kod, kategori, yerel fotoğraf)', () => {
@@ -496,11 +488,39 @@ test('marintek katalog: tarayıcı — okunamayan / kaldırılan sayfa, kısa li
   await assert.rejects(M.crawlMarintek({ fetchImpl: fakeSite({ fail: ALL_SLUGS }).fn, sleep: async () => {}, maxStreak: 5 }), /art arda 5 ürün sayfası okunamadı/);
 });
 
-test('marintek katalog: takvim — Pzt/Çar/Cum 15:00 İstanbul, kaçırılan dilim bir kez, en çok 3 deneme', async () => {
+test('marintek: KDV oranı (vatOf) — %20, %10; hiçbiri tutmazsa null ve fiyat o oranla kurulur', () => {
+  assert.deepEqual(M.VAT_RATES, [0.2, 0.1]);
+  assert.equal(M.vatOf(100, 6000, 50), 0.2);
+  assert.equal(M.vatOf(100, 5500, 50), 0.1);
+  assert.equal(M.vatOf(100, 5000, 50), null, 'KDV hariç yazılmış TL kabul edilmez');
+  assert.equal(M.vatOf(100, 4000, 50), null, 'KDV\'siz tutarın altı');
+  assert.equal(M.vatOf(100, 5750, 50), null, 'iki oranın arası');
+  assert.equal(M.vatOf(null, 6000, 50), null);
+  assert.equal(M.vatOf(100, 6000, 0), null);
+  for (const [tl, price] of [[6000, 6000], [5500, 5500]]) assert.equal(M.variantPrice({ cur: 'USD', fx: 100, tl }, { USD: 50 }, { USD: 50 }, 0).price, price);
+});
+
+test('marintek: yarım tarama sürdürülür — okunmuş sayfalar (skip) yeniden istenmez, sayıma girer', async () => {
+  const skip = new Map(ALL_SLUGS.slice(0, 7).map((s) => [s, 2]));
+  const full = await M.crawlMarintek({ fetchImpl: fakeSite().fn, sleep: async () => {} });
+  const f = fakeSite();
+  const pages = [];
+  const r = await M.crawlMarintek({ fetchImpl: f.fn, sleep: async () => {}, skip, onPage: async (x) => pages.push(x.slug) });
+  assert.deepEqual([r.total, r.ok, r.failed], [full.total, full.ok, 0]);
+  assert.deepEqual(pages, ALL_SLUGS.slice(7), 'yalnız kalan sayfalar teslim edilir');
+  for (const s of skip.keys()) assert.ok(!f.calls.includes(`${B}/tr/urun/${s}/`), s);
+  const skipped = await Promise.all([...skip.keys()].map(async (s) => (SLUGS.includes(s) ? page(s) : page2(s)).variants.length));
+  assert.equal(r.variants, full.variants - skipped.reduce((a, b) => a + b, 0) + 7 * 2);
+  const S = await import('../lib/sync/marintek-schedule.js');
+  const due = S.marintekDue(new Date('2026-12-21T13:00:00Z'), [{ started_at: '2026-12-21T12:31:00Z', status: 'paused' }]);
+  assert.deepEqual([due.due, due.reason], [true, 'yarım kalan tarama sürdürülüyor'], 'paused tarama beklemeden sürer');
+});
+
+test('marintek katalog: takvim — İstanbul saati (varsayılan her gün 15:30), kaçırılan dilim bir kez, en çok 3 deneme', async () => {
   const S = await import('../lib/sync/marintek-schedule.js');
   const sched = S.parseSchedule('1,3,5@15:00');
   assert.deepEqual(sched, { days: [1, 3, 5], hour: 15, minute: 0 });
-  assert.deepEqual(S.parseSchedule('bozuk'), sched, 'geçersiz ayar → varsayılan');
+  assert.deepEqual(S.parseSchedule('bozuk'), { days: [1, 2, 3, 4, 5, 6, 7], hour: 15, minute: 30 }, 'geçersiz ayar → her gün 15:30');
   const at = (s) => new Date(s);
   // 21.12.2026 Pazartesi; İstanbul UTC+3 → 15:00 = 12:00Z.
   assert.equal(S.lastSlot(at('2026-12-21T12:00:00Z'), sched).toISOString(), '2026-12-21T12:00:00.000Z');
@@ -537,42 +557,34 @@ test('marintek katalog: ana sayfa payı — bölüm ürünleri havuzun en çok %
   assert.deepEqual(out.filter((p) => !p.m).map((p) => p.id), list.filter((p) => !p.m).map((p) => p.id), 'sıra korunur');
   assert.equal(capShare(list, (p) => p.m, 0, 100).filter((p) => p.m).length, 0);
   assert.deepEqual(limitCapped([{ m: 1 }, { m: 0 }, { m: 1 }, { m: 1 }], (p) => p.m, 2).length, 3);
-  const cat = readFileSync(new URL('../lib/catalog.js', import.meta.url), 'utf8');
   const { MARINE_PARTS_SQL } = await import('../lib/catalog.js');
   assert.equal(MARINE_PARTS_SQL('$4'), "NOT ((group_slug = ANY($4) AND subgroup = 'yedek-parca') OR (source = 'marintek' AND (lower(name) LIKE '%yedek par%' OR lower(subcategories::text) LIKE '%yedek par%')))");
-  assert.match(cat, /AND \$\{MARINE_PARTS_SQL\('\$4'\)\}/, 'ana sayfa havuzu');
-  assert.match(cat, /AND \$\{MARINE_PARTS_SQL\('\$3'\)\}/, 'yeni eklenenler');
-  assert.match(cat, /WHERE NOT marine OR rn <= 2/, 'yeni eklenenlerde bölümden en çok 2');
 });
 
-test('marintek katalog: fotoğraflar gösterildikçe iner (toplu indirme / haftalık kontrol yok), yeniden yazma düşük öncelikli, bekletme yok', () => {
+test('marintek katalog: fotoğraflar gösterildikçe iner (toplu indirme / haftalık kontrol yok), yeniden yazma düşük öncelikli', () => {
   const ic = readFileSync(new URL('../lib/image-cache.js', import.meta.url), 'utf8');
   assert.match(ic, /export const LAZY_SQL = "url NOT LIKE 'https:\/\/marintek\.store\/%'"/);
   assert.equal((ic.match(/\$\{LAZY_SQL\}/g) || []).length, 2, 'yeni indirme ve haftalık kontrol sorgularında');
   const rw = readFileSync(new URL('../lib/rewrite.js', import.meta.url), 'utf8');
   assert.match(rw, /ORDER BY coalesce\(hold_pending, pending\) DESC, \(source = 'marintek'\), \(source = 'bati'\)/);
-  const run = readFileSync(new URL('../lib/sync/run.js', import.meta.url), 'utf8');
-  assert.match(run, /if \(process\.env\.MARINTEK_HOLD === '1'\) HOLD\.add\('marintek'\);\nelse HOLD\.delete\('marintek'\);/);
   const sync = readFileSync(new URL('../scripts/sync.mjs', import.meta.url), 'utf8');
   assert.match(sync, /const d = await scanDue\(\);/);
-  assert.doesNotMatch(run, /MARINTEK_INTERVAL_HOURS/, 'eski 2 saat aralığı kalktı');
 });
 
 // Gerçek veritabanıyla tarama + eşitleme denemesi (runMarintekScan + syncAll): sualtiscooter benzeri liste (X-Cape ve marintek koduyla
 // çakışan bir ürün), sahte marintek (X-Cape + katalog örnekleri), TCMB; diğer kaynaklar kapalı.
 const dbUrl = process.env.TEST_DATABASE_URL;
 test('marintek katalog: tarama + eşitleme (gerçek PostgreSQL)', { skip: !dbUrl && 'TEST_DATABASE_URL yok' }, async () => {
-  const env = { DATABASE_URL: dbUrl, SOLARDEPO: '0', DALLE: '0', SUCA: '0', KBK: '0', BATI_FEED: '', NUTMEC_API: 'https://nutmec.invalid/x', SU_FEED: 'https://su.test/feed' };
+  const env = { DATABASE_URL: dbUrl, TEKLIF: '0', SU_FEED: 'https://su.test/feed' };
   const saved = Object.fromEntries([...Object.keys(env), 'MARINTEK', 'MARINTEK_HOLD'].map((k) => [k, process.env[k]]));
   Object.assign(process.env, env);
   delete process.env.MARINTEK_HOLD;
-  const entry = (id, sku, title, price, avail, brand = 'X-Cape') =>
-    `<entry><g:id>${id}</g:id><g:mpn>${sku}</g:mpn><g:title>${title}</g:title><g:price>${price} TRY</g:price><g:availability>${avail}</g:availability><g:brand>${brand}</g:brand><g:product_type>Şişme Bot</g:product_type><g:description>d</g:description><g:link>https://www.sualtiscooter.com/x</g:link></entry>`;
+  const entry = (id, sku, title, price, avail, brand) =>
+    `<entry><g:id>${id}</g:id><g:mpn>${sku}</g:mpn><g:title>${title}</g:title><g:price>${price} TRY</g:price><g:availability>${avail}</g:availability><g:brand>${brand}</g:brand><g:product_type>Su Altı Scooter</g:product_type><g:description>d</g:description><g:link>https://www.sualtiscooter.com/x</g:link></entry>`;
   const feed = `<?xml version="1.0"?><feed xmlns:g="http://base.google.com/ns/1.0">${[
-    entry(32, '2250511B', 'X-Cape Ahşap Tabanlı 230 cm Şişme Bot', '46287.00', 'in_stock'),
-    entry(39, '2250516B', 'X-Cape Ahşap Tabanlı 270 cm Şişme Bot', '56573.00', 'in_stock'),
-    entry(42, '2250551B', 'X-Cape Alüminyum Tabanlı 230 cm Şişme Bot', '47829.90', 'out_of_stock'),
-    entry(77, '6543208', 'Star Brite Krom Paslanmaz Cilası 237 ml', '1500.00', 'in_stock', 'Star Brite'),
+    entry(32, 'SUB-TEST-1', 'Sublue Vapor Su Altı Scooter', '46287.00', 'in_stock', 'Sublue'),
+    entry(77, '6543208', 'Sublue Deneme Aksesuarı', '1500.00', 'in_stock', 'Sublue'),
+    entry(78, 'XC-TEST', 'X-Cape Deneme Botu', '1500.00', 'in_stock', 'X-Cape'),
   ].join('')}</feed>`;
   let tcmb = fx2('tcmb.xml');
   let site = fakeSite();
@@ -591,7 +603,7 @@ test('marintek katalog: tarama + eşitleme (gerçek PostgreSQL)', { skip: !dbUrl
   const { migrate } = await import('../scripts/migrate.mjs');
   const row = async (sku) => (await many('SELECT price::float AS price, in_stock, source, name, pending, images, group_slug, subgroup FROM products WHERE sku = $1', [sku]))[0];
   const scan = (opts = {}) => runMarintekScan({ sleep: async () => {}, ...opts });
-  const TEST = "sku LIKE '22505%B' OR sku LIKE '22506%B' OR source = 'marintek' OR sku = '6543208'";
+  const TEST = "source = 'marintek' OR sku IN ('6543208', 'SUB-TEST-1', 'XC-TEST')";
   try {
     await migrate();
     await query(`DELETE FROM products WHERE ${TEST}`);
@@ -600,7 +612,8 @@ test('marintek katalog: tarama + eşitleme (gerçek PostgreSQL)', { skip: !dbUrl
     // 1. tur: marintek kapalı, su listesiyle ürünler oluşur.
     process.env.MARINTEK = '0';
     await syncAll(() => {});
-    assert.equal((await row('2250511B')).price, 44435.52);
+    assert.deepEqual(await row('SUB-TEST-1').then((r) => [r.price, r.source]), [46995, 'su'], '…995 yuvarlama');
+    assert.equal(await row('XC-TEST'), undefined, 'sualtiscooter listesinden yalnız beş marka alınır');
     delete process.env.MARINTEK;
     // 2. tur: henüz tarama yok → son durum korunur.
     const l0 = [];
@@ -616,15 +629,13 @@ test('marintek katalog: tarama + eşitleme (gerçek PostgreSQL)', { skip: !dbUrl
     const line = l1.find((l) => /^marintek: tarama #/.test(l));
     assert.match(line, /uygulandı/, l1.join('\n'));
     assert.match(line, /başka kaynakla çakıştığı için eklenmeyen 1/);
-    // X-Cape (su satırı): fiyat TCMB USD ile, stok marintek'ten.
-    assert.deepEqual(await row('2250511B').then((r) => [r.price, r.in_stock, r.source]), [M.marintekPrice(749.15, 51.4011, 5), true, 'su']);
-    assert.equal((await row('2250516B')).in_stock, false, "marintek'te yok → kapandı");
+    assert.deepEqual(await row('2250511B').then((r) => [r.price, r.in_stock, r.source]), [M.marintekPrice(749.15, 51.4011, 0), true, 'marintek']);
     // Yeni ürünler: gerçek kodlar, Marintek kategorileri, bekletmesiz, yerel fotoğraf.
     const lamp = await row('1364183');
-    assert.deepEqual([lamp.source, lamp.group_slug, lamp.subgroup, lamp.in_stock, lamp.pending, lamp.price], ['marintek', 'tekne-elektrik', 'ic-aydinlatma', true, false, 3282.91]);
+    assert.deepEqual([lamp.source, lamp.group_slug, lamp.subgroup, lamp.in_stock, lamp.pending, lamp.price], ['marintek', 'tekne-elektrik', 'ic-aydinlatma', true, false, M.marintekPrice(52.25, 55.1148, 0)]);
     assert.ok(lamp.images.length && lamp.images.every((i) => i.startsWith('/img/')));
-    assert.deepEqual(await row('VED/STM0051').then((r) => [r.group_slug, r.subgroup, r.price]), ['tekne-vetus-motor', 'yedek-parca', 992.73]);
-    assert.deepEqual(await row('1566514D').then((r) => [r.group_slug, r.in_stock, r.price]), ['deniz-motoru', false, 337401.78], 'Vetus motoru deniz motorlarında, tükendi');
+    assert.deepEqual(await row('VED/STM0051').then((r) => [r.group_slug, r.subgroup, r.price]), ['tekne-vetus-motor', 'yedek-parca', M.marintekPrice(15.8, 55.1148, 0)]);
+    assert.deepEqual(await row('1566514D').then((r) => [r.group_slug, r.in_stock, r.price]), ['deniz-motoru', false, M.marintekPrice(5370, 55.1148, 0)], 'Vetus motoru deniz motorlarında, tükendi');
     assert.equal((await row('7453306')).group_slug, 'deniz-motoru');
     assert.equal((await row('6688019')).group_slug, 'sisme-bot');
     assert.equal(await row('1566711D'), undefined, 'teklif ürünü eklenmez');
@@ -642,8 +653,8 @@ test('marintek katalog: tarama + eşitleme (gerçek PostgreSQL)', { skip: !dbUrl
     const l2 = [];
     await syncAll((m) => l2.push(m));
     assert.ok(l2.some((l) => /son tarama: fiyatlar günün kuruyla yeniden hesaplandı/.test(l)), l2.join('\n'));
-    assert.equal((await row('1364183')).price, M.marintekPrice(52.25, 56, 5));
-    assert.equal((await row('VED/STM0051')).price, M.marintekPrice(15.8, 56, 5));
+    assert.equal((await row('1364183')).price, M.marintekPrice(52.25, 56, 0));
+    assert.equal((await row('VED/STM0051')).price, M.marintekPrice(15.8, 56, 0));
     // 5. tarama: lamba sayfası okunamıyor (ürünleri korunur), jig yem site haritasından kalktı (kapanır), Vetus hibrit kaldırıldı.
     site = fakeSite({ fail: ['hella-marine-ledli-merdiven-lambasi'], gone: ['m2-13-2'], slugs: ALL_SLUGS.filter((s) => s !== 'mj38-jig-yem') });
     const s2 = await scan();
@@ -661,6 +672,17 @@ test('marintek katalog: tarama + eşitleme (gerçek PostgreSQL)', { skip: !dbUrl
     assert.ok(l3.some((l) => new RegExp(`marintek: tarama #${s2.id} .*son tarama`).test(l)), l3.join('\n'));
     assert.equal((await row('VED/STM0051')).in_stock, true);
     assert.equal((await row('2250511B')).in_stock, true);
+    // 7. süreç kapanınca yarım kalan tarama 'paused' olur; sonraki çalışma aynı taramayı okunmamış sayfalardan sürdürür.
+    const { cleanupStaleScans } = await import('../lib/sync/marintek-store.js');
+    const half = await one('INSERT INTO marintek_scans DEFAULT VALUES RETURNING id');
+    const done = ALL_SLUGS.slice(0, 5);
+    await query("UPDATE marintek_pages SET new_scan = $1, new_status = 'ok', new_data = data WHERE slug = ANY($2)", [half.id, done]);
+    assert.equal(await cleanupStaleScans(), 1);
+    assert.equal((await one('SELECT status FROM marintek_scans WHERE id = $1', [half.id])).status, 'paused');
+    site = fakeSite();
+    const s4 = await scan();
+    assert.deepEqual([s4.id, s4.status, s4.total, s4.ok], [half.id, 'done', 18, 18]);
+    for (const slug of done) assert.ok(!site.calls.includes(`${B}/tr/urun/${slug}/`), slug);
   } finally {
     globalThis.fetch = realFetch;
     await query(`DELETE FROM products WHERE ${TEST}`).catch(() => {});

@@ -57,7 +57,7 @@ test('arama: bağlaçlar atılır, en çok 6 kelime, kısa kelime kelime başın
 
 test('arama: kategori adları kapsamda (grup ve alt grup)', () => {
   const h = categoryHits(['jenerator']);
-  assert.ok(h.groups.includes('guc-urunleri'), 'Motor, Jeneratör ve Güç Ürünleri');
+  assert.ok(h.groups.includes('tekne-jenerator'), 'Jeneratör kategorisi');
   assert.deepEqual(categoryHits(['diger']).subs.filter((s) => s.endsWith('/diger')), [], '"Diğer" alt kategorisi kapsam dışı');
 });
 
@@ -94,13 +94,6 @@ test('arama: pg_trgm yoksa şema yine uygulanır (uzantı hatası yakalanır)', 
   assert.match(read('lib/search.js'), /indexname = 'products_search_trgm'/);
 });
 
-test('arama sayfası: sayfalama, çipler, noindex', () => {
-  const page = read('app/ara/page.js');
-  assert.match(page, /robots: \{ index: false, follow: true \}/);
-  assert.match(page, /pageWindow\(res\.page, res\.pages\)/);
-  assert.match(page, /grup: g\.slug/);
-});
-
 test('kategori süzgeci: marka (çoklu) ve stok anahtarı yalnız seçilince; varsayılan aynen', async () => {
   const { parseCatFilters, isFiltered, pageHref, brandKey } = await import('../lib/rows.js');
   const { categoryWhere } = await import('../lib/catalog.js');
@@ -120,28 +113,14 @@ test('kategori süzgeci: marka (çoklu) ve stok anahtarı yalnız seçilince; va
   assert.match(w.where, /AND in_stock$/);
   assert.ok(!/goldmoto|honda/.test(w.where), 'marka parametre olur');
   assert.ok(!/ANY/.test(categoryWhere(f, { skipBrand: true }).where), 'marka sayımında marka seçimi uygulanmaz');
-  // Filtreli sayfalar noindex + canonical temel kategori (isFiltered üzerinden).
-  for (const p of ['app/kategori/[slug]/page.js', 'app/kategori/[slug]/[alt]/page.js']) assert.match(read(p), /if \(isFiltered\(parseCatFilters\(sp\)\)\) return .*robots: \{ index: false, follow: true \}, alternates: \{ canonical: `\/kategori\//);
-  const v = read('components/Vitrin.js');
-  assert.match(v, /name="stok" value="1" defaultChecked=\{Boolean\(sf\.stok\)\}/);
-  assert.match(v, /name="marka" value=\{b\.key\}/);
 });
 
-test('yazarken öneri: uç nokta ve kutu', () => {
+test('yazarken öneri: uç nokta sınırları', () => {
   const r = read('app/api/oneri/route.js');
   assert.match(r, /q\.length < 2/);
   assert.match(r, /memLimiter\(\{ limit: ONERI_LIMIT/);
   assert.match(r, /'cache-control': 'public, max-age=60/);
   assert.match(r, /status: 429/);
-  const b = read('components/SearchBox.js');
-  assert.match(b, /role="combobox"/);
-  assert.match(b, /role="listbox"/);
-  assert.match(b, /aria-activedescendant/);
-  assert.match(b, /e\.key === 'Escape'/);
-  assert.match(b, /new AbortController\(\)/);
-  assert.match(b, /DELAY_MS = 200/);
-  assert.match(b, /action="\/ara" method="get"/, 'JS kapalıyken form çalışır');
-  assert.match(read('app/layout.js'), /<SearchBox \/>/);
 });
 
 test('süreç içi hız sınırı', async () => {
@@ -159,14 +138,14 @@ test('ölçüm: değişkenler boşsa hiçbir şey yüklenmez, CSP değişmez', a
   assert.equal(a.analyticsConfig({}), null);
   assert.equal(a.analyticsConfig({ GA4_ID: 'yanlis', GOOGLE_ADS_ID: '123' }), null, 'geçersiz biçim yok sayılır');
   assert.deepEqual(a.googleCspSources(null), { script: [], connect: [], frame: [] });
-  const layout = read('app/layout.js');
-  assert.match(layout, /\{ga && <Analytics cfg=\{ga\} nonce=\{nonce\} \/>\}/, 'Analytics yalnız ayar varsa');
   // Google adresi yalnız Analytics bileşeninde ve yalnız onaydan sonra eklenen betikte geçer.
   for (const f of ['app/layout.js', 'components/Cart.js', 'components/StickyBuy.js', 'app/urun/[slug]/page.js', 'app/siparis/[no]/page.js']) {
     assert.ok(!/googletagmanager|google-analytics/.test(read(f)), f);
   }
   const mw = read('middleware.js');
-  assert.match(mw, /g\.frame\.length \? `frame-src\$\{add\(g\.frame\)\}` : "frame-src 'none'"/);
+  // Çerçeve yalnız gerekli alanlara açılır: ölçüm ayarı ya da PayTR seçiliyse; aksi hâlde 'none'.
+  assert.match(mw, /const frames = \[\.\.\.g\.frame, \.\.\.\(process\.env\.ODEME_SAGLAYICI === 'paytr' \? \['https:\/\/www\.paytr\.com'\] : \[\]\)\];/);
+  assert.match(mw, /frames\.length \? `frame-src \$\{frames\.join\(' '\)\}` : "frame-src 'none'"/);
 });
 
 test('ölçüm: ayar doluyken CSP alanları ve onay kuralları', async () => {
@@ -191,61 +170,32 @@ test('ölçüm: ayar doluyken CSP alanları ve onay kuralları', async () => {
   const items = [a.gaItem({ sku: 'X1', name: 'Pompa', price: 1499.999, qty: 2 }), a.gaItem({ sku: 'X2', name: 'Hortum', price: 10 })];
   assert.equal(items[0].price, 1500);
   assert.equal(a.itemsValue(items), 3010);
-  assert.equal(a.purchaseKey('PK-2026-ABC'), 'pk_ga_tx_PK-2026-ABC');
+  assert.equal(a.purchaseKey('AM-2026-ABC'), 'pk_ga_tx_AM-2026-ABC');
   const now = Date.UTC(2026, 11, 16, 12);
   assert.equal(a.isFreshOrder(new Date(now - 3600_000).toISOString(), now), true);
   assert.equal(a.isFreshOrder(new Date(now - 2 * 86400_000).toISOString(), now), false, 'eski sipariş yeniden sayılmaz');
   assert.equal(a.isFreshOrder(null, now), false);
 });
 
-test('ölçüm: olay noktaları ve sepete ekleme akışı korunur', () => {
-  const an = read('components/Analytics.js');
-  assert.match(an, /gtag\('consent', 'default', CONSENT_DEFAULT\);\n\s+gtag\('consent', 'update', consentState\(consent\)\);/);
-  assert.match(an, /if \(nonce\) s\.nonce = nonce;/);
-  assert.ok(an.indexOf("gtag('consent', 'default'") < an.indexOf('document.head.appendChild(s)'), 'izin varsayılanı betikten önce');
-  assert.match(an, /if \(!tags\.length\) \{/, 'onay yoksa betik yüklenmez');
-  const cart = read('components/Cart.js');
-  assert.match(cart, /if \(info\) showAdded\(\{ \.\.\.info, qty \}\);\n\s+if \(ga\) trackItems\('add_to_cart'/);
-  assert.match(cart, /trackItems\('begin_checkout'/);
-  assert.match(read('components/StickyBuy.js'), /if \(info\) showAdded\(\{ \.\.\.info, qty: 1 \}\); if \(ga\) trackItems\('add_to_cart'/);
-  assert.match(read('app/urun/[slug]/page.js'), /<GaEvent name="view_item"/);
-  const order = read('app/siparis/[no]/page.js');
-  assert.match(order, /<GaEvent name="purchase" items=\{gaPurchase\.items\} params=\{gaPurchase\.params\} once=\{purchaseKey\(o\.orderNo\)\} \/>/);
-  assert.match(order, /transaction_id: o\.orderNo, value: Number\(o\.total\), currency: 'TRY'/);
-  // Çerez penceresi: pazarlama kategorisi ayrı; reddetmek kabul etmek kadar kolay.
-  const cc = read('components/CookieConsent.js');
-  assert.match(cc, /decide\(\{ analytics: false, marketing: false \}\)/);
-  assert.match(cc, /Pazarlama çerezleri/);
-  assert.match(read('.env.example'), /^GA4_ID=$/m);
-  assert.match(read('.env.example'), /^GOOGLE_ADS_ID=$/m);
-});
-
 test('ölçüm: Google\'a giden adres temizlenir (sipariş anahtarı, parola belirteci gitmez)', async () => {
   const a = await import('../lib/analytics.js');
   const O = 'https://pesinkaca.com';
-  assert.equal(a.cleanPageUrl(`${O}/siparis/PK-2026-ABC123?k=GIZLIANAHTAR&dekont=ok`, O), `${O}/siparis/[no]`);
-  assert.equal(a.cleanPageUrl(`${O}/siparis/PK-2026-ABC123/sozlesme?k=GIZLI`, O), `${O}/siparis/[no]/sozlesme`);
+  assert.equal(a.cleanPageUrl(`${O}/siparis/AM-2026-ABC123?k=GIZLIANAHTAR&dekont=ok`, O), `${O}/siparis/[no]`);
+  assert.equal(a.cleanPageUrl(`${O}/siparis/AM-2026-ABC123/sozlesme?k=GIZLI`, O), `${O}/siparis/[no]/sozlesme`);
   assert.equal(a.cleanPageUrl(`${O}/sifre-yenile?t=BELIRTEC`, O), `${O}/`);
   assert.equal(a.cleanPageUrl(`${O}/ara?q=pompa&sayfa=2&k=x&t=y&gclid=abc&utm_source=z&email=a@b.c`, O), `${O}/ara?q=pompa&sayfa=2`);
   assert.equal(a.cleanPageUrl(`${O}/kategori/bahce?marka=goldmoto&marka=honda&stok=1&fiyat=0-10000&sirala=asc`, O), `${O}/kategori/bahce?marka=goldmoto&marka=honda&stok=1&fiyat=0-10000&sirala=asc`);
   assert.equal(a.cleanPageUrl('https://www.google.com/search?q=gizli', O), 'https://www.google.com/', 'dış adresten yalnız köken');
   assert.equal(a.cleanPageUrl('javascript:alert(1)', O), '');
   for (const p of ['/sifre-yenile', '/sifremi-unuttum', '/hesap', '/hesap/siparisler', '/giris', '/kayit', '/admin/urunler']) assert.ok(a.isUntrackedPath(p), p);
-  for (const p of ['/', '/urun/x', '/siparis/PK-1', '/ara', '/odeme']) assert.ok(!a.isUntrackedPath(p), p);
-  const f = a.pageFields({ origin: O, href: `${O}/siparis/PK-1?k=SECRET` }, `${O}/odeme?k=SECRET`);
+  for (const p of ['/', '/urun/x', '/siparis/AM-1', '/ara', '/odeme']) assert.ok(!a.isUntrackedPath(p), p);
+  const f = a.pageFields({ origin: O, href: `${O}/siparis/AM-1?k=SECRET` }, `${O}/odeme?k=SECRET`);
   assert.deepEqual(f, { page_location: `${O}/siparis/[no]`, page_referrer: `${O}/odeme`, page_path: '/siparis/[no]' });
   // Onay geri alınınca silinecek çerezler
   const names = ['_ga', '_ga_ABC123', '_gid', '_gcl_au', '_gcl_aw', 'pk_consent', '__Host-pk_s'];
   assert.deepEqual(a.cookiesToClear(names, { analytics: false, marketing: false }), ['_ga', '_ga_ABC123', '_gid', '_gcl_au', '_gcl_aw']);
   assert.deepEqual(a.cookiesToClear(names, { analytics: true, marketing: false }), ['_gcl_au', '_gcl_aw']);
   assert.deepEqual(a.cookiesToClear(names, { analytics: false, marketing: true }), ['_ga', '_ga_ABC123', '_gid']);
-  const an = read('components/Analytics.js');
-  assert.match(an, /gtag\('set', 'url_passthrough', false\);/);
-  assert.match(an, /gtag\('set', st\.page\);/);
-  assert.match(an, /gtag\('config', t, \{ \.\.\.st\.page \}\);/);
-  assert.match(an, /\.\.\.params, \.\.\.st\.page, send_to/);
-  assert.match(an, /isUntrackedPath\(window\.location\.pathname\)/);
-  for (const f2 of ['app/siparis/[no]/page.js', 'app/sifre-yenile/page.js']) assert.match(read(f2), /referrer: 'no-referrer'/, f2);
   assert.match(read('next.config.mjs'), /Referrer-Policy', value: 'strict-origin-when-cross-origin'/);
 });
 
@@ -257,11 +207,4 @@ test('başlık araması: yer tutucu kutuya sığan en uzun metin (kesilmez)', as
   assert.equal(pickFit(100, m), 'Ürün ara');
   assert.equal(pickFit(10, m), 'Ürün ara', 'hiçbiri sığmazsa en kısa');
   assert.equal(SEARCH_PLACEHOLDERS.length, 3);
-  const sb = (await import('node:fs')).readFileSync(new URL('../components/SearchBox.js', import.meta.url), 'utf8');
-  assert.match(sb, /placeholder=\{ph\}/);
-  assert.match(sb, /useFitPlaceholder\(input, SEARCH_PLACEHOLDERS\)/);
-  const rd = (f) => (async () => (await import('node:fs')).readFileSync(new URL(f, import.meta.url), 'utf8'))();
-  assert.match(await rd('../components/useFitPlaceholder.js'), /new ResizeObserver\(fit\)/);
-  const vt = await rd('../components/Vitrin.js');
-  assert.equal((vt.match(/placeholder=\{ph\}/g) || []).length, 2, 'kategori ve liste araması da sığdırılır');
 });

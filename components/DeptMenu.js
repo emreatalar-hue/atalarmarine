@@ -1,5 +1,6 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
+import { nf } from '@/lib/ui-money.js';
 
 /**
  * Üst kategori menüsü: ana başlıklar (Motorlar, Bot ve Su Sporu...) ve altında kategoriler. Tek kategorili başlık doğrudan bağlantıdır.
@@ -40,7 +41,7 @@ export default function DeptMenu({ depts }) {
             <div id={`pk-dept-${d.key}`} className={`pk-dept-panel`} hidden={!isOpen}>
               {d.items.map((c) => (
                 <a key={c.slug} href={`/kategori/${c.slug}`}>
-                  {c.name} {c.n ? <small>{c.n}</small> : null}
+                  {c.name} {c.n ? <small>{nf(c.n)}</small> : null}
                 </a>
               ))}
             </div>

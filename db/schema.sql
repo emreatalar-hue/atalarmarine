@@ -749,3 +749,11 @@ CREATE TABLE IF NOT EXISTS payment_attempts (
 );
 CREATE INDEX IF NOT EXISTS payment_attempts_order ON payment_attempts (order_id, created_at DESC);
 CREATE INDEX IF NOT EXISTS payment_attempts_token ON payment_attempts (token_hash);
+
+-- Ürün ailesi (2026-12): aynı Marintek sayfasının çeşitleri (farklı ölçü / renk) tek aile sayılır; diğer ürünler kendi ailesidir. Kategori ve
+-- arama listelerinde aile başına tek kart, ürün sayfasında "Diğer ölçü ve seçenekler" (lib/catalog.js). source_url'den kendiliğinden hesaplanır.
+ALTER TABLE products ADD COLUMN IF NOT EXISTS family text GENERATED ALWAYS AS (
+  CASE WHEN source = 'marintek' AND source_url ~ '/urun/[^/]+/[^/]+/?$' THEN 'mt:' || substring(source_url from '/urun/([^/]+)/')
+       ELSE source || ':' || sku END) STORED;
+CREATE INDEX IF NOT EXISTS products_family ON products (family);
+CREATE INDEX IF NOT EXISTS products_group_family ON products (group_slug, subgroup, family);

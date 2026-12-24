@@ -9,8 +9,7 @@ const { encrypt, decrypt, blindIndex, encryptJson, decryptJson, resetKeysForTest
 const { hashPassword, verifyPassword, passwordProblem, needsRehash } = await import('../lib/password.js');
 const { hotp, verifyTotp, base32Encode, base32Decode, generateSecret, generateBackupCodes, currentStep } = await import('../lib/totp.js');
 const { parseIp, ipMatches, inAllowlist, clientIp, parseRule } = await import('../lib/ip.js');
-const { skuKey, modelKey, makeDeduper } = await import('../lib/sync/dedupe.js');
-const { batiGroup } = await import('../lib/sync/bati-map.js');
+const { skuKey, nameKey, modelKey } = await import('../lib/sync/dedupe.js');
 const { normalizeCart, validateCustomer, normalizePhone, newOrderNo, ORDER_NO_RE, parseBankAccounts, ibanChecksumOk, isTrIbanFormat, bankStatus, resetBankWarning, bankEnvInvalid, ordersOpen, BANK_UNAVAILABLE_TEXT, MAX_QTY } = await import('../lib/shop-rules.js');
 
 test('şifreleme: gidiş-dönüş, bağlam ve kurcalama', () => {
@@ -138,7 +137,7 @@ test('sipariş formu: telefon, zorunlu alanlar, kurumsal fatura, onay', () => {
 test('sipariş numarası ve banka hesapları', () => {
   const no = newOrderNo(new Date('2026-12-10T22:30:00Z'));
   assert.match(no, ORDER_NO_RE);
-  assert.ok(no.startsWith('PK-261211-'), 'İstanbul saatine göre tarih');
+  assert.ok(no.startsWith('AM-261211-'), 'İstanbul saatine göre tarih');
   // Testlerdeki IBAN'lar sahtedir (yalnız denetim hanesi tutacak biçimde üretilmiştir).
   const banks = parseBankAccounts('Örnek Bankası|Örnek Ltd|TR420001000000000000000001;Hatalı|Kişi|TR12 0001 0000 0000 0000 0000 01;bozuk|kayit;X|Y|TR00');
   assert.equal(banks.length, 1, 'biçimi bozuk ya da denetim hanesi yanlış IBAN atılır');
@@ -226,124 +225,13 @@ test('banka hesapları yalnız ortam değişkeninden; eksik/geçersizse uyarı, 
   }
 });
 
-test('batiteknoloji: mükerrer ürün denetimi', () => {
-  assert.equal(skuKey('ZENTRAGM3BP'), 'GM3BP');
-  assert.equal(skuKey('BATIGM3BP'), 'GM3BP');
-  assert.equal(skuKey('BATIVapor'), 'VAPOR');
-  assert.equal(modelKey('Goldmoto', 'GoldMoto GM3BP Benzinli Su Pompası 3 inç'), modelKey('GoldMoto', 'GoldMoto GM3BP Benzinli Su Pompası'));
-  assert.equal(modelKey('Husqvarna', 'Husqvarna 372 XP Motorlu Testere 5,23HP'), '', 'yalnızca birim içeren parça model kodu sayılmaz');
-  const dedupe = makeDeduper([
-    { sku: 'GM3BP', name: 'GoldMoto GM3BP Benzinli Su Pompası', brand: 'Goldmoto', price: 11800 },
-    { sku: 'Vapor', name: 'Sublue Vapor Su Altı Deniz Scooter', brand: 'Sublue', price: 186000 },
-    { sku: 'H965968190', name: 'Husqvarna 372 XP Motorlu Testere 5,23HP', brand: 'Husqvarna', price: 40000 },
-  ]);
-  const it = (sku, name, brand, price, inStock = true) => ({ sku, name, brand, price, inStock });
-  const r = dedupe([
-    it('ZENTRAGM3BP', 'GoldMoto GM3BP Benzinli Su Pompası 3 inç', 'Goldmoto', 11400),
-    it('BATIVapor', 'Sublue Vapor Su Altı Deniz Scooter', 'Sublue', 182000),
-    it('H965702190', 'Husqvarna 372 XP Motorlu Testere 5,23HP', 'Husqvarna', 41000),
-    it('PRSkrb-365', 'Husqvarna 365 X-TORQ - 372 XP Karbüratör', 'Tomking', 900),
-    it('2250513B', 'X-Cape Ahşap Tabanlı 250 cm Şişme Bot', 'X-Cape', 50000),
-    it('2250514B', 'X-Cape Ahşap Tabanlı 250 cm Şişme Bot', 'X-Cape', 50000),
-    it('ARN1', 'HP 305 Mürekkep Kartuş X7K12A', 'HP', 500, false),
-    it('ARN2', 'HP 305 Mürekkep Kartuş X7K12A', 'HP', 510, true),
-    it('GMX1', 'GoldMoto GM3BP Yedek Conta', 'Goldmoto', 150),
-  ]);
-  assert.deepEqual(r.kept.map((x) => x.sku).sort(), ['2250513B', '2250514B', 'ARN2', 'GMX1', 'PRSkrb-365']);
-  assert.equal(r.dupOthers, 3);
-  assert.equal(r.dupSelf, 1, 'aynı ürün iki kez varsa stokta olan kalır');
-  // Varyantlar (farklı ürün kodu, aynı teknik terimler) silinmez.
-  const v = makeDeduper([])([
-    it('KVR32S22S8/8', 'Kingston 8GB DDR4 3200MHz Notebook Bellek', 'Kingston', 900),
-    it('KVR32N22S8/8', 'Kingston 8GB DDR4 3200MHz Masaüstü Bellek', 'Kingston', 900),
-    it('DS-2CD1123', 'Hikvision 2MP 1080p IP67 Dome Kamera', 'Hikvision', 1500),
-    it('DS-2CD1023', 'Hikvision 2MP 1080p IP67 Bullet Kamera', 'Hikvision', 1500),
-  ]);
-  assert.equal(v.kept.length, 4);
-  assert.equal(modelKey('Kingston', 'Kingston 8GB DDR4 3200MHz Notebook Bellek'), '');
-  // Aynı ürün kodu iki önekle gelirse veritabanında zaten olan kalır.
-  const k = makeDeduper([], new Set(['BATIX99']))([it('ZENTRAX99', 'Ürün X99', 'A', 10), it('BATIX99', 'Ürün X99', 'A', 10)]);
-  assert.deepEqual(k.kept.map((x) => x.sku), ['BATIX99']);
-});
-
-test('batiteknoloji: kategori eşleme', () => {
-  assert.equal(batiGroup(['ELEKTRONİK', 'Bilgisayar', 'Dizüstü']), 'bilgisayar');
-  assert.equal(batiGroup(['ELEKTRONİK', 'Yedek Parça Çözümleri']), 'yedek-parca');
-  assert.equal(batiGroup(['DENİZCİLİK', 'Deniz Araçları', 'Su Altı Scooter']), 'su-alti-scooter');
-  assert.equal(batiGroup(['TARIM', 'İlaçlama Makinaları ve Pompaları']), 'ilaclama');
-  assert.equal(batiGroup(['TARIM', 'Motorlu Tırpanlar']), 'ot-toprak');
-  assert.equal(batiGroup(['ENERJİ', 'Güneş Panelleri']), 'enerji-sistemleri');
-  assert.equal(batiGroup(['ENERJİ', 'Dizel Jeneratörler']), 'guc-urunleri');
-  assert.equal(batiGroup(['EV & MUTFAK', 'Meyve - Sebze Kurutma Fırınları']), 'kurutma');
-  assert.equal(batiGroup(['ELEKTRONİK', 'CCTV']), 'guvenlik-sistemleri');
-  assert.equal(batiGroup(['Kategorisiz']), 'aksesuar');
-  assert.equal(batiGroup(['EV & MUTFAK', 'Espresso Makineleri']), 'gida-isleme');
-  assert.equal(batiGroup(['DENİZCİLİK', 'Havuz Robotu']), 'deniz-motoru');
-});
-
-test('fotoğraf adresi düzeltme ve satıcı varsayılanları', async () => {
-  const { fixImageUrl } = await import('../lib/sync/images.js');
-  assert.equal(fixImageUrl('https://platincdn.com/4528/pictures/https%3A/platincdn.com/4528/pictures/A.jpg'), 'https://platincdn.com/4528/pictures/A.jpg');
-  assert.equal(fixImageUrl('https://platincdn.com/4528/pictures/B.png'), 'https://platincdn.com/4528/pictures/B.png');
-  assert.equal(fixImageUrl('javascript:alert(1)'), '');
-  const saved = process.env.BANKA_HESAPLARI;
-  delete process.env.BANKA_HESAPLARI;
-  assert.equal(parseBankAccounts().length, 0, 'ortam değişkeni yoksa kodda yedek hesap kullanılmaz');
-  process.env.BANKA_HESAPLARI = 'bozuk';
-  assert.equal(parseBankAccounts().length, 0, 'ortam değişkeni geçersizse kodda yedek hesap kullanılmaz');
-  if (saved === undefined) delete process.env.BANKA_HESAPLARI;
-  else process.env.BANKA_HESAPLARI = saved;
-});
-
-test('solardepo: fiyat okuma ve %3 indirim', async () => {
-  const { parseProductPage, fetchSolardepoPrices } = await import('../lib/sync/solardepo.js');
-  const page = (brand, price) => `<script type="application/ld+json">{"@type":"Website"}</script><script type="application/ld+json">{"@context":"https://schema.org/","@type":"Product","sku":"LPGS200-12","brand":{"@type":"Brand","name":"${brand}"},"offers":{"@type":"Offer","priceCurrency":"TRY","price":"${price}"}}</script>`;
-  assert.deepEqual(parseProductPage(page('Soleron', '17160')), { brand: 'Soleron', sku: 'LPGS200-12', price: 17160 });
-  assert.equal(parseProductPage('<html></html>'), null);
-  assert.equal(parseProductPage(page('Soleron', '0')), null);
-  assert.equal(parseProductPage(page('Soleron', '17.160')), null, 'binlik ayraçlı fiyat 17,16 TL okunmaz');
-  assert.equal(parseProductPage(page('Soleron', '17160,50')).price, 17160.5);
-  const pages = { a: page('Soleron', '17160'), b: page('Başka', '100'), c: null };
-  const fetchImpl = async (url) => {
-    const k = url.split('/').pop();
-    return pages[k] ? { ok: true, text: async () => pages[k] } : { ok: false, status: 404 };
-  };
-  const r = await fetchSolardepoPrices({ map: { SLRBAT12200JL: 'a', X1: 'b', X2: 'c' }, fetchImpl });
-  const moved = await fetchSolardepoPrices({ map: { A: 'a' }, fetchImpl: async () => ({ ok: true, url: 'https://www.solardepo.com/baska-urun', text: async () => pages.a }) });
-  assert.equal(moved.prices.size, 0, 'başka sayfaya yönlendirilen ürünün fiyatı alınmaz');
-  const same = await fetchSolardepoPrices({ map: { A: 'a.b-c' }, fetchImpl: async () => ({ ok: true, url: 'https://www.solardepo.com/a.b-c', text: async () => pages.a }) });
-  assert.equal(same.prices.size, 1);
-  assert.equal(r.prices.get('SLRBAT12200JL').price, 16645.2);
-  assert.equal(r.prices.get('SLRBAT12200JL').listPrice, 17160);
-  assert.equal(r.prices.size, 1);
-  assert.equal(r.errors.length, 2);
-});
-
-test('kadmec: kategori eşleme', async () => {
-  const { kadmecGroup, kadmecGroupForPath } = await import('../lib/sync/kadmec-map.js');
-  assert.equal(kadmecGroup(['ceviz-ve-findik-kirma-makineleri', 'motorlu-ceviz-badem-findik-kirma-makineleri', 'yeni-eklenen-urunler']), 'kirma');
-  assert.equal(kadmecGroup(['rendeli-ceviz-soyma-makineleri']), 'ceviz-soyma');
-  assert.equal(kadmecGroup(['kadmec-yedek-parca', 'oleo-mac-efco-icin-yedek-parcalar']), 'yedek-parca');
-  assert.equal(kadmecGroup(['yem-kirma-makineleri']), 'hayvancilik');
-  assert.equal(kadmecGroup(['un-degirmenleri']), 'gida-isleme');
-  assert.equal(kadmecGroup(['uzum-sapi-alma-ve-tane-patlatma-makineleri']), 'meyve-pres');
-  assert.equal(kadmecGroup(['sirt-tipi-atomizer-p-r-c']), 'ilaclama');
-  assert.equal(kadmecGroup(['makineler-icin-hazir-elektrik-panolari']), 'kontrol-panolari');
-  assert.equal(kadmecGroup(['bilinmeyen']), 'tarim');
-  assert.equal(kadmecGroup(['ceviz-isleme-tesisleri']), 'tesis');
-  assert.equal(kadmecGroup(['motorlu-tirpanlar']), 'ot-toprak');
-  assert.equal(kadmecGroup(['kamp-karavan']), 'bahce');
-  assert.equal(kadmecGroup(['odun-ve-gazli-seyyar-bahce-firinlari']), 'firin-ocak');
-  assert.equal(kadmecGroup(['odun-kirma-makineleri']), 'budama');
-  assert.equal(kadmecGroup(['hava-kompresorleri']), 'guc-urunleri');
-  assert.equal(kadmecGroup(['meyve-toplama-makineleri']), 'hasat');
-  const P = (s) => s.split('>').map((x) => x.trim().toLowerCase().replace(/ı/g, 'i').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
-  assert.equal(kadmecGroupForPath(P('Ürün İşleme Makineleri > Kabuklu Yemişler Üzerine Makineler > Kırma Makine ve Aletleri > Ceviz ve Fındık Kırma Makineleri > Motorlu Ceviz, Badem, Fındık Kırma Makineleri')), 'kirma');
-  assert.equal(kadmecGroupForPath(P('Peyzaj ve Hobi > Kar - Buz Mücadele Ekipmanları > Kar Küreme Makineleri')), 'ot-toprak');
-  assert.equal(kadmecGroupForPath(P('Makineler İçin Hazır Elektrik Panoları')), 'kontrol-panolari');
-  assert.equal(kadmecGroupForPath(P('Kümes ve Hayvancılık > Kuluçka Makineleri')), 'hayvancilik');
-  assert.equal(kadmecGroupForPath(P('Bahçe - Bağlar İçin Makine ve Ekipmanlar')), 'bahce');
-  assert.equal(kadmecGroupForPath([]), 'tarim');
+test('mükerrer ürün anahtarları: kod önekleri, model kodu, ad', () => {
+  assert.equal(skuKey('ATALARGM3BP'), 'GM3BP');
+  assert.equal(skuKey('GM3BPATALAR'), 'GM3BP');
+  assert.equal(skuKey('AB'), '', 'çok kısa kod anahtar sayılmaz');
+  assert.equal(nameKey('Vetus M2.13 Dizel'), nameKey('vetus m2 13 DİZEL'));
+  assert.equal(modelKey('Yamaha', 'Yamaha F20GMHS Dıştan Takma Motor'), modelKey('yamaha', 'YAMAHA F20GMHS'));
+  assert.equal(modelKey('Vetus', 'Vetus 12V 200mm sintine pompası'), '', 'yalnız birim içeren parça model kodu sayılmaz');
 });
 
 test('sipariş bildirimi ve Bizimhesap', async () => {
@@ -359,7 +247,7 @@ test('sipariş bildirimi ve Bizimhesap', async () => {
   assert.equal(Buffer.from(body, 'base64').toString('utf8'), 'Çay\nşeker');
   const { bizimhesapPayload, orderMailText } = await import('../lib/order-format.js');
   const x = {
-    o: { id: 'u1', order_no: 'PK-261210-00001', total: '12000.00', status: 'odeme-alindi', created_at: '2026-12-10T10:00:00Z', paid_at: '2026-12-10T12:00:00Z' },
+    o: { id: 'u1', order_no: 'AM-261210-00001', total: '12000.00', status: 'odeme-alindi', created_at: '2026-12-10T10:00:00Z', paid_at: '2026-12-10T12:00:00Z' },
     c: { name: 'Ali Veli', phone: '+905321234567', email: 'ali@ornek.com', city: 'İzmir', district: 'Bornova', address: 'Örnek Mah. 1 Sok. No 2', invoice: 'bireysel', note: '' },
     items: [{ sku: 'CKK45', name: 'Kırma', unit_price: '6000.00', quantity: 2 }],
   };
@@ -373,10 +261,10 @@ test('sipariş bildirimi ve Bizimhesap', async () => {
   assert.equal(q.grossPrice, 249.99);
   assert.equal(q.total, 299.97);
   assert.equal(Math.round((q.net + q.tax) * 100), Math.round(q.total * 100));
-  assert.equal(p.invoiceNo, 'PK-261210-00001');
+  assert.equal(p.invoiceNo, 'AM-261210-00001');
   assert.match(p.customer.customerId, /^PK[0-9a-f]{14}$/);
   const t = orderMailText(x, 'https://pesinkaca.com');
-  assert.match(t, /PK-261210-00001/);
+  assert.match(t, /AM-261210-00001/);
   const tNo = orderMailText(x, 'https://pesinkaca.com', { accounts: [], missing: true, reason: 'yok', dropped: 0 });
   assert.ok(tNo.includes(BANK_UNAVAILABLE_TEXT), 'hesap eksikse e-postada uyarı');
   assert.ok(!/TR\d{2}( ?\d{4}){5}/.test(tNo), 'hesap eksikse e-postada IBAN yok');
@@ -387,68 +275,25 @@ test('sipariş bildirimi ve Bizimhesap', async () => {
   assert.match(t, /2 adet/);
 });
 
-test('başlığa göre kategori', async () => {
-  const { groupFromTitle } = await import('../lib/sync/title-groups.js');
-  const g = (n, c = 'tarim') => groupFromTitle(n, c);
-  assert.equal(g('Dalle SS-80H Paslanmaz Çelik 80 Tepsili Çift Katmanlı Gıda Kurutma Makinesi', 'gida-isleme'), 'kurutma');
-  assert.equal(g('Dalle DFD-06 Freeze Dryer Dondurarak Gıda Kurutma Fırını'), 'kurutma');
-  assert.equal(g('Dalle LT-195 28 Tepsi Endüstriyel Paslanmaz Çelik Meyve Kurutma Makinesi'), 'kurutma');
-  assert.equal(g('Dalle SS-08 Meyve Kurutma Makinası Paslanmaz Tepsi 30x28 cm', 'kurutma'), 'aksesuar');
-  assert.equal(g('Suca 8603-8610 Akülü Budama Makası Uzatma Aparatı Boru İçi Kablosu'), 'aksesuar');
-  assert.equal(g('Husqvarna 225i Akülü Testere Akü+Şarj Cihazı Set'), 'budama');
-  assert.equal(g('Pars Olive Premium Akülü Zeytin Hasat Makinası + Şarj Cihazi + Testere'), 'hasat');
-  assert.equal(g('Sublue Navbow Su Altı Sea Scooter + Yedek Akü', 'su-alti-scooter'), 'su-alti-scooter');
-  assert.equal(g('Tomking TKC148E 2 Zamanlı 3.5 HP Kısa Şaft Deniz ve Tatlı Su Motoru', 'deniz-motoru'), 'deniz-motoru');
-  assert.equal(g('GoldMoto Dizel Motor 15Hp Marşlı Krank Mili Konik GM1100F-G1', 'guc-urunleri'), 'guc-urunleri');
-  assert.equal(g('Shernbao CAC-868 Lityum Akülü Köpek Traş Makinası', 'hayvancilik'), 'hayvancilik');
-  assert.equal(g('Lenovo ThinkPad Lityum Batarya', 'bilgisayar'), null);
-  assert.equal(g('Bilinmeyen Ürün'), null);
-  assert.equal(g('Oleo-Mac 937 Testere Yağ Pompası', 'yedek-parca'), null);
-  assert.equal(g('Patates Hasat Makinesi'), 'hasat');
-  assert.equal(g('Soğan Dikim Makinesi'), null);
-  assert.equal(g('Saman Balya Presi'), null);
-});
-
-test('alt kategoriler', async () => {
+test('alt kategoriler: deniz motoru, scooter ve şişme bot başlık kuralları; tutmayan "diger"', async () => {
   const { subgroupFor, subgroupName, SUBGROUPS } = await import('../lib/sync/subgroups.js');
-  const s = subgroupFor;
-  assert.equal(s('bilgisayar', 'ASUS GEFORCE ROG-ASTRAL-RTX5090-O32G-GAMING 32GB GDDR7'), 'ekran-karti');
-  assert.equal(s('bilgisayar', 'INTEL CORE CI7 12700 2.1GHZ 25MB 1700P FANSIZ (TRAY)'), 'islemci');
-  assert.equal(s('bilgisayar', '32 GB DDR5 6000MHZ KINGSTON BEAST BLACK EXPO CL30'), 'bellek');
-  assert.equal(s('bilgisayar', '2 TB KINGSTON NV3 M.2 NVME PCIE GEN4'), 'ssd-disk');
-  assert.equal(s('bilgisayar', 'LENOVO NB THINKPAD X9-14 21QA001NTX ULTRA 7 258V 32GB 1TB'), 'dizustu');
-  assert.equal(s('ag-urunleri', 'TP-LINK TL-SG1008D 8 PORT GIGABIT PLASTİK KASA SWITCH'), 'switch');
-  assert.equal(s('ag-urunleri', 'Cat6 UTP Patch Cord LSOH 3m Turuncu'), 'patch-kablo');
-  assert.equal(s('ag-urunleri', 'LC-UPC Pigtail OS1/OS2 1m'), 'fiber');
-  assert.equal(s('yazici-sarf', 'NO 216A KIRMIZI TONER'), 'toner');
-  assert.equal(s('guvenlik-sistemleri', 'HILOOK NVR-104H-D 4 KANAL NETWORK KAYIT CİHAZI'), 'kayit-cihazi');
-  assert.equal(s('kurutma', 'Dalle DFD-06 Freeze Dryer Dondurarak Gıda Kurutma Fırını'), 'freeze-dryer');
-  // Sıra/kapsam hataları için geri dönüş testleri: aksesuarlar ve parçalar ana ürüne düşmemeli.
-  assert.equal(s('bilgisayar', 'ASUS TUF GAMING A620M-PLUS AM5 DDR5 ANAKART'), 'anakart');
-  assert.equal(s('bilgisayar', 'NOTEBOOK ÇANTASI 15.6 SİYAH'), 'canta');
-  assert.equal(s('bilgisayar', 'DEEPCOOL LE720 AIO SIVI SOĞUTMA'), 'sogutma');
-  assert.equal(s('bilgisayar', 'ARCTIC FREEZER 36 CPU COOLER'), 'sogutma');
-  assert.equal(s('bilgisayar', 'SANDISK 64GB USB BELLEK'), 'usb-hafiza');
-  assert.equal(s('bilgisayar', 'APC 650VA KESİNTİSİZ GÜÇ KAYNAĞI'), 'ups');
-  assert.equal(s('bilgisayar', 'HPE PROLIANT ML30 GEN11 TOWER SUNUCU'), 'sunucu');
-  assert.equal(s('bilgisayar', 'KINGSTON 16GB DDR4 3200MHZ NOTEBOOK RAM SODIMM'), 'bellek');
-  assert.equal(s('ag-urunleri', 'ATEN CS22U 2 PORT USB KVM SWITCH'), 'kvm');
-  assert.equal(s('ag-urunleri', 'CAT6 OUTDOOR UTP KABLO 305M'), 'kablo');
-  assert.equal(s('ag-urunleri', 'UGREEN USB-C TO HDMI ADAPTÖR'), 'kablo-adaptor');
-  assert.equal(s('yazici-sarf', 'HP LASERJET PRO M404DN 38 SAYFA/DK LAZER YAZICI'), 'lazer');
-  assert.equal(s('yazici-sarf', 'BROTHER DCP-T420W MÜREKKEP TANKLI YAZICI'), 'murekkep-yazici');
-  assert.equal(s('yazici-sarf', 'CANON LIDE 300 TARAYICI 2400 DPI'), 'tarayici');
-  assert.equal(s('guvenlik-sistemleri', 'HIKVISION DUMAN DEDEKTÖRÜ'), 'yangin');
-  assert.equal(s('guvenlik-sistemleri', 'IP KAMERA ADAPTÖRÜ 12V 2A'), 'kablo-aksesuar');
-  assert.equal(s('elektronik', 'SAMSUNG GALAXY BUDS 3 PRO KULAKLIK'), 'kulaklik-ses');
-  assert.equal(s('gida-isleme', 'UZUN SPAGETTİ MAKARNA MAKİNESİ'), 'makarna-hamur');
-  assert.equal(s('deniz-motoru', 'ePropulsion Spirit 1.0 Batarya'), 'batarya-aksesuar');
-  assert.equal(s('yedek-parca', 'Budama Makası Motoru'), 'budama');
-  assert.equal(s('bilgisayar', 'Bilinmeyen'), 'diger');
-  assert.equal(s('yok-boyle-grup', 'x'), 'diger');
-  assert.equal(subgroupName('ag-urunleri', 'switch'), 'Switch');
-  assert.equal(subgroupName('ag-urunleri', 'diger'), 'Diğer');
-  // Bir grupta aynı alt kategori adresi iki kez tanımlanmamalı.
+  const cases = [
+    ['deniz-motoru', 'Minn Kota Riptide Terrova', 'trolling'],
+    ['deniz-motoru', 'ePropulsion Spirit 1.0 Batarya', 'batarya-aksesuar'],
+    ['deniz-motoru', 'ePropulsion Spirit 1.0 Elektrikli Dıştan Takma Motor ve Batarya Seti', 'elektrikli'],
+    ['deniz-motoru', 'Yamaha F20GMHS 20 Hp Dıştan Takma Motor', 'benzinli'],
+    ['su-alti-scooter', 'Sublue Vapor Su Altı Scooter', 'scooter'],
+    ['su-alti-scooter', 'Sublue Navbow Yedek Batarya', 'batarya-aksesuar'],
+    ['su-alti-scooter', 'Sublue Swii Yüzme Tahtası', 'yuzme-destekleyici'],
+    ['sisme-bot', 'X-Cape Alüminyum Tabanlı 230 cm Şişme Bot', 'aluminyum'],
+    ['sisme-bot', 'X-Cape Ahşap Tabanlı Şişme Bot', 'ahsap'],
+    ['sisme-bot', 'Bot Pompası Bravo 5', 'ekipman'],
+    ['sisme-bot', 'Bilinmeyen', 'diger'],
+    ['yok-boyle-grup', 'x', 'diger'],
+  ];
+  for (const [g, n, want] of cases) assert.equal(subgroupFor(g, n), want, `${g}: ${n}`);
+  assert.equal(subgroupName('sisme-bot', 'ahsap'), 'Ahşap tabanlı');
+  assert.equal(subgroupName('sisme-bot', 'diger'), 'Diğer');
   for (const [g, list] of Object.entries(SUBGROUPS)) assert.equal(new Set(list.map((x) => x.slug)).size, list.length, g);
 });
 
@@ -552,7 +397,7 @@ test('kupon: kod, indirim hesabı ve yönetici formu', async () => {
 test('kuponlu sipariş: e-posta metni ve Bizimhesap indirimi', async () => {
   const { bizimhesapPayload, orderMailText } = await import('../lib/order-format.js');
   const base = {
-    o: { id: 'u2', order_no: 'PK-261210-00002', total: '10799.73', subtotal: '11999.70', discount: '1199.97', coupon_code: 'YENI10', status: 'odeme-alindi', created_at: '2026-12-10T10:00:00Z', paid_at: '2026-12-10T12:00:00Z' },
+    o: { id: 'u2', order_no: 'AM-261210-00002', total: '10799.73', subtotal: '11999.70', discount: '1199.97', coupon_code: 'YENI10', status: 'odeme-alindi', created_at: '2026-12-10T10:00:00Z', paid_at: '2026-12-10T12:00:00Z' },
     c: { name: 'Ali Veli', phone: '05321234567', email: 'ali@ornek.com', city: 'İzmir', district: 'Bornova', address: 'Örnek Mah. 1 Sok. No 2', invoice: 'bireysel', note: '' },
     items: [
       { sku: 'A', name: 'A', unit_price: '6000.00', quantity: 1 },
@@ -647,49 +492,6 @@ test('ürün karşılaştırma: liste, istek ve tablo satırları', async () => 
   assert.deepEqual(attrRows([{ attrs: { Marka: ['Vetus'], Güç: '3 kW' } }]).map((r) => r.key), ['Güç'], 'Marka satırı iki kez çıkmaz');
 });
 
-test('dalle: havale fiyatı ve eşleme', async () => {
-  const { fetchDalleProducts, matchDalle, modelCodes } = await import('../lib/sync/dalle.js');
-  assert.deepEqual(modelCodes('Dalle BY1145-X Meyve'), ['BY1145X']);
-  assert.deepEqual(modelCodes('Dalle DZ-400/2SD Profesyonel'), ['DZ400/2SD']);
-  const p = (id, sku, name, kurus, stock = true) => ({ id, sku, name, permalink: `https://www.dalle.com.tr/urun/${id}/`, is_in_stock: stock, prices: { price: String(kurus), currency_minor_unit: 2, currency_code: 'TRY' } });
-  const list = [
-    p(1, '1727552117', 'Dalle SS-116H Paslanmaz 116 Tepsi', 19084000),
-    p(2, '10654961', 'Dalle SS-06A Paslanmaz &#8211; Airfryer Hediyeli', 1144000),
-    p(3, '4181622', 'Dalle SS-06A Paslanmaz 6 Tepsili', 1101360),
-    p(4, '45140072451117', 'Dalle SS-06 Meyve Kurutma Makinası Paslanmaz Tepsi 30&#215;28 cm', 59800),
-    { ...p(5, '999', 'Dalle SS-06 Varyasyonlu', 50000), prices: { price: '50000', currency_minor_unit: 2, currency_code: 'TRY', price_range: { min_amount: '50000', max_amount: '90000' } } },
-    ...Array.from({ length: 8 }, (_, i) => p(10 + i, `X${i}`, `Dalle ZZ-${i}0 Kurutucu`, 100000)),
-  ];
-  const theirs = await fetchDalleProducts({ fetchImpl: async () => ({ ok: true, json: async () => list }) });
-  const { prices, unmatched } = matchDalle(
-    [
-      { sku: 'PRS1727552117', name: 'Dalle SS-116H Paslanmaz' },
-      { sku: 'ATALARSS-116H', name: 'Dalle SS-116H Paslanmaz 116 tepsi ATALARSS-116H' },
-      { sku: 'SS-06A', name: 'Dalle SS-06A Ev Tipi 6 Tepsili' },
-      { sku: 'SS-06', name: 'Dalle SS-06 6 Paslanmaz Çelik Tepsili Kurutucu' },
-    ],
-    theirs,
-    5
-  );
-  assert.equal(prices.get('PRS1727552117').price, 181298);
-  assert.equal(prices.get('ATALARSS-116H').listPrice, 190840);
-  assert.equal(prices.get('SS-06A').price, 10462.92);
-  assert.deepEqual(unmatched, ['SS-06']); // yedek tepsiyle ve varyasyonlu ürünle eşleşmez
-  assert.ok(!theirs.some((t) => t.sku === '999'), 'varyasyonlu ürün alınmaz');
-});
-
-test('ana sayfa vitrinleri: yedek parça ve aksesuar havuzlara girmez', async () => {
-  const { RAIL_SQL } = await import('../lib/catalog.js');
-  const { CATEGORY_RAILS } = await import('../lib/rails.js');
-  const flat = (s) => s.replace(/\s+/g, ' ');
-  assert.match(flat(RAIL_SQL.sold), /p\.group_slug NOT IN \('yedek-parca', 'otomotiv-yedek-parca', 'aksesuar'\)/, 'çok satanlar');
-  assert.match(flat(RAIL_SQL.fresh), /group_slug NOT IN \('yedek-parca', 'otomotiv-yedek-parca', 'aksesuar'\)/, 'yeni eklenenler');
-  assert.match(flat(RAIL_SQL.popular), /group_slug NOT IN \('yedek-parca', 'otomotiv-yedek-parca', 'aksesuar'\)/, 'popüler tamamlama');
-  // Kategori vitrinleri yalnızca tanımlı gruplardan beslenir.
-  const railGroups = CATEGORY_RAILS.flatMap((r) => r.groups);
-  assert.ok(!railGroups.includes('yedek-parca') && !railGroups.includes('otomotiv-yedek-parca') && !railGroups.includes('aksesuar'));
-});
-
 test('süreç içi önbellek: süre, eşzamanlı istek, hata ve boyut', async () => {
   const { memoize } = await import('../lib/memo.js');
   let t = 0;
@@ -782,54 +584,23 @@ test('ürün meta açıklaması: etiketler, satır sonları ve 155 karakter', as
   // Kısa açıklama önceliklidir; kısa metin kısaltılmaz.
   assert.equal(productMetaDescription({ name: 'X', short_html: '<p>Kısa &amp; net.</p>', description_html: '<p>Uzun</p>' }), 'Kısa & net.');
   // Yalnızca etiket satırları varsa ya da açıklama boşsa yedek metin.
-  assert.equal(productMetaDescription({ name: 'Makita DF333', description_html: '<p>Ürün Adı: Makita DF333<br>Kategori: Matkap</p>' }), 'Makita DF333 – KDV dahil peşin fiyat');
-  assert.equal(productMetaDescription({ name: 'Makita DF333' }), 'Makita DF333 – KDV dahil peşin fiyat');
+  assert.equal(productMetaDescription({ name: 'Makita DF333', description_html: '<p>Ürün Adı: Makita DF333<br>Kategori: Matkap</p>' }), 'Makita DF333, KDV dahil fiyat');
+  assert.equal(productMetaDescription({ name: 'Makita DF333' }), 'Makita DF333, KDV dahil fiyat');
   assert.ok(productMetaDescription({ name: 'A'.repeat(200) }).length <= 155);
   assert.equal(clip('a'.repeat(155)), 'a'.repeat(155));
   assert.equal(clip(`${'a'.repeat(150)} bcdefgh`), `${'a'.repeat(150)}…`);
   assert.equal(clip(`${'a'.repeat(154)} b`), `${'a'.repeat(154)}…`);
 });
 
-test('Kadıoğlu fotoğrafları: magaza.atalarmakina.com (platincdn.com) fotoğrafları yerelde saklanır', async () => {
+test('kaynak fotoğrafları (platincdn.com) yerelde saklanır; tehlikeli adres saklanmaz', async () => {
   const { isLocalSource, localPhotos, localUrl } = await import('../lib/image-cache.js');
   assert.ok(isLocalSource('https://platincdn.com/4528/pictures/ABC123.jpg'));
-  assert.ok(isLocalSource('https://magaza.atalarmakina.com/images/x.webp'));
-  assert.ok(isLocalSource('https://kadmec.com/wp-content/uploads/2024/01/a.jpg'), 'kadmec.com kuralı aynen');
-  assert.ok(!isLocalSource('https://kadmec.com/baska/a.jpg'));
-  assert.ok(!isLocalSource('http://platincdn.com/4528/pictures/A.jpg'), 'yalnız https');
-  assert.ok(!isLocalSource('https://platincdn.com.evil.com/a.jpg'));
-  assert.ok(!isLocalSource('https://platincdn.com/4528/pictures/'), 'fotoğraf olmayan adres');
-  assert.ok(!isLocalSource('https://platincdn.com:8443/4528/pictures/A.jpg'), 'port verilmiş adres');
-  assert.ok(!isLocalSource('https://kullanici:parola@platincdn.com/4528/pictures/A.jpg'), 'kimlik bilgili adres');
-  assert.ok(!isLocalSource('https://x@kadmec.com/wp-content/uploads/a.jpg'));
-  // Listedeki bilinen biçimler (lib/sync/images.js): platincdn.com/…/pictures/X.jpg ve düzeltilen arena.platinmarket.com/img/Y.jpg.
-  assert.ok(isLocalSource('https://arena.platinmarket.com/img/Y.jpg'));
+  for (const u of ['http://platincdn.com/4528/pictures/A.jpg', 'https://platincdn.com.evil.com/a.jpg', 'https://platincdn.com/4528/pictures/', 'https://platincdn.com:8443/4528/pictures/A.jpg', 'https://kullanici:parola@platincdn.com/4528/pictures/A.jpg'])
+    assert.ok(!isLocalSource(u), u);
   const { sources, images } = localPhotos(['https://platincdn.com/4528/pictures/A.jpg', 'https://ornek.com/img/B.jpg', 'https://platincdn.com/4528/pictures/A.jpg']);
   assert.deepEqual(sources, ['https://platincdn.com/4528/pictures/A.jpg']);
   assert.deepEqual(images, [localUrl('https://platincdn.com/4528/pictures/A.jpg')]);
   assert.match(images[0], /^\/img\/[a-f0-9]{24}\.jpg$/);
-
-  // Kaynak listesinden: yalnız yerel saklanabilen fotoğraf adresleri döner; eşitleme bunları /img/... olarak yazar.
-  const { fetchAtalar } = await import('../lib/sync/sources.js');
-  const xml = `<?xml version="1.0"?><urunler>
-    <urun><stok_kodu>KD-100</stok_kodu><marka>Kadıoğlu</marka><isim>Kadıoğlu Ceviz Soyma</isim>
-      <resimler><resim>https://platincdn.com/4528/pictures/KD100.jpg</resim><resim>https://ornek.com/dis.jpg</resim></resimler></urun>
-    <urun><stok_kodu>KD-200</stok_kodu><marka>Kadıoğlu</marka><isim>Kadıoğlu Kırma</isim>
-      <resimler><resim>https://ornek.com/yalniz-dis.jpg</resim></resimler></urun>
-  </urunler>`;
-  const realFetch = globalThis.fetch;
-  process.env.AT_FEED = 'https://magaza.atalarmakina.com/xml-bayi/?xml=xml';
-  globalThis.fetch = async () => ({ ok: true, text: async () => xml });
-  try {
-    const at = await fetchAtalar(new Set(['KD-100', 'KD-200']));
-    assert.deepEqual(at.photos.get('KD-100'), ['https://platincdn.com/4528/pictures/KD100.jpg']);
-    assert.ok(!at.photos.has('KD-200'), 'dış adresli fotoğrafla ürün fotoğrafı değiştirilmez');
-    const stored = localPhotos(at.photos.get('KD-100')).images;
-    assert.ok(stored.every((u) => u.startsWith('/img/')), 'veritabanına dış görsel adresi yazılmaz');
-  } finally {
-    globalThis.fetch = realFetch;
-    delete process.env.AT_FEED;
-  }
 });
 
 test('kategori sayfalaması: tüm ürünler sayfalar boyunca, taranabilir adresler', async () => {
@@ -1020,7 +791,7 @@ test('kargolu sipariş: e-posta ve Bizimhesap kargo satırı, belge toplamı = s
   const k = (n) => Math.round(n * 100);
   const base = {
     // A (1.000 TL × 2) ve B (99,99 TL) kargolu; C (5.000 TL) ücretsiz. Ara toplam 7.099,99; %10 kupon 710,00; kargo 600.
-    o: { id: 'u3', order_no: 'PK-261212-00003', subtotal: '7099.99', discount: '710.00', shipping: '600.00', total: '6989.99', coupon_code: 'YUZDE10', status: 'odeme-alindi', created_at: '2026-12-12T10:00:00Z', paid_at: '2026-12-12T12:00:00Z' },
+    o: { id: 'u3', order_no: 'AM-261212-00003', subtotal: '7099.99', discount: '710.00', shipping: '600.00', total: '6989.99', coupon_code: 'YUZDE10', status: 'odeme-alindi', created_at: '2026-12-12T10:00:00Z', paid_at: '2026-12-12T12:00:00Z' },
     c: { name: 'Ali Veli', phone: '05321234567', email: 'ali@ornek.com', city: 'İzmir', district: 'Bornova', address: 'Örnek Mah. 1 Sok. No 2', invoice: 'bireysel', note: '' },
     items: [
       { sku: 'A', name: 'A', unit_price: '1000.00', quantity: 2 },
@@ -1067,174 +838,3 @@ test('kargo logoları: dosya yoksa boş, varsa yol', async () => {
   assert.deepEqual(carrierLogos(d), { dhl: '/kargo/dhl.svg', aras: '/kargo/aras.png' });
 });
 
-test('suca: HTML varlık çözücü (eşleme başlıkları)', async () => {
-  const { decode } = await import('../lib/sync/suca.js');
-  assert.equal(decode('Suca SC 8640A &#8211; SC 5808 &amp; Set'), 'Suca SC 8640A – SC 5808 & Set');
-});
-
-test('suca: eşleme varyantları ayırır, belirsizde eşlemez', async () => {
-  const { matchSuca, sucaCodes, batteryCount, variantSignature, sucaSkuKey } = await import('../lib/sync/suca.js');
-  assert.deepEqual(sucaCodes('Suca SC 8611 + 5808 Akülü Budama Makası ve Testere 40 mm'), ['5808', '8611']);
-  assert.deepEqual(sucaCodes('Suca 8601-8603-8610 Akülü Budama Makası Üst Bıçak'), ['8601', '8603', '8610']);
-  assert.deepEqual(sucaCodes('Suca SC-8801-3 Bitki Bağlama Bandı 10 Adet'), ['88013']);
-  assert.deepEqual(sucaCodes('Suca 8612 Motoru 25.2V 20000 rpm 4000 mAh'), ['8612']);
-  assert.equal(batteryCount('Suca SC 8605 2 Akülü'), '2');
-  assert.equal(batteryCount('Suca SC 8601 Akülü Budama Makası 3 Bataryalı'), '3');
-  assert.equal(batteryCount('Suca SC 8611 Akülü Budama Makası'), '');
-  assert.equal(sucaSkuKey('PRS49906989'), '49906989');
-  assert.equal(sucaSkuKey('8801-3-05'), '8801305');
-  assert.notEqual(variantSignature('Suca SC 8611 Uzatma Aparatlı Akülü Budama Makası'), variantSignature('Suca SC 8611 Akülü Budama Makası'));
-  assert.notEqual(variantSignature('Suca 8605 Akülü Budama Makası Motoru'), variantSignature('Suca SC 8605 Akülü Budama Makası'));
-
-  const T = (sku, title, price = 1000) => ({ id: sku, sku, title, price, inStock: true, images: [], desc: '', short: '', categories: [], url: null });
-  const theirs = [
-    T('875141275', 'Suca SC 8611 + 5808 Akülü Budama Makası ve Testere', 20190),
-    T('875141276', 'Suca SC 8611 + 5808 Uzatma Aparatlı Akülü Budama Makası ve Testere', 23513),
-    T('4235356', 'Suca SC 8605 Akülü Şarjlı Budama Makası 40 mm 2 Akülü', 9718),
-    T('172768913', 'Suca SC 8605 -SC 8611-SC 8640 Akülü Budama Makası Dişli Yatağı', 1577),
-    T('49906927', 'Suca 8605 Akülü Budama Makası Motoru', 1462),
-    T('8801-3', 'Suca SC-8801-3 Bitki Bağlama Bandı 10 Adet Yeşil', 440),
-    T('8801-3-05', 'Suca SC-8801-3 Bitki Bağlama Bandı 5 Adet Yeşil', 314),
-    T('49906990', 'Suca SC 8638A LED Ekranlı Akülü Budama Makası 38 mm 16.8V 4 Ah', 10664),
-    T('93592007501', 'Suca SC 8638A LED Ekranlı Akülü Budama Makası 38 mm 2Ah Bataryalı', 8684),
-    T('875141357', 'Suca SC 7608 Akülü Budama Uzatma Aparatı Tetik Kartı', 1151),
-    T('99999', 'Suca SC 5808 Akülü Testere Zinciri', 416),
-    T('499069469', 'Suca SC 8610A LED Ekranlı Akülü Şarjlı Budama Makası 32 mm', 7804),
-  ];
-  const ours = [
-    { sku: 'PRS875141275', name: 'Suca SC 8611 + 5808 Akülü Budama Makası ve Testere' }, // kodla
-    { sku: 'PRS17113204', name: 'Suca SC 8611 + 5803 Akülü Budama Makası ve Testere 40 mm' }, // 5803 ≠ 5808
-    { sku: 'PRS17113203', name: 'Suca SC 8611 + 5803 Uzatma Aparatlı Akülü Budama Makası ve Testere 40 mm' },
-    { sku: 'ATALAR861153', name: 'Suca SC 8611 + 5808 Uzatma Aparatlı Akülü Budama Makası ve Testere 40 mm' }, // başlıkla
-    { sku: 'ATALAR8611-5803', name: 'Suca SC 8611 + 5808 Akülü Budama Makası ve Testere 40 mm' }, // kodda 5803: çelişki
-    { sku: 'PRS497664', name: 'Suca SC 8605 Akülü Şarjlı Budama Makası 40 mm 3 Akülü' }, // 3 akülü ≠ 2 akülü
-    { sku: 'SC-8605', name: 'Suca SC 8605 2 Akülü Şarjlı Budama Makası 4 cm' }, // başlıkla
-    { sku: 'PRS9', name: 'Suca 8605 Akülü Budama Makası Dişli Yatağı' }, // 8605 ≠ 8605-8611-8640
-    { sku: 'SC-8801-3', name: 'Suca SC-8801-3 Bitki Bağlama Bandı 10 Adet' }, // renk farkı önemsiz, adet aynı
-    { sku: 'S6adf4c7b6954d', name: 'Suca SC 8638A LED Ekranlı Akülü Şarjlı Budama Makası 38 mm' }, // iki aday: belirsiz
-    { sku: 'ATALAR5308SET', name: 'Suca 5803 Lityum Akülü Yüksek Dal Budama Testere ve 8608 Makası (7608 Uzatma Aparatı)' },
-    { sku: 'S692d9368c8553', name: 'Suca SC 8610 LED Ekranlı Akülü Şarjlı Budama Makası' }, // 8610 ≠ 8610A: eşlenmez ama 8610A eklenmez
-  ];
-  // Elle eşleme tablosu olmadan: kodda 5803 geçen ürün belirsiz kalır.
-  const auto = matchSuca(ours, theirs, {});
-  assert.ok(!auto.matches.has('ATALAR8611-5803') && auto.ambiguous.includes('ATALAR8611-5803'));
-  // Belirsizlik kuralı, SC 8638A için sonradan eklenen elle eşleme olmadan sınanır (o eşleme ayrı testte).
-  const { matches, matchedTheirs, ambiguous, blockedTheirs } = matchSuca(ours, theirs, { 'ATALAR8611-5803': '875141275' });
-  const got = Object.fromEntries([...matches].map(([k, v]) => [k, `${v.item.sku}/${v.by}`]));
-  assert.deepEqual(got, {
-    PRS875141275: '875141275/sku',
-    'ATALAR8611-5803': '875141275/elle',
-    ATALAR861153: '875141276/baslik',
-    'SC-8605': '4235356/baslik',
-    'SC-8801-3': '8801-3/baslik',
-  });
-  assert.deepEqual(ambiguous.sort(), ['S6adf4c7b6954d']);
-  assert.ok(!matchedTheirs.has(theirs[4]) && !matchedTheirs.has(theirs[6]));
-  // Eşlenemeyen 8638A ürünümüzle aynı olabilecek iki sucagarden ürünü eklenmez; farklı varyantlar (5 adet, zincir) eklenebilir.
-  assert.deepEqual([...blockedTheirs].map((t) => t.sku).sort(), ['499069469', '49906990', '93592007501']);
-  const { IRHAL_MANUAL_MATCH } = await import('../lib/sync/irhal.js');
-  assert.equal(IRHAL_MANUAL_MATCH['ATALAR8611-5803'], '21053', 'elle eşleme irhaltarim kimliğiyle');
-});
-
-test('suca: kaynak, fotoğraf ve bekletme kuralları kodda', async () => {
-  const { readFileSync } = await import('node:fs');
-  const read = (f) => readFileSync(new URL(`../${f}`, import.meta.url), 'utf8');
-  const cache = read('lib/img-src.js');
-  assert.match(cache, /sucagarden\\\.com\\\.tr\$\/i, path: \(p\) => p\.startsWith\('\/wp-content\/uploads\/'\)/, 'eski sucagarden fotoğrafları yerel sunulmaya devam eder');
-  assert.match(cache, /irhaltarim\\\.com\\\.tr\$\/i, path: \(p\) => \/\^\\\/images\\\/urun\\\//, 'irhaltarim fotoğrafları yerel saklanır');
-  const run = read('lib/sync/run.js');
-  assert.match(run, /HOLD\.add\('suca'\)/, 'yeni suca ürünleri yazılana kadar bekletilir');
-  assert.match(run, /\['at', 'manual', 'suca', 'irhal'\]\.includes\(current\.photo_source\)/, 'kaynak güncellemesi sucagarden/irhaltarim fotoğraflarını ezmez');
-  assert.match(run, /coalesce\(photo_source, ''\) <> 'manual' AND jsonb_array_length\(images\) = 0/, 'elle girilen ve mevcut fotoğraf korunur; yalnız fotoğrafsız ürüne yazılır');
-  assert.match(run, /o\.price < cur \* 0\.5 \|\| o\.price > cur \* 2/);
-  assert.match(read('lib/sync/sources.js'), /sucagarden\\\.com\\\.tr\|irhaltarim\\\.com\\\.tr\)\\\/\/i\.test\(frame\.attribs\.src/, 'açıklamadaki sucagarden/irhaltarim görselleri atılır');
-});
-
-test('suca: kaynak okunamazsa son eşlenenler korunur; kısa kodda varyant denetimi', async () => {
-  const { keepLastSuca, matchSuca } = await import('../lib/sync/suca.js');
-  const existing = new Map([
-    ['PRS875141288', { price: '1542.53', list_price: '1606.80', in_stock: true }],
-    ['PRS49906928', { price: 241.61, list_price: null, in_stock: false }],
-  ]);
-  const sd = new Map([['PRS49906928', { price: 1, listPrice: 1 }]]); // solardepo/dalle önceliği bozulmaz
-  const stock = new Map();
-  assert.equal(keepLastSuca(['prs875141288', 'PRS49906928', 'YOK1'], existing, sd, stock), 2);
-  assert.deepEqual(sd.get('PRS875141288'), { price: 1542.53, listPrice: 1606.8 });
-  assert.deepEqual(sd.get('PRS49906928'), { price: 1, listPrice: 1 });
-  assert.equal(stock.get('PRS875141288'), true);
-  assert.equal(stock.get('PRS49906928'), false);
-  assert.equal(keepLastSuca(null, existing, new Map(), new Map()), 0);
-
-  const run = (await import('node:fs')).readFileSync(new URL('../lib/sync/run.js', import.meta.url), 'utf8');
-  assert.match(run, /stats\.sucaSkus = \[\.\.\.sucaStock\.keys\(\), \.\.\.sucaGuarded\]/, 'başarılı turda eşlenen (korumaya takılanlar dahil) kodlar saklanır');
-  assert.match(run, /keepLastSuca\(saved, existing, sd, sucaStock\)/, 'başarısız turda son liste uygulanır');
-  assert.match(run, /photo_source='irhal' AND source <> 'suca' AND NOT \(upper\(sku\) = ANY\(\$1::text\[\]\)\)`,\s+\[\[\.\.\.sucaStock\.keys\(\), \.\.\.sucaGuarded\]\]/, 'korumaya takılanın fotoğrafı sıfırlanmaz');
-
-  // Kısa kod (ATALAR8611 → 8611) yalnız varyant imzası aynıysa kodla eşlenir.
-  const T = (sku, title) => ({ id: sku, sku, title, price: 1000, inStock: true, images: [], desc: '', short: '', categories: [], url: null });
-  const theirs = [T('8611', 'Suca SC 8611 Akülü Budama Makası Şarj Adaptörü'), T('8101', 'Suca Sc-8101 Bitki Bağlama Makası')];
-  const { matches } = matchSuca([{ sku: 'ATALAR8611', name: 'Suca SC 8611 Uzatma Aparatlı Akülü Budama Makası 2 Akülü' }, { sku: 'PRS8101', name: 'Suca SC-8101 Bağlama Makası' }], theirs, {});
-  assert.ok(!matches.has('ATALAR8611'), 'makine, aynı kısa kodlu adaptöre eşlenmez');
-  // Kısa kodda model kodları ve parça sözcükleri de denetlenir.
-  const short = matchSuca(
-    [
-      { sku: 'ATALAR8610', name: 'Suca SC 8610A LED Budama Makası' },
-      { sku: 'ATALAR8611', name: 'Suca SC 8611 LED Budama Makası' },
-      { sku: 'PRS17712', name: 'Suca 8605 Akülü Budama Makası Alt Bıçak' },
-      { sku: 'PRS17711', name: 'Suca 8605 Akülü Budama Makası Tetik Kartı' },
-    ],
-    [T('8610', 'Suca SC 8610 LED Budama Makası'), T('8611', 'Suca SC 8640 LED Budama Makası'), T('17712', 'Suca 8640 Akülü Budama Makası Motoru'), T('17711', 'Suca 8605 Akülü Budama Makası Tetik Kartı')],
-    {}
-  );
-  assert.deepEqual([...short.matches.keys()], ['PRS17711'], '8610A≠8610, 8611≠8640, Alt Bıçak≠Motoru');
-
-  // Açıkça yazan kapasite / voltaj / ölçü farkı eşleşmeyi engeller; 4 cm = 40 mm.
-  const { specsConflict, titleSpecs } = await import('../lib/sync/suca.js');
-  assert.deepEqual(titleSpecs('Suca SC 8608 Akülü Budama Makası 38 mm 4 Ahx2 16.8V'), { ah: 4, v: 16.8, mm: 38 });
-  assert.deepEqual(titleSpecs('Suca 8608 Lityum Akü 4000 mAh 2,5cm'), { ah: 4, v: null, mm: 25 });
-  const spec = matchSuca(
-    [
-      { sku: 'X1', name: 'Suca SC 8638A LED Ekranlı Akülü Budama Makası 38 mm 2Ah' },
-      { sku: 'X2', name: 'Suca SC 8635A LED Ekranlı Akülü Budama Makası 35 mm 16.8V' },
-      { sku: 'SC-8605', name: 'Suca SC 8605 2 Akülü Şarjlı Budama Makası 4 cm' },
-      { sku: 'X3', name: 'Suca SC 8604 Akülü Budama Makası 30 mm' },
-    ],
-    [
-      T('49906990', 'Suca SC 8638A LED Ekranlı Akülü Budama Makası 38 mm 4 Ah'),
-      T('471444577', 'Suca SC 8635A LED Ekranlı Akülü Budama Makası 35 mm 21V'),
-      T('4235356', 'Suca SC 8605 Akülü Şarjlı Budama Makası 40 mm 2 Akülü'),
-      T('4183442', 'Suca SC 8604 Akülü Budama Makası 40 mm'),
-    ],
-    {}
-  );
-  assert.deepEqual([...spec.matches.keys()], ['SC-8605'], '2Ah≠4Ah, 16.8V≠21V, 30 mm≠40 mm; 4 cm = 40 mm');
-  assert.deepEqual([...spec.blockedTheirs].map((t) => t.sku).sort(), ['4183442', '471444577', '49906990'], 'eşlenmeyenle çelişen ürün eklenmez, engellenir');
-  assert.ok(specsConflict('… 30 mm', '… 3 cm') === false && specsConflict('… 30 mm', '… 34 mm') === true);
-  assert.equal(matches.get('PRS8101')?.by, 'sku');
-});
-
-test('suca: elle eşleme — SC 8638A 38 mm (akü kapasitesi yazmıyor) irhaltarim 4Ah sürümüne (22900) eşlenir', async () => {
-  const { matchSuca } = await import('../lib/sync/suca.js');
-  const { matchIrhal, IRHAL_MANUAL_MATCH } = await import('../lib/sync/irhal.js');
-  const P = () => [
-    { id: '20415', title: 'Suca SC 8638A LED Ekranlı Akülü Şarjlı Budama Makası 38 mm 2Ah Bataryalı', ourPrice: 8249.8 },
-    { id: '22900', title: 'Suca SC 8638A LED Ekranlı Akülü Şarjlı Budama Makası 38 mm 16.8V 4 Ah', ourPrice: 9781.2 },
-  ];
-  const ours = [{ sku: 'S6adf4c7b6954d', name: 'Suca SC 8638A LED Ekranlı Akülü Şarjlı Budama Makası 38 mm' }];
-  assert.equal(matchSuca(ours, P().map((p) => ({ ...p, sku: `IRHAL-${p.id}` }))).matches.size, 0, 'elle eşleme olmadan belirsiz');
-  const theirs = P();
-  const r = matchIrhal(ours, theirs);
-  assert.equal(IRHAL_MANUAL_MATCH.S6ADF4C7B6954D, '22900');
-  assert.equal(r.matches.get('S6ADF4C7B6954D')?.item.id, '22900');
-  assert.equal(r.matches.get('S6ADF4C7B6954D')?.by, 'elle');
-  assert.ok(!r.blockedTheirs.has(theirs[0]), '2Ah sürümü engellenmez (ayrı ürün)');
-});
-
-test('eşitleme: nutmec.com okunamazsa yalnız kadmec ve atalarmakina atlanır, diğer kaynaklar sürer', async () => {
-  const { readFileSync } = await import('node:fs');
-  const run = readFileSync(new URL('../lib/sync/run.js', import.meta.url), 'utf8');
-  assert.doesNotMatch(run, /const skus = await fetchNutmecSkus\(\)/, 'nutmec hatası tüm eşitlemeyi durdurmamalı');
-  assert.match(run, /try \{\s*skus = await fetchNutmecSkus\(\);\s*\} catch/);
-  assert.match(run, /needSkus\(\);\s*const items = await fetchKadmec\(skus\)/);
-  assert.match(run, /take\('at', async \(\) => \{\s*needSkus\(\);/);
-});

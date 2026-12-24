@@ -46,20 +46,20 @@ test('yönetici: hesap geneli kilit (15 dakikada 10 hata → 15 dk), kilitliyken
 test('satıcı bildirimleri: müşteri kişisel verisi yok, panel bağlantısı var', async () => {
   const { orderMailText, receiptMailText, adminOrderUrl } = await import('../lib/order-format.js');
   const x = {
-    o: { id: 'u1', order_no: 'PK-261216-00042', total: '12000.00', status: 'odeme-bekleniyor', created_at: '2026-12-16T10:00:00Z' },
+    o: { id: 'u1', order_no: 'AM-261216-00042', total: '12000.00', status: 'odeme-bekleniyor', created_at: '2026-12-16T10:00:00Z' },
     c: { name: 'Ayşe Yılmaz', phone: '05329998877', email: 'ayse@ornek.com', city: 'İzmir', district: 'Karşıyaka', address: 'Gizli Sok. No 9', invoice: 'kurumsal', company: 'Gizli Ltd', taxOffice: 'Karşıyaka', taxNo: '1234567890', note: 'kapıya bırakın' },
     items: [{ sku: 'CKK45', name: 'Kırma Makinesi', unit_price: '6000.00', quantity: 2 }],
   };
   const t = orderMailText(x, 'https://pesinkaca.com/', { accounts: [], missing: true });
   for (const secret of ['Ayşe', 'Yılmaz', 'ayse@ornek.com', '9998877', 'Gizli', 'Karşıyaka', '1234567890', 'kapıya']) assert.ok(!t.includes(secret), `e-postada "${secret}" olmamalı`);
-  assert.match(t, /PK-261216-00042/);
+  assert.match(t, /AM-261216-00042/);
   assert.match(t, /Kırma Makinesi \(Kod: CKK45\) · 2 adet/);
   assert.match(t, /12\.000 TL/);
-  assert.ok(t.includes('https://pesinkaca.com/admin/siparisler?no=PK-261216-00042'));
+  assert.ok(t.includes('https://pesinkaca.com/admin/siparisler?no=AM-261216-00042'));
   assert.equal(adminOrderUrl('https://a.co/', 'PK-1'), 'https://a.co/admin/siparisler?no=PK-1');
   const r = receiptMailText(x.o, 2, 'PDF · 120 KB', 'https://pesinkaca.com');
   assert.match(r, /2\. dekont/);
-  assert.ok(r.includes('https://pesinkaca.com/admin/siparisler?no=PK-261216-00042'));
+  assert.ok(r.includes('https://pesinkaca.com/admin/siparisler?no=AM-261216-00042'));
   assert.ok(!/Ayşe|ayse@/.test(r));
 });
 
@@ -99,35 +99,35 @@ test('şifremi unuttum: belirteç yalnız özetle saklanır, hesap yoksa e-posta
 test('sipariş takibi: e-posta eşleşirse erişim anahtarlı bağlantı; hatada tek metin ve kilit', async () => {
   const { trackOrder, normalizeOrderNo, TRACK_FAILED, trackLockKey } = await import('../lib/order-track.js');
   const { memoryLockStore } = await import('../lib/login-lock.js');
-  assert.equal(normalizeOrderNo(' pk-261216-01234 '), 'PK-261216-01234');
-  assert.equal(normalizeOrderNo('PK26121601234'), 'PK-261216-01234');
-  assert.equal(normalizeOrderNo("PK-261216-0123'; DROP"), '');
+  assert.equal(normalizeOrderNo(' am-261216-01234 '), 'AM-261216-01234');
+  assert.equal(normalizeOrderNo('AM26121601234'), 'AM-261216-01234');
+  assert.equal(normalizeOrderNo("AM-261216-0123'; DROP"), '');
   const id = '6f1c2b8e-1111-4222-8333-944455556666';
   const key = 'erisim-anahtari-ornek-1234567890';
   const orders = {
-    'PK-261216-01234': { id, order_no: 'PK-261216-01234', user_id: null, customer_enc: encryptJson({ email: 'musteri@ornek.com', name: 'X' }, `orders.customer:${id}`), access_key_enc: encrypt(key, `orders.access_key:${id}`) },
-    'PK-261216-05555': { id: 'b2', order_no: 'PK-261216-05555', user_id: 'u9', customer_enc: encryptJson({ email: 'uye@ornek.com' }, 'orders.customer:b2'), access_key_enc: null },
-    'PK-261216-06666': { id: 'b3', order_no: 'PK-261216-06666', user_id: null, customer_enc: encryptJson({ email: 'eski@ornek.com' }, 'orders.customer:b3'), access_key_enc: null },
+    'AM-261216-01234': { id, order_no: 'AM-261216-01234', user_id: null, customer_enc: encryptJson({ email: 'musteri@ornek.com', name: 'X' }, `orders.customer:${id}`), access_key_enc: encrypt(key, `orders.access_key:${id}`) },
+    'AM-261216-05555': { id: 'b2', order_no: 'AM-261216-05555', user_id: 'u9', customer_enc: encryptJson({ email: 'uye@ornek.com' }, 'orders.customer:b2'), access_key_enc: null },
+    'AM-261216-06666': { id: 'b3', order_no: 'AM-261216-06666', user_id: null, customer_enc: encryptJson({ email: 'eski@ornek.com' }, 'orders.customer:b3'), access_key_enc: null },
   };
   let t = 1_000_000;
   const locks = memoryLockStore({ now: () => t });
   const load = async (no) => orders[no] || null;
   const q = (no, email) => trackOrder(no, email, { load, locks });
-  assert.deepEqual(await q('pk-261216-01234', ' Musteri@Ornek.com'), { next: `/siparis/PK-261216-01234?k=${key}` });
-  assert.deepEqual(await q('PK-261216-01234', 'baska@ornek.com'), { error: TRACK_FAILED });
-  assert.deepEqual(await q('PK-261216-09999', 'musteri@ornek.com'), { error: TRACK_FAILED }, 'olmayan sipariş aynı yanıt');
+  assert.deepEqual(await q('am-261216-01234', ' Musteri@Ornek.com'), { next: `/siparis/AM-261216-01234?k=${key}` });
+  assert.deepEqual(await q('AM-261216-01234', 'baska@ornek.com'), { error: TRACK_FAILED });
+  assert.deepEqual(await q('AM-261216-09999', 'musteri@ornek.com'), { error: TRACK_FAILED }, 'olmayan sipariş aynı yanıt');
   assert.deepEqual(await q('bozuk', 'musteri@ornek.com'), { error: TRACK_FAILED });
-  assert.deepEqual(await q('PK-261216-05555', 'uye@ornek.com'), { next: '/giris', login: true });
-  assert.deepEqual(await q('PK-261216-06666', 'eski@ornek.com'), { contact: true });
+  assert.deepEqual(await q('AM-261216-05555', 'uye@ornek.com'), { next: '/giris', login: true });
+  assert.deepEqual(await q('AM-261216-06666', 'eski@ornek.com'), { contact: true });
   // 5 hatada sipariş numarası 15 dk kilitlenir: doğru e-posta da kabul edilmez.
-  for (let i = 0; i < 4; i++) await q('PK-261216-01234', `x${i}@ornek.com`);
-  assert.ok(await locks.isLocked(trackLockKey('PK-261216-01234')));
-  assert.deepEqual(await q('PK-261216-01234', 'musteri@ornek.com'), { error: TRACK_FAILED });
+  for (let i = 0; i < 4; i++) await q('AM-261216-01234', `x${i}@ornek.com`);
+  assert.ok(await locks.isLocked(trackLockKey('AM-261216-01234')));
+  assert.deepEqual(await q('AM-261216-01234', 'musteri@ornek.com'), { error: TRACK_FAILED });
   // Olmayan sipariş numarası da aynı şekilde kilitlenir (kilit varlığı ele vermez).
-  for (let i = 0; i < 5; i++) await q('PK-261216-09999', `x${i}@ornek.com`);
-  assert.ok(await locks.isLocked(trackLockKey('PK-261216-09999')));
+  for (let i = 0; i < 5; i++) await q('AM-261216-09999', `x${i}@ornek.com`);
+  assert.ok(await locks.isLocked(trackLockKey('AM-261216-09999')));
   t += 15 * 60_000 + 1;
-  assert.ok((await q('PK-261216-01234', 'musteri@ornek.com')).next);
+  assert.ok((await q('AM-261216-01234', 'musteri@ornek.com')).next);
 });
 
 test('sipariş adım çizelgesi', async () => {

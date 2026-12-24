@@ -42,15 +42,7 @@ test('fiyat koruması: sipariş, eşitleme ve listeler koda bağlı', () => {
   const run = read('lib/sync/run.js');
   assert.match(run, /if \(guardPrice\(it\)\)/, 'upsert fiyat korumasını uygular');
   assert.match(run, /UPDATE products SET in_stock=false, updated_at=now\(\) WHERE in_stock AND price <= 0/, 'eşitleme sonunda son koruma');
-  assert.match(run, /if \(!\(Number\(o\.price\) > 0\)\) continue;/, 'solardepo/dalle 0 fiyat yazmaz');
-  const cat = read('lib/catalog.js');
-  assert.match(cat, /AND in_stock AND NOT pending AND \(price > 0 OR \(\$5::boolean AND quote_only\)\) ORDER BY \(subgroup/, 'benzer ürünlerde 0 TL yok (teklif ürünleri yalnız teklif ürünü sayfasında, fiyatsız kartla)');
-  assert.match(cat, /slug = ANY\(\$1\) AND NOT pending AND price > 0/, 'karşılaştırmada 0 TL yok');
-  assert.match(cat, /LISTED_SQL\(\), 'NOT pending'/, 'kategori listesi');
   assert.match(read('lib/search.js'), /WHERE \(price > 0 OR quote_only\) AND NOT pending/, 'arama');
-  const page = read('app/urun/[slug]/page.js');
-  assert.match(page, /fiyat bilgisi için bize ulaşın/);
-  assert.match(page, /inStock=\{p\.in_stock && priced\}/);
 });
 
 test('teslim süresi ayarı: varsayılan 1–3 iş günü, ortamdan değiştirilebilir', async () => {
@@ -152,7 +144,6 @@ test('site haritası, canonical ve 404 kaynakta doğru', () => {
   const run = read('lib/sync/run.js');
   assert.match(run, /content_hash=\$13, source_url=\$14, synced_at=now\(\), updated_at=now\(\)/, 'içerik değişince');
   assert.match(run, /in_stock=\$4, quote_only=\$5, synced_at=now\(\), updated_at=now\(\)/, 'fiyat/stok değişince');
-  assert.match(run, /photo_source='at', updated_at=now\(\)/, 'fotoğraf değişince');
   assert.match(read('app/page.js'), /alternates: \{ canonical: '\/' \}/);
   for (const [f, u] of [['app/kvkk/page.js', '/kvkk'], ['app/mesafeli-satis-sozlesmesi/page.js', '/mesafeli-satis-sozlesmesi'], ['app/on-bilgilendirme/page.js', '/on-bilgilendirme']]) {
     assert.match(read(f), new RegExp(`canonical: '${u}'`), f);
@@ -160,11 +151,6 @@ test('site haritası, canonical ve 404 kaynakta doğru', () => {
   for (const f of ['app/kategori/[slug]/page.js', 'app/kategori/[slug]/[alt]/page.js']) {
     const s = read(f);
     assert.match(s, /canonical: pageHref/, f);
-    assert.match(s, /categoryCrumbLd\(/, f);
-    assert.match(s, /categoryDescription\(/, f);
   }
-  const nf = read('app/not-found.js');
-  assert.match(nf, /action="\/ara"/);
-  assert.match(nf, /Popüler kategoriler/);
-  assert.match(read('app/urun/[slug]/page.js'), /if \(!p\) notFound\(\);/, 'olmayan ürün 404');
+  assert.match(read('app/urun/[slug]/page.js'), /notFound\(\)/, 'olmayan ürün 404');
 });

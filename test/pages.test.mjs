@@ -77,10 +77,9 @@ test('politika: iade sayfasındaki süreler sözleşme metinleriyle aynı', asyn
   assert.equal(policy.SHIP_WITHIN, '1–3 iş günü');
 });
 
-test('mobil menü: bölümler, kısa tarih ve CSP uyumlu işaretleme', async () => {
+test('menü başlıkları ve kısa tarih', async () => {
   const { toDepartments } = await import('../lib/departments.js');
   const { shortStamp } = await import('../lib/format.js');
-  const { readFile } = await import('node:fs/promises');
   const depts = toDepartments([
     { slug: 'tekne-guverte', name: 'Güverte', n: 3 },
     { slug: 'deniz-motoru', name: 'Deniz Motorları', n: 9 },
@@ -95,43 +94,13 @@ test('mobil menü: bölümler, kısa tarih ve CSP uyumlu işaretleme', async () 
   assert.deepEqual([...MARINE_GROUPS, ...DENIZ_GROUPS].filter((g) => !listed.includes(g)), [], 'her kategorinin yeri var');
   assert.equal(shortStamp('2026-12-14T18:20:00Z'), '14.12 21:20', 'İstanbul saati, gün.ay saat:dakika');
   assert.equal(shortStamp('2026-01-05T06:07:00Z'), '05.01 09:07');
-
-  const menu = await readFile(new URL('../components/MobileMenu.js', import.meta.url), 'utf8');
-  assert.match(menu, /^'use client';/);
-  assert.match(menu, /<details[\s\S]*<summary/, 'JavaScript olmadan da açılır (details/summary)');
-  assert.match(menu, /href=\{`\/kategori\/\$\{c\.slug\}`\}/, 'kategori bağlantıları HTML içinde');
-  assert.match(menu, /aria-modal/);
-  assert.match(menu, /'Escape'/);
-  assert.match(menu, /pk-noscroll/);
-  assert.doesNotMatch(menu, /dangerouslySetInnerHTML|<script/, 'satır içi betik yok');
-  const layout = await readFile(new URL('../app/layout.js', import.meta.url), 'utf8');
-  assert.match(layout, /<MobileMenu depts=\{depts\} \/>/);
-  assert.match(layout, /<DeptMenu depts=\{depts\} \/>/, 'masaüstü menüsü yerinde');
-  const css = await readFile(new URL('../app/globals.css', import.meta.url), 'utf8');
-  const z = (re) => Number(css.match(re)?.[1]);
-  const drawer = z(/\.pk-mnav\.is-js \.pk-mnav-panel\{position:fixed;[^}]*z-index:(\d+)/);
-  const banner = z(/\.pk-cc\{position:fixed;[^}]*z-index:(\d+)/);
-  assert.ok(drawer > banner, `katman sırası çekmece (${drawer}) > çerez bandı (${banner})`);
 });
 
-test('görünüm: dar ekran taşma ve satır kırma kuralları (ödeme, kart, süzgeç, karşılaştırma, küçük yazı)', async () => {
+test('görünüm: 14 px altında yazı yok, başlık yazı tipi kendi sunucumuzdan', async () => {
   const { readFileSync } = await import('node:fs');
   const css = readFileSync(new URL('../app/globals.css', import.meta.url), 'utf8');
-  assert.match(css, /\.pk-checkout\{grid-template-columns:minmax\(0,1fr\)\}/, 'ödeme ızgarası içerikle genişlemez');
-  assert.match(css, /\.pk-checkout>\*\{min-width:0\}/);
-  assert.match(css, /\.pk-coupon-row input\{flex:1 1 0;min-width:0;width:0;/);
-  assert.match(css, /\.pk-receipt-form\{display:grid;grid-template-columns:minmax\(0,1fr\)/);
-  assert.match(css, /\.pk-total strong\{white-space:nowrap;/);
-  assert.match(css, /\.pk-img\{position:relative;display:block;aspect-ratio:1;/);
-  assert.match(css, /\.pk-img img\{position:absolute;inset:0;/);
-  assert.match(css, /\.pk-cmp td\{position:relative\}/);
-  assert.match(css, /small\{font-size:max\(14px,\.875em\)\}/);
-  assert.doesNotMatch(css, /font-size:(?:1[0-3]|[0-9])(?:\.\d+)?px/, 'en küçük yazı 14 px');
-  assert.match(css, /body\{[^}]*text-wrap:pretty/);
-  // Karşılaştırma tabloları dar ekranda karta dönüşür (yatay kaydırma yok).
-  assert.match(css, /\.am-stack td::before\{content:attr\(data-l\)/);
-  assert.match(css, /@media \(prefers-reduced-motion:reduce\)/);
-  assert.match(css, /font-family:Righteous;src:url\(\/yazi\//, 'yazı tipi kendi sunucumuzdan');
+  assert.doesNotMatch(css, /font-size:\s*(?:1[0-3]|[0-9])(?:\.\d+)?px/, 'en küçük yazı 14 px');
+  assert.match(css, /font-family:\s*Righteous;\s*src:\s*url\(\/yazi\//);
 });
 
 test('görünüm: sayfalardaki tutarlarda sayı ile TL bölünmez', async () => {

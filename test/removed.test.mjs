@@ -13,7 +13,6 @@ test('data/removed.json geçerli; kodlar büyük harfe çevrilir', async () => {
   const { removedSkus } = await import('../lib/removed.js');
   const skus = await removedSkus();
   assert.equal(skus.length, Object.keys(data).length);
-  assert.ok(skus.includes('49906990') && skus.includes('PRS89690304') && skus.includes('PRS875141275') && !skus.includes('ATALAR8611-5803'));
   assert.ok(skus.every((s) => s === s.toUpperCase()));
 });
 

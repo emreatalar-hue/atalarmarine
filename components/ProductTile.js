@@ -13,7 +13,7 @@ export default function ProductTile({ p, row = false, sizes = '(max-width: 760px
       <div className="am-tile-txt">
         <h3><a href={url}>{p.name}</a></h3>
         {p.note && <p className="am-tile-note">{p.note}</p>}
-        <p className={`am-tile-price ${p.quote ? 'is-quote' : ''}`}>{p.quote ? QUOTE_LABEL : priceText(p.price)}</p>
+        <p className={`am-tile-price ${p.quote ? 'is-quote' : ''}`}>{p.quote ? QUOTE_LABEL : <>{priceText(p.price)}{p.from && <>'den <em>başlayan</em></>}</>}</p>
         <a className="am-btn is-line" href={url} aria-label={`${p.name}, incele`}>İncele</a>
       </div>
     </li>

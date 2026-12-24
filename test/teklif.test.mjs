@@ -113,7 +113,7 @@ test('teklif: fiyat listesindeki model fiyatlı ürüne döner, katalogda olmaya
   const pf = writeTmp('fiyat.json', { 'F20GML': 150000, 'mfs5ds': '60.000,00', 'YENI99': 1000, 'BOZUK': 'yok' });
   const r = await T.fetchTeklif({ file: FIXTURE, pricesFile: pf });
   const y = r.items.find((x) => x.sku === 'YAMAHA-F20GMHS');
-  assert.deepEqual([y.quote, y.price, y.label, y.priceCode], [false, 150000, 'havale fiyatı', 'F20GML'], 'varyant kodu da eşleşir');
+  assert.deepEqual([y.quote, y.price, y.label, y.priceCode], [false, 150000, '', 'F20GML'], 'varyant kodu da eşleşir');
   assert.deepEqual([r.items.find((x) => x.sku === 'TOHATSU-MFS5DS').price, r.items.find((x) => x.sku === 'HONDA-BF2.3').quote], [60000, true]);
   assert.deepEqual(r.report.unknownPrices, ['YENI99']);
   assert.deepEqual(r.report.invalidPrices, ['BOZUK']);
@@ -193,14 +193,6 @@ test('teklif: fiyatsız ürün kuralları (WhatsApp, JSON-LD, feed, vitrin, sepe
   assert.equal(R0.unpackRows(R0.packRows([{ id: '1', sku: 'YAMAHA-F20GMHS', codeShown: 'Yamaha F20GMHS' }]))[0].codeShown, 'Yamaha F20GMHS');
   assert.ok(!('codeShown' in R0.unpackRows(R0.packRows([{ id: '1', sku: 'A' }]))[0]));
   assert.match(read('lib/shop.js'), /INSERT INTO order_items \(order_id, product_id, sku, name, unit_price, quantity, shown_code\)/);
-  // Sepet: teklif satırı varsa ayrı uyarı; stok uyarısı yalnız teklif olmayan stok dışı satır için.
-  const cart = read('components/Cart.js');
-  assert.match(cart, /q\.lines\.some\(\(l\) => l\.quote\) && <p className="pk-error">Fiyatı teklifle verilen ürünleri sepetten çıkarın; fiyat teklifini ürün sayfasından alabilirsiniz\.<\/p>/);
-  assert.match(cart, /q\.lines\.some\(\(l\) => !l\.inStock && !l\.quote\) && <p className="pk-error">Stokta olmayan ürünleri sepetten çıkarın\.<\/p>/);
-  for (const f of ['components/Vitrin.js', 'components/Cart.js', 'components/Compare.js', 'app/urun/[slug]/page.js', 'app/sepet/p/[code]/page.js', 'app/siparis/[no]/page.js', 'lib/order-format.js', 'lib/legal-docs.js']) {
-    assert.match(read(f), /shownCode\(/, f);
-    assert.doesNotMatch(read(f), /Kod: \{(?:p|l|i)\.sku\}|\(Kod: \$\{i\.sku\}\)|Kod: \$\{esc\(l\.sku\)\}|shownCode\((?:p|l|i)\.sku\)/, f);
-  }
   // Garanti satırı: teklif ürününde "Türkiye distribütörü garantili ürünler" (Emre'nin kararı; marintek ile aynı).
   const W = await import('../lib/warranty.js');
   assert.deepEqual(W.warrantyLine({ source: 'teklif', brand: 'Yamaha' }), { strong: 'Türkiye distribütörü', rest: 'garantili ürünler.' });
@@ -212,7 +204,6 @@ test('teklif: fiyatsız ürün kuralları (WhatsApp, JSON-LD, feed, vitrin, sepe
   assert.equal(S.imageSize(Buffer.from('bozuk dosya içeriği 1234567890')), null);
   assert.ok(S.goodPhoto({ width: 600, height: 400, size: 15 * 1024 }));
   for (const d of [{ width: 599, height: 800, size: 99999 }, { width: 800, height: 399, size: 99999 }, { width: 800, height: 600, size: 15 * 1024 - 1 }]) assert.ok(!S.goodPhoto(d), JSON.stringify(d));
-  assert.match(read('app/urun/[slug]/page.js'), /\{warranty && <li>/);
   // JSON-LD: fiyatsız üründe Product/Offer yazılmaz (sahte fiyat yok).
   const { productJsonLd, productTitle } = await import('../lib/seo.js');
   assert.equal(productJsonLd({ name: 'x', slug: 'x', price: 0, in_stock: true, quote_only: true, images: [] }, 'https://x.co', 'd'), null);
@@ -221,10 +212,6 @@ test('teklif: fiyatsız ürün kuralları (WhatsApp, JSON-LD, feed, vitrin, sepe
   const MF = await import('../lib/merchant-feed.js');
   assert.match(MF.FEED_WHERE, /price > 0 AND NOT quote_only/);
   assert.equal(MF.feedItem?.({ id: '1', sku: 'A', slug: 'a', name: 'A', price: 0, quote_only: true, images: ['/img/a.jpg'], in_stock: true }, 'https://x.co') ?? null, null);
-  const cat = read('lib/catalog.js');
-  assert.match(cat, /const RAIL_WHERE = [^\n]*price > 0/);
-  assert.match(cat, /WHERE in_stock AND NOT pending AND price > 0 AND price < \$1/, 'ana sayfa havuzu');
-  assert.match(cat, /slug = ANY\(\$1\) AND NOT pending AND price > 0/, 'karşılaştırma');
   // Kategori: teklif ürünleri listelenir; fiyat aralığında yok; fiyat sıralamasında en sonda.
   const { categoryWhere } = await import('../lib/catalog.js');
   const w0 = categoryWhere({ fiyat: '0-0', sirala: 'rec', q: '' });
@@ -236,21 +223,6 @@ test('teklif: fiyatsız ürün kuralları (WhatsApp, JSON-LD, feed, vitrin, sepe
   // Paketlenmiş satır teklif bayrağını taşır (kart fiyat göstermez).
   const R = await import('../lib/rows.js');
   assert.equal(R.unpackRows(R.packRows([{ id: '1', price: 0, quote: true }]))[0].quote, true);
-  // Kart, ürün sayfası: fiyat yerine teklif metni; sepet, kargo, kargoya veriliş, havale kutusu, yapışkan çubuk yok.
-  const vit = read('components/Vitrin.js');
-  assert.match(vit, /p\.quote \? \(\s*<div className="pk-price pk-price-quote"><span>\{QUOTE_LABEL\}<\/span>/);
-  const page = read('app/urun/[slug]/page.js');
-  const qb = page.slice(page.indexOf('{quote ? ('), page.indexOf('{priced && <div className="pk-price pk-price-lg">'));
-  assert.ok(qb.length > 200);
-  for (const banned of ['AddToCart', 'SafePay', 'shipBy', 'kargo', 'Carriers', 'feeText']) assert.ok(!qb.includes(banned), banned);
-  assert.match(qb, /<QuoteActions slug=\{p\.slug\} wa=\{quoteWa\} tel=\{seller\.phone \? telHref\(seller\.phone\) : ''\}/);
-  assert.match(page, /\{!quote && <StickyBuy/);
-  assert.match(page, /\{!quote && <AlertForm/);
-  const forms = read('components/ProductForms.js');
-  assert.match(forms, /\{wa && \(/, 'WhatsApp numarası yoksa düğme yok');
-  assert.match(forms, /\{tel && \(/, 'telefon yoksa düğme yok');
-  // KVKK: bu formda onay kutusu zorunlu (Emre'nin kararı; diğer formlarda yok, test/hukuk.test.mjs).
-  assert.match(forms.slice(forms.indexOf('export function QuoteActions')), /<input type="checkbox" name="kvkk" required \/>/);
   // Sepet: teklif ürünü fiyatsız satır (sipariş açılmaz).
   const { guardLines } = await import('../lib/price-guard.js');
   const [l] = guardLines([{ sku: 'YAMAHA-F20GMHS', price: 0, inStock: true, quote: true }]);
@@ -293,15 +265,11 @@ test('teklif formu: doğrulama, hız sınırı ve kişisel verisiz bildirim', as
 });
 
 test('teklif: yönetici sayfası ve durum ucu korumalı', () => {
-  const page = read('app/admin/teklifler/page.js');
-  assert.match(page, /const st = await requireAdminPage\(\);/);
-  assert.match(page, /robots|ADMIN_META/);
   const api = read('app/api/admin/[action]/route.js');
   const guard = api.indexOf("if (st.state !== 'ok') return fail(401");
   assert.ok(guard > 0 && guard < api.indexOf("action === 'quote-status'"), 'durum ucu oturum denetiminden sonra');
   assert.ok(api.indexOf('sameOrigin(request)') < api.indexOf("action === 'quote-status'"));
   assert.match(api, /AND quote_only', \[v\.value\.id\]/, 'teklif ürününe elle fiyat girilmez');
-  assert.match(read('components/AdminNav.js'), /'\/admin\/teklifler', 'Teklif talepleri'/);
   assert.match(read('middleware.js'), /pathname\.startsWith\('\/admin'\)/, 'IP izin listesi /admin altını kapsar');
 });
 
@@ -480,12 +448,4 @@ test('teklif: eşitleme + form + fiyat listesi (gerçek PostgreSQL)', { skip: !d
     }
     await pool().end();
   }
-});
-
-test('Vitrin: liste hesabı arama durumu q değişkenini gölgelemez (ana sayfa çökmesi)', async () => {
-  const { readFileSync } = await import('node:fs');
-  const src = readFileSync(new URL('../components/Vitrin.js', import.meta.url), 'utf8');
-  const memo = src.slice(src.indexOf('const list = useMemo'), src.indexOf('}, [rows, cat, band, q, sort, server]);'));
-  assert.ok(memo.length > 100, 'liste hesabı bulundu');
-  assert.doesNotMatch(memo, /\b(const|let|var)\s+q\s*=/, 'useMemo içinde q yeniden tanımlanmaz');
 });

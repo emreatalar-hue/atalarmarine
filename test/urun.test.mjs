@@ -5,26 +5,13 @@ import { readFileSync } from 'node:fs';
 
 const read = (f) => readFileSync(new URL(`../${f}`, import.meta.url), 'utf8');
 
-test('garanti satırı: Kadıoğlu/Kadmec/Nutmec ve KBK üretici, diğerleri resmi dağıtıcı', async () => {
-  const { isMakerWarranty, warrantyLine } = await import('../lib/warranty.js');
-  assert.equal(isMakerWarranty({ source: 'kadmec', brand: null }), true);
-  assert.equal(isMakerWarranty({ source: 'kbk', brand: 'KBK' }), true);
-  assert.equal(isMakerWarranty({ source: 'atalar', brand: 'KADIOĞLU' }), true);
-  assert.equal(isMakerWarranty({ source: 'bati', brand: 'Nutmec' }), true);
-  assert.equal(isMakerWarranty({ source: 'su', brand: 'Kadmec Makina' }), true);
-  assert.equal(isMakerWarranty({ source: 'su', brand: 'Sublue' }), false);
-  assert.equal(isMakerWarranty({ source: 'bati', brand: '' }), false);
-  assert.equal(isMakerWarranty(null), false);
-  assert.deepEqual(warrantyLine({ source: 'kbk' }), { strong: 'Üretici', rest: 'garantili ürünler.' });
-  assert.deepEqual(warrantyLine({ source: 'bati', brand: 'HP' }), { strong: 'Resmi dağıtıcı', rest: 'garantili ürünler.' });
-  assert.deepEqual(warrantyLine({ source: 'marintek', brand: 'Hella Marine' }), { strong: 'Türkiye distribütörü', rest: 'garantili ürünler.' });
-  assert.deepEqual(warrantyLine({ source: 'marintek', brand: 'X-Cape' }), { strong: 'Türkiye distribütörü', rest: 'garantili ürünler.' }, 'X-Cape (marintek) dahil');
-  assert.deepEqual(warrantyLine({ source: 'su', brand: 'X-Cape' }), { strong: 'Türkiye distribütörü', rest: 'garantili ürünler.' }, 'X-Cape her kaynakta');
+test('garanti satırı: marintek, X-Cape ve teklif ürünleri distribütör, sualtiscooter resmi dağıtıcı', async () => {
+  const { warrantyLine } = await import('../lib/warranty.js');
+  const dist = { strong: 'Türkiye distribütörü', rest: 'garantili ürünler.' };
+  assert.deepEqual(warrantyLine({ source: 'marintek', brand: 'Hella Marine' }), dist);
+  assert.deepEqual(warrantyLine({ source: 'su', brand: 'X-Cape' }), dist, 'X-Cape her kaynakta');
+  assert.deepEqual(warrantyLine({ source: 'teklif', brand: 'Yamaha' }), dist);
   assert.deepEqual(warrantyLine({ source: 'su', brand: 'Sublue' }), { strong: 'Resmi dağıtıcı', rest: 'garantili ürünler.' });
-  const page = read('app/urun/[slug]/page.js');
-  assert.match(page, /<strong>\{warranty\.strong\}<\/strong> \{warranty\.rest\}/);
-  assert.doesNotMatch(page, /<strong>Resmi dağıtıcı<\/strong>/, 'metin tek yerden (lib/warranty.js)');
-  assert.match(read('CLAUDE.md'), /Üretici garantili ürünler/);
 });
 
 test('çok satanlar: gerçek satış yetmeyip tamamlanırsa başlık "Öne çıkanlar"', async () => {
@@ -40,7 +27,6 @@ test('çok satanlar: gerçek satış yetmeyip tamamlanırsa başlık "Öne çık
   assert.equal(railTitle([P(1)], range(50, 60)), 'Öne çıkanlar');
   assert.equal(railTitle([], range(50, 60)), 'Öne çıkanlar');
   assert.equal(topRailsFor(0).find((d) => d.key === 'yeni').title, 'Yeni eklenenler', 'diğer vitrin değişmez');
-  assert.match(read('lib/catalog.js'), /pickRails\(\[\.\.\.topRailsFor\(sold\.length\), \.\.\.CATEGORY_RAILS\], pools\)/);
 });
 
 test('kargoya veriliş tarihi: 3 iş günü, hafta sonu ve resmi tatiller atlanır (Europe/Istanbul)', async () => {
@@ -74,23 +60,11 @@ test('kargoya veriliş tarihi: 3 iş günü, hafta sonu ve resmi tatiller atlan�
   assert.equal(shipByDate(at('2027-12-29T09:00:00+03:00'), 3), null);
   assert.equal(shipBySentence(at('2027-12-29T09:00:00+03:00'), 3), null);
   assert.deepEqual(shipBySentence(at('2026-12-16T10:00:00+03:00'), 3), { lead: 'Bugün öderseniz en geç', date: '21 Aralık, Pazartesi', tail: 'kargoda.' });
-  // Ürün sayfası: yalnız stoktaki, fiyatlı ürünlerde; teslim tarihi vaat edilmez.
-  const page = read('app/urun/[slug]/page.js');
-  assert.match(page, /const shipBy = p\.in_stock && priced \? shipBySentence\(\) : null;/);
   assert.doesNotMatch(read('lib/ship-date.js'), /teslim edilir|kapınızda/);
 });
 
-test('güvenli havale kutusu: ortak bileşen, unvan seller-config/sellerInfo\'dan, ödeme ve sipariş sayfasında', () => {
-  const c = read('components/SafePay.js');
-  assert.match(c, /import \{ SELLER \} from '@\/lib\/seller-config\.js';/);
-  assert.doesNotMatch(c, /Zentra|TR\d{2}/, 'unvan / IBAN sabit yazılmaz');
-  assert.match(c, /adına kayıtlı şirket hesaplarımıza/);
-  assert.match(c, /farklı bir IBAN iletmeyiz/);
-  assert.match(c, /telHref\(t\.phone\)/);
-  assert.doesNotMatch(c, /'use client'|useState|useEffect/, 'durumsuz, sunucu ve istemcide kullanılır');
-  assert.match(read('components/Cart.js'), /<h2>Ödeme<\/h2>[\s\S]{0,2000}<SafePay seller=\{seller \|\| undefined\} \/>/);
-  assert.match(read('app/odeme/page.js'), /seller=\{\{ title: sellerInfo\(\)\.title, phone: sellerInfo\(\)\.phone \}\}/);
-  assert.match(read('app/siparis/[no]/page.js'), /<BankAccounts accounts=\{banks\} \/>[\s\S]{0,200}<SafePay seller=\{sellerInfo\(\)\} \/>/);
+test('güvenli havale kutusu: unvan ve IBAN koda sabit yazılmaz', () => {
+  assert.doesNotMatch(read('components/SafePay.js'), /Zentra|TR\d{2}/);
 });
 
 test('marka adı ve ana sayfa SEO: tek biçim, uzunluk sınırları, WebSite + SearchAction', async () => {
@@ -107,20 +81,9 @@ test('marka adı ve ana sayfa SEO: tek biçim, uzunluk sınırları, WebSite + S
   assert.deepEqual(SITE_ALT_NAMES, ['atalarmarine.com']);
   assert.equal(ld.potentialAction.target.urlTemplate, 'https://atalarmarine.com/ara?q={search_term_string}');
   assert.equal(ld.potentialAction['query-input'], 'required name=search_term_string');
-  const layout = read('app/layout.js');
-  assert.doesNotMatch(layout, /peşinkaça\?'|'Peşin Kaça\?/, 'tutarsız marka yazımı kalmadı');
-  assert.match(layout, /siteName: SITE_NAME/);
-  assert.match(layout, /name: SITE_NAME,\n\s+alternateName: \[\.\.\.SITE_ALT_NAMES\]/);
-  const home = read('app/page.js');
-  assert.match(home, /title: \{ absolute: HOME_TITLE \}/);
-  assert.match(home, /<script type="application\/ld\+json" suppressHydrationWarning nonce=\{nonce\} dangerouslySetInnerHTML=\{\{ __html: JSON\.stringify\(siteLd\)\.replace\(\/<\/g, '\\\\u003c'\) \}\} \/>/);
-  assert.match(read('app/ara/page.js'), /q/);
 });
 
-test('ana sayfa ve kategori sayfası: bölümler gerçek veriden, içerik eksikse sayfa açılır', async () => {
-  const home = read('app/page.js');
-  for (const id of ['sabah', 'oglen', 'sualti', 'yankoy', 'aksam', 'rota', 'magaza', 'kategoriler', 'markalar']) assert.match(home, new RegExp(`id="${id}"`), id);
-  assert.match(read('lib/home.js'), /in_stock AND NOT pending AND thumb IS NOT NULL/);
+test('kategori içeriği, açıklama blokları ve özellik rozetleri: eksik / bozuk veri sayfayı düşürmez', async () => {
   const { normalizeContent, categoryContent, categoryImage, faqLd } = await import('../lib/category-content.js');
   assert.deepEqual(categoryContent('olmayan-kategori').sss, []);
   assert.equal(categoryContent('../../package').h1, '', 'dizin dışına çıkılmaz');

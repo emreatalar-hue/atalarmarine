@@ -1,4 +1,5 @@
 import Vitrin from '@/components/Vitrin.js';
+import { nf } from '@/lib/ui-money.js';
 import { groupLabels, menuGroups } from '@/lib/catalog.js';
 import { searchPage, parseQuery } from '@/lib/search.js';
 import groups from '@/lib/sync/groups.js';
@@ -68,7 +69,7 @@ export default async function SearchPage({ searchParams }) {
   return (
     <>
       <section className="pk-wrap pk-hero">
-        <h1>{ok ? `"${text}" için ${total}${res?.capped && !f.grup ? '+' : ''} ürün` : 'Ürün ara'}</h1>
+        <h1>{ok ? `"${text}" için ${nf(total)}${res?.capped && !f.grup ? '+' : ''} ürün` : 'Ürün ara'}</h1>
         <p>
           {!ok && 'Aramak istediğiniz ürünün adını, markasını ya da kodunu yukarıdaki arama kutusuna yazın.'}
           {ok && total > 0 && res.mode === 'strict' && 'Ürün adına, markaya, kategoriye ya da ürün koduna göre bulunan sonuçlar.'}
@@ -79,10 +80,10 @@ export default async function SearchPage({ searchParams }) {
         {res && res.groups.length > 1 && (
           // Kategori çipleri: sonuçların dağıldığı kategoriler ve ürün sayıları; tıklayınca o kategoriye süzülür (JS gerekmez).
           <nav className="pk-subnav pk-search-chips" aria-label="Sonuçların kategorileri">
-            <a href={pageHref(base, 1, { ...filters, grup: '' })} className={!f.grup ? 'is-on' : ''} aria-current={!f.grup ? 'true' : undefined}>Tümü <small>{allCount}</small></a>
+            <a href={pageHref(base, 1, { ...filters, grup: '' })} className={!f.grup ? 'is-on' : ''} aria-current={!f.grup ? 'true' : undefined}>Tümü <small>{nf(allCount)}</small></a>
             {res.groups.map((g) => (
               <a key={g.slug} href={pageHref(base, 1, { ...filters, grup: g.slug })} className={f.grup === g.slug ? 'is-on' : ''} aria-current={f.grup === g.slug ? 'true' : undefined}>
-                {g.name} <small>{g.n}</small>
+                {g.name} <small>{nf(g.n)}</small>
               </a>
             ))}
           </nav>
@@ -92,7 +93,7 @@ export default async function SearchPage({ searchParams }) {
         <section className="pk-wrap">
           <h2>Kategorilere göz atın</h2>
           <nav className="pk-subnav" aria-label="Kategoriler">
-            {cats.map((c) => <a key={c.slug} href={`/kategori/${c.slug}`}>{c.name} <small>{c.n}</small></a>)}
+            {cats.map((c) => <a key={c.slug} href={`/kategori/${c.slug}`}>{c.name} <small>{nf(c.n)}</small></a>)}
           </nav>
         </section>
       )}

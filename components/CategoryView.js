@@ -4,7 +4,8 @@ import { feeText, nbspTL, thresholdText } from '@/lib/ui-money.js';
 import { groupLabels } from '@/lib/catalog.js';
 import groups from '@/lib/sync/groups.js';
 import subTexts from '@/data/subgroup-texts.json';
-import { pageHref, pageWindow, isFiltered } from '@/lib/rows.js';
+import MoreText from '@/components/MoreText.js';
+import { pageHref, pageWindow, isFiltered, isMinorSub } from '@/lib/rows.js';
 import { plainText } from '@/lib/seo.js';
 
 const allLabels = Object.fromEntries(groups.map((g) => [g.slug, g.name]));
@@ -56,10 +57,16 @@ export default function CategoryView({ data, content, image = '', thumbs = {} })
   // Giriş: içerik dosyası; yoksa veritabanındaki / alt kategori metinleri (düz metin).
   const oldSub = sub && Object.hasOwn(subTexts, category.slug) && Object.hasOwn(subTexts[category.slug], sub.slug) ? subTexts[category.slug][sub.slug] : '';
   const intro = sub
-    ? (alt?.giris.length ? alt.giris : [alt?.kisa || oldSub].filter(Boolean))
-    : (content.giris.length ? content.giris : [plainText(category.description_html)].filter(Boolean));
+    ? (alt?.giris.length ? [...alt.giris] : [alt?.kisa || oldSub].filter(Boolean))
+    : (content.giris.length ? [...content.giris] : [plainText(category.description_html)].filter(Boolean));
+  // Tek uzun paragraf dar ekranda ürünleri aşağı itmesin: ilk cümlelerden sonra bölünür (kalanı katlanır, geniş ekranda açık).
+  if (intro.length === 1 && intro[0].length > 320) {
+    const cut = intro[0].indexOf('. ', 170) + 1;
+    if (cut > 0 && cut < intro[0].length - 60) intro.splice(0, 1, intro[0].slice(0, cut), intro[0].slice(cut + 1));
+  }
   const first = page === 1 && !isFiltered(filters);
-  const cards = subs.filter((s) => s.slug !== 'diger');
+  // En çok ürünü olan alt kategori önce, ekipman ve aksesuar sonda: asıl gruplar ilk bakışta görünür.
+  const cards = subs.filter((s) => s.slug !== 'diger').sort((a, b) => Number(isMinorSub(a.slug)) - Number(isMinorSub(b.slug)) || b.n - a.n);
   const card = (s) => <SubCard key={s.slug} href={`${groupUrl}/${s.slug}`} name={s.name} n={s.n} word={word} text={content.altlar[s.slug]?.kisa} thumb={thumbs[s.slug]} />;
   const photo = sub ? thumbs[sub.slug] : image || thumbs[''];
   const guide = first && !sub;
@@ -76,7 +83,8 @@ export default function CategoryView({ data, content, image = '', thumbs = {} })
             <h1>{sub ? sub.name : content.h1 || category.name}</h1>
             <p className="am-count"><strong>{nf.format(count)}</strong> ürün {word}{page > 1 ? `, sayfa ${page}` : ''}</p>
             {/* Giriş yalnız 1. sayfada: diğer sayfalar aynı metni tekrar etmez. */}
-            {first && intro.map((t, i) => <p key={i}>{nbspTL(t)}</p>)}
+            {first && intro.length > 0 && <p>{nbspTL(intro[0])}</p>}
+            {first && intro.length > 1 && <MoreText>{intro.slice(1).map((t, i) => <p key={i}>{nbspTL(t)}</p>)}</MoreText>}
             {jumps.length > 0 && <ul className="am-jumps">{jumps.map(([h, t]) => <li key={h}><a href={h}>{t}</a></li>)}</ul>}
           </div>
           {photo && (
@@ -114,6 +122,7 @@ export default function CategoryView({ data, content, image = '', thumbs = {} })
         <Vitrin
           rows={rows}
           total={data.total ?? rows.length}
+          variants={data.variants}
           stockCount={data.stockCount ?? rows.filter((r) => r.inStock).length}
           server={{ base, filters, brands: data.brands }}
           labels={{ ...groupLabels, ...allLabels }} showGroups={false} showLabel={false} mixedLabel="Önerilen" stockWord={word} />
@@ -134,7 +143,7 @@ export default function CategoryView({ data, content, image = '', thumbs = {} })
         <section className="am-band" id="karsilastirma">
           <div className="pk-wrap">
             {content.karsilastirma.map((t, i) => (
-              <div key={i} className="am-cmp-block">
+              <div key={i} className="am-cmp-block" id={`tablo-${i + 1}`}>
                 <h2>{t.baslik || 'Karşılaştırma'}</h2>
                 {t.aciklama && <p>{nbspTL(t.aciklama)}</p>}
                 <StackTable head={t.sutunlar} rows={t.satirlar.map((r) => r.map(nbspTL))} caption={t.baslik} />

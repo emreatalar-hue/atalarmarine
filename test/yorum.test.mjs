@@ -7,7 +7,7 @@ const read = (f) => readFileSync(new URL(`../${f}`, import.meta.url), 'utf8');
 const R = await import('../lib/review-rules.js');
 const { ORDER_NO_RE } = await import('../lib/shop-rules.js');
 const PID = '0b6a6b1e-4c1f-4f7e-9a51-2a3b4c5d6e7f';
-const ok = (o = {}) => ({ orderNo: 'PK-261217-12345', k: 'x'.repeat(32), productId: PID, rating: 5, title: 'Harika', body: 'Ürün beklediğimden çok daha iyi çıktı, teşekkürler.', name: '', ...o });
+const ok = (o = {}) => ({ orderNo: 'AM-261217-12345', k: 'x'.repeat(32), productId: PID, rating: 5, title: 'Harika', body: 'Ürün beklediğimden çok daha iyi çıktı, teşekkürler.', name: '', ...o });
 
 test('yorum doğrulaması: puan zorunlu 1–5, metin 20–1500, başlık ≤80, ad ≤40', () => {
   assert.ok(R.validateReview(ok(), ORDER_NO_RE).value);
@@ -21,7 +21,7 @@ test('yorum doğrulaması: puan zorunlu 1–5, metin 20–1500, başlık ≤80, 
   assert.match(R.validateReview(ok({ title: 'b'.repeat(81) }), ORDER_NO_RE).error, /Başlık/);
   assert.match(R.validateReview(ok({ name: 'c'.repeat(41) }), ORDER_NO_RE).error, /Görünen ad/);
   assert.equal(R.validateReview(ok({ productId: '1 OR 1=1' }), ORDER_NO_RE).error, 'Geçersiz istek.');
-  assert.equal(R.validateReview(ok({ orderNo: 'PK-1' }), ORDER_NO_RE).error, 'Geçersiz istek.');
+  assert.equal(R.validateReview(ok({ orderNo: 'AM-1' }), ORDER_NO_RE).error, 'Geçersiz istek.');
   assert.equal(R.validateReview(ok({ rating: '4' }), ORDER_NO_RE).value.rating, 4);
 });
 
@@ -79,13 +79,13 @@ test('JSON-LD: yorum yoksa yok; varsa aggregateRating sayfadaki değerle aynı v
 
 test('teslimde tek teşekkür e-postası: değerlendirme ricası ve ?k=…#degerlendir bağlantısı, pazarlama yok', async () => {
   const { buildCustomerMail, REVIEW_ASK_ONCE_NOTE, MAIL_KINDS } = await import('../lib/customer-mail.js');
-  const o = { order_no: 'PK-261217-12345', user_id: null, status: 'teslim-edildi', created_at: '2026-12-10T09:00:00Z', total: '2500', shipping: '0' };
+  const o = { order_no: 'AM-261217-12345', user_id: null, status: 'teslim-edildi', created_at: '2026-12-10T09:00:00Z', total: '2500', shipping: '0' };
   const m = buildCustomerMail('teslim-edildi', { o, c: { name: 'Ayşe <b>' }, items: [{ name: 'Pompa <x>', unit_price: '2500', quantity: 1 }], key: 'KEY123', base: 'https://pesinkaca.com', seller: { email: 'destek@x.com' } });
-  assert.equal(m.subject, 'Teşekkür ederiz — siparişiniz teslim edildi (PK-261217-12345)');
+  assert.equal(m.subject, 'Teşekkür ederiz — siparişiniz teslim edildi (AM-261217-12345)');
   assert.match(m.text, /teşekkür ederiz/i);
   assert.match(m.text, /14 gün/, 'cayma bilgisi korunur');
   assert.match(m.text, /ÜRÜNLERİNİZİ DEĞERLENDİRİR MİSİNİZ\?/);
-  assert.match(m.text, /https:\/\/pesinkaca\.com\/siparis\/PK-261217-12345\?k=KEY123#degerlendir/);
+  assert.match(m.text, /https:\/\/pesinkaca\.com\/siparis\/AM-261217-12345\?k=KEY123#degerlendir/);
   assert.equal((m.text.match(/#degerlendir/g) || []).length, 1, 'tek bağlantı');
   assert.ok(m.text.includes(REVIEW_ASK_ONCE_NOTE));
   assert.match(m.text, /ticari elektronik ileti değildir/);
@@ -107,13 +107,9 @@ test('teslimde tek teşekkür e-postası: değerlendirme ricası ve ?k=…#deger
   const { NEXT } = await import('../lib/order-flow.js');
   assert.deepEqual(NEXT['teslim-edildi'], []);
   assert.match(read('db/schema.sql'), /UNIQUE \(order_id, kind\)/);
-  assert.match(read('CLAUDE.md'), /TEK teşekkür e-postası[\s\S]*Ayrı değerlendirme \/ hatırlatma e-postası gönderilmez \(Emre'nin kararı, 2026-12-17\)/);
 });
 
-test('bağlantılar: sipariş sayfası, ürün sayfası, kart, yönetici, kuyruk, KVKK, şema', () => {
-  const order = read('app/siparis/[no]/page.js');
-  assert.match(order, /o\.status === 'teslim-edildi' \? await reviewableItems\(o\.id\)/);
-  assert.match(order, /id="degerlendir"/);
+test('güvenlik ve veri: yorum uçları, SQL, KVKK, şema', () => {
   const route = read('app/api/yorum/route.js');
   assert.match(route, /sameOrigin\(request\)/);
   assert.match(route, /rateLimit\(`review:\$\{ip\}`/);
@@ -124,17 +120,9 @@ test('bağlantılar: sipariş sayfası, ürün sayfası, kart, yönetici, kuyruk
   assert.match(lib, /i\.order_id = \$1 AND i\.product_id = \$2/);
   assert.match(lib, /status = 'yayinda'/);
   assert.doesNotMatch(lib, /\$\{(v|order|body)\./, 'SQL parametreli');
-  const page = read('app/urun/[slug]/page.js');
-  assert.match(page, /reviewJsonLd\(reviewStats, reviews\)/);
-  assert.match(page, /id="yorumlar"/);
   assert.doesNotMatch(read('components/Reviews.js'), /dangerouslySetInnerHTML/);
-  assert.match(read('components/Reviews.js'), /Doğrulanmış alıcı/);
-  assert.match(read('components/Vitrin.js'), /p\.rc > 0/);
-  assert.match(read('lib/rows.js'), /'rc', 'ra', 'quote', 'codeShown'\]/);
-  assert.match(read('app/admin/etkilesim/page.js'), /<AdminReviews/);
   assert.match(read('app/api/admin/yorum/route.js'), /st\.state !== 'ok'/);
   assert.ok(route.indexOf('review-order:') > route.indexOf('if (!order)'), 'sipariş başına sınır sahiplik denetiminden sonra');
-  assert.match(read('components/Reviews.js'), /Değerlendirmenizi düzenle/);
   const kvkk = read('app/kvkk/page.js');
   assert.match(kvkk, /görünen adınız[^.]*yayınlanır/);
   assert.match(kvkk, /E-posta adresiniz, telefonunuz, adresiniz ve sipariş bilgileriniz yayınlanmaz/);

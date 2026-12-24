@@ -1,5 +1,6 @@
 'use client';
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { nf } from '@/lib/ui-money.js';
 import { FavCount } from './Favorites.js';
 
 /**
@@ -136,14 +137,14 @@ export default function MobileMenu({ depts }) {
               <details key={d.key} className="pk-mnav-dept" name="pk-mnav-dept">
                 <summary>
                   <span>{d.name}</span>
-                  {total > 0 && <small>{total}<span className="pk-sr"> ürün</span></small>}
+                  {total > 0 && <small>{nf(total)}<span className="pk-sr"> ürün</span></small>}
                 </summary>
                 <ul>
                   {d.items.map((c) => (
                     <li key={c.slug}>
                       <a href={`/kategori/${c.slug}`}>
                         <span>{c.name}</span>
-                        {c.n ? <small>{c.n}<span className="pk-sr"> ürün</span></small> : null}
+                        {c.n ? <small>{nf(c.n)}<span className="pk-sr"> ürün</span></small> : null}
                       </a>
                     </li>
                   ))}

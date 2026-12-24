@@ -11,7 +11,7 @@ const prod = (o = {}) => ({
   slug: 'ceviz-soyma-makinesi-kd-100',
   name: 'Ceviz Soyma Makinesi &amp; Kazan',
   brand: 'Kadmec',
-  group_slug: 'ceviz-soyma',
+  group_slug: 'sisme-bot',
   subgroup: 'diger',
   description_html: '<p>Güçlü <strong>motor</strong>.</p><ul><li>220&nbsp;V</li><li>3&#8211;5 kW</li></ul>',
   short_html: '',
@@ -36,7 +36,7 @@ test('feed: temel ürün alanları', () => {
   assert.equal(it.brand, 'Kadmec');
   assert.equal(it.gtin, null);
   assert.equal(it.description, 'Güçlü motor.\n220 V\n3–5 kW');
-  assert.equal(it.productType, 'Ceviz Soyma Makineleri');
+  assert.equal(it.productType, 'Şişme Botlar');
 });
 
 test('feed: kargo lib/shipping.js kuralına uyar (eşik dahil ücretsiz)', () => {
@@ -111,10 +111,10 @@ test('feed: GTIN yalnız geçerli denetim basamağıyla', () => {
 });
 
 test('feed: kategori yolu ve taban adres', () => {
-  assert.equal(F.productType('ceviz-soyma', 'diger'), 'Ceviz Soyma Makineleri');
-  assert.equal(F.productType('bilgisayar', 'tablet'), 'Bilgisayar > Tablet'.replace('Bilgisayar', F.productType('bilgisayar', 'diger')));
+  assert.equal(F.productType('sisme-bot', 'diger'), 'Şişme Botlar');
+  assert.equal(F.productType('sisme-bot', 'ahsap'), 'Şişme Botlar > Ahşap tabanlı');
   assert.equal(F.productType('yok-boyle', 'x'), '');
-  assert.equal(F.baseUrl(undefined), 'https://pesinkaca.com');
+  assert.equal(F.baseUrl(undefined), 'https://atalarmarine.com');
   assert.equal(F.baseUrl('https://test.example.com/'), 'https://test.example.com');
 });
 

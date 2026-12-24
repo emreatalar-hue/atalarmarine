@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { priceNote, priceText } from '@/lib/ui-money.js';
+import { nf, priceNote, priceText } from '@/lib/ui-money.js';
 import SafeImg from './SafeImg.js';
 import useFitPlaceholder from './useFitPlaceholder.js';
 import { SEARCH_PLACEHOLDERS, CATEGORY_PLACEHOLDERS, LIST_PLACEHOLDERS } from '@/lib/fit-text.js';
@@ -23,10 +23,12 @@ export function Card({ p, label, priority, children = null }) {
       <FavToggle id={p.id} name={p.name} />
       <a className="pk-img" href={url} tabIndex={-1} aria-hidden="true">
         <SafeImg src={p.thumb} alt="" width="400" height="400" widths={CARD_WIDTHS} sizes={CARD_SIZES} loading={priority ? 'eager' : 'lazy'} fetchPriority={priority === 'high' ? 'high' : undefined} decoding="async" />
+        {/* Aynı ürünün ölçü / renk çeşitleri tek kartta (products.family). */}
+        {p.opts > 1 && <span className="am-opts">{p.opts} seçenek</span>}
       </a>
       <div className="pk-body">
         <h3 className="pk-title"><a href={url}>{p.name}</a></h3>
-        <div className="pk-sku">{label ? `${label}, kod: ` : 'Kod: '}{shownCode(p)}</div>
+        {(label || !(p.opts > 1)) && <div className="pk-sku">{p.opts > 1 ? label : `${label ? `${label}, kod: ` : 'Kod: '}${shownCode(p)}`}</div>}
         {p.rc > 0 && ratingText(p.ra) && (
           <p className="pk-card-rating"><span aria-hidden="true"><span className="pk-card-star">★</span> {ratingText(p.ra)} <span className="pk-card-rc">({p.rc})</span></span><span className="pk-sr">{`${ratingLabel(p.ra)} puan, ${p.rc} değerlendirme`}</span></p>
         )}
@@ -34,12 +36,12 @@ export function Card({ p, label, priority, children = null }) {
         {p.quote ? (
           <div className="pk-price pk-price-quote"><span>{QUOTE_LABEL}</span></div>
         ) : (
-          <div className="pk-price"><span>{priceText(p.price)}</span> <small>{p.label ? `${p.label}, ` : ''}{priceNote(p.price, { auto: p.auto === true })}</small></div>
+          <div className={`pk-price ${p.from ? 'is-from' : ''}`}><span>{priceText(p.price)}{p.from && <>'den <em>başlayan</em></>}</span> <small>{p.label ? `${p.label}, ` : ''}{priceNote(p.price, { auto: p.auto === true })}</small></div>
         )}
         <span className={`pk-stock ${p.inStock ? 'is-in' : 'is-out'}`}>{p.quote ? QUOTE_BADGE : p.inStock ? 'Stokta' : 'Stokta yok'}</span>
         {children || (
           <div className="pk-card-acts">
-            <a className="pk-btn is-ghost" href={url} aria-label={`${p.name}, incele`}>İncele</a>
+            <a className="pk-btn is-ghost" href={url} aria-label={`${p.name}, ${p.opts > 1 ? 'seçenekleri görün' : 'incele'}`}>{p.opts > 1 ? 'Seçenekler' : 'İncele'}</a>
             {/* Karşılaştırma fiyat ister: teklif ürününde düğme yok. */}
             {!p.quote && <CompareToggle slug={p.slug} name={p.name} />}
           </div>
@@ -51,7 +53,7 @@ export function Card({ p, label, priority, children = null }) {
 
 /** Ürün ızgarası: kategori ve fiyat filtresi, arama, sıralama; kaydırdıkça devamı yüklenir. Gelen sıra "karışık" sıradır. */
 // eager: ilk kaç kart hemen yüklenir (sayfanın ilk ekranı; React bunlar için önyükleme bağlantısı da üretir), ilki öncelikli. Ana sayfada vitrin rayların altındadır: 0.
-export default function Vitrin({ rows: firstRows, moreUrl = null, total = null, groupCounts = null, labels, step = 60, mixedLabel = 'Karışık', showGroups = true, stockCount = null, server = null, eager = 4, stockWord = 'stokta', showLabel = true }) {
+export default function Vitrin({ rows: firstRows, moreUrl = null, total = null, variants = 0, groupCounts = null, labels, step = 60, mixedLabel = 'Karışık', showGroups = true, stockCount = null, server = null, eager = 4, stockWord = 'stokta', showLabel = true }) {
   // server: { base, filters } verilirse (sayfalı kategoriler) fiyat aralığı, arama ve sıralama sunucuda tüm kategoriye
   // uygulanır: araçlar adres parametreleriyle (?fiyat=&sirala=&q=) çalışır, liste istemcide yeniden süzülmez.
   const sf = server ? { ...DEFAULT_FILTERS, ...(server.filters || {}) } : null;
@@ -214,7 +216,7 @@ export default function Vitrin({ rows: firstRows, moreUrl = null, total = null, 
                   {server.brands.map((b) => (
                     <label key={b.key} className="pk-brand">
                       <input type="checkbox" name="marka" value={b.key} defaultChecked={b.on} onChange={(e) => e.currentTarget.form?.requestSubmit()} />
-                      <span>{b.name}</span> <small>{b.n}</small>
+                      <span>{b.name}</span> <small>{nf(b.n)}</small>
                     </label>
                   ))}
                 </fieldset>
@@ -261,7 +263,7 @@ export default function Vitrin({ rows: firstRows, moreUrl = null, total = null, 
         // Kategori sayfaları stokta olmayan ürünleri de listeler: stoktaki ve toplam ürün sayısı ayrı yazılır (alt kategori düğmeleri
         // stoktaki sayıyı gösterir). Sunucu süzgecinde sayılar süzülmüş sonucun tamamına aittir.
         <p className="pk-meta">{server || unfiltered
-          ? <><strong>{stockCount}</strong> {stockWord}, toplam {total ?? allCount} ürün</>
+          ? <><strong>{nf(stockCount)}</strong> ürün {stockWord}, toplam {nf(total ?? allCount)} ürün{variants > (total ?? allCount) ? `, ${nf(variants)} ölçü ve seçenek` : ''}</>
           : <><strong>{list.filter((r) => r.inStock).length}</strong> {stockWord}, toplam {list.length} ürün</>}</p>
       ) : (
         <p className="pk-meta"><strong>{!full && unfiltered ? (cat === 'all' ? allCount : counts[cat] ?? list.length) : list.length}</strong> ürün</p>

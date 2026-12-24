@@ -2,7 +2,7 @@ import { notFound, permanentRedirect } from 'next/navigation';
 import { feeText, priceNote, priceText, thresholdText } from '@/lib/ui-money.js';
 import { WITHDRAWAL_DAYS } from '@/lib/policy.js';
 import { headers } from 'next/headers';
-import { productBySlug, relatedProducts, similarProducts, subgroupName, slugRedirect } from '@/lib/catalog.js';
+import { productBySlug, similarProducts, familyOf, subgroupName, slugRedirect } from '@/lib/catalog.js';
 import { sellerInfo } from '@/lib/shop.js';
 import StickyBuy from '@/components/StickyBuy.js';
 import { telHref, waHref } from '@/lib/contact.js';
@@ -36,11 +36,16 @@ import { descBlocks } from '@/lib/desc-blocks.js';
 import { specBadges } from '@/lib/spec-badges.js';
 import { attrRows } from '@/lib/compare-rules.js';
 import { nbspTL } from '@/lib/ui-money.js';
+import { subgroupGuide } from '@/lib/category-content.js';
+import { variantOptions } from '@/lib/variants.js';
+import { VariantPick, VariantTable } from '@/components/Variants.js';
 
 export const dynamic = 'force-dynamic';
 const labels = Object.fromEntries(groups.map((g) => [g.slug, g.name]));
 const plain = (html) => String(html || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 const load = (slug) => (/^[a-z0-9-]{1,160}$/.test(slug) ? productBySlug(slug) : null);
+
+const brandOf = (x, p) => (x.slug ? x.brand : p.brand) || '';
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
@@ -89,7 +94,8 @@ export default async function ProductPage({ params }) {
     if (to) permanentRedirect(`/urun/${to}`);
   }
   if (!p) notFound();
-  const [related, similar] = await Promise.all([relatedProducts(p), similarProducts(p).catch(() => [])]);
+  const [similar, family] = await Promise.all([similarProducts(p).catch(() => []), familyOf(p).catch(() => [])]);
+  const related = similar;
   // Soru-cevap tablosu okunamazsa (ör. şema henüz uygulanmadıysa) ürün sayfası yine açılır.
   const questions = await publicQuestions(p.id).catch(() => []);
   // Doğrulanmış alıcı yorumları (yalnız onaylı). Özet products.review_count / review_avg; okunamazsa bölüm boş görünür.
@@ -140,21 +146,42 @@ export default async function ProductPage({ params }) {
   // tekrar etmez, biterse blok tek sütun kalır.
   const blocks = descBlocks(p.description_html);
   const blockPhotos = images.slice(1);
-  // Karşılaştırma tablosu: bu ürün + en yakın 3 ürün. Satır: ürün; sütun: fiyat, stok ve en az iki üründe bulunan ilk 4 özellik.
+  // Aynı ürünün çeşitleri: değeri değişen özellikler sütun olur; kısa olanlar üstte seçim düğmesi olarak da gösterilir.
+  const opts = variantOptions(family, p.id);
+  // "Bu grupta nasıl seçilir?": alt kategori rehberi (data/kategori) ve ilgili karşılaştırma tablosu.
+  const how = subName ? subgroupGuide(p.group_slug, p.subgroup, subName) : null;
+  // Karşılaştırma tablosu: bu ürün + en yakın 3 ürün. Satır: ürün; sütun: fiyat, stok ve en az iki üründe aynı adla (aynı birimle) bulunan,
+  // bu üründe de yazılı ilk 5 özellik. Bu üründen farklı değerler belirgin yazılır.
   const near = similar.slice(0, 3);
   const cmp = near.length ? [{ slug: '', name: p.name, thumb: p.thumb || images[0], price, quote, inStock: p.in_stock, attrs: p.attrs || {} }, ...near] : [];
-  const cmpAttrs = attrRows(cmp).map((r) => ({ ...r, n: r.values.filter((v) => v !== '—').length })).filter((r) => r.n >= 2 && r.values.every((v) => v.length <= 60) && !/^model kodu$/i.test(r.key))
-    .sort((x, y) => Number(y.differs) - Number(x.differs) || y.n - x.n).slice(0, 4);
-  const cmpHead = ['Ürün', 'Fiyat', 'Stok', ...cmpAttrs.map((r) => r.key)];
+  const cmpAttrs = attrRows(cmp).map((r) => ({ ...r, n: r.values.filter((v) => v !== '—').length })).filter((r) => r.n >= 2 && r.values[0] !== '—' && r.values.every((v) => v.length <= 60) && !/^model$|kod/i.test(r.key))
+    .sort((x, y) => y.n - x.n || Number(y.differs) - Number(x.differs)).slice(0, 5);
+  const cmpBrand = new Set(cmp.map((x) => brandOf(x, p)).filter(Boolean)).size > 1;
+  // Ortak özellik yoksa her ürünün kendi öne çıkan özellikleri tek sütunda yazılır.
+  const cmpNote = cmpAttrs.length ? [] : cmp.map((x) => specBadges(x.attrs, 3, 30).map((b) => `${b.k}: ${b.v}`).join(', '));
+  const cmpPrice = !cmp.every((x) => x.quote); // hepsi teklif ürünüyse fiyat sütunu yazılmaz
+  const cmpHead = ['Ürün', ...(cmpPrice ? ['Fiyat'] : []), ...(cmpBrand ? ['Marka'] : []), ...cmpAttrs.map((r) => r.key), ...(cmpNote.some(Boolean) ? ['Öne çıkan özellik'] : []), 'Stok'];
+  // Yazım farkı fark sayılmaz: "1000W" = "1000 Watt" = "1000" (biri yalın sayıysa sayılar karşılaştırılır; sütun aynı özelliktir).
+  const flat = (v) => v.toLocaleLowerCase('tr-TR').replace(/\s+|\.$/g, '').replace(/(\d)(watt|volt|mt|litre|lt)$/, (m, d, u) => d + { watt: 'w', volt: 'v', mt: 'm', litre: 'l', lt: 'l' }[u]);
+  const same = (x, y) => {
+    const [a, b] = [flat(x), flat(y)];
+    const bare = /^[\d.,]+$/;
+    return a === b || ((bare.test(a) || bare.test(b)) && a.replace(/[a-z]+$/, '') === b.replace(/[a-z]+$/, ''));
+  };
   const cmpRows = cmp.map((x, i) => [
     <span key="u" className="am-cmp-p"><SafeImg src={x.thumb} alt="" width="72" height="72" widths={[240]} sizes="72px" loading="lazy" decoding="async" />{x.slug ? <a href={`/urun/${x.slug}`}>{x.name}</a> : <span>{x.name} <small>Bu ürün</small></span>}</span>,
-    x.quote ? QUOTE_LABEL : isPriced(x.price) ? <strong key="f">{priceText(x.price)}</strong> : 'Bize sorun',
+    ...(cmpPrice ? [x.quote ? QUOTE_LABEL : isPriced(x.price) ? <span key="f"><strong>{priceText(x.price)}</strong>{i > 0 && priced && !quote && Math.abs(x.price - price) >= 1 && <small className="am-gap">{priceText(Math.abs(x.price - price))} {x.price < price ? 'daha uygun' : 'daha yüksek'}</small>}</span> : 'Bize sorun'] : []),
+    ...(cmpBrand ? [brandOf(x, p)] : []),
+    ...cmpAttrs.map((r) => {
+      const v = r.values[i] === '—' ? '' : r.values[i];
+      return i > 0 && v && r.values[0] !== '—' && !same(v, r.values[0]) ? <b key={r.key} className="am-diff">{v}</b> : v;
+    }),
+    ...(cmpNote.some(Boolean) ? [cmpNote[i]] : []),
     x.inStock ? (x.quote ? QUOTE_BADGE : 'Stokta') : 'Stokta yok',
-    ...cmpAttrs.map((r) => (r.values[i] === '—' ? '' : r.values[i])),
   ]);
   // Benzer ürünler: tabloda olmayanlar.
-  const others = similar.slice(3).length >= 2 ? similar.slice(3) : related.filter((r) => !near.some((x) => x.id === r.id));
-  const nav = [specs.length > 1 && ['#ozellikler', 'Teknik özellikler'], blocks.length && ['#aciklama', 'Açıklama'], cmp.length && ['#karsilastirma', 'Karşılaştırma'], ['#yorumlar', 'Yorumlar'], ['#sorular', 'Soru ve cevap']].filter(Boolean);
+  const others = similar.slice(3).length >= 2 ? similar.slice(3) : [];
+  const nav = [opts.rows.length > 0 && ['#secenekler', 'Seçenekler'], specs.length > 1 && ['#ozellikler', 'Teknik özellikler'], blocks.length && ['#aciklama', 'Açıklama'], how && ['#nasil-secilir', 'Nasıl seçilir?'], cmp.length && ['#karsilastirma', 'Karşılaştırma'], ['#yorumlar', 'Yorumlar'], ['#sorular', 'Soru ve cevap']].filter(Boolean);
   const wa = seller.mobile ? waHref(seller.mobile, `Merhaba, ${p.name} (Kod: ${shownCode(p)}) hakkında bilgi almak istiyorum.`) : '';
   return (
     <div className="pk-product">
@@ -182,6 +209,7 @@ export default async function ProductPage({ params }) {
             )}
             {/* Açıklamalar eşitleme sırasında sanitize-html ile temizlenerek kaydedilir. */}
             {p.short_html && <div className="pk-prose pk-lead" dangerouslySetInnerHTML={{ __html: p.short_html }} />}
+            {opts.rows.length > 0 && <VariantPick opts={opts} />}
           </div>
           <div className="pk-summary">
             <div className={`pk-pricebox ${quote ? 'pk-pricebox-quote' : ''}`} id="pk-pricebox">
@@ -219,7 +247,7 @@ export default async function ProductPage({ params }) {
                 {!quote && <li><Icon d={ICONS.card} /><span><strong>{PAY_TEXT}</strong>Kart bilgileriniz sitemizde saklanmaz.</span></li>}
                 {!quote && <li><Icon d={ICONS.back} /><span><strong>{WITHDRAWAL_DAYS} gün cayma hakkı</strong><a href="/iade-ve-cayma">İade ve cayma koşulları</a></span></li>}
                 {quote && <li><Icon d={ICONS.chat} /><span><strong>Teklif ücretsizdir</strong>Sizi hiçbir yükümlülük altına sokmaz.</span></li>}
-                {warranty && <li><Icon d={ICONS.shield} /><span><strong>{warranty.strong} garantili</strong>Arızada süreci birlikte yürütürüz.</span></li>}
+                {warranty && <li><Icon d={ICONS.shield} /><span><strong>{warranty.strong} garantili</strong></span></li>}
               </ul>
               {!quote && (seller.mobile || seller.phone) && (
                 <div className="pk-pb-help">
@@ -247,6 +275,7 @@ export default async function ProductPage({ params }) {
 
       <nav className="am-pnav" aria-label="Sayfa bölümleri"><ul className="pk-wrap">{nav.map(([h, t]) => <li key={h}><a href={h}>{t}</a></li>)}</ul></nav>
 
+      {opts.rows.length > 0 && <VariantTable opts={opts} quote={quote} />}
       {specs.length > 1 && (
         <section className="pk-wrap am-psec" id="ozellikler">
           <h2>Teknik özellikler</h2>
@@ -269,11 +298,23 @@ export default async function ProductPage({ params }) {
           })}
         </section>
       )}
+      {how && (
+        <section className="pk-wrap am-psec am-how" id="nasil-secilir">
+          <h2>Bu grupta nasıl seçilir?</h2>
+          <div>
+            {how.giris.map((t, i) => <p key={i}>{nbspTL(t)}</p>)}
+            <p className="am-how-links">
+              {how.table ? <a className="am-more" href={`/kategori/${p.group_slug}#tablo-${how.table.n}`}>Karşılaştırma tablosu: {how.table.baslik}</a> : how.guide && <a className="am-more" href={`/kategori/${p.group_slug}#rehber`}>{labels[p.group_slug]} seçim rehberi</a>}
+              <a className="am-more" href={`/kategori/${p.group_slug}/${p.subgroup}`}>Bütün ürünler: {subName}</a>
+            </p>
+          </div>
+        </section>
+      )}
       {cmp.length > 0 && (
         <section className="am-band" id="karsilastirma">
           <div className="pk-wrap am-cmp-block">
             <h2>Benzerleriyle karşılaştırın</h2>
-            <p>{subName || labels[p.group_slug]} içinden bu ürüne en yakın seçenekler.</p>
+            <p>{subName || labels[p.group_slug]} içinden bu ürüne en yakın seçenekler.{cmpAttrs.some((r) => r.values.slice(1).some((v) => v !== '—' && !same(v, r.values[0]))) && ' Renkli yazılan değerler bu üründen farklıdır.'}</p>
             <StackTable head={cmpHead} rows={cmpRows} caption="Benzer ürünlerin karşılaştırması" />
           </div>
         </section>

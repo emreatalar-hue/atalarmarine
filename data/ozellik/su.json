@@ -1,0 +1,440 @@
+{
+ "SACMixpro03": {
+  "En yüksek hız": "1,8 m/s",
+  "Kullanım süresi": "60 dakikaya kadar (aralıklı kullanım)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "122 Wh",
+  "Ağırlık": "3,55 kg",
+  "Renk": "Beyaz"
+ },
+ "SAChagul01": {
+  "En yüksek hız": "1,4 m/s",
+  "Kullanım süresi": "50 dakikaya kadar (aralıklı kullanım)",
+  "Derinlik sınırı": "15 m",
+  "Batarya": "92,88 Wh",
+  "Ağırlık": "3,5 kg"
+ },
+ "SACMps05": {
+  "Uyumlu model": "WhiteShark Mix ve MixPro",
+  "Kapasite": "122 Wh",
+  "Gerilim": "11,1 V",
+  "Ağırlık": "Yaklaşık 890 g"
+ },
+ "SACSwimn06": {
+  "En yüksek hız": "1,1 m/s",
+  "Kullanım süresi": "Yaklaşık 50 dakika (aralıklı kullanım)",
+  "Derinlik sınırı": "3 m'den az",
+  "Batarya": "4.400 mAh, 22,2 V",
+  "Ağırlık": "3,5 kg"
+ },
+ "SACelite07": {
+  "Güç": "0,5 kW",
+  "Batarya": "378 Wh",
+  "Motor ağırlığı": "6,7 kg (standart şaft, batarya dahil)",
+  "Kumanda": "Yeke"
+ },
+ "SACSpirit09": {
+  "Güç": "1 kW",
+  "Batarya": "1.276 Wh",
+  "Şaft boyu": "Uzun (75 cm)",
+  "Batarya ağırlığı": "8,7 kg",
+  "Kumanda": "Yeke"
+ },
+ "SACSpiritK08": {
+  "Güç": "1 kW",
+  "Batarya": "1.276 Wh",
+  "Şaft boyu": "Kısa (62,5 cm)",
+  "Motor ağırlığı": "10,6 kg",
+  "Batarya ağırlığı": "8,7 kg",
+  "Kumanda": "Yeke"
+ },
+ "Vapor": {
+  "En yüksek hız": "2,8 m/s",
+  "Kullanım süresi": "60 dakikaya kadar (aralıklı kullanım)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "384,8 Wh",
+  "Ağırlık": "8,6 kg",
+  "Renk": "Kırmızı siyah"
+ },
+ "SACsarj13": {
+  "Uyumlu model": "ePropulsion Navy sistemi"
+ },
+ "SACst14": {
+  "Uyumlu model": "Spirit 1.0 Plus bataryası",
+  "Giriş": "220 V AC",
+  "Çıkış": "52,2 V DC, 3,5 A",
+  "Şarj süresi": "Yaklaşık 8,5 saat"
+ },
+ "SACsolar15": {
+  "Uyumlu model": "Spirit Battery Plus",
+  "Giriş": "12-35 V, en çok 10 A",
+  "En yüksek çıkış gücü": "180 W"
+ },
+ "SACevo16": {
+  "Güç": "1 kW",
+  "Batarya": "1.276 Wh",
+  "Şaft boyu": "Uzun (75 cm)",
+  "Batarya ağırlığı": "8,7 kg",
+  "Kumanda": "Uzaktan kumanda"
+ },
+ "SACevo17": {
+  "Güç": "1 kW",
+  "Batarya": "1.276 Wh",
+  "Şaft boyu": "Kısa (62,5 cm)",
+  "Motor ağırlığı": "10,9 kg (kumanda hariç)",
+  "Batarya ağırlığı": "8,7 kg",
+  "Kumanda": "Uzaktan kumanda"
+ },
+ "SACevom17": {
+  "Güç": "1 kW",
+  "Batarya": "1.276 Wh",
+  "Şaft boyu": "Kısa (62,5 cm)",
+  "Motor ağırlığı": "11,3 kg",
+  "Batarya ağırlığı": "8,7 kg",
+  "Kumanda": "Yeke (sökülebilir)"
+ },
+ "SACevom19": {
+  "Güç": "1 kW",
+  "Batarya": "1.276 Wh",
+  "Şaft boyu": "Uzun (75 cm)",
+  "Batarya ağırlığı": "8,7 kg",
+  "Kumanda": "Yeke (sökülebilir)"
+ },
+ "SACybat20": {
+  "Uyumlu model": "Spirit 1.0 Plus, Spirit 1.0 Evo, Spirit 1.0 Evo Remote",
+  "Kapasite": "1.276 Wh",
+  "Gerilim": "45,6 V",
+  "Ağırlık": "8,7 kg",
+  "Şarj süresi": "8,5 saat (standart), 3,5 saat (hızlı)"
+ },
+ "SAC12v21": {
+  "Uyumlu model": "Spirit 1.0 Plus bataryası",
+  "Giriş": "10-30 V DC, en çok 7 A",
+  "Giriş gücü": "70 W",
+  "Çıkış": "30-52,2 V"
+ },
+ "SACcanta24": {
+  "Uyumlu model": "Spirit 1.0 serisi",
+  "Malzeme": "Oxford kumaş"
+ },
+ "SAC-u1": {
+  "En yüksek hız": "3 m/s",
+  "Kullanım süresi": "80 dakikaya kadar (yavaş kademe)",
+  "Derinlik sınırı": "50 m",
+  "Batarya": "180 Wh",
+  "Ağırlık": "6 kg"
+ },
+ "manta-beyaz": {
+  "En yüksek hız": "1,5 m/s",
+  "Kullanım süresi": "35 dakikaya kadar (yavaş kademe)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "126 Wh",
+  "Ağırlık": "3,5 kg",
+  "Renk": "Beyaz"
+ },
+ "SAC-Mako": {
+  "En yüksek hız": "1,5 m/s",
+  "Kullanım süresi": "60 dakika (yavaş kademe)",
+  "Ağırlık": "2,6 kg",
+  "Renk": "Sarı"
+ },
+ "SAC-Mako-Pembe": {
+  "En yüksek hız": "1,5 m/s",
+  "Kullanım süresi": "60 dakika (yavaş kademe)",
+  "Ağırlık": "2,6 kg",
+  "Renk": "Pembe"
+ },
+ "SAC-Mako-yesil": {
+  "En yüksek hız": "1,5 m/s",
+  "Kullanım süresi": "60 dakika (yavaş kademe)",
+  "Ağırlık": "2,6 kg",
+  "Renk": "Yeşil"
+ },
+ "SAC-mavi": {
+  "En yüksek hız": "1,5 m/s",
+  "Kullanım süresi": "60 dakika (yavaş kademe)",
+  "Ağırlık": "2,6 kg",
+  "Renk": "Mavi"
+ },
+ "manta-s-yesil": {
+  "En yüksek hız": "2 m/s",
+  "Kullanım süresi": "Yaklaşık 75 dakika (yavaş kademe, 2 batarya)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "126 Wh (2 adet)",
+  "Ağırlık": "3,5 kg",
+  "Renk": "Yeşil"
+ },
+ "manta-s-mavi": {
+  "En yüksek hız": "2 m/s",
+  "Kullanım süresi": "Yaklaşık 75 dakika (yavaş kademe, 2 batarya)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "126 Wh (2 adet)",
+  "Ağırlık": "3,5 kg",
+  "Renk": "Mavi"
+ },
+ "manta-s-beyaz": {
+  "En yüksek hız": "2 m/s",
+  "Kullanım süresi": "Yaklaşık 75 dakika (yavaş kademe, 2 batarya)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "126 Wh (2 adet)",
+  "Ağırlık": "3,5 kg",
+  "Renk": "Beyaz"
+ },
+ "manta-s-turuncu": {
+  "En yüksek hız": "2 m/s",
+  "Kullanım süresi": "Yaklaşık 75 dakika (yavaş kademe, 2 batarya)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "126 Wh (2 adet)",
+  "Ağırlık": "3,5 kg",
+  "Renk": "Turuncu"
+ },
+ "Ultralite220": {
+  "Boy": "2,20 m",
+  "Taban": "Alüminyum, 10,5° V",
+  "Kişi": "3",
+  "En yüksek yük": "240 kg",
+  "En yüksek motor gücü": "5 HP",
+  "Ağırlık": "Yaklaşık 30 kg"
+ },
+ "asiwo-manta-mavi": {
+  "En yüksek hız": "1,5 m/s",
+  "Kullanım süresi": "35 dakikaya kadar (yavaş kademe)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "126 Wh",
+  "Ağırlık": "3,5 kg",
+  "Renk": "Mavi"
+ },
+ "asiwo-manta-yedek": {
+  "Uyumlu model": "Asiwo Manta",
+  "Kapasite": "126 Wh",
+  "Gerilim": "25,2 V",
+  "Şarj süresi": "2-3 saat"
+ },
+ "mixpro-siyah": {
+  "En yüksek hız": "1,8 m/s",
+  "Kullanım süresi": "60 dakikaya kadar (aralıklı kullanım)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "122 Wh",
+  "Ağırlık": "3,55 kg",
+  "Renk": "Siyah"
+ },
+ "Ultralite340": {
+  "Boy": "3,37 m",
+  "Taban": "Alüminyum, 15° V",
+  "Kişi": "5+1",
+  "En yüksek yük": "663 kg",
+  "En yüksek motor gücü": "20 HP",
+  "Ağırlık": "53 kg"
+ },
+ "Ultralite290": {
+  "Boy": "2,90 m",
+  "Taban": "Alüminyum, 15° V",
+  "Kişi": "4",
+  "En yüksek yük": "375 kg",
+  "En yüksek motor gücü": "10 HP",
+  "Ağırlık": "39 kg"
+ },
+ "SASSpirit2Kısa": {
+  "Güç": "2 kW",
+  "Batarya": "1.539 Wh",
+  "Şaft boyu": "Kısa (yaklaşık 38 cm ayna için)",
+  "Motor ağırlığı": "10,4 kg",
+  "Batarya ağırlığı": "10,4 kg",
+  "Kumanda": "Yeke"
+ },
+ "SASSpirit2EKısa": {
+  "Güç": "2 kW",
+  "Batarya": "1.539 Wh",
+  "Şaft boyu": "Ekstra kısa (36 cm ve altı ayna için)",
+  "Motor ağırlığı": "10,2 kg",
+  "Batarya ağırlığı": "10,4 kg",
+  "Kumanda": "Yeke"
+ },
+ "SASSpirit2Uzun": {
+  "Güç": "2 kW",
+  "Batarya": "1.539 Wh",
+  "Şaft boyu": "Uzun (yaklaşık 50 cm ayna için)",
+  "Motor ağırlığı": "10,6 kg",
+  "Batarya ağırlığı": "10,4 kg",
+  "Kumanda": "Yeke"
+ },
+ "S69d643f8c9084": {
+  "Derinlik sınırı": "40 m",
+  "Batarya": "122 Wh",
+  "Ağırlık": "3,5 kg",
+  "Renk": "Turkuaz"
+ },
+ "S69d644d20ed99": {
+  "Derinlik sınırı": "40 m",
+  "Batarya": "122 Wh",
+  "Ağırlık": "3,5 kg",
+  "Renk": "Beyaz"
+ },
+ "S6a61001e7b0d1": {
+  "En yüksek hız": "2,8 m/s",
+  "Kullanım süresi": "60 dakikaya kadar (aralıklı kullanım)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "384,8 Wh",
+  "Ağırlık": "8,6 kg",
+  "Renk": "Gri"
+ },
+ "SU-1000-L0": {
+  "Güç": "1 kW",
+  "Batarya": "1.539 Wh",
+  "Şaft boyu": "Uzun (yaklaşık 50 cm ayna için)",
+  "Motor ağırlığı": "9,6 kg",
+  "Batarya ağırlığı": "10,4 kg",
+  "Kumanda": "Yeke"
+ },
+ "SU-1000-S0": {
+  "Güç": "1 kW",
+  "Batarya": "1.539 Wh",
+  "Şaft boyu": "Kısa (yaklaşık 38 cm ayna için)",
+  "Motor ağırlığı": "9,4 kg",
+  "Batarya ağırlığı": "10,4 kg",
+  "Kumanda": "Yeke"
+ },
+ "S6a621355c0953": {
+  "En yüksek hız": "2 m/s",
+  "Kullanım süresi": "60 dakikaya kadar (aralıklı kullanım)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "158 Wh",
+  "Ağırlık": "4,5 kg",
+  "Renk": "Yeşil"
+ },
+ "SU-1000-X0": {
+  "Güç": "1 kW",
+  "Batarya": "1.539 Wh",
+  "Şaft boyu": "Ekstra kısa (36 cm ve altı ayna için)",
+  "Motor ağırlığı": "9,2 kg",
+  "Batarya ağırlığı": "10,4 kg",
+  "Kumanda": "Yeke"
+ },
+ "S6b12f43725d39": {
+  "En yüksek hız": "2 m/s",
+  "Kullanım süresi": "60 dakikaya kadar (aralıklı kullanım)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "158 Wh (2 adet)",
+  "Ağırlık": "4,5 kg",
+  "Renk": "Yeşil"
+ },
+ "SASNavbow02": {
+  "En yüksek hız": "2 m/s",
+  "Kullanım süresi": "60 dakikaya kadar (aralıklı kullanım)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "158 Wh",
+  "Ağırlık": "4,5 kg"
+ },
+ "Goldfinder-XK": {
+  "En yüksek hız": "1,67 m/s",
+  "Kullanım süresi": "360 dakika (45 m/dk seyir hızında)",
+  "Derinlik sınırı": "200 m",
+  "Batarya": "1.340 Wh",
+  "Ağırlık": "25 kg"
+ },
+ "Ultralite310": {
+  "Boy": "3,13 m",
+  "Taban": "Alüminyum, 15° V",
+  "Kişi": "5",
+  "En yüksek yük": "585 kg",
+  "En yüksek motor gücü": "15 HP",
+  "Ağırlık": "50 kg"
+ },
+ "Ultralite240": {
+  "Boy": "2,40 m",
+  "Taban": "Alüminyum, 10,5° V",
+  "Kişi": "3",
+  "En yüksek yük": "296 kg",
+  "En yüksek motor gücü": "6 HP"
+ },
+ "goldfinger-xj": {
+  "En yüksek hız": "1,5 m/s",
+  "Kullanım süresi": "310 dakika (45 m/dk seyir hızında)",
+  "Derinlik sınırı": "200 m",
+  "Batarya": "940 Wh",
+  "Ağırlık": "20 kg"
+ },
+ "S6a6100931b4c2": {
+  "En yüksek hız": "2,8 m/s",
+  "Kullanım süresi": "60 dakikaya kadar (aralıklı kullanım)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "384,8 Wh",
+  "Ağırlık": "8,6 kg",
+  "Renk": "Mavi"
+ },
+ "SACSpiritK09": {
+  "Güç": "1 kW",
+  "Batarya": "1.276 Wh",
+  "Şaft boyu": "Ekstra kısa (52,5 cm)",
+  "Batarya ağırlığı": "8,7 kg",
+  "Kumanda": "Yeke"
+ },
+ "S6a610059ccd3f": {
+  "En yüksek hız": "2,8 m/s",
+  "Kullanım süresi": "60 dakikaya kadar (aralıklı kullanım)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "384,8 Wh",
+  "Ağırlık": "8,6 kg",
+  "Renk": "Sarı"
+ },
+ "Ultralite260": {
+  "Boy": "2,60 m",
+  "Taban": "Alüminyum, 10,5° V",
+  "Kişi": "3",
+  "En yüksek yük": "340 kg",
+  "En yüksek motor gücü": "6 HP",
+  "Ağırlık": "Yaklaşık 32 kg"
+ },
+ "S6a20080e7774f": {
+  "En yüksek hız": "2 m/s",
+  "Kullanım süresi": "60 dakikaya kadar (aralıklı kullanım)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "158 Wh (2 adet)",
+  "Ağırlık": "4,5 kg"
+ },
+ "VAPOR-YEDEK": {
+  "Uyumlu model": "Sublue Vapor",
+  "Kapasite": "384,8 Wh",
+  "Ağırlık": "3 kg",
+  "Şarj süresi": "Yaklaşık 3 saat"
+ },
+ "S69d6448b29497": {
+  "Derinlik sınırı": "40 m",
+  "Batarya": "122 Wh",
+  "Ağırlık": "3,5 kg",
+  "Renk": "Uzay mavisi"
+ },
+ "SACyeke10": {
+  "Uyumlu model": "Navy 3, Navy 6 Evo, Spirit Evo",
+  "Ağırlık": "1,2 kg",
+  "Boyut": "513 × 90 × 114 mm"
+ },
+ "SACgazkol12": {
+  "Uyumlu model": "Navy 3.0 Evo, Navy 6.0 Evo, Spirit 1.0 Evo Remote, Pod Drive 1.0, 3.0 ve 6.0 Evo",
+  "Ağırlık": "0,67 kg",
+  "Boyut": "193 × 130 × 112 mm"
+ },
+ "manta-turuncu": {
+  "En yüksek hız": "1,5 m/s",
+  "Kullanım süresi": "35 dakikaya kadar (yavaş kademe)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "126 Wh",
+  "Ağırlık": "3,5 kg",
+  "Renk": "Turuncu"
+ },
+ "manta-yesil": {
+  "En yüksek hız": "1,5 m/s",
+  "Kullanım süresi": "35 dakikaya kadar (yavaş kademe)",
+  "Derinlik sınırı": "40 m",
+  "Batarya": "126 Wh",
+  "Ağırlık": "3,5 kg",
+  "Renk": "Yeşil"
+ },
+ "SACnavydk25": {
+  "Uyumlu model": "Sublue Navbow",
+  "Kapasite": "158 Wh",
+  "Gerilim": "14,8 V",
+  "Ağırlık": "Yaklaşık 1,1 kg",
+  "Şarj süresi": "Yaklaşık 3,5 saat"
+ }
+}

@@ -5,7 +5,10 @@ import Tabs from '@/components/Tabs.js';
 import { menuGroups } from '@/lib/catalog.js';
 import { waHref, telHref } from '@/lib/contact.js';
 import { toDepartments } from '@/lib/departments.js';
-import { homeData } from '@/lib/home.js';
+import { homeData, heroProducts, TOP_CATEGORIES } from '@/lib/home.js';
+import { priceText } from '@/lib/ui-money.js';
+import HeroSlider from '@/components/HeroSlider.js';
+import { nf } from '@/lib/ui-money.js';
 import { sellerInfo } from '@/lib/shop.js';
 import { SITE_NAME, SITE_EMAIL, HOME_TITLE, HOME_DESCRIPTION, websiteJsonLd } from '@/lib/brand.js';
 
@@ -37,6 +40,13 @@ const BALLOONS = [
 ];
 const LOGOS = ['mercury', 'tohatsu', 'tomking', 'epropulsion', 'torqeedo', 'highfield', 'joker', 'x-cape', 'humminbird', 'vitrifrigo', 'connelly', 'sublue'];
 
+// Kapaktaki ürün afişleri. Değerler data/ozellik/su.json ile aynıdır; fiyat ve stok canlı okunur (lib/home.js heroProducts).
+const HERO = [
+  { key: 'navbow', label: 'Navbow', word: 'Navbow', name: 'Sublue Navbow', alt: 'Sublue Navbow su altı scooter', href: '/kategori/su-alti-scooter', facts: [['40 m', 'derinlik sınırı'], ['2 m/s', 'en yüksek hız'], ['4,5 kg', 'ağırlık']], text: 'İki pervane, tek elle kullanım. Şnorkelle gezerken palet çırpmadan ilerleyin.' },
+  { key: 'vapor', label: 'Vapor', word: 'Vapor', name: 'Sublue Vapor', alt: 'Sublue Vapor su altı scooter, kırmızı siyah', href: '/kategori/su-alti-scooter', facts: [['2,8 m/s', 'en yüksek hız'], ['384,8 Wh', 'batarya'], ['40 m', 'derinlik sınırı']], text: 'Ekranı önünüzde, gücü elinizde. Hızı sevenler için tek gövdeli scooter.' },
+  { key: 'spirit2', label: 'Spirit 2', word: 'Spirit 2', name: 'ePropulsion Spirit 2', alt: 'ePropulsion Spirit 2 elektrikli dıştan takma motor, şaftı suda', href: '/kategori/deniz-motoru/elektrikli', facts: [['2 kW', 'güç'], ['1.539 Wh', 'çıkarılabilir batarya'], ['Yeke', 'kumanda']], text: 'Benzin taşımadan koydan koya. Bataryası üzerinde, küçük tekne ve şişme bot için.' },
+];
+
 /** Fotoğraf: [dosya, genişlikler, en, boy]; dosyalar public/ana altındadır. */
 function Photo({ f, w, width, height, alt, sizes = '100vw', className, eager = false }) {
   const url = (n) => `/ana/${f}-${n}.webp`;
@@ -48,7 +58,7 @@ const Tiles = ({ items }) => (items?.length ? <ul className="am-tiles">{items.ma
 
 export default async function HomePage() {
   // Ürünler okunamazsa (ör. veritabanı hatası) sayfa ürünsüz de açılır.
-  const [data, menu] = await Promise.all([homeData().catch(() => ({ sections: {}, tabs: [], brands: [] })), menuGroups().catch(() => [])]);
+  const [hero, data, menu] = await Promise.all([heroProducts().catch(() => ({})), homeData().catch(() => ({ sections: {}, tabs: [], brands: [] })), menuGroups().catch(() => [])]);
   const depts = toDepartments(menu);
   const names = Object.fromEntries(menu.map((c) => [c.slug, c.name]));
   const seller = sellerInfo();
@@ -70,19 +80,46 @@ export default async function HomePage() {
   return (
     <div className="am-home">
       <script type="application/ld+json" suppressHydrationWarning nonce={nonce} dangerouslySetInnerHTML={{ __html: JSON.stringify(siteLd).replace(/</g, '\\u003c') }} />
-      <section className="pk-wrap" aria-labelledby="kapak-b">
-        <div className="am-cover-box">
-          <div className="am-cover">
-            <Photo f="kapak" w={[960, 1920]} width="1920" height="1200" sizes="(max-width: 760px) 190vw, 100vw" alt="Turkuaz bir koyda demirli şişme bot ve yanında yüzen dalgıç, havadan görünüm" eager />
-            <h1 id="kapak-b"><span>Deniz günü</span><span className="pk-sr">: motor, bot ve tekne malzemeleri</span></h1>
-            <Photo f="kapak-bot" w={[960, 1920]} width="1920" height="1200" sizes="(max-width: 760px) 190vw, 100vw" alt="" eager />
+      <section className="pk-wrap am-first" aria-label="Kapak">
+        <HeroSlider labels={['Deniz günü', ...HERO.map((h) => h.label)]}>
+          <div>
+            <div className="am-cover-box">
+              <div className="am-cover">
+                <Photo f="kapak" w={[960, 1920]} width="1920" height="1200" sizes="(max-width: 760px) 190vw, 100vw" alt="Turkuaz bir koyda demirli şişme bot ve yanında yüzen dalgıç, havadan görünüm" eager />
+                <h1 id="kapak-b" className="am-cover-w"><span>Deniz günü</span><span className="pk-sr">: motor, bot ve tekne malzemeleri</span></h1>
+                <Photo f="kapak-bot" w={[960, 1920]} width="1920" height="1200" sizes="(max-width: 760px) 190vw, 100vw" alt="" eager />
+              </div>
+              <ul className="am-cover-days">{DAY.map(([id, t]) => <li key={id}><a href={`#${id}`}>{t}</a></li>)}</ul>
+            </div>
+            <div className="am-cover-note">
+              <p>Motor, bot, su altı scooterı ve tekne malzemesi. Günün hangi saatindeyseniz oradan başlayın ya da doğrudan mağazaya geçin.</p>
+              <a className="am-btn" href="#magaza">Mağazaya geçin</a>
+            </div>
           </div>
-          <ul className="am-cover-days">{DAY.map(([id, t]) => <li key={id}><a href={`#${id}`}>{t}</a></li>)}</ul>
-        </div>
-        <div className="am-cover-note">
-          <p>Motor, bot, su altı scooterı ve tekne malzemesi. Günün hangi saatindeyseniz oradan başlayın ya da doğrudan mağazaya geçin.</p>
-          <a className="am-btn" href="#magaza">Mağazaya geçin</a>
-        </div>
+          {HERO.map((h) => {
+            const p = hero[h.key];
+            return (
+              <div key={h.key}>
+                <div className={`am-cover-box is-${h.key}`}>
+                  <div className="am-cover">
+                    <Photo f={`afis-${h.key}`} w={[960, 1920]} width="1920" height="1200" sizes="(max-width: 760px) 190vw, 100vw" alt="" />
+                    <p className="am-cover-w"><span>{h.word}</span></p>
+                    <Photo f={`afis-${h.key}-on`} w={[960, 1920]} width="1920" height="1200" sizes="(max-width: 760px) 190vw, 100vw" alt={h.alt} />
+                  </div>
+                  <ul className="am-cover-facts">{h.facts.map(([v, t]) => <li key={t}><strong>{v}</strong> {t}</li>)}</ul>
+                </div>
+                <div className="am-cover-note">
+                  <p><strong className="am-cover-brand">{h.name}</strong> {h.text}</p>
+                  <div className="am-cover-buy">
+                    {p?.price > 0 && <span className="am-cover-price">{priceText(p.price)}</span>}
+                    <a className="am-btn" href={p ? `/urun/${p.slug}` : h.href}>{p ? 'Ürünü inceleyin' : 'Modelleri görün'}</a>
+                  </div>
+                </div>
+              </div>
+            );
+          })}
+        </HeroSlider>
+        <ul className="am-cover-days is-below">{DAY.map(([id, t]) => <li key={id}><a href={`#${id}`}>{t}</a></li>)}</ul>
       </section>
 
       {balloons.length > 0 && (
@@ -177,14 +214,23 @@ export default async function HomePage() {
       {depts.length > 0 && (
         <section className="pk-wrap am-sec" id="kategoriler">
           <h2>Kategoriler</h2>
-          <div className="am-cats">
-            {depts.map((d) => (
-              <div key={d.key}>
-                <h3>{d.items.length === 1 ? <a href={`/kategori/${d.items[0].slug}`}>{d.name}</a> : d.name}</h3>
-                <ul>{d.items.map((c) => <li key={c.slug}><a href={`/kategori/${c.slug}`}>{c.name}</a></li>)}</ul>
-              </div>
+          {/* En çok aranan 12 kategori fotoğrafla; tamamı başlıklar altında, istenince açılır. */}
+          <ul className="am-topcats">
+            {TOP_CATEGORIES.map((k) => menu.find((c) => c.slug === k)).filter(Boolean).map((c) => (
+              <li key={c.slug}><a href={`/kategori/${c.slug}`}><img src={`/ana/kat-${c.slug}-320.webp`} width="320" height="320" alt="" loading="lazy" decoding="async" /><span>{c.name.replace('/', '/\u200b')}</span><small>{nf(c.n)} ürün</small></a></li>
             ))}
-          </div>
+          </ul>
+          <details className="am-allcats">
+            <summary className="am-btn is-line">Tüm kategoriler ({menu.length})</summary>
+            <div className="am-cats">
+              {depts.map((d) => (
+                <div key={d.key}>
+                  <h3>{d.items.length === 1 ? <a href={`/kategori/${d.items[0].slug}`}>{d.name}</a> : d.name}</h3>
+                  <ul>{d.items.map((c) => <li key={c.slug}><a href={`/kategori/${c.slug}`}>{c.name}</a></li>)}</ul>
+                </div>
+              ))}
+            </div>
+          </details>
         </section>
       )}
 
