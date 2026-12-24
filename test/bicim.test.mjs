@@ -7,9 +7,9 @@ const { tamlayan, baslikTuru } = await import('../lib/sync/tr-ek.js');
 
 test('biçim: ondalık virgül, birim boşluğu ve yazımı, kesme işareti', () => {
   const want = {
-    '2.8 KG': '2,8 kg', '11.8 kW': '11,8 kW', '4.5cm': '4,5 cm', '12V': '12 V', '1400KG': '1400 kg', '6.5 LT/DAK': '6,5 L/dakika', '14 FEET/4.27 m': '14 ft/4,27 m', '12/24V': '12/24 V', '12V/5W': '12 V/5 W',
+    '2.8 KG': '2,8 kg', '11.8 kW': '11,8 kW', '4.5cm': '4,5 cm', '12V': '12 V', '1400KG': '1.400 kg', '6.5 LT/DAK': '6,5 L/dakika', '14 FEET/4.27 m': '14 ft/4,27 m', '12/24V': '12/24 V', '12V/5W': '12 V/5 W',
     "Bebek (15 kg´a kadar)": "Bebek (15 kg'a kadar)", '4´lü terminal': "4'lü terminal", '1 1/2“ (38mm)': '1 1/2" (38 mm)', '1¨¼': '1¼"', '10-30V DC': '10-30 V DC', '25.5x11.5 cm': '25,5x11,5 cm', '0,53 kg/mt': '0,53 kg/m',
-    'Ebat M2.9x13': 'Ebat M2,9x13', '10,000A @ 14V DC': '10000 A @ 14 V DC', '70mmx50mm': '70 mm x 50 mm', '10.000 litre': '10.000 litre', '07cm': '7 cm', '2000 Watt': '2000 W', '“T“ profilli ray': '"T" profilli ray', '6500 L L/dak': '6500 L/dakika', '1050N(105kgf)': '1050 N (105 kgf)',
+    'Ebat M2.9x13': 'Ebat M2,9x13', '10,000A @ 14V DC': '10.000 A @ 14 V DC', '70mmx50mm': '70 mm x 50 mm', '10.000 litre': '10.000 litre', '07cm': '7 cm', '2000 Watt': '2.000 W', '“T“ profilli ray': '"T" profilli ray', '6500 L L/dak': '6.500 L/dakika', '1050N(105kgf)': '1.050 N (105 kgf)',
   };
   for (const [a, b] of Object.entries(want)) assert.equal(bicimMetin(a), b, a);
 });
@@ -37,6 +37,26 @@ test('biçim yinelenebilir; kod, adres ve fiyat değişmez', () => {
   assert.deepEqual(bicimUrun(a), a);
   assert.deepEqual([a.slug, a.variants[0].sku, a.variants[0].tl], ['x-1.5', '1.5KG', 1.5]);
   assert.deepEqual([a.props, a.desc, a.variants[0].attrs], [[['Ağırlık', '1,5 kg']], ['Gerilim: 12 V'], [['Boy (m)', '2,5']]]);
+});
+
+test('binlik nokta: birimli sayıda; yıl, model, kod ve birimsiz sayıda yok', () => {
+  for (const [a, b] of Object.entries({ '10600kg': '10.600 kg', '2.500 kg': '2.500 kg', '0.148 kg': '0,148 kg', '700-1000W': '700-1.000 W', '900 kg': '900 kg', '1.4 m': '1,4 m' })) assert.equal(bicimMetin(a), b, a);
+  for (const s of ['1998 ve sonrası', 'NMEA 2000', 'ISO 7840', 'Rule 1100', 'RF 1661']) assert.equal(bicimMetin(s), s);
+  assert.equal(bicimDeger('Kopma yükü (kg)', '10600'), '10.600');
+  assert.equal(bicimDeger('Lümen', '12000'), '12.000');
+  for (const [k, v] of [['Model', 'WCD 2022'], ['Ürün Kodu', '10600'], ['Üretim yılı', '2021'], ['Uygun Motor Modeli', 'DF 1500']]) assert.equal(bicimDeger(k, v), v);
+});
+
+test('boşluk ve nokta temizliği: " .", "..", " ,"', () => {
+  for (const [a, b] of Object.entries({ 'Quick Marine Lighting . Model': 'Quick Marine Lighting. Model', '550 kg..': '550 kg.', 'beyaz , kırmızı': 'beyaz, kırmızı', '958c HD, , 958c': '958c HD, 958c', '18..35V': '18-35 V', 've benzeri...': 've benzeri...', '. Hızlı soğutma': 'Hızlı soğutma' })) assert.equal(bicimMetin(a), b, a);
+  assert.equal(bicimDeger('Çalışma yükü', '550 kg..'), '550 kg');
+  assert.equal(bicimDeger('Renk', 'Beyaz , kırmızı lensli'), 'Beyaz, kırmızı lensli');
+});
+
+test('çeşit sıralaması binlik noktayı ve ondalık virgülü sayı sayar', async () => {
+  const { naturalCompare } = await import('../lib/variants.js');
+  assert.deepEqual(['2.500 kg', '10.600 kg', '900 kg', '1.400 kg'].sort(naturalCompare), ['900 kg', '1.400 kg', '2.500 kg', '10.600 kg']);
+  assert.deepEqual(['2,5 mm', '2,25 mm', '10 mm', 'Beyaz'].sort(naturalCompare), ['2,25 mm', '2,5 mm', '10 mm', 'Beyaz']);
 });
 
 test('ekler ve ürün türü', () => {
@@ -91,10 +111,18 @@ test('"Diş Ø" yazım hatası: iç çap varsa ya da mm ise "Dış Ø"; gerçek 
 });
 
 test('boşluklu kesme birleşir; kaynak yazım hataları düzelir', async () => {
-  const want = { "8 'li paket": "8'li paket", '3 kg’ lık tüp': "3 kg'lık tüp", '35 mm’ ye kadar': "35 mm'ye kadar", '1100 kg´ kadar': "1100 kg'a kadar", '1 bar´ da': "1 bar'da" };
+  const want = { "8 'li paket": "8'li paket", '3 kg’ lık tüp': "3 kg'lık tüp", '35 mm’ ye kadar': "35 mm'ye kadar", '1100 kg´ kadar': "1.100 kg'a kadar", '1 bar´ da': "1 bar'da" };
   for (const [a, b] of Object.entries(want)) assert.equal(bicimMetin(a), b);
   const { fixTypos } = await import('../lib/sync/marintek-store.js');
   assert.deepEqual(fixTypos({ slug: 'ruzgar', a: 'Butan/Propan 28-30 Bar', b: 'rüzgar imkanı', c: 'Kavelata ve kavelata', d: 'ampreraj', e: 'Kurtağızı' }), { slug: 'ruzgar', a: 'Butan/Propan 28-30 mbar', b: 'rüzgâr imkânı', c: 'Kavaleta ve kavaleta', d: 'amperaj', e: 'Kurtağzı' });
+});
+
+test('yazım düzeltmesi adres, slug ve görsel yoluna uygulanmaz', async () => {
+  const { fixTypos } = await import('../lib/sync/marintek-store.js');
+  const p = { slug: 'vetus-makina-dairesi', url: 'https://marintek.store/tr/urun/vetus-makina-dairesi/', images: ['/img/makina isolasyon.jpg', '/img/makina-1.jpg'], title: 'Vetus makina dairesi isolasyonu' };
+  const q = fixTypos(p);
+  assert.deepEqual([q.slug, q.url, q.images[1]], [p.slug, p.url, p.images[1]]);
+  assert.equal(q.title, 'Vetus makine dairesi izolasyonu');
 });
 
 test('elle yazılmış metinlerde yazım birliği; ağır motorda "tek kişi" denmez', async () => {

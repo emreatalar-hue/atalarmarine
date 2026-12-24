@@ -474,7 +474,7 @@ export function CheckoutForm({ card = false, me, open = true, logos = {}, seller
           <div className="pk-paymethods" role="radiogroup" aria-label="Ödeme yöntemi">
             <label className={`pk-paymethod ${method === 'kart' ? 'is-on' : ''}`}>
               <input type="radio" name="payMethod" value="kart" checked={method === 'kart'} onChange={() => setMethod('kart')} />
-              <span><strong>Kredi / banka kartı</strong><small>Güvenli ödeme ekranında, 3D Secure ile.</small></span>
+              <span><strong>Kredi / banka kartı</strong><small>Ödeme kuruluşunun güvenli ekranında.</small></span>
             </label>
             <label className={`pk-paymethod ${method === 'havale' ? 'is-on' : ''}`}>
               <input type="radio" name="payMethod" value="havale" checked={method === 'havale'} onChange={() => setMethod('havale')} />

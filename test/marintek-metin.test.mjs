@@ -111,3 +111,27 @@ test('aynı güç iki kez, harf adlı ölçü hiç yazılmaz; 24 V çeşitte say
   assert.ok(!t.specs.some(([k]) => k === 'Voltaj'));
   assert.doesNotMatch(text1({ title: 'Kauçuk egzoz çıkışı', v: { attrs: [['A Ø (mm)', '97']] } }, { group: 'tekne-motor-aksami', subgroup: 'egzoz-sistemi' }).html, / a çapı/);
 });
+
+test('öğüt ürün türünün konusudur: aksesuara elektrik, yakıt katkısına ve cilaya durulama öğüdü verilmez', () => {
+  const all = (title, group, subgroup) => Array.from({ length: 20 }, (_, i) => text1({ title, v: { sku: `K${i}` } }, { group, subgroup }).html).join(' ');
+  const elektrik = /sigorta|amper|kablo kesit|voltaj|gerilim/i;
+  for (const t of ['Klima hortumu', 'Klima menfezi', 'Klima ızgarası']) assert.doesNotMatch(all(t, 'tekne-elektrik', 'klima'), elektrik, t);
+  for (const t of ['Silecek kolu', 'Silecek lastiği', 'Silecek su tankı']) assert.doesNotMatch(all(t, 'tekne-elektrik', 'silecek'), elektrik, t);
+  assert.doesNotMatch(all('G4 led ampul', 'tekne-elektrik', 'ic-aydinlatma'), /kesim çapı|gömme/i);
+  for (const t of ['Yakıt katkısı', 'Tik yağı', 'Cila', 'Pasta', 'Parlatıcı']) assert.doesNotMatch(all(t, 'tekne-boya-bakim', 'temizlik-bakim-kimyasallari'), /bol suyla durula/i, t);
+  assert.doesNotMatch(all('Ancor marin kablo', 'tekne-elektrik', 'kablo'), /şönt|röle|diyot/i);
+  assert.doesNotMatch(all('Plastik koltuklar için koruyucu kılıf', 'tekne-kabin', 'koltuk-ve-aksesuari'), /ayak yüksekliği|oturma yüksekliği/i);
+});
+
+test('çelişen dönüş yönü gösterilmez; tutarlı olan kalır', () => {
+  const t = (d) => text1({ title: 'Eksantrik pompa', props: [['Dönüş', d]] }, { group: 'tekne-motor-aksami', subgroup: 'pervane' });
+  assert.ok(!t('Sağ (LH)').specs.some(([k]) => /dönüş/i.test(k)));
+  assert.doesNotMatch(t('Sağ (LH)').html, /LH/);
+  assert.deepEqual(t('Sol (LH)').specs, [['Dönüş', 'Sol (LH)']]);
+});
+
+test('çalışma yükü olarak açıklanan değer "kırılma yükü" diye gösterilmez', () => {
+  const f = (v) => marintekFacts(product({ props: [['Kırılma Yükü', v]], desc: ['Maksimum çalışma yükü 250 kg'] }), variant()).specs.map(([k]) => k);
+  assert.ok(f('250 kg').includes('Çalışma Yükü') && !f('250 kg').includes('Kırılma Yükü'));
+  assert.ok(f('750 kg').includes('Kırılma Yükü'));
+});

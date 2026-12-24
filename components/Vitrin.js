@@ -58,7 +58,7 @@ export default function Vitrin({ rows: firstRows, moreUrl = null, total = null, 
   // uygulanır: araçlar adres parametreleriyle (?fiyat=&sirala=&q=) çalışır, liste istemcide yeniden süzülmez.
   const sf = server ? { ...DEFAULT_FILTERS, ...(server.filters || {}) } : null;
   // Listede fiyatlı ürün yoksa (yalnız teklifle satılan motorlar) fiyat aralığı ve fiyat sıralaması gösterilmez.
-  const noPrice = Boolean(server) && !sf.fiyat && firstRows.length > 0 && firstRows.every((p) => !(p.price > 0));
+  const noPrice = Boolean(server) && sf.fiyat === DEFAULT_FILTERS.fiyat && firstRows.length > 0 && firstRows.every((p) => !(p.price > 0));
   // Sayfa ilk ürünlerle açılır; moreUrl verilmişse kalan ürünler arka planda yüklenip listenin sonuna eklenir.
   // Yükleme bitene kadar sayılar sunucunun verdiği toplamlardan gösterilir; böylece sayılar sonradan zıplamaz.
   const [rows, setRows] = useState(firstRows);

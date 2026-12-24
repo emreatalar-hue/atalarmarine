@@ -12,6 +12,7 @@ test('garanti satırı: marintek, X-Cape ve teklif ürünleri distribütör, sua
   assert.deepEqual(warrantyLine({ source: 'su', brand: 'X-Cape' }), dist, 'X-Cape her kaynakta');
   assert.deepEqual(warrantyLine({ source: 'teklif', brand: 'Yamaha' }), dist);
   assert.deepEqual(warrantyLine({ source: 'su', brand: 'Sublue' }), { strong: 'Resmi dağıtıcı', rest: 'garantili ürünler.' });
+  assert.equal(warrantyLine({ source: 'marintek', group_slug: 'tekne-kitap' }), null, 'kitapta garanti satırı yok');
 });
 
 test('çok satanlar: gerçek satış yetmeyip tamamlanırsa başlık "Öne çıkanlar"', async () => {

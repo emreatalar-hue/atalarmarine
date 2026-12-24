@@ -22,7 +22,7 @@ const STORAGE = [
   ['pk_compare_v1', 'Karşılaştırma listenize eklediğiniz ürünlerin adresleri.'],
   ['pk_fav_v1', 'Üye girişi yapmadan favorilere eklediğiniz ürünlerin kimlikleri. Giriş yaptığınızda hesabınıza taşınır.'],
   ['pk_chips_open', 'Ürün listesinde filtre düğmelerinin açık ya da kapalı bırakıldığı bilgisi.'],
-  ['pk_fav_rn', 'Favorilerinizdeki yenilenmiş ürün kayıtlarının bu oturumda denetlendiği bilgisi; sekme kapanınca silinir.'],
+  ['pk_fav_rn (yalnız bu oturum)', 'Favorilerinizdeki yenilenmiş ürün kayıtlarının bu oturumda denetlendiği bilgisi; sekme kapanınca silinir.'],
   ['pk_remind_v1', 'Yalnız ödeme sayfasında sepet hatırlatması kutusunu işaretlediyseniz: rastgele bir belirteç ve kaydın tarihi (hatırlatma kaydınızı güncellemek ya da kutuyu kaldırınca silmek için). E-posta adresiniz burada tutulmaz.'],
 ];
 
@@ -56,14 +56,14 @@ export default function CookiePolicy() {
       </div>
       <p className="pk-meta">Oturum çerezleri yalnız HTTPS üzerinden gönderilir ve sayfadaki betiklerce okunamaz (HttpOnly).</p>
 
-      <h2>Tarayıcıda tutulan kayıtlar (localStorage)</h2>
+      <h2>Tarayıcıda tutulan kayıtlar</h2>
       <div className="pk-table-scroll">
         <table className="pk-specs pk-cookie-table">
           <thead><tr><th scope="col">Ad</th><th scope="col">Amaç</th></tr></thead>
           <tbody>{[...STORAGE, ...(ga ? [['pk_ga_tx_<sipariş no>', 'Yalnız ölçüme onay verdiyseniz: siparişinizin ölçüm olayının (satın alma) bir kez gönderildiği bilgisi; aynı sipariş iki kez sayılmaz.']] : []), ...(ga?.ads ? [['_gcl_ls', 'Yalnız pazarlama çerezlerine onay verdiyseniz: Google Ads reklam tıklaması bilgisi (dönüşüm ölçümü için). Onayı geri alınca silinir.']] : [])].map(([name, why]) => <tr key={name}><td><code>{name}</code></td><td>{why}</td></tr>)}</tbody>
         </table>
       </div>
-      <p>Bu kayıtlar siz silene kadar tarayıcınızda kalır; tarayıcınızın site verilerini temizleyerek silebilirsiniz. Adınız, e-postanız gibi kişisel verileriniz bu kayıtlarda tutulmaz.</p>
+      <p>Oturumla sınırlı olanlar dışında bu kayıtlar siz silene kadar tarayıcınızda kalır; tarayıcınızın site verilerini temizleyerek silebilirsiniz. Adınız, e-postanız gibi kişisel verileriniz bu kayıtlarda tutulmaz.</p>
 
       <h2>Analiz ve pazarlama çerezleri</h2>
       <p><strong>Analiz çerezleri</strong> sitenin nasıl kullanıldığını anlamak için ziyaret istatistikleri tutar (Google Analytics 4). <strong>Pazarlama çerezleri</strong> reklamlarımızın sonuçlarını ölçmek için kullanılır (Google Ads dönüşüm ölçümü: reklam tıklamasından sonra sipariş oluşup oluşmadığı). İki kategori de <strong>yalnız açık onayınızla</strong> ve birbirinden bağımsız etkinleştirilir: analiz onayı reklam ölçümü için kullanılmaz. Onay vermezseniz ilgili kod hiç yüklenmez. Bu hizmetler kullanıldığında veriler Google tarafından işlenir (Google LLC; ayrıntılar: Google gizlilik politikası).{ga ? '' : ' Bu hizmetler şu an devrede değildir; devreye alındığında kullanılan çerezler yukarıdaki tabloda listelenir.'}</p>

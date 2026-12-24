@@ -8,7 +8,7 @@ Türkçe denizcilik mağazası: Next.js 15, PostgreSQL, tek kapsayıcı (site + 
 3. **Mount**: Volume `foto` → `/app/storage` (ürün fotoğrafları).
 4. **Environment** (`.env.example` açıklamalıdır): `APP_URL`, `DATABASE_URL`, `DATA_KEYS`, `INDEX_KEY` zorunlu; `IMAGE_DIR=/app/storage/img`. Anahtarlar konsolda `npm run gen-keys` ile üretilir ve ayrı bir yerde yedeklenir: kaybolursa müşteri verisi açılamaz.
 5. **Domains**: `atalarmarine.com` ve `www.atalarmarine.com` → 3000, HTTPS açık.
-6. İlk açılışta şema kurulur, tarama başlar (yaklaşık 75–120 dakika); ürünler tarama bitince görünür. Yönetici: `node scripts/create-admin.mjs`.
+6. İlk açılışta şema kurulur, hazır başlangıç kataloğu yüklenir (1–2 dakika) ve ürünler görünür; fotoğraflar arka planda iner. Sonraki tam tarama 15.30'dadır (75–120 dakika). Yönetici: `node scripts/create-admin.mjs`.
 7. Kartla ödeme: `ODEME_SAGLAYICI` ve firmanın anahtarları yazılıp yeniden dağıtılır. Anahtar yokken yalnız havale / EFT görünür.
 
 ## Günlük akış

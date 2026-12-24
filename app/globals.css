@@ -1100,3 +1100,5 @@ body:has(.pk-cmp-tray){padding-bottom:80px}
 }
 @media (max-width:360px){.pk-card-acts .pk-btn{padding-inline:4px;font-size:15px}.am-slider-nav{gap:0 4px}.am-slider-nav ul{gap:0 6px}.am-slider-nav ul button{letter-spacing:-.01em}.am-cover-facts{padding-inline:16px;gap:10px}.am-cover-facts strong{font-size:18px}}
 .pk-line-main>a{display:inline-flex;align-items:center;min-height:44px}
+.am-var-l a{display:inline-flex;align-items:center;justify-content:center;min-width:44px}
+.pk-cmp-page p+a.pk-btn,.pk-cmp-page p+p .pk-btn{margin-top:12px}

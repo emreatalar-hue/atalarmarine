@@ -23,7 +23,7 @@ export default async function NotFound() {
           <h2>Popüler kategoriler</h2>
           <ul className="pk-notfound-cats">
             {cats.map((c) => (
-              <li key={c.slug}><a href={`/kategori/${c.slug}`}>{c.name}</a> <small>({c.n} ürün stokta)</small></li>
+              <li key={c.slug}><a href={`/kategori/${c.slug}`}>{c.name}</a> <small>({c.n} ürün)</small></li>
             ))}
           </ul>
         </>

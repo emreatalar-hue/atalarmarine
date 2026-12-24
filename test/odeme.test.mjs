@@ -94,3 +94,10 @@ test('iyzico: reddedilmiş deneme belirteç ömrü boyunca yeniden sorgulanır; 
   assert.match(s, /status = 'basarisiz' AND created_at > now\(\) - interval '150 minutes'/);
   assert.match(s, /a\.created_at > now\(\) - interval '3 hours'/);
 });
+
+test('yalnız teklifle satılan listede fiyat süzgeci gizlidir (varsayılan süzgeç "0-0")', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const { DEFAULT_FILTERS } = await import('../lib/rows.js');
+  assert.equal(DEFAULT_FILTERS.fiyat, '0-0');
+  assert.match(await readFile(new URL('../components/Vitrin.js', import.meta.url), 'utf8'), /sf\.fiyat === DEFAULT_FILTERS\.fiyat && firstRows\.length > 0/);
+});
