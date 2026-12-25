@@ -50,15 +50,18 @@ const HERO = [
   { key: 'navbow', label: 'Navbow', word: 'Navbow', name: 'Sublue Navbow', alt: 'Sublue Navbow su altı scooter', href: '/kategori/su-alti-scooter', facts: [['40 m', 'derinlik sınırı'], ['2 m/s', 'en yüksek hız'], ['4,5 kg', 'ağırlık']], text: 'İki pervane, tek elle kullanım. Şnorkelle gezerken palet çırpmadan ilerleyin.' },
   { key: 'ultralite', label: 'Ultralite 290', word: 'Ultralite', name: 'Highfield Ultralite 290', alt: 'Highfield Ultralite 290 alüminyum tabanlı şişme bot, üstten görünüm', href: '/kategori/sisme-bot', facts: [['39 kg', 'ağırlık'], ['4 kişi', 'kapasite'], ['10 HP', 'en yüksek motor']], text: 'Alüminyum taban, 2,90 metre boy. Kıyıya çekmesi kolay, hafif servis botu.' },
   { key: 'vapor', label: 'Vapor', word: 'Vapor', name: 'Sublue Vapor', alt: 'Sublue Vapor su altı scooter, kırmızı siyah', href: '/kategori/su-alti-scooter', facts: [['2,8 m/s', 'en yüksek hız'], ['384,8 Wh', 'batarya'], ['40 m', 'derinlik sınırı']], text: 'Ekranı önünüzde, gücü elinizde. Hızı sevenler için tek gövdeli scooter.' },
-  { key: 'sup', label: 'Kürek sörfü', word: 'Kürek sörfü', name: 'X-Cape şişme kürek sörfü 330 cm', alt: 'X-Cape şişme kürek sörfü tahtası, üstten görünüm', href: '/kategori/tekne-su-sporu/kurek-sorfu', facts: [['330 cm', 'boy'], ['145 kg', 'en fazla yük'], ['12 kg', 'ağırlık']], text: 'Alüminyum kürek, fin, tamir kiti ve sırt çantası içinde. Havasını alın, teknede yer kaplamasın.' },
-  { key: 'spirit2', label: 'Spirit 2', word: 'Spirit 2', name: 'ePropulsion Spirit 2', alt: 'ePropulsion Spirit 2 elektrikli dıştan takma motor, şaftı suda', href: '/kategori/deniz-motoru/elektrikli', facts: [['2 kW', 'güç'], ['1.539 Wh', 'çıkarılabilir batarya'], ['Yeke', 'kumanda']], text: 'Benzin taşımadan koydan koya. Bataryası üzerinde, küçük tekne ve şişme bot için.' },
+  { key: 'sup', label: 'Kürek sörfü', word: 'Kürek sörfü', name: 'Connelly Classic kürek sörfü', alt: 'Connelly Classic kürek sörfü tahtası, bordo kırmızı desenli, üstten görünüm', href: '/kategori/tekne-su-sporu/kurek-sorfu', facts: [['305-366 cm', 'üç boy'], ['Karbon', 'kürek dahil'], ['3 fin', 'naylon']], text: 'Şişirme derdi yok: sert epoksi gövde suya indiği an hazır. Yeni başlayanlar ve orta seviye kürekçiler için üç boy.' },
+  { key: 'spirit2', label: 'Spirit 2', word: 'Spirit 2', name: 'ePropulsion Spirit 2', alt: 'Kıyıda bir teknenin kıçına bağlı ePropulsion Spirit 2 elektrikli dıştan takma motor', href: '/kategori/deniz-motoru/elektrikli', facts: [['2 kW', 'güç'], ['1.539 Wh', 'çıkarılabilir batarya'], ['Yeke', 'kumanda']], text: 'Benzin taşımadan koydan koya. Bataryası üzerinde, küçük tekne ve şişme bot için.' },
   { key: 'buzdolabi', label: 'Buzdolabı', word: 'Buzdolabı', name: 'Vitrifrigo portatif buzdolabı 45 litre', alt: 'Vitrifrigo 45 litre portatif buzdolabı ve dondurucu, tik güvertede', href: '/kategori/tekne-kabin/buzdolabi', facts: [['45 litre', 'hacim'], ['-22 °C', 'en düşük sıcaklık'], ['20,5 kg', 'ağırlık']], text: 'Soğutur da dondurur da. 12/24 V tekne aküsüyle ya da evdeki prizle çalışır.' },
   { key: 'balik', label: 'Balık bulucu', word: 'Balık bulucu', name: 'Humminbird Helix 7 G4', alt: 'Humminbird Helix 7 balık bulucu, ekranında sonar ve harita', href: '/kategori/tekne-elektronik/humminbird-balik-bulucu', facts: [['7 inç', 'renkli ekran'], ['365 m', 'en fazla derinlik'], ['GPS', 'yerleşik']], text: 'CHIRP sonar ile harita aynı ekranda. Standart göndericisiyle gelir.' },
 ];
 
+/** public/ana fotoğraflarının sürümü: aynı adla dosya değişince artırılır, yoksa tarayıcı 7 gün eskisini gösterir. */
+const ANA_V = 2;
+
 /** Fotoğraf: [dosya, genişlikler, en, boy]; dosyalar public/ana altındadır. */
 function Photo({ f, w, width, height, alt, sizes = '100vw', className, eager = false }) {
-  const url = (n) => `/ana/${f}-${n}.webp`;
+  const url = (n) => `/ana/${f}-${n}.webp?v=${ANA_V}`;
   return (
     <img className={className} src={url(w.at(-1))} srcSet={w.length > 1 ? w.map((n) => `${url(n)} ${n}w`).join(', ') : undefined} sizes={w.length > 1 ? sizes : undefined} width={width} height={height} alt={alt} loading={eager ? 'eager' : 'lazy'} fetchPriority={eager && alt ? 'high' : undefined} decoding={eager ? undefined : 'async'} />
   );
@@ -95,7 +98,7 @@ export default async function HomePage() {
           <div>
             <div className="am-cover-box">
               <div className="am-cover">
-                <Photo f="kapak" w={[960, 1920, 2880]} width="1920" height="1200" sizes="(max-width: 760px) 160vw, 100vw" alt="Turkuaz bir koyda demirli şişme bot ve yanında yüzen dalgıç, havadan görünüm" eager />
+                <Photo f="kapak" w={[960, 1920, 2880]} width="1920" height="1200" sizes="(max-width: 760px) 160vw, 100vw" alt="Sakin bir koyun kumsalına çekilmiş Highfield şişme bot, arkada yeşil su ve orman" eager />
                 <h1 id="kapak-b" className="am-cover-w"><span>Deniz günü</span><span className="pk-sr">: motor, bot ve tekne malzemeleri</span></h1>
                 <Photo f="kapak-bot" w={[960, 1920, 2880]} width="1920" height="1200" sizes="(max-width: 760px) 160vw, 100vw" alt="" eager />
               </div>

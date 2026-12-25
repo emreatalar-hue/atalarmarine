@@ -187,8 +187,8 @@ input[type=checkbox],input[type=radio]{width:20px;height:20px;margin:0;flex:none
 .am-cover{position:relative;container-type:inline-size;aspect-ratio:1920/890;overflow:hidden;background:#0a7f86}
 .am-cover>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%;pointer-events:none}
 .am-cover-w{position:absolute;font-family:var(--bas);inset:4.6cqw 0 auto;margin:0;text-align:center;font-size:16.6cqw;line-height:.95;letter-spacing:-.01em;color:#fff;white-space:nowrap}
-/* Geniş ekranda bot aşağı alınır: başlığın yalnız alt ucuna değer. Mobil kırpma aşağıdaki kurallarda. */
-@media (min-width:1000px){.am-cover-box:has(.am-cover-days) .am-cover>img{object-position:50% 2%}.am-cover-box:has(.am-cover-days) .am-cover-w{top:3cqw}}
+/* Geniş ekranda alt bölüm gösterilir: bot başlığın altında, bütünüyle görünür. Mobil kırpma aşağıdaki kurallarda. */
+@media (min-width:1000px){.am-cover-box:has(.am-cover-days) .am-cover>img{object-position:50% 84%}.am-cover-box:has(.am-cover-days) .am-cover-w{top:3cqw}}
 .am-cover-days{list-style:none;margin:0;padding:0}
 .am-cover-days a{display:flex;align-items:center;font-family:var(--bas);text-decoration:none}
 @media (min-width:761px){
@@ -196,7 +196,10 @@ input[type=checkbox],input[type=radio]{width:20px;height:20px;margin:0;flex:none
   .am-cover-facts{position:absolute;left:3%;bottom:clamp(14px,2.2vw,36px);display:grid;gap:clamp(8px,1vw,18px);text-shadow:0 1px 10px rgba(2,24,42,.7)}
   .am-cover-days{position:absolute;left:3%;bottom:clamp(14px,2.2vw,36px)}
   /* Turkuaz suda beyaz yazı: sol alttan yayılan koyu deniz rengi (kontrast ≥ 4,5). */
-  :is(.am-cover-box:has(.am-cover-days),.is-navbow)::after{content:"";position:absolute;left:0;bottom:0;width:56%;height:62%;background:radial-gradient(100% 100% at 0 100%,rgba(3,40,52,.66) 45%,rgba(3,40,52,.5) 66%,rgba(3,40,52,0) 100%);pointer-events:none}
+  .is-navbow::after{content:"";position:absolute;left:0;bottom:0;width:56%;height:62%;background:radial-gradient(100% 100% at 0 100%,rgba(3,40,52,.66) 45%,rgba(3,40,52,.5) 66%,rgba(3,40,52,0) 100%);pointer-events:none}
+  /* Deniz günü: liste açık renkli kumun üstünde; karartma ilk satırı da kapsar, başlığın ve botun arkasında kalır. */
+  .am-cover-box:has(.am-cover-days) .am-cover{isolation:isolate}.am-cover-box:has(.am-cover-days) :is(.am-cover-w,.am-cover-w~img){z-index:2}
+  .am-cover-box:has(.am-cover-days) .am-cover::before{content:"";position:absolute;z-index:1;left:0;bottom:0;width:56%;height:86%;background:radial-gradient(100% 100% at 0 100%,rgba(3,40,52,.72) 50%,rgba(3,40,52,.56) 72%,rgba(3,40,52,0) 100%);pointer-events:none}
   .am-cover-days,.am-cover-facts{z-index:1}
   .am-cover-days a{min-height:max(44px,3.1vw);font-size:clamp(20px,1.9vw,34px);line-height:1.1;color:#fff;text-shadow:0 1px 10px rgba(4,60,66,.55)}
   .am-cover-days a:hover{color:#fff;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
@@ -316,7 +319,7 @@ input[type=checkbox],input[type=radio]{width:20px;height:20px;margin:0;flex:none
   .am-tabs{overflow-x:auto;margin-inline:calc(-1*var(--kenar));padding-inline:var(--kenar);scrollbar-width:none}
 }
 @media (max-width:999px){
-  .am-cover{aspect-ratio:1.36}
+  .am-cover{aspect-ratio:1.36}.is-spirit2 .am-cover>img{object-position:0 42%}
   .am-balloons{padding-inline:0}.am-balloons ul{overflow-x:auto;scroll-snap-type:x proximity;padding:4px var(--kenar) 12px;scroll-padding-left:var(--kenar);scrollbar-width:thin}.am-balloons li{scroll-snap-align:start}
   .am-route{grid-template-columns:1fr;gap:28px}.am-route-txt{order:-1}
   .am-tiles.is-four{gap:44px 18px}.am-brands ul{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -326,7 +329,7 @@ input[type=checkbox],input[type=radio]{width:20px;height:20px;margin:0;flex:none
   /* Dar ekranda sıra: kapak, ne sattığımız ve mağaza düğmesi, sonra günün bölümleri. */
   .am-slide .am-cover-days{display:none}.am-cover-days.is-below{display:block;margin-top:8px;padding-inline:var(--kenar)}
   .am-cover-facts{padding:16px 20px;background:var(--pk-ink)}.am-cover-buy{flex-direction:column;align-items:flex-start;gap:16px}
-  .am-cover{aspect-ratio:1/.92}.am-cover>img{height:118%;object-position:62% 0}
+  .am-cover{aspect-ratio:1/.92}.am-cover>img,.is-spirit2 .am-cover>img{height:118%;object-position:62% 0}.am-cover-box:has(.am-cover-days) .am-cover>img{height:107%;object-position:80% 0}
   .am-cover-w{inset:6cqw auto auto 5cqw;text-align:left;font-size:24.5cqw;line-height:.86;white-space:normal}
   .is-ultralite .am-cover-w{font-size:21cqw}.is-buzdolabi .am-cover-w{font-size:18.4cqw}.is-balik .am-cover-w{font-size:20cqw}
   .am-cover-w span:first-child{display:block;width:min-content}
