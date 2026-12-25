@@ -196,7 +196,7 @@ input[type=checkbox],input[type=radio]{width:20px;height:20px;margin:0;flex:none
   .am-cover-facts{position:absolute;left:3%;bottom:clamp(14px,2.2vw,36px);display:grid;gap:clamp(8px,1vw,18px);text-shadow:0 1px 10px rgba(2,24,42,.7)}
   .am-cover-days{position:absolute;left:3%;bottom:clamp(14px,2.2vw,36px)}
   /* Turkuaz suda beyaz yazı: sol alttan yayılan koyu deniz rengi (kontrast ≥ 4,5). */
-  :is(.am-cover-box:has(.am-cover-days),.is-navbow,.is-ultralite,.is-sup,.is-buzdolabi)::after{content:"";position:absolute;left:0;bottom:0;width:56%;height:62%;background:radial-gradient(100% 100% at 0 100%,rgba(3,40,52,.66) 45%,rgba(3,40,52,.5) 66%,rgba(3,40,52,0) 100%);pointer-events:none}
+  :is(.am-cover-box:has(.am-cover-days),.is-navbow)::after{content:"";position:absolute;left:0;bottom:0;width:56%;height:62%;background:radial-gradient(100% 100% at 0 100%,rgba(3,40,52,.66) 45%,rgba(3,40,52,.5) 66%,rgba(3,40,52,0) 100%);pointer-events:none}
   .am-cover-days,.am-cover-facts{z-index:1}
   .am-cover-days a{min-height:max(44px,3.1vw);font-size:clamp(20px,1.9vw,34px);line-height:1.1;color:#fff;text-shadow:0 1px 10px rgba(4,60,66,.55)}
   .am-cover-days a:hover{color:#fff;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
@@ -328,7 +328,7 @@ input[type=checkbox],input[type=radio]{width:20px;height:20px;margin:0;flex:none
   .am-cover-facts{padding:16px 20px;background:var(--pk-ink)}.am-cover-buy{flex-direction:column;align-items:flex-start;gap:16px}
   .am-cover{aspect-ratio:1/.92}.am-cover>img{height:118%;object-position:62% 0}
   .am-cover-w{inset:6cqw auto auto 5cqw;text-align:left;font-size:24.5cqw;line-height:.86;white-space:normal}
-  .is-ultralite .am-cover-w{font-size:21cqw}.is-buzdolabi .am-cover-w{font-size:18.4cqw}
+  .is-ultralite .am-cover-w{font-size:21cqw}.is-buzdolabi .am-cover-w{font-size:18.4cqw}.is-balik .am-cover-w{font-size:20cqw}
   .am-cover-w span:first-child{display:block;width:min-content}
   .am-cover-days a{min-height:54px;font-size:22px;border-bottom:1px solid var(--pk-line)}.am-cover-days li:last-child a{border:0}
   .am-cover-facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:12px;font-size:14px}.am-cover-facts strong{font-size:20px}
