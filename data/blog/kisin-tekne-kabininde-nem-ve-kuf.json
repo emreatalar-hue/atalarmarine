@@ -1,0 +1,232 @@
+{
+ "slug": "kisin-tekne-kabininde-nem-ve-kuf",
+ "baslik": "Kışın tekne kabininde nem ve küf: çiğ noktasıyla çözüm",
+ "aciklama": "Kabin camı neden terler, küf nereden başlar? Çiğ noktası tablosu, havalandırma mı nem alıcı mı kararı ve kışa bırakma listesi yazıda.",
+ "tarih": "2026-12-29T09:00:00+03:00",
+ "kategori": "tekne-havalandirma",
+ "ozet": "Terleyen cam sızıntı değil, fizik dersidir. Kabindeki nemi ve en soğuk yüzeyi bilirseniz küfün nerede başlayacağını önceden söyleyebilirsiniz.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "6543460"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Ocak ayında kabin kapağını açtığınızda yüzünüze çarpan koku, tekneye su girdiğini düşündürür. Sintine kuru, güverte sağlam. Buna karşın minderin altı ıslak, dolabın arka duvarı benek benek. Bu su dışarıdan sızmadı, kabinin kendi havasından çıktı."
+  },
+  {
+   "t": "h2",
+   "x": "Su nereden geliyor?"
+  },
+  {
+   "t": "p",
+   "x": "Ilık hava soğuk havadan çok daha fazla su buharı taşır. 20 °C'de ve yüzde 80 nemde 20 m³'lük bir kabinin havasında yaklaşık 275 g su vardır. Aynı hava gece 10 °C'ye inince en çok 190 g kadarını tutabilir. Aradaki 85 g, yani yarım su bardağına yakın su, en soğuk yüzeylere yapışır. Yüzey ne kadar soğuksa damla orada o kadar erken belirir."
+  },
+  {
+   "t": "p",
+   "x": "Havanın su bırakmaya başladığı sıcaklığa çiğ noktası denir. Tabloda kabinin sıcaklığını ve nemini bulun, karşısındaki dereceden daha soğuk her yüzey terler."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Çiğ noktası: bu sıcaklığın altındaki yüzey ıslanır",
+   "sutunlar": [
+    "Kabindeki nem",
+    "Hava 10 °C iken",
+    "Hava 15 °C iken",
+    "Hava 20 °C iken"
+   ],
+   "satirlar": [
+    [
+     "%50",
+     "0 °C",
+     "5 °C",
+     "9 °C"
+    ],
+    [
+     "%60",
+     "3 °C",
+     "7 °C",
+     "12 °C"
+    ],
+    [
+     "%70",
+     "5 °C",
+     "10 °C",
+     "14 °C"
+    ],
+    [
+     "%80",
+     "7 °C",
+     "12 °C",
+     "16 °C"
+    ],
+    [
+     "%90",
+     "8 °C",
+     "13 °C",
+     "18 °C"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Örnek: Kabini ısıttınız, hava 20 °C, nem yüzde 80. Su hattının altındaki gövde deniz suyuna yakın, diyelim 15 °C. Çiğ noktası 16 °C olduğu için gövdeye dayanan minderin altı ıslanır. Nemi yüzde 60'a indirdiğinizde çiğ noktası 12 °C olur ve aynı yüzey kuru kalır. Demek ki ısıyı artırmak tek başına çare değildir, suyu dışarı atmak gerekir."
+  },
+  {
+   "t": "h2",
+   "x": "Önce ölçün"
+  },
+  {
+   "t": "p",
+   "x": "Bir [higrometre](/urun/neta-higrometre-2850323) tahmini bitirir. Cihazı salonun tavanına değil, en çok koktuğunu düşündüğünüz yere, örneğin baş kamaradaki minderin yanına koyun. Yarım saat bekleyip okuyun. Hedef yüzde 60'ın altıdır. Küf yaklaşık yüzde 70 nemde rahatça çoğalmaya başlar, arada kalan pay sizin güvenlik aralığınızdır."
+  },
+  {
+   "t": "h2",
+   "x": "Havalandırma mı, nem alıcı mı?"
+  },
+  {
+   "t": "p",
+   "x": "İkisini birden sonuna kadar kullanmak en sık yapılan hatadır. Kapaklar açıkken çalışan nem alıcı, marinanın bütün havasını kurutmaya uğraşır. Kararı teknedeki elektrik ve sizin ne sıklıkta uğrayacağınız verir."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Hangi durumda hangi yol?",
+   "sutunlar": [
+    "Durum",
+    "Ana yöntem",
+    "Dikkat"
+   ],
+   "satirlar": [
+    [
+     "Elektrik yok, tekne boş",
+     "Sürekli hava akışı",
+     "Bir giriş, bir çıkış şart"
+    ],
+    [
+     "Elektrik yok, küçük kapalı hacim",
+     "Nem alıcı kristal",
+     "Kap dolmadan boşaltılmalı"
+    ],
+    [
+     "Kıyı elektriği var, sık uğranıyor",
+     "Elektrikli nem alma cihazı",
+     "Kapaklar kapalı, su tahliyesi açık"
+    ],
+    [
+     "İçinde yaşanıyor",
+     "Isı ve havalandırma birlikte",
+     "Yemek ve duş buharı anında atılmalı"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Kış havası soğuktur ve az su taşır. 8 °C'lik dış hava yüzde 90 nemli olsa da 18 °C'ye ısındığında nemi yüzde 50'nin altına iner. Bu yüzden kuru ya da yalnızca serin bir günde kabini havalandırmak işe yarar. Sisli günde ya da lodosun getirdiği ılık, ıslak havada kapağı kapalı tutun: içerideki yüzeyler dışarıdan soğuksa dışarının suyunu siz içeri taşımış olursunuz."
+  },
+  {
+   "t": "h2",
+   "x": "Hava akışını kurmak"
+  },
+  {
+   "t": "p",
+   "x": "Hava, çıkacak yer bulamadığı kabine girmez. Başta bir açıklık varsa kıçta ikinci bir açıklık olmalı, aradaki kapılar ve dolap kapakları aralık kalmalıdır. Yağmurda da açık kalabilen seçenekler şunlardır:"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Su ayırıcı kutulu [manika](/kategori/tekne-havalandirma/manika): Elektrik istemez, rüzgâr oldukça çalışır. [Dorade kutusu](/urun/vetus-dorade-box-uygun-manika-modeli-tom-chinook-1966167) serpintiyi güverteye geri akıtır.",
+    "[Solar havalandırma](/urun/marinco-nicro-day-night-solar-havalandirma-1932505-1932505): Örnekteki model saatte 28 m³ hava taşır ve pili vardır. Bu debi, 20 m³'lük kabinin havasını kâğıt üzerinde 45 dakikada bir yenilemeye denktir. Kışlık branda paneli örtüyorsa pil dolmaz.",
+    "Küçük [vantilatör](/kategori/tekne-havalandirma/vantilator): Havayı dışarı atmaz, yalnız içeride gezdirir. Köşede duran soğuk hava cebini dağıtmaya yarar."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Dolap kapağına panjur açmadan önce düşünün. Kabin ılık ve nemliyse panjur, bu havayı soğuk gövdeye dayanan dolabın içine taşır. Boş teknede dolap kapağını açık bırakmak yeter, içinde yaşanan teknede ise gövdeyi yalıtmak daha doğru yoldur."
+  },
+  {
+   "t": "h2",
+   "x": "Nem alıcıyı doğru kullanmak"
+  },
+  {
+   "t": "p",
+   "x": "Kristalli [nem alıcı](/kategori/tekne-boya-bakim/nem-alici), havadaki suyu çekip tuzlu bir sıvıya dönüştürür. Bu sıvı metali paslandırır, kumaşta iz bırakır. Kabı düz ve devrilmeyecek bir yere, geniş bir leğenin içine koyun. Baş kamara, tuvalet ve dolap ayrı hacimlerdir; her birine koyacağınız küçük bir kap, salondaki tek [büyük kaptan](/urun/star-brite-no-damp-ultra-dome-nem-alici-6543460) daha iyi dağılım sağlar. Kabınız varsa [yedek dolum paketi](/urun/absodry-nem-alici-6536534-6536534) yeter, paketin kabınıza uyduğunu kontrol edin. İlk hafta sonunda kaba bakın. Yarıya gelmişse ziyaret aralığınızı ona göre kısaltın."
+  },
+  {
+   "t": "p",
+   "x": "Elektrikli cihazda iki tip vardır. Kompresörlü olan ılık yerde verimlidir, sıcaklık 5 °C'ye yaklaştığında zorlanır. Döner kurutucu diskli tip soğukta da çalışır ama daha çok elektrik harcar. Ev tipi cihazı boş teknede denetimsiz bırakmayın: yangın riski nedeniyle bazı marinalar buna izin vermez. Marina yönetiminin ve sigortanızın kuralını sorun."
+  },
+  {
+   "t": "h2",
+   "x": "Tekneyi kışa bırakırken"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Tatlı suyla ıslatılmış bezle bütün iç yüzeyleri silip tuzu alın. Tuz havadan nem çeker ve kumaşı hiç kurutmaz.",
+    "Minderleri kaldırıp dik yaslayın ya da eve götürün. Altlarındaki kapakları açın.",
+    "Havlu, can yeleği, halat ve kitapları kuru yere taşıyın.",
+    "Sintineyi son damlaya kadar kurulayın. Açıkta duran su, nem alıcının bütün emeğini boşa çıkarır.",
+    "Buzdolabını boşaltıp silin, kapağını aralık bırakın.",
+    "Hava giriş ve çıkışını seçin ya da kapakları kapatıp nem alıcı yerleştirin. İkisinden birine karar verin.",
+    "Higrometreyi görünür yere bırakın, her uğrayışta değeri ve tarihi yazın."
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "Küf çoktan başladıysa"
+  },
+  {
+   "t": "p",
+   "x": "Önce havalandırın, eldiven ve maske takın. Kuru fırçayla kazımayın, sporları kabine yayarsınız. Yüzeyi ıslak bezle silin, bezi atın, sonra tamamen kurutun. Çamaşır suyunu amonyaklı ya da asitli bir temizleyiciyle asla karıştırmayın, zehirli gaz çıkar. Kokusu geçmeyen süngeri yenilemek çoğu zaman tek kalıcı çözümdür. Islaklığın bulunduğu yeri işaretleyin: orası teknenizin en soğuk noktasıdır, bir sonraki kışın hava akışını oradan geçirin."
+  },
+  {
+   "t": "h2",
+   "x": "Isıtıcı ve ocak uyarısı"
+  },
+  {
+   "t": "p",
+   "x": "Bacasız gazlı ısıtıcı ve ocak, yandıkça su buharı ve karbonmonoksit üretir. Kabini ocakla ısıtmayın, yanmalı cihaz çalışırken sabit havalandırmaları kapatmayın ve karbonmonoksit alarmı bulundurun. Elektrikli ısıtıcıyı da teknede kimse yokken açık bırakmayın. Cihazın kılavuzundaki havalandırma koşulu her tavsiyenin önündedir."
+  },
+  {
+   "t": "p",
+   "x": "Açıklık, fan ve manika seçeneklerinin karşılaştırmasını [havalandırma](/kategori/tekne-havalandirma) sayfasında bulabilirsiniz."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "2850323",
+    "6543460",
+    "6543541",
+    "1932505"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Cam terliyorsa hatch su mu alıyor?",
+   "c": "Damlalar camın iç yüzeyine eşit dağılmışsa büyük olasılıkla yoğuşmadır. Tek köşede toplanan ya da yağmurdan sonra çıkan su contayı düşündürür. Kuru bir günde camı silip hortumla dışarıdan su tutarak ayırabilirsiniz."
+  },
+  {
+   "s": "Kışlık branda nemi artırır mı?",
+   "c": "Her yanı kapalı branda artırır. Başta ve kıçta hava geçecek açıklık bırakın, brandanın güverteye yapışmasını önleyin."
+  },
+  {
+   "s": "Nem alıcı kristal ne zaman değişir?",
+   "c": "Kristallerin tamamı sıvıya dönüştüğünde iş bitmiştir. Süreyi takvim değil kabindeki nem belirler, bu yüzden kaba her uğrayışta bakın."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Yacht: Preventing mould in your boat",
+   "url": "https://www.yacht.de/en/equipment/boat-equipment/preventing-mould-in-your-boat-what-to-bear-in-mind-when-ventilating-during-winter-storage/"
+  },
+  {
+   "ad": "Yacht: Dehumidifiers for boats",
+   "url": "https://www.yacht.de/en/diy/care/dehumidifiers-for-boats-which-system-works-best-in-winter/"
+  },
+  {
+   "ad": "Practical Boat Owner: Banish damp from your boat",
+   "url": "https://www.pbo.co.uk/expert-advice/banish-damp-from-your-boat-this-winter-100411"
+  }
+ ]
+}

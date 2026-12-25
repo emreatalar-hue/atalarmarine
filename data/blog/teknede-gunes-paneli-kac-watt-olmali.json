@@ -1,0 +1,230 @@
+{
+ "slug": "teknede-gunes-paneli-kac-watt-olmali",
+ "baslik": "Teknede güneş paneli kaç watt olmalı? Kış ve yaz hesabı",
+ "aciklama": "Aynı panel haziranda aralıktakinin üç katından fazla üretir. Muğla'nın aylık güneş verisiyle panel gücünü ve şarj cihazını hesaplayın.",
+ "tarih": "2026-12-29T17:00:00+03:00",
+ "kategori": "aku-gunes-enerjisi",
+ "ozet": "Etiketteki watt, laboratuvarın sözüdür. Teknenizin panelden gerçekte ne alacağını ay, gölge ve şarj cihazı belirler.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "SLRPNL0210"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Aynı koyda, aynı güçte panel taşıyan iki tekne düşünün. Birinde buzdolabı eylül sonuna kadar kesintisiz çalışıyor, ötekinde akü ikinci akşam bitiyor. Fark panelin markasında değil, bumbanın gölgesinde ve hesabın hangi aya göre yapıldığındadır."
+  },
+  {
+   "t": "h2",
+   "x": "Hesabın üç rakamı"
+  },
+  {
+   "t": "p",
+   "x": "Panelin günlük üretimini bulmak için üç şeyi çarparsınız: panel gücü, o ayın günlük ışınımı ve tekne katsayısı."
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Işınım: Yatay bir metrekareye günde düşen enerji. kWh/m² olarak verilir ve panelin kaç saat tam güçte çalışmış sayılacağını gösterir.",
+    "Tekne katsayısı: Isınma, kir, kablo ve gölge kaybı. Gölge düşmeyen hardtop için 0,75, direk ve bumba gölgesi alan yelkenli için 0,5 aldık. Hesap MPPT şarj cihazı içindir, PWM ile sonuç belirgin düşebilir. Bunlar bizim planlama varsayımımızdır, kendi ölçümünüzle düzeltin.",
+    "Akü gerilimi: Wh sonucunu 12'ye bölünce amper saat (Ah) çıkar."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Güney Ege Kalkınma Ajansı'nın raporundaki Muğla ortalamalarıyla 100 W'lık yatık panelin günlük verimi şöyledir:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "100 W yatık panelden günde kaç Ah alınır? (12 V, Muğla)",
+   "sutunlar": [
+    "Ay",
+    "Işınım (kWh/m²)",
+    "Gölgesiz, 0,75",
+    "Gölgeli, 0,5"
+   ],
+   "satirlar": [
+    [
+     "Aralık",
+     "1,88",
+     "12 Ah",
+     "8 Ah"
+    ],
+    [
+     "Mart",
+     "4,24",
+     "27 Ah",
+     "18 Ah"
+    ],
+    [
+     "Nisan",
+     "5,40",
+     "34 Ah",
+     "23 Ah"
+    ],
+    [
+     "Haziran",
+     "6,81",
+     "43 Ah",
+     "28 Ah"
+    ],
+    [
+     "Ağustos",
+     "6,05",
+     "38 Ah",
+     "25 Ah"
+    ],
+    [
+     "Ekim",
+     "3,96",
+     "25 Ah",
+     "17 Ah"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Haziranın aralığa oranı 3,6'dır. Yazın buzdolabını besleyen panel, kışın ancak küçük yüklere yeter. Marmara ve Karadeniz'de kış değerleri daha da düşüktür, kendi ilinizin rakamını kullanın. Akü kapasitesi yazımızda 180 W'lık esnek panel için yaz günü 40 Ah almıştık. O rakam, tekneye yatık duran ve altı ısınan esnek panel için katsayıyı 0,45 dolayında tutan temkinli bir değerdir. Esnek panelde siz de tablonun gölgeli sütununu, hatta biraz altını esas alın."
+  },
+  {
+   "t": "h2",
+   "x": "Üç tekne, üç sonuç"
+  },
+  {
+   "t": "p",
+   "x": "Panel gücü = günlük Ah × 12 / (ışınım × katsayı). Aynı formülü üç ayrı kullanıma uygulayalım."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Örnek panel hesabı",
+   "sutunlar": [
+    "Kullanım",
+    "Günlük ihtiyaç",
+    "Hesap ayı",
+    "Gereken güç"
+   ],
+   "satirlar": [
+    [
+     "Marinada bekleyen motoryat, küçük gizli çekiş",
+     "2 Ah",
+     "Aralık, gölgeli",
+     "26 W"
+    ],
+    [
+     "Buzdolaplı motoryat, hardtop",
+     "45 Ah",
+     "Ağustos, gölgesiz",
+     "119 W"
+    ],
+    [
+     "Buzdolaplı yelkenli",
+     "45 Ah",
+     "Ağustos, gölgeli",
+     "179 W"
+    ],
+    [
+     "Aynı yelkenli, ekim sonuna kadar",
+     "45 Ah",
+     "Ekim, gölgeli",
+     "273 W"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "İlk satır için [55 W panel](/urun/soleron-55-w-topcon-gunes-paneli-slrpnl0055) rahat pay bırakır. İkincide [120 W panel](/urun/soleron-120-w-topcon-gunes-paneli-slrpnl0120) MPPT ile bile ancak ucu ucuna yeter, birkaç bulutlu günü karşılamaz. Yelkenlide [210 W](/urun/soleron-210-w-topcon-gunes-paneli-slrpnl0210) ağustosu çözer, ekimi çözmez. Ekim için ikinci bir panel ya da birkaç günde bir motorla şarj gerekir. Aralıkta aynı buzdolabını yalnız güneşle çalıştırmak 574 W ister, bu da çoğu teknede yer bulamaz. Kışın kıyı elektriği daha akıllıca bir plandır."
+  },
+  {
+   "t": "h2",
+   "x": "Watt'tan önce metre"
+  },
+  {
+   "t": "p",
+   "x": "120 W model 825 × 705 mm, 210 W model 1.405 × 705 mm'dir. İkincisi yaklaşık bir metrekare kaplar. Karton kesip güverteye koyun ve günün üç saatinde, sabah, öğle, ikindi fotoğrafını çekin. Kartona değen her halat gölgesi üretimden çalar. İnce bir gölge bile hücreler birbirine seri bağlı olduğundan bütün paneli yavaşlatabilir."
+  },
+  {
+   "t": "p",
+   "x": "Kavisli yüzey ya da bimini için [195 W esnek panel](/urun/lexron-ecosol-195-w-esnek-etfe-topcon-gunes-paneli-lxr-195wetfe) camlı modelden daha kolay yerleşir. Karşılığında altından hava geçmediği için daha çok ısınır. Panel ısındıkça verim düşer, camlı modelde altta birkaç santim boşluk bırakmak bu yüzden önemlidir."
+  },
+  {
+   "t": "h2",
+   "x": "PWM mi, MPPT mi?"
+  },
+  {
+   "t": "p",
+   "x": "Panelle akü arasına [şarj kontrol cihazı](/kategori/aku-gunes-enerjisi/sarj-kontrol) konur. PWM tipi paneli akünün gerilimine çeker, aradaki fark kaybolur. MPPT bu farkı akıma dönüştürür. 120 W panelin çalışma gerilimi 21,62 V, akımı 5,60 A'dir. PWM ile 13,5 V'taki aküye 5,60 × 13,5 = 76 W kadar geçer. MPPT ile kayıplar düşüldükten sonra 110 W dolayı beklenir. Bu panelde fark, daha büyük bir panel almak kadar değerlidir."
+  },
+  {
+   "t": "p",
+   "x": "Küçük bakım panelinde [10 A PWM](/urun/soleron-10-a-pwm-solar-sarj-kontrol-cihazi-12-24-v-slrskc101224pwm) yeterlidir. 210 W panel için [20 A MPPT](/urun/soleron-20-a-mppt-solar-sarj-kontrol-cihazi-12-24-v-slrskc201224mppt) uygundur: 14 V'ta 20 A, 280 W eder. İki tane 210 W takacaksanız 420 W / 14 V = 30 A gerekir, pay kalsın diye 40 A'lik cihaz seçin."
+  },
+  {
+   "t": "h2",
+   "x": "İki paneli bağlarken gerilim tuzağı"
+  },
+  {
+   "t": "p",
+   "x": "20 A'lik bu MPPT'nin panel girişi en çok 60 V'tur. İki 120 W paneli seri bağlarsanız açık devre gerilimi 2 × 29,18 = 58,36 V olur ve sınırın altında görünür. Ama bu değer 25 °C içindir. Soğukta gerilim yükselir, güneşli bir kış sabahında 60 V aşılabilir ve cihaz yanabilir. Bu ikiliyi paralel bağlayın ya da giriş gerilimi daha yüksek bir cihaz seçin. Paralel bağlantının bir yararı daha var: birine gölge düştüğünde öteki çalışmayı sürdürür."
+  },
+  {
+   "t": "h2",
+   "x": "Bağlantı sırası"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Panelin üstünü kalın bir örtüyle kapatın. Işık alan panelin uçlarında her zaman gerilim vardır.",
+    "Şarj cihazını aküye yakın, kuru ve hava alan bir yere takın. Benzin buharı birikebilecek bölmeye koymayın.",
+    "Akü artı kablosuna, akünün hemen yanında, cihaz kılavuzundaki değerde sigorta koyun.",
+    "Çoğu cihazda önce akü, sonra panel bağlanır. Sökerken sıra tersine döner. Kendi kılavuzunuzu izleyin.",
+    "Cihazda akü tipini seçin. Lityum, jel ve AGM ayrı şarj programı ister.",
+    "Örtüyü kaldırın, öğle güneşinde aküye giden akımı okuyup deftere yazın."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Güverteden geçen kablo deliğini su geçirmez rakorla kapatın. Paneli rüzgârın kaldıramayacağı biçimde sabitleyin, seyir sırasında kopan bir panel tehlikelidir. Ana hat ve lityum akü bağlantısını marin elektrikçiye kontrol ettirin."
+  },
+  {
+   "t": "h2",
+   "x": "Kışın ne yapmalı?"
+  },
+  {
+   "t": "p",
+   "x": "Kışlık brandanın altında kalan panel üretmez, bakım panelini brandanın üstüne alın. Aralık güneşi alçaktır, marinada paneli güneye eğmek yatık duruma göre belirgin kazanç sağlar. Tuzu ve kuş pisliğini tatlı su ve yumuşak bezle silin. Aynı öğle akımını her ay not ederseniz kirlenmeyi ve gevşeyen bağlantıyı, akü boşalmadan fark edersiniz. Bütün güçleri [güneş paneli](/kategori/aku-gunes-enerjisi/gunes-paneli) sayfasında karşılaştırabilirsiniz."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "SLRPNL0055",
+    "SLRPNL0120",
+    "SLRPNL0210",
+    "SLRSKC201224MPPT"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Panel aküyü doğrudan şarj edebilir mi?",
+   "c": "Bağlamayın. Şarj kontrol cihazı olmadan akü aşırı dolabilir, gece de panel üzerinden boşalabilir. Lityum aküde bu doğrudan güvenlik sorunudur."
+  },
+  {
+   "s": "Bulutlu havada üretim sıfır mı?",
+   "c": "Hayır, ama çok düşer. Aylık ortalamalar bulutlu günleri zaten içerir. Arka arkaya gelen kapalı günler için güvendiğiniz şey panel değil, akü kapasitesi olmalıdır."
+  },
+  {
+   "s": "Seyirde panel bağlı kalabilir mi?",
+   "c": "Evet, alternatör ve panel aynı aküyü birlikte besleyebilir. İkisinin de şarj gerilimi akünüzün izin verdiği sınırda olmalıdır."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "GEKA: Muğla Güneş Enerjisi Sektör Yatırım Raporu (PDF)",
+   "url": "https://geka.gov.tr/uploads/pages_v/mugla-gunes-enerjisi-sektor-yatirim-raporu.pdf"
+  },
+  {
+   "ad": "Xantrex: How Many Watts Are You Really Making",
+   "url": "https://xantrex.com/about-xantrex/blog/marine/how-many-watts-are-you-really-making-with-your-solar-panels/"
+  }
+ ]
+}

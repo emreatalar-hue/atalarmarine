@@ -1,0 +1,234 @@
+{
+ "slug": "direksiyon-teli-boyu-nasil-olculur",
+ "baslik": "Tekne direksiyon teli boyu nasıl ölçülür? Sertleşen dümen",
+ "aciklama": "Direksiyon telinin boyunu eski telden ya da konsoldan ölçün, feet karşılığını tablodan bulun. Sertleşen dümende gres mi, yeni tel mi?",
+ "tarih": "2026-12-29T13:00:00+03:00",
+ "kategori": "tekne-dumen-kumanda",
+ "ozet": "Tel sipariş ederken hata çoğunlukla ucun kılıfla birlikte ölçülmesinden doğar. İki yöntem, bir çevrim tablosu ve gresin yetmediği anı anlatan işaretler.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "4549618"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Bütün kış yatan teknede direksiyonu çevirdiniz, kıpırdamadı. İlk istek biraz daha asılmaktır. Yapmayın. Dıştan takma motorun önündeki borunun içinde gres kurumuş, belki tel paslanmıştır ve zorladığınız şey, denizde yönünüzü belirleyen tek parçadır. Kışın karadayken bulunan bu arıza ucuz bir arızadır."
+  },
+  {
+   "t": "h2",
+   "x": "Önce suçluyu bulun: tel mi, boru mu?"
+  },
+  {
+   "t": "p",
+   "x": "Telin motor tarafındaki ucu, motorun kaldırma (tilt) borusunun içinden geçen çelik bir mildir. Sertlik üç yerden gelebilir: motorun kendi mafsalı, bu boru ya da telin kılıfı. Ayırmak için motoru kapatın, anahtarı alın ve bağlantı kolunu motordan sökün."
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Motoru elinizle sağa sola itin. Zor dönüyorsa sorun motorun mafsalındadır, gres noktalarını kılavuzdan bulun.",
+    "Motor rahat dönüyorsa direksiyonu çevirin. Hâlâ sertse mil boruda sıkışmıştır ya da kılıfın içi paslanmıştır.",
+    "Teli borudan çıkarıp yeniden çevirin. Boruda sertken dışarıda rahatlıyorsa boruyu temizlemek yetebilir. Dışarıda da sertse tel bitmiştir."
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "Gres neyi kurtarır, neyi kurtarmaz?"
+  },
+  {
+   "t": "p",
+   "x": "Borunun içindeki pası tel fırçayla, çelik mili pirinç fırçayla temizleyin. İkisini de suya dayanıklı deniz gresiyle kaplayıp toplayın. Üretici Dometic (SeaStar) bu işi yılda en az iki kez yapmanızı ister. Motorunuzda gres memesi varsa bastırmadan önce direksiyonu, milin ucu boruya tam çekilecek yöne kadar çevirin. Mil dışarıdayken basılan gres içeride sıkışıp dümeni kilitleyebilir."
+  },
+  {
+   "t": "p",
+   "x": "Borusunda gres memesi olmayan tek telli teknelerde [Davis Cable Buddy](/urun/davis-cable-buddy-direksiyon-spirali-icin-komple-yaglama-sistemi-4518420-4518420) gibi bir yağlama somunu, teli her seferinde sökmeden boruya yağ vermeyi sağlar. Diş ölçüsü 7/8 inç × 14'tür, sipariş etmeden önce borunuzun dişini karşılaştırın. Takılırken boruya yaklaşık 3 mm'lik bir delik açılır ve boruda en az 13 mm diş açıkta kalmalıdır, işi üreticinin kılavuzuyla yapın."
+  },
+  {
+   "t": "p",
+   "x": "Kılıfın içi ise ayrı bir konudur. Tel fabrikada yağlanır ve kapatılır. İçine yağ dökmek onu onarmaz, zarar verebilir. Şu belirtilerden biri varsa tel değişir:"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Borudan çıkarıldığı hâlde sert dönüyor ya da belli bir noktada takılıyor.",
+    "Plastik kılıf çatlamış, şişmiş, içinden pas sızıyor. Bandı sarıp kullanmak çözüm değildir.",
+    "Çelik milde silinmeyen pas çukurları ya da eğrilik var.",
+    "Bütün bağlantılar sıkı olduğu hâlde direksiyonda büyüyen bir boşluk var."
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "Yöntem 1: Eski telden ölçmek"
+  },
+  {
+   "t": "p",
+   "x": "Önce kılıfın üzerindeki yazıyı arayın. Parça kodunun sonundaki rakamlar çoğunlukla feet cinsinden boydur. SeaStar SSC62 serisinde kodun son iki hanesi boyu verir. Yazı silinmişse teli yere düz serin ve yalnız plastik kılıfı ölçün, iki uçtaki metali katmayın. Üzerine direksiyon kutunuzun tipine göre pay ekleyin:"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Dönerli kutu (tel, yuvarlak bir göbeğin çevresine sarılır): kılıf + 46 cm.",
+    "Kremayerli kutu (tel, konsolun arkasında düz bir kızakta gider gelir): kılıf + 76 cm."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Sonucu bir üst tam feet değerine yuvarlayın. Aşağı yuvarlamayın, kısa tel motoru tam döndüremez."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Tel boyu: feet ve metre",
+   "sutunlar": [
+    "Boy",
+    "Metre",
+    "Dönerli kutuda en uzun kılıf"
+   ],
+   "satirlar": [
+    [
+     "14 ft",
+     "4,27 m",
+     "3,81 m"
+    ],
+    [
+     "15 ft",
+     "4,57 m",
+     "4,11 m"
+    ],
+    [
+     "16 ft",
+     "4,88 m",
+     "4,42 m"
+    ],
+    [
+     "17 ft",
+     "5,18 m",
+     "4,72 m"
+    ],
+    [
+     "18 ft",
+     "5,49 m",
+     "5,03 m"
+    ],
+    [
+     "19 ft",
+     "5,79 m",
+     "5,33 m"
+    ],
+    [
+     "20 ft",
+     "6,10 m",
+     "5,64 m"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Örnek: Kılıf 4,90 m ölçüldü, kutu dönerli. 4,90 + 0,46 = 5,36 m. Tabloda bunu karşılayan ilk değer 5,49 m, yani [18 ft'lik SSC62 dümen spirali](/urun/seastar-ssc62-dumen-spirali-spiral-boyu-18-ft-5-49-m-4549618). Aynı kılıf kremayerli kutuda 5,66 m eder ve 19 ft gerekir. Kremayerli kutunun teli ayrı bir üründür, SSC62 değildir."
+  },
+  {
+   "t": "h2",
+   "x": "Yöntem 2: Konsoldan motora ölçmek"
+  },
+  {
+   "t": "p",
+   "x": "Eski tel yoksa ya da konsolun yeri değişecekse telin gideceği yolu üç parçada ölçün. A, direksiyon merkezinden bordaya; B, konsoldan kıç aynaya; C, bordadan motorun tam ortasına olan uzunluktur. Motor düz konumda dursun."
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Tel motorun kaldırma borusundan geçiyorsa: A + B + C + 15 cm.",
+    "Tel aynaya ya da motor havuzuna bağlanıyorsa: A + B + C - 15 cm."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Örnek: A 0,90 m, B 3,60 m, C 0,75 m. Toplam 5,25 m. Borudan geçen bağlantıda 5,40 m çıkar ve 18 ft alınır. Aynaya bağlı olanda 5,10 m çıkar, [17 ft'lik tel](/urun/seastar-ssc62-dumen-spirali-spiral-boyu-17-ft-5-18-m-4549617) yeter. Hesabı kesinleştirmek için aynı yola bahçe hortumu serin. Hortum, kâğıt üzerinde görünmeyen dönüşleri gösterir."
+  },
+  {
+   "t": "h2",
+   "x": "Teli döşerken"
+  },
+  {
+   "t": "p",
+   "x": "Hiçbir dönüşün yarıçapı 20 cm'nin altına inmemeli. Bunu bir tabak kadar düşünmeyin, 40 cm çapında bir daire gerekir. Az ve geniş dönüş, çok sayıda küçük kıvrımdan iyidir. Perdeden geçerken en az 38 mm delik açın, kenarını yumuşatın. Teli keskin kenardan ve elektrik kablolarından uzak tutup aralıklı kelepçelerle destekleyin. Güverte altından çıkan bölümde [esnek PVC montaj spirali](/urun/osculati-distan-takma-motor-direksiyon-ve-r-c-telleri-icin-esnek-pvc-montaj-spirali-4536438) direksiyon ve kumanda tellerini bir arada tutar."
+  },
+  {
+   "t": "h2",
+   "x": "Yalnız tel mi, bütün sistem mi?"
+  },
+  {
+   "t": "p",
+   "x": "Teller kutuya özeldir. SSC62, SeaStar'ın Safe-T QC ve NFB 4.2 gibi kutularında kullanılır, Xtreme serisi ise kendi telini (SSCX64) ister. Görünüşü benziyor diye başka markanın ya da serinin telini takmayın. Kutu da eskiyse ya da kodu okunmuyorsa kutuyu, teli ve montaj donanımını birlikte veren [Safe-T QC dümen sistemi](/urun/seastar-safe-t-qc-distan-takma-ve-kuyruklu-motor-dumen-sistemi-spiral-boyu-18-ft-5-49-m-4549718) gibi bir set, kutu ile tel arasındaki uyum sorununu ortadan kaldırır. Motora giden bağlantı kolunun sette olup olmadığını sipariş etmeden önce sorun."
+  },
+  {
+   "t": "p",
+   "x": "Motorunuz tekneyi hızlandıkça bir yana çekiyor ve kollarınız yoruluyorsa sorun boy değildir. Geri tepmesiz kutuyu ya da [hidrolik dümeni](/kategori/tekne-dumen-kumanda/hidrolik-dumen-sistemi) düşünün. Her sistemin motor gücü sınırını üretici belgesinden okuyun."
+  },
+  {
+   "t": "h2",
+   "x": "Montajdan sonra suya inmeden"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Direksiyonu uçtan uca çevirin. İki yönde de motorun kendi durdurucusuna kadar gitmeli, tel gerilmemeli.",
+    "Motoru tam kaldırıp tekrar çevirin. Tel hiçbir yere sıkışmamalı.",
+    "Direksiyonu sağa çevirince motorun pervane tarafı da sağa gitmeli.",
+    "Bağlantı kolunda üreticinin verdiği kilitli somunları kullanın. Titreşimde gevşeyen sıradan somun dümeni bir anda boşa çıkarır.",
+    "İlk çıkışta kıyıya yakın ve yavaş deneyin. Birkaç saat sonra bütün somunları yeniden kontrol edin."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Dümen, arızası kazaya dönüşebilen bir sistemdir. Kutunun ve motorun montaj kılavuzunu izleyin, emin olmadığınız adımı yetkili servise bırakın. Diğer parçaları [direksiyon sistemi](/kategori/tekne-dumen-kumanda/direksiyon-sistemi) sayfasında bulabilirsiniz."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "4549618",
+    "4549617",
+    "4549718",
+    "4536438"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Bir boy uzun tel takabilir miyim?",
+   "c": "Bir feet uzunluk çoğu teknede geniş bir dönüşle kaybolur. Daha fazlası halka yapar, sürtünmeyi artırır ve direksiyonu ağırlaştırır."
+  },
+  {
+   "s": "Kışın motoru hangi konumda bırakmalıyım?",
+   "c": "Kaldırma borusundaki mil içeri çekilmiş durumda kalırsa açıkta daha az çelik yüzey olur. Öncesinde mili temizleyip gresleyin ve arada bir direksiyonu çevirin."
+  },
+  {
+   "s": "Gaz ve vites teli de aynı yolla mı ölçülür?",
+   "c": "Hayır. Kumanda tellerinin payı ve uçları farklıdır. Eski telin kılıfındaki kodu esas alın, direksiyon için verilen payları kullanmayın."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Teleflex / SeaStar: How to measure steering cables (PDF)",
+   "url": "https://defender.com/assets/pdf/seastar-solutions/teleflex-measure-steering-cables.pdf"
+  },
+  {
+   "ad": "BoatTEST: How to maintain your boat's steering cables",
+   "url": "https://boattest.com/article/how-maintain-boats-steering-cables"
+  },
+  {
+   "ad": "SeaStar: NFB 4.2 Tilt Helm Installation (PDF)",
+   "url": "https://www.westmarine.com/on/demandware.static/-/Sites-wm-master-catalog/default/dwfe348659/images/legacy-pdf/NFB_4.2_Tilt_Helm_Installation.pdf"
+  },
+  {
+   "ad": "Mercury Marine: Steering cable lubrication (kılavuz sayfası)",
+   "url": "https://www.manualslib.com/manual/901185/Mercury-225.html?page=53"
+  },
+  {
+   "ad": "SeaStar: Xtreme Installation (PDF)",
+   "url": "https://www.westmarine.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw498b9e62/images/legacy-pdf/Xtreme_Installation_SHX7606_Manual.pdf"
+  },
+  {
+   "ad": "Davis Instruments: Cable Buddy",
+   "url": "https://cdn.shopify.com/s/files/1/0515/5992/3873/files/420_WEB-C_English.pdf"
+  }
+ ]
+}
