@@ -21,6 +21,9 @@ Site adı **Atalar Marine**. "peşin kaça", "pesinkaca", "Zentra", tarım/bilgi
 - Fiyat ve stok her gün 15.30'da (İstanbul) denetlenir.
 - Kargo kuralı: birim fiyatı 1.500 TL ve üzeri ürünlerde ücretsiz; altında ürün başına 300 TL (lib/shipping.js; metinde sayılar oradan okunur).
 
+- **Fotoğraf düzeltmesi** (`data/foto-duzelt.json`, `public/urun-foto/`): yanlış renkli, açılmayan ya da filigranlı ürün fotoğrafı burada değiştirilir, çıkarılır ya da sıralanır; eşitleme uygular. ePropulsion çantasındaki ERKE marine logosu doğrudur, kalır.
+- **Teknik değer (Emre'nin kararı, 2026-12-26):** adı ile özellik listesi çelişen Marintek ürünlerinde (`data/birebir.json`) marintek.store açıklaması birebir gösterilir, yorum eklenmez. Cümle içindeki ölçü, volt ve watt tabloya alınır (`lib/sync/olcu.js`). Kesin yazım hataları `lib/sync/yazim.js`'tedir; emin olunmayan değişmez. Kural değişince `METIN_SURUM` (`lib/sync/marintek-apply.js`) artırılır. Zincir ürünleri ve "Seçerken" öğütleri Emre istemeden değiştirilmez.
+
 ## Ödeme
 - Kredi kartı (sanal POS firması seçilebilir; anahtarlar yalnız sunucu ortamında) ve havale / EFT. Kart bilgisi sitemize girilmez, saklanmaz.
 

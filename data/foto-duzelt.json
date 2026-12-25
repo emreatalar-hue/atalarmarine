@@ -1,0 +1,146 @@
+{
+ "aciklama": "Ürün fotoğrafı düzeltmeleri (Emre'nin kararı, 2026-12-26). yerine: kaynağın fotoğrafları yerine gösterilen kendi dosyalarımız (public/urun-foto); cikar: galeriden çıkan fotoğraflar; ilk: galeride öne alınan fotoğraf. Fotoğraf kimliği kaynak adresinden türer; kaynak fotoğrafı değiştirirse cikar / ilk kendiliğinden etkisiz kalır.",
+ "yerine": {
+  "S6a6100931b4c2": [
+   "/urun-foto/vapor-mavi-1.webp",
+   "/urun-foto/vapor-mavi-2.webp",
+   "/urun-foto/vapor-mavi-3.webp",
+   "/urun-foto/vapor-mavi-4.webp",
+   "/urun-foto/vapor-mavi-5.webp"
+  ],
+  "4483002R": [
+   "/urun-foto/4483002R.webp"
+  ],
+  "0419200G": [
+   "/urun-foto/0419200G.webp"
+  ],
+  "3866121": [
+   "/urun-foto/3866121.webp"
+  ],
+  "3836189": [
+   "/urun-foto/3836189.webp"
+  ],
+  "1136517": [
+   "/urun-foto/1136517.webp"
+  ],
+  "1036366": [
+   "/urun-foto/cirt-bant-beyaz.webp"
+  ],
+  "1036368": [
+   "/urun-foto/cirt-bant-beyaz.webp"
+  ],
+  "1350357": [
+   "/urun-foto/serit-led-kirmizi.webp"
+  ],
+  "1350358": [
+   "/urun-foto/serit-led-kirmizi.webp"
+  ],
+  "1350356": [
+   "/urun-foto/serit-led-mavi.webp"
+  ],
+  "1350353": [
+   "/urun-foto/serit-led-soguk-beyaz.webp"
+  ],
+  "1350354": [
+   "/urun-foto/serit-led-soguk-beyaz.webp"
+  ],
+  "1350507": [
+   "/urun-foto/serit-led-soguk-beyaz.webp"
+  ],
+  "1350508": [
+   "/urun-foto/serit-led-soguk-beyaz.webp"
+  ],
+  "1350557": [
+   "/urun-foto/serit-led-soguk-beyaz.webp"
+  ],
+  "1350558": [
+   "/urun-foto/serit-led-soguk-beyaz.webp"
+  ],
+  "1136813": [
+   "/img/891a85db48b229ebb4bbe905.webp"
+  ],
+  "1136814": [
+   "/img/5b9d60439ce2bb68aab28f05.webp"
+  ]
+ },
+ "cikar": {
+  "7485098": [
+   "d95588b0e62b555eb6f3a5a2"
+  ],
+  "7485102": [
+   "46a80676c735d580b638635d"
+  ],
+  "7485112": [
+   "37fcfbda0be6d6608ed3a5a0"
+  ],
+  "7485118": [
+   "21050400bff52eca08d45c0f"
+  ],
+  "7485128": [
+   "c21810fb86da7a4195500467"
+  ],
+  "7485228": [
+   "ec840e1fd0b0c7ed10d093b2"
+  ],
+  "7485249": [
+   "88b5e33b323a5fbefb24fda7"
+  ],
+  "7485271": [
+   "c8b67365eafafa0543454a24"
+  ],
+  "7485511": [
+   "a20d5dafb3c3f087736b7794",
+   "d50120ae574901b26ec23ff4"
+  ],
+  "7485670": [
+   "cc751af385eac66261bda25b",
+   "a8b115f26bfece81be9c2fda"
+  ],
+  "7485672": [
+   "b71b02104172328eb3da5317"
+  ],
+  "7485682": [
+   "81e19b9119738c2c5a17756e"
+  ],
+  "7485794": [
+   "67d273cf9aa3e1e18293bb45",
+   "0f3ec6b3c61aa3487ede6106"
+  ],
+  "7485799": [
+   "ffc2abc00ccc2eb9ffb4f904"
+  ],
+  "Goldfinder-XK": [
+   "856d00d99b3daa4b1daaf196",
+   "c93ca8502c5928ec8cc86079"
+  ]
+ },
+ "ilk": {
+  "1436806": "552eea1374269947f7b30253",
+  "1463237": "3c20777367975f6f19337f5d",
+  "1736534": "fe16ed101b9ba00d2c3e6e98",
+  "1736535": "fe16ed101b9ba00d2c3e6e98",
+  "1736536": "fe16ed101b9ba00d2c3e6e98",
+  "2636754": "5003740d1ac15fd497b13fab",
+  "3836129": "3570d5c1937598d028b99366",
+  "3836151": "bd4c6797887908da698d85bc",
+  "4436833": "7eac03392b9ca26ebef958d4",
+  "4436834": "7eac03392b9ca26ebef958d4",
+  "5058039": "e7ab6be387e3e7022cb64b2b",
+  "5058042": "b67d3f3b5fff20ec01ae2505",
+  "5058061": "258a31d726288d35e130d55e",
+  "5058182": "428ec17414b78a6a2b325fd0",
+  "5058183": "428ec17414b78a6a2b325fd0",
+  "5058260": "8f2c9ae1e7fcdf7130d1cc85",
+  "5058290": "d386e5b91484d8efdce44989",
+  "5058890": "d386e5b91484d8efdce44989",
+  "5094552": "3e3e412b6740255788fbc18c",
+  "5266122B": "348e6d00d3ca4fe5f66ef4f0",
+  "84103200": "beecfcb5e72593f25c07a369",
+  "84103201": "beecfcb5e72593f25c07a369",
+  "84103206": "beecfcb5e72593f25c07a369",
+  "1465028": "c239cceb3fbfbd0352e27fd7",
+  "5058213": "f7aedcd2532ac3042ba2b636",
+  "4566410": "474d7c58b22cea2832c9ccb5",
+  "5094120": "c0287d35f691948986320759"
+ }
+}
