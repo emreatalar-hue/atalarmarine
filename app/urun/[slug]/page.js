@@ -408,7 +408,7 @@ export default async function ProductPage({ params }) {
             {quick.length > 0 && (
               <dl className="ur-hizli">
                 {quick.map((x) => (
-                  <div key={x.k}><SpecIcon name={specIconFor(x.k)} size={38} /><dt>{attrLabel(x.k)}</dt><dd>{nbspTL(x.v)}</dd></div>
+                  <div key={x.k}><SpecIcon name={specIconFor(x.k, x.v)} size={38} /><dt>{attrLabel(x.k)}</dt><dd>{nbspTL(x.v)}</dd></div>
                 ))}
               </dl>
             )}

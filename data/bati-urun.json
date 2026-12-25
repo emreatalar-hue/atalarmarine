@@ -119,8 +119,9 @@
   "marka": "Lexron",
   "alt": "gunes-paneli",
   "foto": [
-   "https://platincdn.com/4528/pictures/JCTMG183522_ekran_resmi_2025_10_28_16_25_39.png"
-  ]
+   "/bati-foto/lxr-195wetfe.webp"
+  ],
+  "temsili": true
  },
  "LXR-110M": {
   "ad": "Lexron 110 W Monokristal Güneş Paneli",
@@ -168,7 +169,7 @@
   "marka": "Lexron",
   "alt": "lityum-aku",
   "foto": [
-   "/bati-foto/lxr24100l.webp"
+   "/bati-foto/lxr24200l.webp"
   ],
   "temsili": true
  },
@@ -322,7 +323,7 @@
   "marka": "Lexron",
   "alt": "lityum-aku",
   "foto": [
-   "/bati-foto/lxr12100l.webp"
+   "/bati-foto/lxr12200l.webp"
   ],
   "temsili": true
  },
@@ -378,9 +379,9 @@
   "marka": "Deye",
   "alt": "invertor",
   "foto": [
+   "https://platincdn.com/4528/pictures/NSFQF04144_15.png",
    "https://platincdn.com/4528/pictures/VAKCM1438_16.png",
-   "https://platincdn.com/4528/pictures/XYILR32828_13.png",
-   "https://platincdn.com/4528/pictures/NSFQF04144_15.png"
+   "https://platincdn.com/4528/pictures/XYILR32828_13.png"
   ]
  },
  "SUN-8K-G05P1-LV": {
@@ -448,8 +449,8 @@
   "marka": "Deye",
   "alt": "invertor",
   "foto": [
-   "https://platincdn.com/4528/pictures/QBAVH54935_sun_5_12k_sg02lp2_us_am2.png",
-   "https://platincdn.com/4528/pictures/DWNEE52522_sun_5_12k_sg02lp2_us_am22.png"
+   "https://platincdn.com/4528/pictures/DWNEE52522_sun_5_12k_sg02lp2_us_am22.png",
+   "https://platincdn.com/4528/pictures/QBAVH54935_sun_5_12k_sg02lp2_us_am2.png"
   ]
  },
  "SUN-5K-G03-LV": {
@@ -688,8 +689,8 @@
   "marka": "Lexron",
   "alt": "sarj-kontrol",
   "foto": [
-   "https://platincdn.com/4528/pictures/TIEBH62331_mavi_kasa_pwm_1.jpg",
-   "https://platincdn.com/4528/pictures/EWAHC103039_mavi_kasa_pwm_2.jpg"
+   "https://platincdn.com/4528/pictures/EWAHC103039_mavi_kasa_pwm_2.jpg",
+   "https://platincdn.com/4528/pictures/TIEBH62331_mavi_kasa_pwm_1.jpg"
   ]
  },
  "UL-40": {
@@ -825,7 +826,8 @@
   "alt": "gunes-paneli",
   "foto": [
    "/bati-foto/slrpnl0425mn.webp"
-  ]
+  ],
+  "temsili": true
  },
  "SLRPNL0360MN": {
   "ad": "Soleron 360 W Monokristal Güneş Paneli",
@@ -833,7 +835,8 @@
   "alt": "gunes-paneli",
   "foto": [
    "/bati-foto/slrpnl0360mn.webp"
-  ]
+  ],
+  "temsili": true
  },
  "SLRPNL0300PLY": {
   "ad": "Soleron 300 W Polikristal Güneş Paneli",
@@ -948,7 +951,7 @@
   "marka": "Soleron",
   "alt": "lityum-aku",
   "foto": [
-   "https://platincdn.com/4528/pictures/CFCHE33548_256v150ah_2.jpg"
+   "/bati-foto/slrbat256150lty.webp"
   ]
  },
  "SLRBAT256100LTY": {
@@ -964,7 +967,7 @@
   "marka": "Soleron",
   "alt": "lityum-aku",
   "foto": [
-   "https://platincdn.com/4528/pictures/NROJS35417_chatgpt_gorseli_13_eki_2026_16_01_42.png"
+   "/bati-foto/slrbat128200lty.webp"
   ]
  },
  "PNTBAT128150LTY": {
@@ -972,7 +975,7 @@
   "marka": "Soleron",
   "alt": "lityum-aku",
   "foto": [
-   "https://platincdn.com/4528/pictures/JJBLD19215_chatgpt_gorseli_13_eki_2026_15_42_25.png"
+   "/bati-foto/pntbat128150lty.webp"
   ]
  },
  "PNTBAT128100LTY": {
@@ -980,7 +983,7 @@
   "marka": "Soleron",
   "alt": "lityum-aku",
   "foto": [
-   "https://platincdn.com/4528/pictures/CTYME19318_chatgpt_gorseli_13_eki_2026_15_32_16.png"
+   "/bati-foto/pntbat128100lty.webp"
   ]
  },
  "EVE51kWh": {
@@ -1025,8 +1028,8 @@
   "marka": "Chisage",
   "alt": "invertor",
   "foto": [
-   "https://platincdn.com/4528/pictures/MBXYH8595_marsg2_bei_shi_tu_0001.png",
-   "https://platincdn.com/4528/pictures/VJLRC91828_marsg2_you_zhou_shi_tu_0001.webp"
+   "https://platincdn.com/4528/pictures/VJLRC91828_marsg2_you_zhou_shi_tu_0001.webp",
+   "https://platincdn.com/4528/pictures/MBXYH8595_marsg2_bei_shi_tu_0001.png"
   ]
  },
  "PNTNVR1100048MPPT": {
@@ -1067,8 +1070,8 @@
   "marka": "Soleron",
   "alt": "invertor",
   "foto": [
-   "https://platincdn.com/4528/pictures/UIBKP9745_png1000_0002.webp",
-   "https://platincdn.com/4528/pictures/QLEJW85932_png1000_0001.png"
+   "https://platincdn.com/4528/pictures/QLEJW85932_png1000_0001.png",
+   "https://platincdn.com/4528/pictures/UIBKP9745_png1000_0002.webp"
   ]
  },
  "SLRTS60012": {
@@ -1076,8 +1079,8 @@
   "marka": "Soleron",
   "alt": "invertor",
   "foto": [
-   "https://platincdn.com/4528/pictures/PJSXB85937_600_demain_0002.png",
-   "https://platincdn.com/4528/pictures/FFVSV85934_600_demain_0001.png"
+   "https://platincdn.com/4528/pictures/FFVSV85934_600_demain_0001.png",
+   "https://platincdn.com/4528/pictures/PJSXB85937_600_demain_0002.png"
   ]
  },
  "SLRMS30012": {
@@ -1093,8 +1096,8 @@
   "marka": "Soleron",
   "alt": "invertor",
   "foto": [
-   "https://platincdn.com/4528/pictures/XHNCG111832_m600_demain_0002.webp",
-   "https://platincdn.com/4528/pictures/LJEGC111018_m600_demain_0001.webp"
+   "https://platincdn.com/4528/pictures/LJEGC111018_m600_demain_0001.webp",
+   "https://platincdn.com/4528/pictures/XHNCG111832_m600_demain_0002.webp"
   ]
  },
  "SLRMS120012": {
@@ -1102,8 +1105,8 @@
   "marka": "Soleron",
   "alt": "invertor",
   "foto": [
-   "https://platincdn.com/4528/pictures/SJYSU85912_m1200_12v_demain_0002_1.webp",
-   "https://platincdn.com/4528/pictures/UPIWR9744_m1200_12v_demain_0001.webp"
+   "https://platincdn.com/4528/pictures/UPIWR9744_m1200_12v_demain_0001.webp",
+   "https://platincdn.com/4528/pictures/SJYSU85912_m1200_12v_demain_0002_1.webp"
   ]
  },
  "SLRMS120024": {
@@ -1111,8 +1114,8 @@
   "marka": "Soleron",
   "alt": "invertor",
   "foto": [
-   "https://platincdn.com/4528/pictures/ORXNE8596_m1200_24v_demain_0002.png",
-   "https://platincdn.com/4528/pictures/GNWSK8599_m1200_24v_demain_0001.png"
+   "https://platincdn.com/4528/pictures/GNWSK8599_m1200_24v_demain_0001.png",
+   "https://platincdn.com/4528/pictures/ORXNE8596_m1200_24v_demain_0002.png"
   ]
  },
  "SLRMS200012": {
@@ -1137,7 +1140,8 @@
   "alt": "solar-pompa",
   "foto": [
    "/bati-foto/pntsrc22002203fslr.webp"
-  ]
+  ],
+  "temsili": true
  },
  "PNTSRC550003803FSLR": {
   "ad": "Pantec 55 kW (75 HP) Solar Pompa Sürücüsü 3 x 380 V",
@@ -1145,7 +1149,8 @@
   "alt": "solar-pompa",
   "foto": [
    "/bati-foto/pntsrc550003803fslr.webp"
-  ]
+  ],
+  "temsili": true
  },
  "PNTSRC450003803FSLR": {
   "ad": "Pantec 45 kW (60 HP) Solar Pompa Sürücüsü 3 x 380 V",
@@ -1153,7 +1158,8 @@
   "alt": "solar-pompa",
   "foto": [
    "/bati-foto/pntsrc450003803fslr.webp"
-  ]
+  ],
+  "temsili": true
  },
  "PNTSRC300003803FSLR": {
   "ad": "Pantec 30 kW (40 HP) Solar Pompa Sürücüsü 3 x 380 V",
@@ -1170,7 +1176,8 @@
   "alt": "solar-pompa",
   "foto": [
    "/bati-foto/pntsrc220003803fslr.webp"
-  ]
+  ],
+  "temsili": true
  },
  "PNTSRC150003803FSLR": {
   "ad": "Pantec 15 kW (20 HP) Solar Pompa Sürücüsü 3 x 380 V",
@@ -1187,7 +1194,8 @@
   "alt": "solar-pompa",
   "foto": [
    "/bati-foto/pntsrc110003803fslr.webp"
-  ]
+  ],
+  "temsili": true
  },
  "PNTSRC75003803FSLR": {
   "ad": "Pantec 7,5 kW (10 HP) Solar Pompa Sürücüsü 3 x 380 V",
@@ -1195,7 +1203,8 @@
   "alt": "solar-pompa",
   "foto": [
    "/bati-foto/pntsrc75003803fslr.webp"
-  ]
+  ],
+  "temsili": true
  },
  "PNTSRC55003803FSLR": {
   "ad": "Pantec 5,5 kW (7,5 HP) Solar Pompa Sürücüsü 3 x 380 V",
@@ -1203,7 +1212,8 @@
   "alt": "solar-pompa",
   "foto": [
    "/bati-foto/pntsrc55003803fslr.webp"
-  ]
+  ],
+  "temsili": true
  },
  "PNTSRC40003803FSLR": {
   "ad": "Pantec 4 kW (5,5 HP) Solar Pompa Sürücüsü 3 x 380 V",
@@ -1211,7 +1221,8 @@
   "alt": "solar-pompa",
   "foto": [
    "/bati-foto/pntsrc40003803fslr.webp"
-  ]
+  ],
+  "temsili": true
  },
  "PNTSRC40002203FSLR": {
   "ad": "Pantec 4 kW (5,5 HP) Solar Pompa Sürücüsü 3 x 220 V",
@@ -1219,7 +1230,8 @@
   "alt": "solar-pompa",
   "foto": [
    "/bati-foto/pntsrc40002203fslr.webp"
-  ]
+  ],
+  "temsili": true
  },
  "PNTPMP1500DCY": {
   "ad": "Pantec 1.500 W DC Yüzey Su Pompası",
@@ -1278,8 +1290,8 @@
   "marka": "Soleron",
   "alt": "sarj-kontrol",
   "foto": [
-   "https://platincdn.com/4528/pictures/NBXOP8558_image_20260712102021_87_145.webp",
-   "https://platincdn.com/4528/pictures/BCXQI9319_image_20260712102012_82_145.webp"
+   "https://platincdn.com/4528/pictures/BCXQI9319_image_20260712102012_82_145.webp",
+   "https://platincdn.com/4528/pictures/NBXOP8558_image_20260712102021_87_145.webp"
   ]
  },
  "MSTSKC80122448MPPT": {
@@ -1287,8 +1299,8 @@
   "marka": "Soleron",
   "alt": "sarj-kontrol",
   "foto": [
-   "https://platincdn.com/4528/pictures/NBXOP8558_image_20260712102021_87_145.webp",
-   "https://platincdn.com/4528/pictures/BCXQI9319_image_20260712102012_82_145.webp"
+   "https://platincdn.com/4528/pictures/BCXQI9319_image_20260712102012_82_145.webp",
+   "https://platincdn.com/4528/pictures/NBXOP8558_image_20260712102021_87_145.webp"
   ]
  },
  "SLRSKC401224MPPT": {

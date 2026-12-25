@@ -239,7 +239,7 @@
    "satirlar": [
     [
      "Bu kategorideki güçler",
-     "210-2.200 W",
+     "1.300-2.200 W",
      "2,2-55 kW"
     ],
     [
@@ -400,11 +400,11 @@
   },
   "hazir-sistem": {
    "kisa": "Panel, akü, invertör ve kablonun birlikte geldiği paketler. Parça eşleştirmekle uğraşmak istemeyen kıyı evi sahipleri için.",
-   "giris": "Hazır pakette parçaların gerilimi baştan eşleştirilmiştir, size tüketimi doğru tahmin etmek kalır. 3 kW'lık paketler buzdolabı, televizyon ve aydınlatma çevresinde kurulur. İki seçenek arasındaki fark invertörde değil panel ve akü sayısındadır, yani tepe güç aynı kalırken güneşsiz geçirilecek süre uzar. 6,2 kW paket 48 V jel aküyle, 11 kW paket lityum aküyle gelir. Çamaşır makinesi gibi yükleri gündüz çalıştırmak küçük pakette bile akşama enerji bırakır. Panellerin toplam alanını çatınızla karşılaştırın. Bu setler bina içindir, teknede yer ve ağırlık yüzünden parçaları ayrı seçmek daha iyi sonuç verir."
+   "giris": "Hazır pakette parçaların gerilimi baştan eşleştirilmiştir, size tüketimi doğru tahmin etmek kalır. Buzdolabı, televizyon ve aydınlatma gibi cihazların watt değerini günlük çalışma saatiyle çarpın, çıkan Wh değerini paketin akü enerjisiyle karşılaştırın. İhtiyacınızı yazın, uygun panel, akü ve invertörü birlikte seçelim."
   },
   "solar-pompa": {
    "kisa": "Güneşle çalışan DC su pompaları ve trifaze pompa sürücüleri. Kuyudan ya da depodan kıyı evine, tesise ve iskeleye su basmak için.",
-   "giris": "Solar pompada iki sayı birlikte okunur: toplam basma yüksekliği ve o yükseklikteki debi. Kuyudaki su seviyesi, depo kotu ve boru kaybı toplanır, sonra pompa eğrisinde karşılığı aranır. 210 W ve 750 W DC modeller tek evin deposu için düşünülür. Paslanmaz kademeli 1.300 ve 1.500 W modeller daha derin kuyularda rahattır. Yüzey tipi pompa suyu yalnız sığdan emer. Çalışan trifaze pompanız varsa motor etiketine göre 3 x 220 V ya da 3 x 380 V sürücü seçin. Enerjiyi aküde değil suyu depoda saklamak düzeni sadeleştirir. Teknedeki 12 V hidroforun yerini tutmazlar."
+   "giris": "Solar pompada iki sayı birlikte okunur: toplam basma yüksekliği ve o yükseklikteki debi. Kuyudaki su seviyesi, depo kotu ve boru kaybı toplanır, sonra pompa eğrisinde karşılığı aranır. Kuyudan su çekilecekse paslanmaz kademeli dalgıç modellere bakın; 1.300 W orta derinlik, 1.500 W daha derin kuyu içindir, 2.200 W en güçlü DC seçenektir. Yüzey tipi pompa suyu yalnız sığdan emer. Çalışan trifaze pompanız varsa motor etiketine göre 3 x 220 V ya da 3 x 380 V sürücü seçin. Enerjiyi aküde değil suyu depoda saklamak düzeni sadeleştirir. Teknedeki 12 V hidroforun yerini tutmazlar."
   },
   "solar-aydinlatma": {
    "kisa": "Kendi paneli ve pili olan kablosuz lamba ve projektörler. İskele yolu, kayıkhane önü ve otopark için.",

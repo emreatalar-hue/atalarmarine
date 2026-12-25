@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { parseBatiPage, fetchBati, BATI_GROUP } from '../lib/sync/bati.js';
 import { buildFacets } from '../lib/spec-badges.js';
+import { specIconFor } from '../lib/spec-icons.js';
 import { SUBGROUPS } from '../lib/sync/subgroups.js';
 
 process.env.BATI_RETRY_MS = '1';
@@ -34,6 +35,8 @@ test('bati: indirimli fiyat kullanılır; yarım ya da boş liste hata verir', a
   const get = (t) => fetchBati({ catalog, specs: {}, fetchImpl: async () => ({ ok: true, text: async () => t }) });
   await assert.rejects(get('<feed><entry>'), /yarım/);
   await assert.rejects(get('<feed></feed>'), /boş/);
+  await assert.rejects(get(sayfa('<link rel="last" href="https://batiteknoloji.com/x?p=2"/>' + urun('A1', 'Soleron', 'x', '10'))), /sonraki sayfa/);
+  await assert.rejects(get(sayfa(urun('A1', 'Soleron', 'x', '10').replace('10 TRY', '10,00 TL'))), /fiyatları okunamadı/);
 });
 
 test('bati: her ürünün alt kategorisi, teknik değeri, özgün metni ve fotoğrafı var', () => {
@@ -46,6 +49,7 @@ test('bati: her ürünün alt kategorisi, teknik değeri, özgün metni ve foto�
     assert.ok(alt.has(c.alt), `${sku}: ${c.alt}`);
     assert.match(c.marka, /^(Soleron|Lexron|Pantec|EVE|Chisage|Deye)$/, sku);
     if (c.bekle) continue;
+    assert.doesNotMatch(m[sku]?.html || '', /Paket \d|(?:750|210) W (?:DC|pompa|ya da)/, `${sku}: sitede olmayan ürüne gönderme`);
     assert.ok(Object.keys(o[sku] || {}).length, `${sku}: teknik değer yok`);
     assert.ok(m[sku]?.short && m[sku].html.length > 300, `${sku}: metin yok`);
     assert.doesNotMatch(JSON.stringify([c.ad, o[sku], m[sku]]), /—|batiteknoloji|elizler|acs enerji/i, sku);
@@ -59,4 +63,12 @@ test('bati: her ürünün alt kategorisi, teknik değeri, özgün metni ve foto�
 test('bati: güç süzgeci watt aralıklarıyla; hp yazılmaz', () => {
   const rows = ['12 W', '90 W', '285 W', '430 W', '2.000 W', '1,6 kW', '6,2 kW', '8 kW'].map((g, i) => ({ id: i, family: `f${i}`, attrs: { Güç: [g] } }));
   assert.deepEqual(buildFacets(rows, 4, { watt: true })[0].options.map((o) => o.label), ['100 W ve altı', '100 – 500 W', '1 – 3 kW', '3 – 10 kW']);
+});
+
+test('simge: pil yalnız Ah / Wh değerinde; pompa, can salı ve ocakta eski simgeler', () => {
+  assert.equal(specIconFor('Kapasite', '200 Ah'), 'batarya');
+  assert.equal(specIconFor('Enerji', '2.560 Wh'), 'batarya');
+  assert.equal(specIconFor('Kapasite', '500 galon/saat'), 'hacim');
+  assert.equal(specIconFor('Kapasite', '10 kişilik'), 'hacim');
+  assert.equal(specIconFor('Enerji', 'Butan/Propan'), 'yakit');
 });

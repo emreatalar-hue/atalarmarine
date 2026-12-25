@@ -776,7 +776,7 @@
   "Ağırlık": "2 kg"
  },
  "2400WSA": {
-  "Model adı": "2400 W",
+  "Model adı": "2.400 W",
   "LED": "400 adet 2835 LED",
   "Batarya gerilimi": "3,2 V",
   "Güneş paneli": "Polikristal, 30 W",
@@ -786,7 +786,7 @@
   "Ölçüler": "835 x 335 mm"
  },
  "1200WSA": {
-  "Model adı": "1200 W",
+  "Model adı": "1.200 W",
   "LED": "400 adet 2835 LED",
   "Batarya gerilimi": "3,2 V",
   "Güneş paneli": "Polikristal, 25 W",
@@ -1148,7 +1148,7 @@
   "Gerilim": "25,6 V",
   "Enerji": "5.120 Wh",
   "Akü tipi": "LiFePO4 lityum",
-  "Ölçüler": "52 x 38 x 19 cm",
+  "Ölçüler": "520 x 380 x 190 mm",
   "Ağırlık": "34 kg"
  },
  "SLRBAT256150LTY": {

@@ -95,9 +95,9 @@ export default async function HomePage() {
           <div>
             <div className="am-cover-box">
               <div className="am-cover">
-                <Photo f="kapak" w={[960, 1920]} width="1920" height="1200" sizes="(max-width: 760px) 190vw, 100vw" alt="Turkuaz bir koyda demirli şişme bot ve yanında yüzen dalgıç, havadan görünüm" eager />
+                <Photo f="kapak" w={[960, 1920, 2880]} width="1920" height="1200" sizes="(max-width: 760px) 160vw, 100vw" alt="Turkuaz bir koyda demirli şişme bot ve yanında yüzen dalgıç, havadan görünüm" eager />
                 <h1 id="kapak-b" className="am-cover-w"><span>Deniz günü</span><span className="pk-sr">: motor, bot ve tekne malzemeleri</span></h1>
-                <Photo f="kapak-bot" w={[960, 1920]} width="1920" height="1200" sizes="(max-width: 760px) 190vw, 100vw" alt="" eager />
+                <Photo f="kapak-bot" w={[960, 1920, 2880]} width="1920" height="1200" sizes="(max-width: 760px) 160vw, 100vw" alt="" eager />
               </div>
               <ul className="am-cover-days">{DAY.map(([id, t]) => <li key={id}><a href={`#${id}`}>{t}</a></li>)}</ul>
             </div>
@@ -112,9 +112,9 @@ export default async function HomePage() {
               <div key={h.key}>
                 <div className={`am-cover-box is-${h.key}`}>
                   <div className="am-cover">
-                    <Photo f={`afis-${h.key}`} w={[960, 1920]} width="1920" height="1200" sizes="(max-width: 760px) 190vw, 100vw" alt="" />
+                    <Photo f={`afis-${h.key}`} w={[960, 1920, 2880]} width="1920" height="1200" sizes="(max-width: 760px) 160vw, 100vw" alt="" />
                     <p className="am-cover-w"><span>{h.word}</span></p>
-                    <Photo f={`afis-${h.key}-on`} w={[960, 1920]} width="1920" height="1200" sizes="(max-width: 760px) 190vw, 100vw" alt={h.alt} />
+                    <Photo f={`afis-${h.key}-on`} w={[960, 1920, 2880]} width="1920" height="1200" sizes="(max-width: 760px) 160vw, 100vw" alt={h.alt} />
                   </div>
                   <ul className="am-cover-facts">{h.facts.map(([v, t]) => <li key={t}><strong>{v}</strong> {t}</li>)}</ul>
                 </div>

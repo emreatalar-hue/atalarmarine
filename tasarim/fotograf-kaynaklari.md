@@ -102,3 +102,18 @@ Sitenin kendi ürün fotoğraflarından üretilir: ürün zemininden kesilir, ay
 | tur-ringo | 7485794 | 1 | Connelly Ringo |
 | tur-sup | 7485212 | 1 | Connelly kürek sörfü - Model Classic 12 |
 | tur-scooter | SASNavbow02 | 1 | Sublue Navbow Su Altı Scooter |
+
+## Kapak afişleri (2880 × 1800; 1920 ve 960 px kopyalarıyla)
+
+25.12.2026'da en yüksek çözünürlüklü kaynaklarla yeniden üretildi. Arka planlar Unsplash'tan (Unsplash lisansı: ticari kullanım serbest), ürünler üretici ya da satıcı fotoğrafından kesildi.
+
+| Afiş | Ürün fotoğrafı (piksel) | Arka plan (piksel) |
+|---|---|---|
+| kapak (Deniz günü) | arka planla aynı kare; bot ayrı katman (kapak-bot) | havadan bot ve dalgıç; asıl kaynağı kayıtlı değil, eldeki 1920 × 1200 dosya Real-ESRGAN ile 2880 × 1800'e netleştirildi |
+| navbow | Sublue Navbow, sualtiscooter.com (2262 × 1446) | images.unsplash.com/photo-1583212292454-1fe6229603b7 (3600 × 2700) |
+| ultralite | highfieldboats.com UL290LG-W2.jpg (1920 × 1080) | images.unsplash.com/photo-1513553404607-988bf2703777 (3600 × 4800) |
+| vapor | store.sublue.com Vapor kırmızı (2000 × 2000) | images.unsplash.com/photo-1530053969600-caed2596d242 (3600 × 2700) |
+| sup | marintek.store 7450033 (174 × 600; daha büyüğü bulunamadı, Real-ESRGAN x4 ile 696 × 2400) | images.unsplash.com/photo-1498747946579-bde604cb8f44 (4608 × 2592) |
+| spirit2 | ePropulsion Spirit 2 yandan görünüm (536 × 700; beyaz zeminli daha büyüğü bulunamadı, Real-ESRGAN x4 ile 2144 × 2800) | images.unsplash.com/photo-1468581264429-2548ef9eb732 (3600 × 2400) ve vapor arka planı |
+| buzdolabi | Vitrifrigo VF45P, jacksonsleisure.com (1109 × 1210) | images.unsplash.com/photo-1559827260-dc66d52bef19 (3600 × 2400); güverte çizimdir |
+| balik | Humminbird Helix 7 CHIRP DS (G4 ile aynı gövde; satıcı aynı fotoğrafı G4 DS sayfasında kullanıyor), nootica.com (4294 × 2934) | images.unsplash.com/photo-1559825481-12a05cc00344 (3600 × 4500) |

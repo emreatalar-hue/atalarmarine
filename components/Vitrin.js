@@ -68,7 +68,7 @@ const Basket = () => <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
  * is-meta (seçenek, grup, kod) ve is-extra (beşinci özellikten sonrası) telefonda gizlenir. Gerçek özellik yoksa kutu çizilmez (rowMeta).
  */
 export function rowSpecs(p, max = 12) {
-  const real = (p.specs || []).map(([k, v], i) => [specIconFor(k), attrLabel(k), v, i > 3 ? 'is-extra' : undefined]);
+  const real = (p.specs || []).map(([k, v], i) => [specIconFor(k, v), attrLabel(k), v, i > 3 ? 'is-extra' : undefined]);
   if (!real.length) return [];
   const out = p.opts > 1 ? [['paket', 'Seçenek', `${p.opts} ölçü / model`, 'is-meta'], ...real] : real;
   if (p.sub && out.length < 6) out.push(['genel', 'Ürün grubu', p.sub, 'is-meta']);
