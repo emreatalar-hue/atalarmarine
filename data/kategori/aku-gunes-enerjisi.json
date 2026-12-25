@@ -1,0 +1,414 @@
+{
+ "h1": "Akü ve Güneş Enerjisi",
+ "title": "Tekne Aküsü, Güneş Paneli, İnvertör ve Şarj Kontrol",
+ "description": "Lityum, jel ve AGM akü; panel türleri; MPPT ve PWM; hibrit ve off-grid invertör. Tekne ve karavan için karşılaştırma tabloları ve örnek hesaplar.",
+ "giris": [
+  "Demirde kaldığınız gecelerin sayısını çoğu zaman yakıt değil akü belirler. Güneş paneli gündüz üretir, akü geceye saklar, şarj kontrol cihazı ikisinin arasında düzeni sağlar, invertör de prizli cihazları çalıştırır. Bu dört parça birbirine göre seçilmezse en zayıf olanı bütün sistemi yavaşlatır.",
+  "Seçime üründen değil günlük tüketimden başlayın. Buzdolabı, aydınlatma, pompa ve telefonların günde kaç Wh harcadığını yazın. Panel gücü ile akü kapasitesi bu tek rakamdan çıkar.",
+  "Aşağıdaki tablolar akü kimyasını, panel türünü, şarj yöntemini ve invertör sınıfını yan yana koyar. Küçük tekneden kıyı tesisine kadar hangi seçeneğin nerede anlam taşıdığını görebilirsiniz."
+ ],
+ "karsilastirma": [
+  {
+   "baslik": "Lityum, jel ve AGM akü karşılaştırması",
+   "aciklama": "Üç tür de 12 V sınıfında bulunur ve servis aküsü olarak kullanılabilir. Fark, aynı etiketten ne kadar enerji alabildiğinizde ve ağırlıkta ortaya çıkar.",
+   "sutunlar": [
+    "Ölçüt",
+    "Lityum (LiFePO4)",
+    "Jel",
+    "AGM"
+   ],
+   "satirlar": [
+    [
+     "Günlük kullanım için alınacak pay",
+     "Yaklaşık yüzde 80",
+     "Yaklaşık yüzde 50",
+     "Yaklaşık yüzde 50"
+    ],
+    [
+     "100 Ah aküden kullanılabilir enerji",
+     "1.024 Wh",
+     "600 Wh",
+     "600 Wh"
+    ],
+    [
+     "Örnek ağırlık",
+     "11 kg (12,8 V 100 Ah)",
+     "30 kg dolayı (12 V 105 Ah)",
+     "1,85 kg dolayı (12 V 7 Ah)"
+    ],
+    [
+     "Boşalırken gerilim",
+     "Uzun süre sabit kalır",
+     "Yavaş yavaş düşer",
+     "Yavaş yavaş düşer"
+    ],
+    [
+     "Derin boşalmaya dayanım",
+     "Yüksek",
+     "İyi",
+     "Orta"
+    ],
+    [
+     "Şarj cihazı",
+     "Lityum programı ister",
+     "Jel programı ister",
+     "AGM programı ister"
+    ],
+    [
+     "Öne çıktığı yer",
+     "Sık demirleyen tekne, karavan",
+     "Düzenli derin kullanım",
+     "Yedek güç, alarm, küçük yük"
+    ]
+   ],
+   "not": "Enerji satırı, gerilim x 100 Ah x kullanılabilir pay hesabıdır: lityumda 12,8 V ve yüzde 80, kurşun akülerde 12 V ve yüzde 50 varsayıldı. Ağırlıklar bu kategorideki Lexron modellerinin üretici değerleridir."
+  },
+  {
+   "baslik": "MPPT mi, PWM mi? Şarj kontrol cihazı seçimi",
+   "aciklama": "İkisi de panelden aküye geçen akımı düzenler. PWM paneli akünün gerilimine indirir, MPPT aradaki gerilim farkını akıma dönüştürür.",
+   "sutunlar": [
+    "Ölçüt",
+    "PWM",
+    "MPPT"
+   ],
+   "satirlar": [
+    [
+     "Uygun panel (12 V akü)",
+     "36 hücreli, 12 V sınıfı",
+     "Giriş sınırı içindeki her panel"
+    ],
+    [
+     "34 V'luk 340 W panelin 12 V aküye verdiği",
+     "10 A x 13,5 V = 135 W",
+     "340 W'a yakın, kayıplar düşülür"
+    ],
+    [
+     "18,6 V'luk 175 W panelin 12 V aküye verdiği",
+     "9,4 A x 13,5 V = 127 W",
+     "175 W'a yakın, kayıplar düşülür"
+    ],
+    [
+     "Seri panel bağlama",
+     "Yalnız akü gerilimi kadar",
+     "Voc sınırına kadar serbest"
+    ],
+    [
+     "Kapalı hava ve soğuk",
+     "Kazanç sınırlı",
+     "Farkı daha belirgin"
+    ],
+    [
+     "Tipik kullanıcı",
+     "Tek küçük panel, kış bakımı",
+     "Yaşanan tekne, karavan, kıyı evi"
+    ]
+   ],
+   "not": "Hesapta akü şarj gerilimi 13,5 V alındı. İkinci satırda panelin çalışma akımı 10 A kabul edildi. Isınan panelin gerilimi düştüğünden gerçek fark tablodakinden küçük olabilir."
+  },
+  {
+   "baslik": "Hibrit, off-grid ve on-grid invertör farkı",
+   "aciklama": "İnvertör sınıfı, elektriğin nereden gelip nereye gideceğini belirler. Teknede şebekeye enerji verilmez, bu nedenle ilk iki sütun daha çok ilgilendirir.",
+   "sutunlar": [
+    "Ölçüt",
+    "Off-grid",
+    "Hibrit",
+    "On-grid"
+   ],
+   "satirlar": [
+    [
+     "Akü",
+     "Gerekir ya da önerilir",
+     "Bağlanır, enerji depolar",
+     "Bağlanmaz"
+    ],
+    [
+     "Şebeke",
+     "Şart değil, yedek giriş olabilir",
+     "Şebekeyle birlikte çalışır",
+     "Olmadan çalışmaz"
+    ],
+    [
+     "Elektrik kesilince",
+     "Aküden devam eder",
+     "Yedek çıkışı varsa devam eder",
+     "Güvenlik için durur"
+    ],
+    [
+     "Fazla üretim",
+     "Akü dolunca kullanılmaz",
+     "Önce akü, izin varsa şebeke",
+     "İzin varsa şebekeye"
+    ],
+    [
+     "Uygun yer",
+     "Tekne, karavan, elektriksiz koy",
+     "Kıyı evi, marina ofisi",
+     "Gündüz tüketimi yüksek tesis"
+    ]
+   ],
+   "not": "Şebekeye bağlı her sistem dağıtım şirketi onayı ve yetkili elektrikçi ister. Priz cihazı çalıştıran basit tam sinüs ve modifiye sinüs modeller off-grid sınıfına girer."
+  },
+  {
+   "baslik": "Güneş paneli türleri: TOPCon, mono, poli ve esnek",
+   "aciklama": "Teknede asıl kısıt watt değil, güvertede kalan boş alandır. Tablo, aynı yere ne sığacağını ve nasıl takılacağını anlatır.",
+   "sutunlar": [
+    "Ölçüt",
+    "TOPCon",
+    "Monokristal",
+    "Polikristal",
+    "Esnek panel"
+   ],
+   "satirlar": [
+    [
+     "Aynı alanda güç",
+     "En yüksek",
+     "Yüksek",
+     "Daha düşük",
+     "Hücre tipine bağlı"
+    ],
+    [
+     "Sıcakta güç kaybı",
+     "Daha az",
+     "Orta",
+     "Orta ya da fazla",
+     "Altı kapalıysa artar"
+    ],
+    [
+     "Yapı",
+     "Çoğunlukla çerçeveli cam",
+     "Çerçeveli cam",
+     "Çerçeveli cam",
+     "İnce, hafif, camsız"
+    ],
+    [
+     "Montaj",
+     "Ayak, ray ya da arka askı",
+     "Ayak, ray ya da arka askı",
+     "Geniş çatı, sabit alan",
+     "Yapıştırma ya da tente üstü"
+    ],
+    [
+     "Uygun yer",
+     "Alanı dar tekne ve karavan",
+     "Genel kullanım",
+     "Yeri bol kıyı evi, kayıkhane",
+     "Hafif kavisli güverte, bimini"
+    ]
+   ],
+   "not": "TOPCon da monokristal hücreye dayanır, tabloda standart monokristalden ayrı gösterildi. Esnek paneller TOPCon hücreyle de üretilir. Örnek: Lexron 140 W esnek panel 3 mm kalınlığında ve 1,6 kg'dır."
+  },
+  {
+   "baslik": "Günlük tüketime göre örnek sistem",
+   "aciklama": "Hazır sistem alırken ya da parçaları tek tek toplarken başlangıç noktası olarak kullanın. Panel sütunu günde 5 saat tam güneş ve yüzde 25 kayıp varsayımıyla hesaplandı.",
+   "sutunlar": [
+    "Günlük tüketim",
+    "Panel gücü",
+    "Lityum akü, 12,8 V",
+    "Jel ya da AGM, 12 V"
+   ],
+   "satirlar": [
+    [
+     "500 Wh (ışık, telefon, su pompası)",
+     "En az 133 W",
+     "98 Ah",
+     "167 Ah"
+    ],
+    [
+     "1.000 Wh (küçük buzdolabı eklenince)",
+     "En az 267 W",
+     "195 Ah",
+     "333 Ah"
+    ],
+    [
+     "2.000 Wh (büyük dolap, bilgisayar)",
+     "En az 533 W",
+     "391 Ah",
+     "667 Ah"
+    ]
+   ],
+   "not": "Akü sütunları, hiç güneş almadan iki gün yetecek kapasitedir. Lityumda kapasitenin yüzde 80'i, kurşun akülerde yüzde 50'si kullanılır kabul edildi. Kışın güneş süresi azalır, panel gücünü artırın."
+  },
+  {
+   "baslik": "Solar pompa: DC motorlu mu, sürücülü mü?",
+   "aciklama": "Kuyudan ya da depodan su basmak için iki yol vardır. Elinizde trifaze pompa olup olmaması kararı büyük ölçüde verir.",
+   "sutunlar": [
+    "Ölçüt",
+    "DC su pompası",
+    "Sürücü ve trifaze pompa"
+   ],
+   "satirlar": [
+    [
+     "Bu kategorideki güçler",
+     "210-2.200 W",
+     "2,2-55 kW"
+    ],
+    [
+     "Mevcut pompa",
+     "Yenisi alınır",
+     "Uygunsa korunur"
+    ],
+    [
+     "Dönüşüm",
+     "Motor doğru akımla çalışır",
+     "DC, üç fazlı AC'ye çevrilir"
+    ],
+    [
+     "Uygun yer",
+     "Tek ev, küçük depo",
+     "Otel, marina, ortak su tesisi"
+    ],
+    [
+     "Kurulum",
+     "Birkaç panel ile başlar",
+     "Uzun panel dizisi, pano ve proje"
+    ]
+   ],
+   "not": "İki yolda da su miktarını motor gücü tek başına göstermez. Toplam basma yüksekliğindeki debiye bakılır."
+  },
+  {
+   "baslik": "Solar aydınlatma ile sabit LED lamba karşılaştırması",
+   "aciklama": "Kendi paneli ve pili olan lamba kablo istemez. Buna karşılık ışığı, o gün ne kadar güneş aldığına bağlıdır.",
+   "sutunlar": [
+    "Ölçüt",
+    "Solar aydınlatma",
+    "Aküden beslenen LED"
+   ],
+   "satirlar": [
+    [
+     "Kablo",
+     "Gerekmez ya da çok kısa",
+     "Sigortalı hat gerekir"
+    ],
+    [
+     "Bulutlu günlerde",
+     "Süre ve parlaklık azalır",
+     "Akü yettiği sürece aynı"
+    ],
+    [
+     "Uygun yer",
+     "İskele yolu, otopark, depo önü",
+     "Güverte, kabin, havuzluk"
+    ],
+    [
+     "Bakım",
+     "Panel silinir, pil zamanla yenilenir",
+     "Bağlantı uçları denetlenir"
+    ]
+   ],
+   "not": "Solar lambalar seyir ya da demir feneri yerine geçmez."
+  }
+ ],
+ "bloklar": [
+  {
+   "baslik": "Tüketiminizi on dakikada çıkarın",
+   "paragraflar": [
+    "Cihazın watt değerini günde çalıştığı saatle çarpın, hepsini toplayın. Örneğin 45 W çeken bir buzdolabı kompresörü günün 10 saatinde çalışıyorsa 450 Wh eder. 5 W'lık dört lamba 5 saatte 100 Wh ekler.",
+    "Etikette yalnız amper varsa önce gerilimle çarpın. 12 V'ta 4 A çeken pompa 48 W'tır ve yarım saatte 24 Wh harcar. İnvertörden geçen yüklere yüzde 10-15 kayıp payı koyun."
+   ]
+  },
+  {
+   "baslik": "12 V, 24 V ya da 48 V sistem",
+   "paragraflar": [
+    "Gerilim yükseldikçe aynı güç daha az akımla taşınır. 2.000 W yük 12,8 V'ta yaklaşık 156 A, 25,6 V'ta 78 A, 51,2 V'ta 39 A demektir. Düşük akım ince kablo, küçük sigorta ve az ısı anlamına gelir.",
+    "Küçük teknede cihazların çoğu 12 V olduğundan bu gerilimde kalmak pratiktir. Sürekli 2.000 W üzeri yük varsa 24 V, klima ve elektrikli mutfak gibi ağır yük taşıyan yat ya da kıyı evinde 48 V gündeme gelir. 12 V cihazlar o zaman düşürücüyle beslenir."
+   ]
+  },
+  {
+   "baslik": "Güvertede panel yeri seçmek",
+   "paragraflar": [
+    "Direğin, bumbanın ve radar kemerinin gölgesi üretimi panelin gölgelenen payından fazla düşürebilir. Panelleri iki ayrı kolda toplarsanız bir taraf gölgedeyken diğeri çalışmaya devam eder."
+   ],
+   "liste": [
+    "Boş alanı karton şablonla ölçün, kapak ve halat yollarını açık bırakın.",
+    "Cam panelin altında birkaç santim hava boşluğu kalsın.",
+    "Esnek paneli üzerine basılacak yere yapıştırmayın.",
+    "Kablo geçişini contalı rakorla yapın, ucu aşağı bakacak biçimde kıvırın.",
+    "Tuz tabakasını tatlı suyla yıkayın, aşındırıcı sünger kullanmayın."
+   ]
+  },
+  {
+   "baslik": "Lityuma geçerken kontrol listesi",
+   "paragraflar": [
+    "Yeni aküyü eskinin yerine koyup kabloları takmak çoğu zaman yetmez. Kurşun akü için kurulmuş şarj düzeni gözden geçirilmelidir."
+   ],
+   "liste": [
+    "Redresör, kontrol cihazı ve invertörde lityum programı var mı?",
+    "Alternatör uzun süre tam yükte ısınmasın diye DC-DC şarj cihazı gerekiyor mu?",
+    "Akünün izin verdiği sürekli akım, invertörün çektiği akımı karşılıyor mu?",
+    "Akü 0 °C altında şarj edilmeyecek bir yerde mi duruyor?",
+    "Farklı kimya ya da yaşta aküler aynı grupta paralel kalmıyor mu?"
+   ]
+  },
+  {
+   "baslik": "Güvenlik: akü, 230 V ve yüksek gerilimli DC",
+   "paragraflar": [
+    "Akünün kısa devre akımı metal bir anahtarı saniyeler içinde kızdırır. Çalışırken yüzük ve saat çıkarılır, artı kutup kapatılır, ana sigorta aküye yakın konur.",
+    "Seri bağlı paneller güneş varken sürekli gerilim üretir, şalter kapatmak panel tarafını boşaltmaz. 230 V çıkışlı invertör, yüksek gerilimli batarya, şebeke bağlantılı ve trifaze sistemler yetkili elektrikçi işidir. Tuzlu ortamda bütün elektronik parçalar kapalı, kuru ve havalanan bir yerde durmalıdır."
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Tekneye kaç watt güneş paneli gerekir?",
+   "c": "Günlük Wh tüketiminizi 3,75'e bölün. Bu sayı günde 5 saat tam güneş ve yüzde 25 kayıp varsayımından gelir. 1.000 Wh için yaklaşık 267 W çıkar, gölge alan teknede pay ekleyin."
+  },
+  {
+   "s": "Lityum akü jel aküden neden daha hafif?",
+   "c": "Lityum hücre aynı ağırlıkta daha çok enerji depolar. Bu kategoride 12,8 V 100 Ah lityum akü 11 kg, 12 V 105 Ah jel akü ise 30 kg dolayındadır."
+  },
+  {
+   "s": "Güneş panelini kontrol cihazı olmadan aküye bağlayabilir miyim?",
+   "c": "Önerilmez. Akü dolduğunda akımı kesecek bir şey olmaz ve akü aşırı şarjdan zarar görür. Küçük panelde bile PWM bir cihaz kullanın."
+  },
+  {
+   "s": "Şarj kontrol cihazının amperini nasıl hesaplarım?",
+   "c": "MPPT için panel gücünü akü şarj gerilimine bölün: 400 W, 14 V'ta yaklaşık 29 A eder. PWM için panellerin toplam kısa devre akımına bakın. İki durumda da yüzde 20-25 pay bırakın."
+  },
+  {
+   "s": "Teknede on-grid invertör kullanılır mı?",
+   "c": "Seyirdeki ya da demirdeki teknede çalışmaz, çünkü şebeke görmeden üretim yapmaz. Tekne için off-grid model, kıyıdaki bina için on-grid ya da hibrit model düşünülür."
+  },
+  {
+   "s": "Farklı güçte iki paneli birlikte bağlayabilir miyim?",
+   "c": "Seri bağlarsanız akımı düşük olan panel ikisini de sınırlar. Gerilimleri yakınsa paralel bağlamak daha uygundur. En temiz çözüm her panele ayrı kontrol cihazı vermektir."
+  },
+  {
+   "s": "Yüksek gerilimli batarya sistemi tekneye takılır mı?",
+   "c": "Bu ürünler kıyı tesisleri ve binalardaki uyumlu hibrit invertörler içindir. Tekne servis sistemi için 12,8 V, 25,6 V ya da 51,2 V aküler seçilir."
+  }
+ ],
+ "altlar": {
+  "lityum-aku": {
+   "kisa": "12,8 V'tan yüksek gerilimli sistemlere kadar lityum aküler. Hafiflik ve sık şarj döngüsü isteyen tekne, karavan ve kıyı evleri için.",
+   "giris": "Lityum aküde önce gerilimi seçin. 12,8 V küçük tekne ve karavanın mevcut tesisatına, 25,6 V orta boy yata, 51,2 V ise büyük invertörlü sistemlere uyar. Sonra enerjiyi hesaplayın: 12,8 V 100 Ah akü 1.280 Wh, 200 Ah olan 2.560 Wh depolar. Aynı enerjiyi 25,6 V 100 Ah ile de elde edersiniz, üstelik kablodan yarı akım geçer. İki küçük akü yerine tek büyük akü bağlantı sayısını azaltır, ayrı aküler ise arızada yedek bırakır. Kutup tipini, dış ölçüyü ve izin verilen sürekli akımı karşılaştırın. Yüksek gerilimli batarya sistemleri tekne değil bina ürünüdür."
+  },
+  "jel-agm-aku": {
+   "kisa": "Bakım istemeyen kapalı kurşun aküler. Jel derin kullanım, AGM alarm, yedek güç ve küçük cihazlar için.",
+   "giris": "Jel aküde elektrolit koyulaştırılmıştır, AGM'de ise cam elyaf keçeye emdirilir. İkisi de su eklemeden çalışır. Her gece boşalıp gündüz dolan servis grubunda jel daha uygundur. 7-12 Ah AGM modeller alarm, kesintisiz güç kaynağı ve taşınabilir cihazların yedeğidir, buzdolabını taşımaları beklenmez. Kapasite etiketindeki saat değerine bakın: aynı akü bir saatte boşaltılınca on saatte verdiğinden daha az Ah verir. 100-210 Ah arasındaki modeller 30 kilodan başlayıp hızla ağırlaşır, bu yüzden aküyü teknenin orta hattına ve alçağa yerleştirin. Lityuma göre ağırdır, buna karşılık birçok teknedeki şarj düzeniyle doğrudan anlaşır."
+  },
+  "gunes-paneli": {
+   "kisa": "12 W'tan 750 W'a kadar cam ve esnek paneller. Kış bakım şarjından kıyı evi çatısına uzanan seçenekler.",
+   "giris": "Panelin gücünden önce ölçüsüne bakın, 700 W'lık modül iki metreyi aşan boyuyla küçük teknenin tavanına sığmaz. 12-55 W arası akü bakımı, 85-240 W arası tekne ve karavan, 400 W üzeri ise geniş hardtop ve bina çatısı içindir. Elektrik tarafında Voc ile Isc iki temel değerdir: biri seri bağlantının, diğeri kablo ve sigortanın sınırını verir. 36 hücreli paneller 12 V aküyle PWM üzerinden çalışabilir, hücre sayısı artınca MPPT gerekir. Esnek panel kaplama gibi durur ve rüzgâr tutmaz, cam panel daha kolay soğur. Çift yüzlü modül ancak arkasına ışık gelen açık montajda fayda sağlar."
+  },
+  "invertor": {
+   "kisa": "Priz cihazları için sinüs modellerden kıyı tesisine trifaze hibrit ve on-grid cihazlara kadar invertörler.",
+   "giris": "İnvertör seçerken önce hangi cihazların aynı anda çalışacağını yazın. Kahve makinesi 1.000 W, dizüstü 60 W ise 1.200-1.500 W sürekli güç mantıklıdır. Kompresörlü ve motorlu yük varsa kalkış anındaki tepe gücü ayrıca bakılır. Bu cihazlarda tam sinüs tercih edilir, modifiye sinüs basit ısıtıcı ve şarj aletlerine kalır. Akıllı MPPT modellerde panel girişi, akü şarjı ve priz çıkışı tek gövdede toplanır, ayrı kontrol cihazı alınmaz. Büyük hibrit ve on-grid seriler marina binası gibi şebekeli yerlere yöneliktir. Boşta tüketimi sorun, gece açık unutulan invertör aküyü sessizce indirir."
+  },
+  "sarj-kontrol": {
+   "kisa": "10 A'den 100 A'e PWM ve MPPT şarj kontrol cihazları, enerji sayacı ve veri kaydediciler.",
+   "giris": "Cihazın üzerindeki amper aküye verilen akımdır. 30 A MPPT, 14 V şarj varsayımıyla 420 W, 24 V sistemde bunun iki katı panel işler. İkinci sınır panel gerilimidir ve aşılırsa cihaz bozulur: bu kategoride 50 V altından 230 V'a kadar değişir. Tek küçük panel ve kış bakımı için 10-20 A PWM yeterlidir. Güvertede 200 W'ı geçen panel ya da 60 hücreli modül varsa MPPT seçin. 80-100 A modeller 48 V gruplarda gücünü gösterir, 12 V'ta büyük kalır. Veri kaydediciler invertör bilgisini telefona taşır, enerji sayacı ise şebekeye verilen fazlayı sınırlamaya yarar."
+  },
+  "hazir-sistem": {
+   "kisa": "Panel, akü, invertör ve kablonun birlikte geldiği paketler. Parça eşleştirmekle uğraşmak istemeyen kıyı evi sahipleri için.",
+   "giris": "Hazır pakette parçaların gerilimi baştan eşleştirilmiştir, size tüketimi doğru tahmin etmek kalır. 3 kW'lık paketler buzdolabı, televizyon ve aydınlatma çevresinde kurulur. İki seçenek arasındaki fark invertörde değil panel ve akü sayısındadır, yani tepe güç aynı kalırken güneşsiz geçirilecek süre uzar. 6,2 kW paket 48 V jel aküyle, 11 kW paket lityum aküyle gelir. Çamaşır makinesi gibi yükleri gündüz çalıştırmak küçük pakette bile akşama enerji bırakır. Panellerin toplam alanını çatınızla karşılaştırın. Bu setler bina içindir, teknede yer ve ağırlık yüzünden parçaları ayrı seçmek daha iyi sonuç verir."
+  },
+  "solar-pompa": {
+   "kisa": "Güneşle çalışan DC su pompaları ve trifaze pompa sürücüleri. Kuyudan ya da depodan kıyı evine, tesise ve iskeleye su basmak için.",
+   "giris": "Solar pompada iki sayı birlikte okunur: toplam basma yüksekliği ve o yükseklikteki debi. Kuyudaki su seviyesi, depo kotu ve boru kaybı toplanır, sonra pompa eğrisinde karşılığı aranır. 210 W ve 750 W DC modeller tek evin deposu için düşünülür. Paslanmaz kademeli 1.300 ve 1.500 W modeller daha derin kuyularda rahattır. Yüzey tipi pompa suyu yalnız sığdan emer. Çalışan trifaze pompanız varsa motor etiketine göre 3 x 220 V ya da 3 x 380 V sürücü seçin. Enerjiyi aküde değil suyu depoda saklamak düzeni sadeleştirir. Teknedeki 12 V hidroforun yerini tutmazlar."
+  },
+  "solar-aydinlatma": {
+   "kisa": "Kendi paneli ve pili olan kablosuz lamba ve projektörler. İskele yolu, kayıkhane önü ve otopark için.",
+   "giris": "Solar lambalarda satış adındaki watt gerçek tüketim değildir, modeli ayırt etmeye yarayan bir addır. Karşılaştırmayı panelin gücü, pilin kapasitesi ve LED sayısı üzerinden yapın. Panel gün boyu güneş görmüyorsa büyük pil de dolmaz, bu yüzden ağaç ve çatı gölgesi modelden önce gelir. Panelli gövdesi tek parça olan lamba direğe kolay takılır. Paneli ayrı duran projektörde ise ışık gölgede, panel güneşte kalabilir. İskelede ışığı suya ve gelen teknenin gözüne değil yürüme yoluna çevirin. Kışın gündüz kısaldığından yanma süresi de azalır, tuz tutan paneli ayda bir silmek fark yaratır."
+  }
+ }
+}

@@ -76,6 +76,7 @@ Sitenin kendi ürün fotoğraflarından üretilir: ürün zemininden kesilir, ay
 | set-tekne-elektronik | 2624203 | 1 | Humminbird Helix 5 Chirp DI Gps G3 (Balık bulucu+Down imaging) |
 | set-tekne-navigasyon | 2540071 | 1 | Ritchie Helmsman HB-741 pusula |
 | set-tekne-elektrik | 1136705 | 1 | Osculati Baş, sancak, iskele feneri |
+| set-aku-gunes-enerjisi | SLRBAT128200LTY | 1 | Soleron 12,8 V 200 Ah Lityum Akü (SLRBAT128200LTY) |
 | set-tekne-jenerator | 1555012B | 1 | WhisperPower Piccolo Serisi Marin Jeneratörler (1555012B) |
 | set-tekne-guverte | 4836547 | 1 | Osculati Merdiven, paslanmaz çelik |
 | set-tekne-demirleme-rihtim | 0136254 | 1 | Osculati Force çıpa - Ağırlık 15 kg |

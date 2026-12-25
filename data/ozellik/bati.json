@@ -1,0 +1,1480 @@
+{
+ "SP10PLEXRON": {
+  "Güç": "12 W",
+  "Hücre tipi": "Polikristal, 36 hücre",
+  "Belgeler": "CE, IEC"
+ },
+ "SP25P": {
+  "Güç": "25 W",
+  "Hücre tipi": "Polikristal, 36 hücre",
+  "Açık devre gerilimi (Voc)": "22,32 V",
+  "Belgeler": "CE, IEC"
+ },
+ "SP42P": {
+  "Güç": "42 W",
+  "Hücre tipi": "Polikristal, 36 hücre",
+  "Açık devre gerilimi (Voc)": "22,32 V",
+  "Çalışma gerilimi (Vmp)": "18,60 V",
+  "Kısa devre akımı (Isc)": "2,38 A",
+  "Çalışma akımı (Imp)": "2,26 A",
+  "Ölçüler": "679 x 433 x 20 mm",
+  "Ağırlık": "3,8 kg",
+  "En yüksek sistem gerilimi": "1.000 V",
+  "Belgeler": "CE, IEC"
+ },
+ "SP175P": {
+  "Güç": "175 W",
+  "Hücre tipi": "Polikristal, 36 hücre",
+  "Açık devre gerilimi (Voc)": "22,32 V",
+  "Çalışma gerilimi (Vmp)": "18,60 V",
+  "Kısa devre akımı (Isc)": "9,92 A",
+  "Çalışma akımı (Imp)": "9,41 A",
+  "Ölçüler": "1.505 x 679 x 30 mm",
+  "Ağırlık": "11,9 kg",
+  "En yüksek sistem gerilimi": "1.000 V",
+  "Belgeler": "CE, IEC"
+ },
+ "ECO-295P": {
+  "Güç": "295 W",
+  "Hücre tipi": "Polikristal, 60 hücre",
+  "Açık devre gerilimi (Voc)": "38,89 V",
+  "Çalışma gerilimi (Vmp)": "32,41 V",
+  "Kısa devre akımı (Isc)": "9,60 A",
+  "Çalışma akımı (Imp)": "9,10 A",
+  "Ölçüler": "1.666 x 1.001 x 35 mm",
+  "Ağırlık": "19 kg",
+  "En yüksek sistem gerilimi": "1.000 V",
+  "Belgeler": "CE, IEC"
+ },
+ "LXR-350P": {
+  "Güç": "350 W",
+  "Hücre tipi": "Polikristal, 72 hücre",
+  "Açık devre gerilimi (Voc)": "46,34 V",
+  "Çalışma gerilimi (Vmp)": "38,62 V",
+  "Kısa devre akımı (Isc)": "9,56 A",
+  "Çalışma akımı (Imp)": "9,06 A",
+  "Ölçüler": "1.987 x 1.004 x 35 mm",
+  "Ağırlık": "23 kg",
+  "En yüksek sistem gerilimi": "1.000 V",
+  "Belgeler": "CE, IEC"
+ },
+ "SP350P-ECO": {
+  "Güç": "350 W",
+  "Hücre tipi": "Polikristal, 72 hücre",
+  "Açık devre gerilimi (Voc)": "46,34 V",
+  "Çalışma gerilimi (Vmp)": "38,62 V",
+  "Kısa devre akımı (Isc)": "9,56 A",
+  "Çalışma akımı (Imp)": "9,06 A",
+  "Ölçüler": "1.987 x 1.004 x 35 mm",
+  "Ağırlık": "23 kg",
+  "En yüksek sistem gerilimi": "1.000 V",
+  "Belgeler": "CE, IEC"
+ },
+ "SP295PLXR": {
+  "Güç": "295 W",
+  "Hücre tipi": "Polikristal, 60 hücre",
+  "Açık devre gerilimi (Voc)": "38,89 V",
+  "Çalışma gerilimi (Vmp)": "32,41 V",
+  "Kısa devre akımı (Isc)": "9,60 A",
+  "Çalışma akımı (Imp)": "9,10 A",
+  "Ölçüler": "1.666 x 1.001 x 35 mm",
+  "Ağırlık": "19 kg",
+  "En yüksek sistem gerilimi": "1.000 V",
+  "Belgeler": "CE, IEC"
+ },
+ "SP55M": {
+  "Güç": "55 W",
+  "Hücre tipi": "Monokristal, 36 hücre",
+  "Açık devre gerilimi (Voc)": "25,27 V",
+  "Belgeler": "CE, IEC"
+ },
+ "LXR-HC-285M": {
+  "Güç": "285 W",
+  "Hücre tipi": "TOPCon, half-cut, 64 hücre",
+  "Kullanım": "Karavan için özel üretim",
+  "Belgeler": "CE, IEC"
+ },
+ "SP175-HC-M": {
+  "Güç": "175 W",
+  "Hücre tipi": "TOPCon, half-cut, 40 hücre",
+  "Açık devre gerilimi (Voc)": "29,12 V",
+  "Belgeler": "CE, IEC"
+ },
+ "LXR-HC-700T": {
+  "Güç": "700 W (çift yüz toplamı)",
+  "Ön yüz gücü": "600 W sınıfı",
+  "Hücre tipi": "TOPCon, çift yüzlü, half-cut, 144 hücre",
+  "Açık devre gerilimi (Voc)": "53,09 V",
+  "Çalışma gerilimi (Vmp)": "44,29 V",
+  "Kısa devre akımı (Isc)": "14,17 A (ön) / 16,50 A (toplam)",
+  "Çalışma akımı (Imp)": "13,82 A (ön yüz)",
+  "Ölçüler": "2.278 x 1.134 x 35 mm",
+  "Ağırlık": "28 kg",
+  "En yüksek sistem gerilimi": "1.500 V",
+  "Belgeler": "CE, IEC"
+ },
+ "LXR-HC-610T": {
+  "Güç": "610 W",
+  "Hücre tipi": "TOPCon, half-cut, 144 hücre",
+  "Hücre iletkeni": "16BB",
+  "Açık devre gerilimi (Voc)": "52,08 V",
+  "Çalışma gerilimi (Vmp)": "43,40 V",
+  "Kısa devre akımı (Isc)": "14,58 A",
+  "Belgeler": "CE, IEC"
+ },
+ "LXR-32M-140M": {
+  "Güç": "140 W",
+  "Hücre tipi": "TOPCon, half-cut, 32 hücre",
+  "Açık devre gerilimi (Voc)": "23,29 V",
+  "Belgeler": "CE, IEC"
+ },
+ "LXR-140BLCK": {
+  "Güç": "140 W",
+  "Hücre tipi": "TOPCon, esnek, 32 hücre",
+  "Hücre iletkeni": "16BB",
+  "Açık devre gerilimi (Voc)": "23,29 V",
+  "Çalışma gerilimi (Vmp)": "20,26 V",
+  "Kısa devre akımı (Isc)": "7,61 A",
+  "Çalışma akımı (Imp)": "6,91 A",
+  "Ölçüler": "760 x 860 x 3 mm",
+  "Ağırlık": "1,6 kg",
+  "En yüksek sistem gerilimi": "1.000 V",
+  "Belgeler": "CE, IEC"
+ },
+ "LXR-110M": {
+  "Güç": "110 W",
+  "Hücre tipi": "Monokristal, 36 hücre",
+  "Belgeler": "CE, IEC"
+ },
+ "LXR-195WETFE": {
+  "Marka serisi": "Ecosol",
+  "Güç": "195 W",
+  "Hücre tipi": "TOPCon, esnek, 44 hücre",
+  "Hücre iletkeni": "16BB",
+  "Yüzey": "ETFE",
+  "Açık devre gerilimi (Voc)": "32,03 V",
+  "Çalışma gerilimi (Vmp)": "27,85 V",
+  "Kısa devre akımı (Isc)": "7,71 A",
+  "Çalışma akımı (Imp)": "7,00 A",
+  "Belgeler": "CE, IEC"
+ },
+ "LXR-85P": {
+  "Güç": "85 W",
+  "Hücre tipi": "Polikristal, 36 hücre",
+  "Açık devre gerilimi (Voc)": "22,32 V",
+  "Çalışma gerilimi (Vmp)": "18,60 V",
+  "Kısa devre akımı (Isc)": "4,82 A",
+  "Çalışma akımı (Imp)": "4,57 A",
+  "Ölçüler": "791 x 679 x 25 mm",
+  "Ağırlık": "7 kg",
+  "En yüksek sistem gerilimi": "1.000 V",
+  "Belgeler": "CE, IEC"
+ },
+ "LXR-430M": {
+  "Güç": "430 W",
+  "Hücre tipi": "Monokristal, 72 hücre",
+  "Açık devre gerilimi (Voc)": "50,54 V",
+  "Çalışma gerilimi (Vmp)": "42,12 V",
+  "Kısa devre akımı (Isc)": "10,77 A",
+  "Çalışma akımı (Imp)": "10,21 A",
+  "Ölçüler": "1.987 x 1.001 x 35 mm",
+  "Ağırlık": "22 kg",
+  "En yüksek sistem gerilimi": "1.000 V",
+  "Belgeler": "CE, IEC"
+ },
+ "LXR-160M": {
+  "Güç": "160 W",
+  "Hücre tipi": "Monokristal",
+  "Belgeler": "CE, IEC"
+ },
+ "LXR24100L": {
+  "Kapasite": "100 Ah",
+  "Gerilim": "25,6 V",
+  "Enerji": "2.560 Wh",
+  "Akü tipi": "Lityum",
+  "Standart deşarj": "100 A, 60 dakika",
+  "Döngü ömrü": "4.000 (%80 deşarj)",
+  "Ölçüler": "522 x 238 x 223 mm",
+  "Ağırlık": "21,5 kg",
+  "Sertifikalar": "CE, UN38.3, UL1973, IEC 62619"
+ },
+ "LXR48100L": {
+  "Kapasite": "100 Ah",
+  "Gerilim": "48 V",
+  "Enerji": "4.800 Wh",
+  "Akü tipi": "Lityum",
+  "Standart deşarj": "100 A, 60 dakika",
+  "Döngü ömrü": "4.000 (1C/1C)",
+  "Ölçüler": "522 x 238 x 223 mm",
+  "Ağırlık": "36 kg",
+  "Sertifikalar": "CE, UN38.3, UL1642, IEC 62133"
+ },
+ "LXR24200L": {
+  "Kapasite": "200 Ah",
+  "Gerilim": "25,6 V",
+  "Enerji": "5.120 Wh",
+  "Akü tipi": "Lityum",
+  "Döngü ömrü": "4.000 (%80 deşarj)",
+  "Ölçüler": "522 x 238 x 223 mm",
+  "Ağırlık": "37 kg",
+  "Sertifikalar": "CE, UN38.3, UL1973, IEC 62619"
+ },
+ "LXR51.2314L": {
+  "Kapasite": "314 Ah",
+  "Gerilim": "51,2 V",
+  "Enerji": "16.076,8 Wh",
+  "Akü tipi": "Lityum",
+  "Standart deşarj": "150 A, 120 dakika",
+  "Şarj sınır gerilimi": "57,6 V DC",
+  "Döngü ömrü": "6.000 (%80 deşarj)",
+  "Ölçüler": "248 x 680 x 880 mm",
+  "Ağırlık": "143,5 kg",
+  "Sertifikalar": "CE, UN38.3, UL1973, IEC 62619"
+ },
+ "EVE61kWh": {
+  "Kapasite": "100 Ah",
+  "Gerilim": "614,4 V",
+  "Enerji": "61,44 kWh",
+  "Akü tipi": "Lityum, yüksek gerilimli (HV)",
+  "Çalışma gerilimi aralığı": "518,4-700,8 V",
+  "En yüksek deşarj akımı": "100 A (1C)",
+  "Döngü ömrü": "5.000 üzeri",
+  "Uyumlu invertör": "Deye, Goodwe, Growatt, Atess",
+  "Sertifikalar": "CE, UN38.3, UL1973, UL9540A"
+ },
+ "EVE41kWh": {
+  "Kapasite": "100 Ah",
+  "Gerilim": "409,6 V",
+  "Enerji": "40,96 kWh",
+  "Akü tipi": "Lityum, yüksek gerilimli (HV)",
+  "Çalışma gerilimi aralığı": "345,6-467,2 V",
+  "En yüksek deşarj akımı": "100 A (1C)",
+  "Döngü ömrü": "5.000 üzeri",
+  "Uyumlu invertör": "Deye, Goodwe, Growatt, Atess",
+  "Sertifikalar": "CE, UN38.3, UL1973, UL9540A"
+ },
+ "EVE21kWh": {
+  "Kapasite": "100 Ah",
+  "Gerilim": "204,8 V",
+  "Enerji": "20,48 kWh",
+  "Akü tipi": "Lityum, yüksek gerilimli (HV)",
+  "Çalışma gerilimi aralığı": "172,8-233,6 V",
+  "En yüksek deşarj akımı": "100 A (1C)",
+  "Döngü ömrü": "5.000 üzeri",
+  "Uyumlu invertör": "Deye, Goodwe, Growatt, Atess",
+  "Sertifikalar": "CE, UN38.3, UL1973, UL9540A"
+ },
+ "LR42": {
+  "Kapasite": "42 Ah (10 saat)",
+  "Gerilim": "12 V",
+  "Enerji": "504 Wh",
+  "Akü tipi": "Nano karbon jel",
+  "3 saatlik kapasite": "33,6 Ah",
+  "1 saatlik kapasite": "27,5 Ah",
+  "Ölçüler": "197 x 165 x 172 mm",
+  "Ağırlık": "14 kg (±1 kg)",
+  "Kutup tipi": "M6"
+ },
+ "LXR7": {
+  "Kapasite": "7 Ah (20 saat)",
+  "Gerilim": "12 V",
+  "Enerji": "84 Wh",
+  "Akü tipi": "AGM kuru",
+  "3 saatlik kapasite": "5,4 Ah",
+  "1 saatlik kapasite": "4,57 Ah",
+  "Ölçüler": "152 x 65 x 94 mm",
+  "Ağırlık": "1,85 kg (±0,2 kg)",
+  "Kutup tipi": "F187 / F250"
+ },
+ "LXR7.2": {
+  "Kapasite": "7,2 Ah (20 saat)",
+  "Gerilim": "12 V",
+  "Enerji": "86,4 Wh",
+  "Akü tipi": "AGM kuru",
+  "3 saatlik kapasite": "5,58 Ah",
+  "1 saatlik kapasite": "4,75 Ah",
+  "Ölçüler": "151 x 65 x 94 mm",
+  "Ağırlık": "2,02 kg (±0,2 kg)",
+  "Kutup tipi": "F187 / F250"
+ },
+ "LXR9": {
+  "Kapasite": "9 Ah (20 saat)",
+  "Gerilim": "12 V",
+  "Enerji": "108 Wh",
+  "Akü tipi": "AGM kuru",
+  "3 saatlik kapasite": "6,99 Ah",
+  "1 saatlik kapasite": "5,94 Ah",
+  "Ölçüler": "152 x 65 x 94 mm",
+  "Ağırlık": "2,6 kg (±0,3 kg)",
+  "Kutup tipi": "F187 / F250"
+ },
+ "LXR12": {
+  "Kapasite": "12 Ah (10 saat)",
+  "Gerilim": "12 V",
+  "Enerji": "144 Wh",
+  "Akü tipi": "AGM kuru",
+  "3 saatlik kapasite": "9,33 Ah",
+  "1 saatlik kapasite": "7,92 Ah",
+  "Ölçüler": "151 x 99 x 98 mm",
+  "Ağırlık": "3,3 kg (±0,4 kg)"
+ },
+ "LXR105": {
+  "Kapasite": "105 Ah",
+  "Gerilim": "12 V",
+  "Enerji": "1.260 Wh",
+  "Akü tipi": "Nano karbon jel",
+  "5 saatlik kapasite": "88 Ah",
+  "1 saatlik kapasite": "58 Ah",
+  "Döngüsel şarj gerilimi": "14,4-15,0 V (25 °C)",
+  "Bekleme şarj gerilimi": "13,5-13,8 V (25 °C)",
+  "Başlangıç şarj akımı": "25 A altında",
+  "Ölçüler": "330 x 172 x 219 mm",
+  "Ağırlık": "30 kg (±2 kg)",
+  "Kutup tipi": "T4"
+ },
+ "LXR160": {
+  "Kapasite": "160 Ah (20 saat)",
+  "Gerilim": "12 V",
+  "Enerji": "1.920 Wh",
+  "Akü tipi": "Nano karbon jel",
+  "10 saatlik kapasite": "153 Ah",
+  "5 saatlik kapasite": "137 Ah",
+  "1 saatlik kapasite": "89 Ah",
+  "Döngüsel şarj gerilimi": "14,4-15,0 V (25 °C)",
+  "Başlangıç şarj akımı": "37,5 A altında",
+  "Ölçüler": "484 x 170 x 241 mm",
+  "Ağırlık": "44,5 kg (±1 kg)",
+  "Kutup tipi": "F"
+ },
+ "LXR210": {
+  "Kapasite": "210 Ah (20 saat)",
+  "Gerilim": "12 V",
+  "Enerji": "2.520 Wh",
+  "Akü tipi": "Nano karbon jel",
+  "10 saatlik kapasite": "200 Ah",
+  "5 saatlik kapasite": "187 Ah",
+  "1 saatlik kapasite": "125 Ah",
+  "Döngüsel şarj gerilimi": "14,4-15,0 V (25 °C)",
+  "Başlangıç şarj akımı": "50 A altında",
+  "Ölçüler": "522 x 240 x 222 mm",
+  "Ağırlık": "61 kg (±1 kg)",
+  "Kutup tipi": "F"
+ },
+ "LX65": {
+  "Kapasite": "65 Ah (10 saat)",
+  "Gerilim": "12 V",
+  "Enerji": "780 Wh",
+  "Akü tipi": "Nano karbon jel",
+  "3 saatlik kapasite": "52,5 Ah",
+  "1 saatlik kapasite": "42,6 Ah",
+  "Ölçüler": "348 x 167 x 178 mm",
+  "Ağırlık": "20 kg (±1 kg)",
+  "Kutup tipi": "M8"
+ },
+ "LXR24": {
+  "Kapasite": "24 Ah (2 saat)",
+  "Gerilim": "12 V",
+  "Enerji": "288 Wh (2 saat)",
+  "Akü tipi": "Nano karbon jel, derin döngü",
+  "10 saatlik kapasite": "30,7 Ah",
+  "1 saatlik kapasite": "20,9 Ah",
+  "Ölçüler": "181 x 77 x 170 mm",
+  "Ağırlık": "7 kg (±0,5 kg)",
+  "Kutup tipi": "M5"
+ },
+ "LXR14": {
+  "Kapasite": "14 Ah (3 saat)",
+  "Gerilim": "12 V",
+  "Enerji": "168 Wh (3 saat)",
+  "Akü tipi": "Nano karbon jel, derin döngü",
+  "10 saatlik kapasite": "15,4 Ah",
+  "1 saatlik kapasite": "10,5 Ah",
+  "Ölçüler": "151 x 99 x 105 mm",
+  "Ağırlık": "4,25 kg (±0,3 kg)",
+  "Kutup tipi": "M5"
+ },
+ "LXR12100L": {
+  "Kapasite": "100 Ah",
+  "Gerilim": "12,8 V",
+  "Enerji": "1.280 Wh",
+  "Akü tipi": "Lityum",
+  "Standart deşarj": "100 A, 60 dakika",
+  "Döngü ömrü": "3.500 (1C/1C)",
+  "Ölçüler": "260 x 170 x 215 mm",
+  "Ağırlık": "11 kg",
+  "Sertifikalar": "CE, UN38.3, UL1642, IEC 62133"
+ },
+ "LXR512100L": {
+  "Kapasite": "100 Ah",
+  "Gerilim": "51,2 V",
+  "Enerji": "5.120 Wh",
+  "Akü tipi": "Lityum, raf tipi",
+  "Standart deşarj": "100 A, 60 dakika",
+  "Döngü ömrü": "6.000 (%80 deşarj)",
+  "Ölçüler": "442 x 420 x 130 mm",
+  "Ağırlık": "42 kg",
+  "Haberleşme": "RS485, CAN, RS232",
+  "Gövde rengi": "Siyah",
+  "Sertifikalar": "CE, UN38.3, UL1973, IEC 62619"
+ },
+ "LXR12200L": {
+  "Kapasite": "200 Ah",
+  "Gerilim": "12,8 V",
+  "Enerji": "2.560 Wh",
+  "Akü tipi": "Lityum",
+  "Standart deşarj": "200 A, 60 dakika",
+  "Döngü ömrü": "3.500 (1C/1C)",
+  "Ölçüler": "522 x 238 x 223 mm",
+  "Ağırlık": "18,5 kg",
+  "Sertifikalar": "CE, UN38.3, UL1642, IEC 62133"
+ },
+ "IMS200024L": {
+  "Güç": "2.000 W",
+  "Demeraj gücü": "4.000 W",
+  "Akü gerilimi": "24 V",
+  "Dalga biçimi": "Modifiye sinüs",
+  "Verim": "%90",
+  "Koruma": "Düşük voltaj, aşırı yük, ısı, kısa devre",
+  "USB çıkışı": "5 V, 2,1 A",
+  "Ağırlık": "3,7 kg"
+ },
+ "SUN-80K-G02-HV": {
+  "Güç": "80 kW",
+  "Faz": "Trifaze",
+  "Akü gerilimi": "160-1.000 V (lityum iyon)",
+  "MPPT sayısı": "6 (her birine 2 dizi)",
+  "En yüksek PV gerilimi": "1.000 V",
+  "En yüksek PV gücü": "128 kW",
+  "MPPT aralığı": "150-850 V",
+  "PV giriş akımı": "6 x 36 A",
+  "Ölçüler": "606 x 927 x 314 mm",
+  "Ağırlık": "105 kg"
+ },
+ "SUN-60K-G02-HV": {
+  "Güç": "60 kW",
+  "Faz": "Trifaze",
+  "Akü gerilimi": "160-1.000 V (lityum iyon)",
+  "MPPT sayısı": "6 (her birine 2 dizi)",
+  "En yüksek PV gerilimi": "1.000 V",
+  "En yüksek PV gücü": "96 kW",
+  "MPPT aralığı": "150-850 V",
+  "PV giriş akımı": "6 x 36 A",
+  "Kutu içeriği": "Limiter ve Wi-Fi aparatı",
+  "Ölçüler": "606 x 927 x 314 mm",
+  "Ağırlık": "105 kg"
+ },
+ "SUN-40K-G01-HV": {
+  "Güç": "40 kW",
+  "Faz": "Trifaze",
+  "Akü gerilimi": "160-800 V (lityum iyon)",
+  "MPPT sayısı": "4 (her birine 2 dizi)",
+  "En yüksek PV gerilimi": "1.000 V",
+  "En yüksek PV gücü": "64 kW",
+  "MPPT aralığı": "150-850 V",
+  "PV giriş akımı": "4 x 36 A",
+  "Kutu içeriği": "Limiter ve Wi-Fi aparatı",
+  "Ölçüler": "527 x 894 x 294 mm",
+  "Ağırlık": "80 kg"
+ },
+ "SUN-8K-G05P1-LV": {
+  "Güç": "8 kW",
+  "Faz": "Monofaze",
+  "Akü gerilimi": "48 V (lityum ya da kurşun asit)",
+  "MPPT sayısı": "2 (her birine 2 dizi)",
+  "En yüksek PV gerilimi": "500 V",
+  "En yüksek PV gücü": "12,8 kW",
+  "MPPT aralığı": "150-425 V",
+  "PV giriş akımı": "32+32 A",
+  "Kutu içeriği": "Limiter ve Wi-Fi aparatı",
+  "Ölçüler": "330 x 580 x 232 mm",
+  "Ağırlık": "24,9 kg"
+ },
+ "SUN-50K-G01-HV": {
+  "Güç": "50 kW",
+  "Faz": "Trifaze",
+  "Akü gerilimi": "160-800 V (lityum iyon)",
+  "En yüksek PV gerilimi": "1.000 V",
+  "MPPT aralığı": "150-850 V",
+  "Başlangıç gerilimi": "180 V",
+  "Kutu içeriği": "Limiter ve Wi-Fi aparatı",
+  "Ölçüler": "527 x 894 x 294 mm",
+  "Ağırlık": "80 kg"
+ },
+ "SUN-30K-G01-HV": {
+  "Güç": "30 kW",
+  "Faz": "Trifaze",
+  "Akü gerilimi": "160-800 V (lityum iyon)",
+  "MPPT sayısı": "3 (her birine 2 dizi)",
+  "En yüksek PV gerilimi": "1.000 V",
+  "En yüksek PV gücü": "48 kW",
+  "MPPT aralığı": "150-850 V",
+  "PV giriş akımı": "3 x 36 A",
+  "Kutu içeriği": "Limiter ve Wi-Fi aparatı",
+  "Ölçüler": "527 x 894 x 294 mm",
+  "Ağırlık": "80 kg"
+ },
+ "SUN-20K-G01-HV": {
+  "Güç": "20 kW",
+  "Faz": "Trifaze",
+  "Akü gerilimi": "160-700 V",
+  "MPPT sayısı": "2 (2+1 dizi)",
+  "En yüksek PV gerilimi": "1.000 V",
+  "En yüksek PV gücü": "32 kW",
+  "MPPT aralığı": "160-750 V",
+  "PV giriş akımı": "26+20 A",
+  "Kutu içeriği": "Limiter ve Wi-Fi aparatı",
+  "Ölçüler": "408 x 638 x 237 mm",
+  "Ağırlık": "30,5 kg"
+ },
+ "SUN-15K-G05-LV": {
+  "Güç": "15 kW",
+  "Faz": "Trifaze",
+  "Akü gerilimi": "48 V (lityum ya da kurşun asit)",
+  "MPPT sayısı": "2 (her birine 2 dizi)",
+  "En yüksek PV gerilimi": "800 V",
+  "En yüksek PV gücü": "22,4 kW",
+  "MPPT aralığı": "160-750 V",
+  "PV giriş akımı": "36+36 A",
+  "Kutu içeriği": "Limiter ve Wi-Fi aparatı",
+  "Ölçüler": "456 x 750 x 269 mm",
+  "Ağırlık": "50,6 kg"
+ },
+ "SUN-20K-G05-LV": {
+  "Güç": "20 kW",
+  "Faz": "Trifaze",
+  "Akü gerilimi": "48 V (lityum ya da kurşun asit)",
+  "MPPT sayısı": "2 (her birine 2 dizi)",
+  "En yüksek PV gerilimi": "800 V",
+  "En yüksek PV gücü": "32 kW",
+  "MPPT aralığı": "160-750 V",
+  "PV giriş akımı": "36+36 A",
+  "Kutu içeriği": "Limiter ve Wi-Fi aparatı",
+  "Ölçüler": "456 x 750 x 269 mm",
+  "Ağırlık": "50,6 kg"
+ },
+ "SUN-12K-G04-LV": {
+  "Güç": "12 kW",
+  "Faz": "Trifaze",
+  "Akü gerilimi": "48 V (lityum ya da kurşun asit)",
+  "MPPT sayısı": "2 (2+1 dizi)",
+  "En yüksek PV gerilimi": "800 V",
+  "En yüksek PV gücü": "15,6 kW",
+  "Başlangıç gerilimi": "160 V",
+  "PV giriş akımı": "26+13 A",
+  "Kutu içeriği": "Limiter ve Wi-Fi aparatı",
+  "Ölçüler": "422 x 702 x 281 mm",
+  "Ağırlık": "33,6 kg"
+ },
+ "SUN-5K-G03-LV": {
+  "Güç": "5 kW",
+  "Faz": "Monofaze",
+  "Akü gerilimi": "48 V (lityum ya da kurşun asit)",
+  "MPPT sayısı": "2 (her birine 1 dizi)",
+  "En yüksek PV gerilimi": "500 V",
+  "En yüksek PV gücü": "6,5 kW",
+  "MPPT aralığı": "150-425 V",
+  "PV giriş akımı": "13+13 A",
+  "Kutu içeriği": "Limiter ve Wi-Fi aparatı",
+  "Ölçüler": "330 x 580 x 232 mm",
+  "Ağırlık": "20,5 kg"
+ },
+ "MAX-E-11K": {
+  "Güç": "11 kW",
+  "Demeraj gücü": "22.000 VA",
+  "Akü gerilimi": "48 V",
+  "MPPT sayısı": "2",
+  "En yüksek PV gerilimi": "500 V",
+  "Güneşten şarj akımı": "2 x 80 A (160 A)",
+  "Şebekeden şarj akımı": "80 A + 80 A",
+  "Şebeke giriş aralığı": "154-264 V AC",
+  "En yüksek verim": "%98",
+  "Ölçüler": "570,8 x 500 x 148,2 mm",
+  "Ağırlık": "19,5 kg"
+ },
+ "HMS-4.2K-MPPT": {
+  "Güç": "4,2 kW",
+  "Demeraj gücü": "8.000 VA",
+  "Akü gerilimi": "24 V",
+  "Dalga biçimi": "Tam sinüs",
+  "En yüksek PV gerilimi": "500 V",
+  "Güneşten şarj akımı": "120 A",
+  "Şebekeden şarj akımı": "100 A",
+  "Şebeke giriş aralığı": "90-280 V AC",
+  "En yüksek verim": "%97",
+  "Ölçüler": "495 x 312 x 125 mm",
+  "Ağırlık": "10,5 kg"
+ },
+ "HMS-6.2K-MPPT": {
+  "Güç": "6,2 kW",
+  "Demeraj gücü": "12.000 VA",
+  "Akü gerilimi": "48 V",
+  "Dalga biçimi": "Tam sinüs",
+  "En yüksek PV gerilimi": "500 V",
+  "Güneşten şarj akımı": "100 A",
+  "Şebekeden şarj akımı": "60 A",
+  "Şebeke giriş aralığı": "90-280 V AC",
+  "En yüksek verim": "%97",
+  "Ölçüler": "495 x 312 x 125 mm",
+  "Ağırlık": "10,5 kg"
+ },
+ "HMS-3K-MPPT": {
+  "Güç": "3 kW",
+  "Demeraj gücü": "6.000 VA",
+  "Akü gerilimi": "24 V",
+  "En yüksek PV gerilimi": "500 V",
+  "Güneşten şarj akımı": "100 A",
+  "Şebekeden şarj akımı": "60 A",
+  "Şebeke giriş aralığı": "90-280 V AC",
+  "En yüksek verim": "%97",
+  "Koruma": "Aşırı yük",
+  "Ölçüler": "399 x 285 x 118 mm",
+  "Ağırlık": "6,5 kg"
+ },
+ "SUN-3K-G": {
+  "Güç": "3 kW",
+  "Faz": "Monofaze",
+  "MPPT sayısı": "1 (1 dizi)",
+  "En yüksek PV gerilimi": "550 V",
+  "En yüksek PV gücü": "3,9 kW",
+  "MPPT aralığı": "70-500 V",
+  "Başlangıç gerilimi": "80 V",
+  "Kısa devre akımı (Isc)": "19,5 A",
+  "Kutu içeriği": "Limiter ve Wi-Fi",
+  "Ölçüler": "330 x 310 x 115 mm",
+  "Ağırlık": "6 kg"
+ },
+ "SUN-5K-G": {
+  "Güç": "5 kW",
+  "Faz": "Monofaze",
+  "MPPT sayısı": "2 (her birine 1 dizi)",
+  "En yüksek PV gerilimi": "550 V",
+  "En yüksek PV gücü": "6,6 kW",
+  "Başlangıç gerilimi": "80 V",
+  "PV giriş akımı": "19,5+19,5 A",
+  "Kutu içeriği": "Limiter ve Wi-Fi",
+  "Ölçüler": "330 x 310 x 172 mm",
+  "Ağırlık": "11 kg"
+ },
+ "SUN-10K-G": {
+  "Güç": "10 kW",
+  "Faz": "Trifaze",
+  "MPPT sayısı": "2 (her birine 1 dizi)",
+  "En yüksek PV gerilimi": "1.000 V",
+  "En yüksek PV gücü": "13 kW",
+  "MPPT aralığı": "120-850 V",
+  "Başlangıç gerilimi": "140 V",
+  "PV giriş akımı": "12,5+12,5 A",
+  "Kutu içeriği": "Enerji ölçer ve Wi-Fi",
+  "Ölçüler": "330 x 430 x 177 mm"
+ },
+ "SUN-20K-G": {
+  "Güç": "20 kW",
+  "Faz": "Trifaze",
+  "MPPT sayısı": "2 (her birine 2 dizi)",
+  "En yüksek PV gerilimi": "1.000 V",
+  "En yüksek PV gücü": "26 kW",
+  "MPPT aralığı": "200-800 V",
+  "Başlangıç gerilimi": "250 V",
+  "PV giriş akımı": "25+25 A",
+  "Kutu içeriği": "Enerji ölçer ve Wi-Fi",
+  "Ölçüler": "400 x 520 x 240,5 mm",
+  "Ağırlık": "28 kg"
+ },
+ "SUN-25K-G": {
+  "Güç": "25 kW",
+  "Faz": "Trifaze",
+  "MPPT sayısı": "2 (her birine 3 dizi)",
+  "En yüksek PV gerilimi": "1.000 V",
+  "En yüksek PV gücü": "32,5 kW",
+  "MPPT aralığı": "200-800 V",
+  "Başlangıç gerilimi": "250 V",
+  "PV giriş akımı": "30+30 A",
+  "Kutu içeriği": "Enerji ölçer ve Wi-Fi",
+  "Ölçüler": "400 x 520 x 240,5 mm",
+  "Ağırlık": "28 kg"
+ },
+ "SUN-100K-G": {
+  "Güç": "100 kW",
+  "Faz": "Trifaze",
+  "MPPT sayısı": "6 (her birine 4 dizi)",
+  "En yüksek PV gerilimi": "1.000 V",
+  "En yüksek PV gücü": "150 kW",
+  "MPPT aralığı": "200-850 V",
+  "Başlangıç gerilimi": "250 V",
+  "PV giriş akımı": "6 x 40 A",
+  "Kutu içeriği": "Enerji ölçer ve Wi-Fi",
+  "Ölçüler": "838 x 577 x 323 mm",
+  "Ağırlık": "73,7 kg"
+ },
+ "SUN-5K-G-P3": {
+  "Güç": "5 kW",
+  "Faz": "Trifaze",
+  "MPPT sayısı": "2 (1+1 dizi)",
+  "En yüksek PV gerilimi": "1.000 V",
+  "En yüksek PV gücü": "6,5 kW",
+  "MPPT aralığı": "120-850 V",
+  "Başlangıç gerilimi": "140 V",
+  "PV giriş akımı": "13+13 A",
+  "Kutu içeriği": "Enerji ölçer ve Wi-Fi",
+  "Ölçüler": "283 x 525 x 178 mm",
+  "Ağırlık": "11,5 kg"
+ },
+ "SUN-15K-G": {
+  "Güç": "15 kW",
+  "Faz": "Trifaze",
+  "MPPT sayısı": "2 (1+2 dizi)",
+  "En yüksek PV gerilimi": "1.000 V",
+  "En yüksek PV gücü": "22,5 kW",
+  "MPPT aralığı": "120-850 V",
+  "Başlangıç gerilimi": "140 V",
+  "PV giriş akımı": "13+26 A",
+  "Kutu içeriği": "Enerji ölçer ve Wi-Fi",
+  "Ölçüler": "283 x 525 x 178 mm",
+  "Ağırlık": "11,5 kg"
+ },
+ "SUN-10K-G02": {
+  "Güç": "10 kW",
+  "Faz": "Monofaze",
+  "MPPT sayısı": "2 (her birine 2 dizi)",
+  "En yüksek PV gerilimi": "550 V",
+  "En yüksek PV gücü": "15 kW",
+  "MPPT aralığı": "70-500 V",
+  "Başlangıç gerilimi": "80 V",
+  "PV giriş akımı": "26+26 A",
+  "Kutu içeriği": "Limiter ve Wi-Fi",
+  "Ölçüler": "330 x 410 x 213,5 mm",
+  "Ağırlık": "14,8 kg"
+ },
+ "EASTRN": {
+  "Ürün tipi": "Trifaze enerji sayacı",
+  "Ölçüm yöntemi": "Akım trafolu",
+  "Sayaç modeli": "SDM630MCT",
+  "Uyumlu cihaz": "Deye on-grid ve hibrit invertörler"
+ },
+ "LGGR": {
+  "Ürün tipi": "Veri kaydedici",
+  "Bağlantı": "Wi-Fi",
+  "Uyumlu cihaz": "MPPT akıllı off-grid invertörler",
+  "İzleme": "Mobil uygulama ve web"
+ },
+ "DYLGGR": {
+  "Ürün tipi": "Veri kaydedici",
+  "Bağlantı": "Wi-Fi",
+  "Uyumlu cihaz": "Deye invertörler",
+  "İzleme": "Mobil uygulama ve web"
+ },
+ "500WSA": {
+  "Model adı": "500 W",
+  "LED": "400 adet 2835 LED",
+  "Batarya": "LiFePO4",
+  "Güneş paneli": "Polikristal",
+  "Çıkış gerilimi": "4,5 V",
+  "Renk sıcaklığı": "3.000-6.500 K",
+  "Çalışma sıcaklığı": "-40 °C ile 60 °C arası",
+  "Koruma sınıfı": "IP65",
+  "Ölçüler": "628 x 238 x 40 mm",
+  "Ağırlık": "2 kg"
+ },
+ "2400WSA": {
+  "Model adı": "2400 W",
+  "LED": "400 adet 2835 LED",
+  "Batarya gerilimi": "3,2 V",
+  "Güneş paneli": "Polikristal, 30 W",
+  "Renk sıcaklığı": "6.000 K",
+  "Çalışma sıcaklığı": "-20 °C ile 50 °C arası",
+  "Koruma sınıfı": "IP65",
+  "Ölçüler": "835 x 335 mm"
+ },
+ "1200WSA": {
+  "Model adı": "1200 W",
+  "LED": "400 adet 2835 LED",
+  "Batarya gerilimi": "3,2 V",
+  "Güneş paneli": "Polikristal, 25 W",
+  "Çıkış gerilimi": "6 V",
+  "Renk sıcaklığı": "6.000 K",
+  "Çalışma sıcaklığı": "-20 °C ile 50 °C arası",
+  "Koruma sınıfı": "IP65",
+  "Ölçüler": "590 x 335 mm"
+ },
+ "300WSA": {
+  "Model adı": "300 W",
+  "LED": "200 adet 2835 LED",
+  "Batarya": "3,2 V, 5.000 mAh",
+  "Batarya enerjisi": "16 Wh",
+  "Güneş paneli": "Polikristal, 7 W",
+  "Renk sıcaklığı": "6.500 K",
+  "Çalışma sıcaklığı": "-20 °C ile 50 °C arası",
+  "Koruma sınıfı": "IP65",
+  "Ölçüler": "413 x 219 mm",
+  "Ağırlık": "1,65 kg"
+ },
+ "400WSP": {
+  "Model adı": "400 W",
+  "LED": "220 adet 5730 LED",
+  "Batarya": "LiFePO4, 3,2 V, 12 Ah",
+  "Batarya enerjisi": "38,4 Wh",
+  "Güneş paneli": "Polikristal, 15 W, 6 V",
+  "Renk sıcaklığı": "3.000-6.500 K",
+  "Çalışma sıcaklığı": "-40 °C ile 60 °C arası",
+  "Ölçüler": "180 x 240 x 83 mm",
+  "Ağırlık": "2,8 kg"
+ },
+ "200WSP": {
+  "Model adı": "200 W",
+  "LED": "220 adet 5730 LED",
+  "Batarya": "LiFePO4, 3,2 V, 5 Ah",
+  "Batarya enerjisi": "16 Wh",
+  "Güneş paneli": "Polikristal, 15 W, 6 V",
+  "Renk sıcaklığı": "3.000-6.500 K",
+  "Çalışma sıcaklığı": "-40 °C ile 60 °C arası",
+  "Ölçüler": "180 x 240 x 83 mm",
+  "Ağırlık": "2,8 kg"
+ },
+ "700WSA": {
+  "Model adı": "700 W",
+  "LED": "280 adet SMD 2835",
+  "Batarya": "3,2 V, 20.000 mAh",
+  "Batarya enerjisi": "64 Wh",
+  "Güneş paneli": "Polikristal, 18 W",
+  "Renk sıcaklığı": "6.500 K",
+  "Çalışma sıcaklığı": "-20 °C ile 50 °C arası"
+ },
+ "UL-10": {
+  "Şarj akımı": "10 A",
+  "Tip": "PWM",
+  "Sistem gerilimi": "12 / 24 V",
+  "En yüksek PV gerilimi": "50 V altı",
+  "Şarj gerilimi": "13,7 / 27,4 V",
+  "Düşük gerilim koruması": "10,7 V",
+  "Ölçüler": "75 x 130 x 37 mm",
+  "Ağırlık": "145 g"
+ },
+ "80AHV": {
+  "Şarj akımı": "80 A",
+  "Tip": "MPPT",
+  "Sistem gerilimi": "12 / 24 / 36 / 48 V otomatik",
+  "En yüksek PV gerilimi": "230 V",
+  "MPPT aralığı": "60-230 V (48 V aküde)",
+  "En yüksek PV gücü": "5.000 W (48 V aküde)",
+  "Verim": "%99",
+  "Ölçüler": "164 x 307 x 95 mm",
+  "Ağırlık": "3 kg",
+  "Çalışma sıcaklığı": "-25 / +55 °C"
+ },
+ "MPPT180D": {
+  "Şarj akımı": "80 A",
+  "Tip": "MPPT",
+  "Sistem gerilimi": "12 / 24 / 36 / 48 V otomatik",
+  "En yüksek PV gerilimi": "145 V",
+  "MPPT aralığı": "60-130 V",
+  "En yüksek PV gücü": "5.000 W",
+  "Verim": "%99",
+  "Ölçüler": "152 x 100 x 294 mm",
+  "Ağırlık": "3 kg",
+  "Çalışma sıcaklığı": "-25 / +55 °C"
+ },
+ "MPPT130D": {
+  "Şarj akımı": "30 A",
+  "Tip": "MPPT",
+  "Sistem gerilimi": "12 / 24 V",
+  "En yüksek PV gerilimi": "100 V",
+  "Şarj gerilimi": "13,7 / 27,4 V",
+  "Düşük gerilim koruması": "10,7 / 21,4 V",
+  "Ölçüler": "219 x 146 x 70 mm"
+ },
+ "UL-60": {
+  "Şarj akımı": "60 A",
+  "Tip": "PWM",
+  "Sistem gerilimi": "12 / 24 / 48 V",
+  "En yüksek PV gerilimi": "100 V altı",
+  "Düşük gerilim koruması": "10,7 / 21,4 V",
+  "Ölçüler": "90 x 188 x 48 mm",
+  "Ağırlık": "360 g"
+ },
+ "UL-40": {
+  "Şarj akımı": "40 A",
+  "Tip": "PWM",
+  "Sistem gerilimi": "12 / 24 V",
+  "En yüksek PV gerilimi": "50 V altı",
+  "Şarj gerilimi": "13,7 / 27,4 V",
+  "Düşük gerilim koruması": "10,7 / 21,4 V",
+  "Ölçüler": "90 x 188 x 48 mm",
+  "Ağırlık": "360 g"
+ },
+ "UL-30": {
+  "Şarj akımı": "30 A",
+  "Tip": "PWM",
+  "Sistem gerilimi": "12 / 24 V",
+  "En yüksek PV gerilimi": "50 V altı",
+  "Şarj gerilimi": "13,7 / 27,4 V",
+  "Düşük gerilim koruması": "10,7 / 21,4 V",
+  "Ölçüler": "90 x 188 x 48 mm",
+  "Ağırlık": "360 g"
+ },
+ "LeXRon-HC-750M": {
+  "Güç": "750 W",
+  "Hücre tipi": "TOPCon, çift yüzlü, half-cut, 132 hücre",
+  "Hücre iletkeni": "16BB",
+  "Belgeler": "CE, IEC"
+ },
+ "SLRPNL0560MNHC": {
+  "Güç": "560 W",
+  "Hücre tipi": "Monokristal, half-cut",
+  "Açık devre gerilimi (Voc)": "52,15 V",
+  "Çalışma gerilimi (Vmp)": "43,84 V",
+  "Kısa devre akımı (Isc)": "13,92 A",
+  "Çalışma akımı (Imp)": "12,77 A",
+  "Ölçüler": "2.279 x 1.134 x 35 mm"
+ },
+ "SLRPNL0700TPCHC": {
+  "Güç": "700 W",
+  "Hücre tipi": "TOPCon, çift yüzlü",
+  "Açık devre gerilimi (Voc)": "53,10 V",
+  "Çalışma gerilimi (Vmp)": "44,27 V",
+  "Kısa devre akımı (Isc)": "16,52 A",
+  "Çalışma akımı (Imp)": "15,82 A",
+  "Ölçüler": "2.278 x 1.134 x 30 mm"
+ },
+ "SLRPNL0750TPCHC": {
+  "Güç": "750 W",
+  "Hücre tipi": "TOPCon, çift yüzlü"
+ },
+ "SLRPNL0090": {
+  "Güç": "90 W",
+  "Hücre tipi": "TOPCon",
+  "Kısa devre akımı (Isc)": "4,46 A",
+  "Çalışma akımı (Imp)": "4,33 A",
+  "Ölçüler": "666 x 678 x 20 mm"
+ },
+ "SLRPNL0055": {
+  "Güç": "55 W",
+  "Hücre tipi": "TOPCon",
+  "Kısa devre akımı (Isc)": "2,78 A",
+  "Çalışma akımı (Imp)": "2,65 A",
+  "Ölçüler": "425 x 675 x 20 mm"
+ },
+ "SLRPNL0025": {
+  "Güç": "25 W",
+  "Hücre tipi": "TOPCon",
+  "Kısa devre akımı (Isc)": "1,35 A",
+  "Çalışma akımı (Imp)": "1,2 A",
+  "Ölçüler": "420 x 355 x 20 mm"
+ },
+ "SLRPNL0012": {
+  "Güç": "12 W",
+  "Hücre tipi": "TOPCon",
+  "Kısa devre akımı (Isc)": "0,67 A",
+  "Çalışma akımı (Imp)": "0,58 A",
+  "Ölçüler": "255 x 355 x 20 mm"
+ },
+ "SLRPNL0240": {
+  "Güç": "240 W",
+  "Hücre tipi": "TOPCon",
+  "Açık devre gerilimi (Voc)": "25,38 V",
+  "Çalışma gerilimi (Vmp)": "21,58 V",
+  "Kısa devre akımı (Isc)": "11,87 A",
+  "Çalışma akımı (Imp)": "11,12 A",
+  "Ölçüler": "1.575 x 705 x 30 mm"
+ },
+ "SLRPNL0210": {
+  "Güç": "210 W",
+  "Hücre tipi": "TOPCon",
+  "Açık devre gerilimi (Voc)": "22,56 V",
+  "Çalışma gerilimi (Vmp)": "18,87 V",
+  "Kısa devre akımı (Isc)": "11,87 A",
+  "Çalışma akımı (Imp)": "11,12 A",
+  "Ölçüler": "1.405 x 705 x 30 mm"
+ },
+ "SLRPNL0160": {
+  "Güç": "160 W",
+  "Hücre tipi": "TOPCon",
+  "Açık devre gerilimi (Voc)": "19,00 V",
+  "Çalışma gerilimi (Vmp)": "16,5 V",
+  "Kısa devre akımı (Isc)": "10,63 A",
+  "Çalışma akımı (Imp)": "9,7 A",
+  "Ölçüler": "1.065 x 705 x 30 mm"
+ },
+ "SLRPNL0120": {
+  "Güç": "120 W",
+  "Hücre tipi": "TOPCon",
+  "Açık devre gerilimi (Voc)": "29,18 V",
+  "Çalışma gerilimi (Vmp)": "21,62 V",
+  "Kısa devre akımı (Isc)": "5,87 A",
+  "Çalışma akımı (Imp)": "5,60 A",
+  "Ölçüler": "825 x 705 x 30 mm"
+ },
+ "SLRPNL0460MNHC": {
+  "Güç": "460 W",
+  "Hücre tipi": "Monokristal, half-cut",
+  "Açık devre gerilimi (Voc)": "51,9 V",
+  "Çalışma gerilimi (Vmp)": "43,50 V",
+  "Kısa devre akımı (Isc)": "10,84 A",
+  "Çalışma akımı (Imp)": "10,58 A",
+  "Ölçüler": "2.095 x 1.039 x 30 mm"
+ },
+ "SLRPNL0425MN": {
+  "Güç": "425 W",
+  "Hücre tipi": "Monokristal",
+  "Açık devre gerilimi (Voc)": "49,8 V",
+  "Çalışma gerilimi (Vmp)": "42,47 V",
+  "Kısa devre akımı (Isc)": "10,43 A",
+  "Çalışma akımı (Imp)": "10,01 A",
+  "Ölçüler": "1.987 x 1.001 x 30 mm"
+ },
+ "SLRPNL0360MN": {
+  "Güç": "360 W",
+  "Hücre tipi": "Monokristal",
+  "Açık devre gerilimi (Voc)": "42,56 V",
+  "Çalışma gerilimi (Vmp)": "34,98 V",
+  "Kısa devre akımı (Isc)": "11,37 A",
+  "Çalışma akımı (Imp)": "10,30 A",
+  "Ölçüler": "1.660 x 1.001 x 30 mm"
+ },
+ "SLRPNL0300PLY": {
+  "Güç": "300 W",
+  "Hücre tipi": "Polikristal",
+  "Açık devre gerilimi (Voc)": "37,82 V",
+  "Çalışma gerilimi (Vmp)": "31,23 V",
+  "Kısa devre akımı (Isc)": "9,92 A",
+  "Çalışma akımı (Imp)": "9,60 A",
+  "Ölçüler": "1.660 x 1.001 x 30 mm"
+ },
+ "CHSSGNVR50000HVHBR3F": {
+  "Güç": "50 kW (en çok 55 kW)",
+  "Faz": "Trifaze",
+  "Akü gerilimi": "160-800 V",
+  "MPPT sayısı": "5 (her birine 2 dizi)",
+  "Dizi başına PV akımı": "18 A'e kadar",
+  "Akü şarj/deşarj akımı": "120 A'e kadar",
+  "Paralel çalışma": "20 cihaza kadar",
+  "Jeneratör girişi": "Ayrı AC giriş",
+  "Yedek çıkış": "EPS"
+ },
+ "PNTNVR400024MPPT": {
+  "Güç": "4 kW",
+  "Akü gerilimi": "24 V",
+  "Çıkış gerilimi": "230 V AC",
+  "En yüksek PV gerilimi": "450 V",
+  "Güneşten şarj akımı": "120 A",
+  "Şebekeden şarj akımı": "100 A",
+  "Ölçüler": "436 x 330 x 138 mm",
+  "Ağırlık": "7,5 kg"
+ },
+ "PNTNVR300024MPPT": {
+  "Güç": "3 kW",
+  "Akü gerilimi": "24 V",
+  "Çıkış gerilimi": "230 V AC",
+  "En yüksek PV gerilimi": "450 V",
+  "Güneşten şarj akımı": "100 A",
+  "Şebekeden şarj akımı": "60 A",
+  "Ölçüler": "404 x 304 x 114 mm",
+  "Ağırlık": "6 kg"
+ },
+ "PNTNVR160012MPPT": {
+  "Güç": "1,6 kW",
+  "Akü gerilimi": "12 V",
+  "Çıkış gerilimi": "230 V AC",
+  "En yüksek PV gerilimi": "450 V",
+  "Güneşten şarj akımı": "100 A",
+  "Şebekeden şarj akımı": "60 A",
+  "Ölçüler": "404 x 304 x 114 mm",
+  "Ağırlık": "5,5 kg"
+ },
+ "SLRBAT12200JL": {
+  "Kapasite": "200 Ah",
+  "Gerilim": "12 V",
+  "Enerji": "2.400 Wh",
+  "Akü tipi": "Nano karbon jel, derin döngü",
+  "En yüksek şarj akımı": "50 A (25 °C)",
+  "Ölçüler": "522 x 240 x 218 mm",
+  "Ağırlık": "59 kg (±3 kg)"
+ },
+ "LXR51.2100L": {
+  "Kapasite": "100 Ah",
+  "Gerilim": "51,2 V",
+  "Enerji": "5.120 Wh",
+  "Akü tipi": "Lityum, raf tipi",
+  "Standart deşarj": "100 A, 60 dakika",
+  "Döngü ömrü": "6.000 (%80 deşarj)",
+  "Ölçüler": "442 x 420 x 130 mm",
+  "Ağırlık": "42 kg",
+  "Gövde rengi": "Beyaz",
+  "Sertifikalar": "CE, UN38.3, UL1973, IEC 62619"
+ },
+ "EVE30kWh": {
+  "Kapasite": "100 Ah",
+  "Gerilim": "307,2 V",
+  "Enerji": "30,72 kWh",
+  "Akü tipi": "Lityum, yüksek gerilimli (HV)",
+  "Çalışma gerilimi aralığı": "259,2-357,15 V",
+  "En yüksek deşarj akımı": "100 A (1C)",
+  "Döngü ömrü": "5.000 üzeri",
+  "Uyumlu invertör": "Deye, Goodwe, Growatt, Atess",
+  "Sertifikalar": "CE, UN38.3, UL1973, UL9540A"
+ },
+ "PNTBAT12150JL": {
+  "Kapasite": "150 Ah",
+  "Gerilim": "12 V",
+  "Enerji": "1.800 Wh",
+  "Akü tipi": "Nano karbon jel, derin döngü",
+  "En yüksek şarj akımı": "37,5 A (25 °C)",
+  "Ölçüler": "483 x 170 x 238,5 mm",
+  "Ağırlık": "44,9 kg (±3 kg)"
+ },
+ "SLRBAT12100JL": {
+  "Kapasite": "100 Ah",
+  "Gerilim": "12 V",
+  "Enerji": "1.200 Wh",
+  "Akü tipi": "Nano karbon jel, derin döngü",
+  "En yüksek şarj akımı": "25 A (25 °C)",
+  "Ölçüler": "330 x 173 x 218 mm",
+  "Ağırlık": "30,8 kg (±2 kg)"
+ },
+ "SLRBAT512314LTY": {
+  "Kapasite": "314 Ah",
+  "Gerilim": "51,2 V",
+  "Enerji": "16.076,8 Wh",
+  "Akü tipi": "LiFePO4 lityum",
+  "Bağlantı": "Bluetooth"
+ },
+ "PNTBAT512100LTY": {
+  "Kapasite": "100 Ah",
+  "Gerilim": "51,2 V",
+  "Enerji": "5.120 Wh",
+  "Akü tipi": "Lityum, raf tipi"
+ },
+ "SLRBAT256200LTY": {
+  "Kapasite": "200 Ah",
+  "Gerilim": "25,6 V",
+  "Enerji": "5.120 Wh",
+  "Akü tipi": "LiFePO4 lityum",
+  "Ölçüler": "52 x 38 x 19 cm",
+  "Ağırlık": "34 kg"
+ },
+ "SLRBAT256150LTY": {
+  "Kapasite": "150 Ah",
+  "Gerilim": "25,6 V",
+  "Enerji": "3.840 Wh",
+  "Akü tipi": "LiFePO4 lityum"
+ },
+ "SLRBAT256100LTY": {
+  "Kapasite": "100 Ah",
+  "Gerilim": "25,6 V",
+  "Enerji": "2.560 Wh",
+  "Akü tipi": "LiFePO4 lityum"
+ },
+ "SLRBAT128200LTY": {
+  "Kapasite": "200 Ah",
+  "Gerilim": "12,8 V",
+  "Enerji": "2.560 Wh",
+  "Akü tipi": "LiFePO4 lityum"
+ },
+ "PNTBAT128150LTY": {
+  "Kapasite": "150 Ah",
+  "Gerilim": "12,8 V",
+  "Enerji": "1.920 Wh",
+  "Akü tipi": "LiFePO4 lityum"
+ },
+ "PNTBAT128100LTY": {
+  "Kapasite": "100 Ah",
+  "Gerilim": "12,8 V",
+  "Enerji": "1.280 Wh",
+  "Akü tipi": "LiFePO4 lityum"
+ },
+ "EVE51kWh": {
+  "Kapasite": "100 Ah",
+  "Gerilim": "512 V",
+  "Enerji": "51,20 kWh",
+  "Akü tipi": "Lityum, yüksek gerilimli (HV)",
+  "En düşük çalışma gerilimi": "432 V",
+  "En yüksek deşarj akımı": "100 A (1C)",
+  "Döngü ömrü": "6.000 üzeri",
+  "Uyumlu invertör": "Deye, Goodwe, Growatt, Atess",
+  "Sertifikalar": "CE, UN38.3, UL1973, UL9540A"
+ },
+ "SLRTSU200024": {
+  "Güç": "2.000 W",
+  "Akü gerilimi": "12 V",
+  "Dalga biçimi": "Tam sinüs",
+  "Frekans": "50 Hz",
+  "Özellik": "UPS (kesintide aküden besleme)",
+  "Ölçüler": "430 x 170 x 102 mm",
+  "Ağırlık": "5,25 kg"
+ },
+ "SLRTSU100012": {
+  "Güç": "1.000 W",
+  "Akü gerilimi": "12 V",
+  "Dalga biçimi": "Tam sinüs",
+  "Frekans": "50 Hz",
+  "Özellik": "UPS (kesintide aküden besleme)",
+  "Ölçüler": "375 x 170 x 102 mm",
+  "Ağırlık": "3,5 kg"
+ },
+ "CHSSGNVR1400048HBR3F": {
+  "Güç": "14 kW",
+  "Faz": "Trifaze",
+  "Akü gerilimi": "48 V"
+ },
+ "PNTNVR1100048MPPT": {
+  "Güç": "11 kW",
+  "Akü gerilimi": "48 V",
+  "Çıkış gerilimi": "230 V AC",
+  "En yüksek PV gerilimi": "450 V",
+  "Güneşten şarj akımı": "150 A",
+  "Şebekeden şarj akımı": "150 A",
+  "Ölçüler": "601 x 360 x 163 mm",
+  "Ağırlık": "19,3 kg"
+ },
+ "PNTNVR620048MPPT": {
+  "Güç": "6,2 kW",
+  "Akü gerilimi": "48 V",
+  "Çıkış gerilimi": "230 V AC",
+  "En yüksek PV gerilimi": "450 V",
+  "Güneşten şarj akımı": "120 A",
+  "Şebekeden şarj akımı": "100 A",
+  "Ölçüler": "436 x 330 x 138 mm",
+  "Ağırlık": "8,5 kg"
+ },
+ "SLRTS300012": {
+  "Güç": "3.000 W",
+  "Akü gerilimi": "12 V",
+  "Dalga biçimi": "Tam sinüs",
+  "Frekans": "50 Hz",
+  "Ölçüler": "407 x 170 x 82 mm",
+  "Ağırlık": "4,1 kg"
+ },
+ "SLRTS200012": {
+  "Güç": "2.000 W",
+  "Akü gerilimi": "12 V",
+  "Dalga biçimi": "Tam sinüs",
+  "Ölçüler": "367 x 167 x 82 mm",
+  "Ağırlık": "3 kg"
+ },
+ "SLRTS100012": {
+  "Güç": "1.000 W",
+  "Akü gerilimi": "12 V",
+  "Dalga biçimi": "Tam sinüs",
+  "Priz": "2 adet",
+  "Ölçüler": "298 x 170 x 102 mm",
+  "Ağırlık": "2,74 kg"
+ },
+ "SLRTS60012": {
+  "Güç": "600 W",
+  "Akü gerilimi": "12 V",
+  "Dalga biçimi": "Tam sinüs",
+  "Frekans": "50 Hz",
+  "Priz": "1 adet",
+  "Ölçüler": "210 x 113 x 55 mm",
+  "Ağırlık": "1,25 kg"
+ },
+ "SLRMS30012": {
+  "Güç": "300 W",
+  "Akü gerilimi": "12 V",
+  "Dalga biçimi": "Modifiye sinüs",
+  "Frekans": "50 Hz",
+  "Ölçüler": "155 x 112 x 58 mm",
+  "Ağırlık": "0,84 kg"
+ },
+ "SLRMS60012": {
+  "Güç": "600 W",
+  "Akü gerilimi": "12 V",
+  "Dalga biçimi": "Modifiye sinüs",
+  "Priz": "1 adet",
+  "Ölçüler": "215 x 112 x 58 mm",
+  "Ağırlık": "0,95 kg"
+ },
+ "SLRMS120012": {
+  "Güç": "1.200 W",
+  "Akü gerilimi": "12 V",
+  "Dalga biçimi": "Modifiye sinüs",
+  "Frekans": "50 Hz",
+  "Priz": "2 adet",
+  "Ölçüler": "245 x 150 x 77 mm",
+  "Ağırlık": "1,85 kg"
+ },
+ "SLRMS120024": {
+  "Güç": "1.200 W",
+  "Akü gerilimi": "24 V",
+  "Dalga biçimi": "Modifiye sinüs",
+  "Frekans": "50 Hz",
+  "Priz": "2 adet",
+  "Ölçüler": "245 x 150 x 77 mm",
+  "Ağırlık": "1,85 kg"
+ },
+ "SLRMS200012": {
+  "Güç": "2.000 W",
+  "Akü gerilimi": "12 V",
+  "Dalga biçimi": "Modifiye sinüs",
+  "Frekans": "50 Hz",
+  "Ölçüler": "320 x 167 x 92 mm",
+  "Ağırlık": "3,8 kg"
+ },
+ "SLRMS200024": {
+  "Güç": "2.000 W",
+  "Akü gerilimi": "24 V",
+  "Dalga biçimi": "Modifiye sinüs",
+  "Frekans": "50 Hz",
+  "Ölçüler": "320 x 167 x 92 mm",
+  "Ağırlık": "3,8 kg"
+ },
+ "PNTSRC22002203FSLR": {
+  "Güç": "2,2 kW (3 HP)",
+  "Motor çıkışı": "3 x 220 V AC",
+  "Besleme": "Güneş paneli (DC)"
+ },
+ "PNTSRC550003803FSLR": {
+  "Güç": "55 kW (75 HP)",
+  "Motor çıkışı": "3 x 380 V AC",
+  "Besleme": "Güneş paneli (DC)"
+ },
+ "PNTSRC450003803FSLR": {
+  "Güç": "45 kW (60 HP)",
+  "Motor çıkışı": "3 x 380 V AC",
+  "Besleme": "Güneş paneli (DC)"
+ },
+ "PNTSRC300003803FSLR": {
+  "Güç": "30 kW (40 HP)",
+  "Motor çıkışı": "3 x 380 V AC",
+  "Besleme": "Güneş paneli (DC)"
+ },
+ "PNTSRC220003803FSLR": {
+  "Güç": "22 kW (30 HP)",
+  "Motor çıkışı": "3 x 380 V AC",
+  "Besleme": "Güneş paneli (DC)"
+ },
+ "PNTSRC150003803FSLR": {
+  "Güç": "15 kW (20 HP)",
+  "Motor çıkışı": "3 x 380 V AC",
+  "Besleme": "Güneş paneli (DC)"
+ },
+ "PNTSRC110003803FSLR": {
+  "Güç": "11 kW (15 HP)",
+  "Motor çıkışı": "3 x 380 V AC",
+  "Besleme": "Güneş paneli (DC)"
+ },
+ "PNTSRC75003803FSLR": {
+  "Güç": "7,5 kW (10 HP)",
+  "Motor çıkışı": "3 x 380 V AC",
+  "Besleme": "Güneş paneli (DC)"
+ },
+ "PNTSRC55003803FSLR": {
+  "Güç": "5,5 kW (7,5 HP)",
+  "Motor çıkışı": "3 x 380 V AC",
+  "Besleme": "Güneş paneli (DC)"
+ },
+ "PNTSRC40003803FSLR": {
+  "Güç": "4 kW (5,5 HP)",
+  "Motor çıkışı": "3 x 380 V AC",
+  "Besleme": "Güneş paneli (DC)"
+ },
+ "PNTSRC40002203FSLR": {
+  "Güç": "4 kW (5,5 HP)",
+  "Motor çıkışı": "3 x 220 V AC",
+  "Besleme": "Güneş paneli (DC)"
+ },
+ "PNTPMP1500DCY": {
+  "Güç": "1.500 W",
+  "Ürün tipi": "Yüzey su pompası",
+  "Besleme": "Doğru akım (DC)",
+  "Montaj": "Suyun dışında"
+ },
+ "PNTPMP2200DCCLK": {
+  "Güç": "2.200 W",
+  "Ürün tipi": "Dalgıç su pompası",
+  "Besleme": "Doğru akım (DC)",
+  "Kademe malzemesi": "Paslanmaz çelik",
+  "Gövde malzemesi": "Paslanmaz çelik"
+ },
+ "PNTPMP1500DCCLK": {
+  "Güç": "1.500 W",
+  "Ürün tipi": "Dalgıç su pompası",
+  "Besleme": "Doğru akım (DC)",
+  "Kademe malzemesi": "Paslanmaz çelik",
+  "Gövde malzemesi": "Paslanmaz çelik",
+  "Debi": "0,8-4,2 m³/saat",
+  "Basma yüksekliği": "21-189 m"
+ },
+ "PNTPMP1300DCCLK": {
+  "Güç": "1.300 W",
+  "Ürün tipi": "Dalgıç su pompası",
+  "Besleme": "Doğru akım (DC)",
+  "Kademe malzemesi": "Paslanmaz çelik",
+  "Gövde malzemesi": "Paslanmaz çelik",
+  "Debi": "1,0-3,7 m³/saat",
+  "Basma yüksekliği": "20-126 m"
+ },
+ "PNTPMP1500DC": {
+  "Güç": "1.500 W",
+  "Ürün tipi": "DC su pompası",
+  "Besleme": "Doğru akım (DC)"
+ },
+ "MSTSKC100122448MPPT": {
+  "Şarj akımı": "100 A",
+  "Tip": "MPPT",
+  "Sistem gerilimi": "12 / 24 / 48 V",
+  "Marka / üretici": "Must"
+ },
+ "MSTSKC80122448MPPT": {
+  "Şarj akımı": "80 A",
+  "Tip": "MPPT",
+  "Sistem gerilimi": "12 / 24 / 48 V",
+  "Marka / üretici": "Must"
+ },
+ "SLRSKC401224MPPT": {
+  "Şarj akımı": "40 A",
+  "Tip": "MPPT",
+  "Sistem gerilimi": "12 / 24 V",
+  "En yüksek PV gerilimi": "100 V",
+  "USB çıkışı": "2 adet"
+ },
+ "SLRSKC301224MPPT": {
+  "Şarj akımı": "30 A",
+  "Tip": "MPPT",
+  "Sistem gerilimi": "12 / 24 V",
+  "En yüksek PV gerilimi": "100 V",
+  "USB çıkışı": "2 adet"
+ },
+ "SLRSKC201224MPPT": {
+  "Şarj akımı": "20 A",
+  "Tip": "MPPT",
+  "Sistem gerilimi": "12 / 24 V",
+  "En yüksek PV gerilimi": "60 V",
+  "USB çıkışı": "2 adet"
+ },
+ "SLRSKC60122448PWM": {
+  "Şarj akımı": "60 A",
+  "Tip": "PWM",
+  "Sistem gerilimi": "12 / 24 / 48 V"
+ },
+ "SLRSKC401224PWM": {
+  "Şarj akımı": "40 A",
+  "Tip": "PWM",
+  "Sistem gerilimi": "12 / 24 V"
+ },
+ "SLRSKC301224PWM": {
+  "Şarj akımı": "30 A",
+  "Tip": "PWM",
+  "Sistem gerilimi": "12 / 24 V"
+ },
+ "SLRSKC201224PWM": {
+  "Şarj akımı": "20 A",
+  "Tip": "PWM",
+  "Sistem gerilimi": "12 / 24 V"
+ },
+ "SLRSKC101224PWM": {
+  "Şarj akımı": "10 A",
+  "Tip": "PWM",
+  "Sistem gerilimi": "12 / 24 V",
+  "USB çıkışı": "2 adet"
+ },
+ "LXR-HC16-240M": {
+  "Güç": "240 W",
+  "Hücre tipi": "TOPCon, half-cut, 48 hücre",
+  "Hücre iletkeni": "16BB"
+ },
+ "LXR-HC16-330M": {
+  "Güç": "330 W",
+  "Hücre tipi": "TOPCon, half-cut, 64 hücre",
+  "Hücre iletkeni": "16BB"
+ }
+}

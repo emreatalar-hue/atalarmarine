@@ -1,0 +1,1399 @@
+{
+ "SP10PLEXRON": {
+  "ad": "Lexron 12 W Polikristal Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "https://platincdn.com/4528/pictures/JYUGH11956_10w_poly.jpg"
+  ]
+ },
+ "SP25P": {
+  "ad": "Lexron 25 W Polikristal Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "https://platincdn.com/4528/pictures/GTJLQ7373_20w_poly.png"
+  ]
+ },
+ "SP42P": {
+  "ad": "Lexron 42 W Polikristal Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/sp42p.webp"
+  ]
+ },
+ "SP175P": {
+  "ad": "Lexron 175 W Polikristal Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "https://platincdn.com/4528/pictures/XMQXT23461_165w_poly.png"
+  ]
+ },
+ "ECO-295P": {
+  "ad": "Lexron Ecosol 295 W Polikristal Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/eco-295p.webp"
+  ]
+ },
+ "LXR-350P": {
+  "ad": "Lexron 350 W Polikristal Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/lxr-350p.webp"
+  ],
+  "temsili": true
+ },
+ "SP350P-ECO": {
+  "ad": "Lexron Ecosol 350 W Polikristal Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/sp350p-eco.webp"
+  ]
+ },
+ "SP295PLXR": {
+  "ad": "Lexron 295 W Polikristal Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "https://platincdn.com/4528/pictures/CKJZP577_275w_poly.png",
+   "https://platincdn.com/4528/pictures/EVKRA85759_275w_poly_2.png"
+  ]
+ },
+ "SP55M": {
+  "ad": "Lexron 55 W Monokristal Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "https://platincdn.com/4528/pictures/OYTXV102031_55w_mono.png"
+  ]
+ },
+ "LXR-HC-285M": {
+  "ad": "Lexron 285 W Half-Cut TOPCon Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "https://platincdn.com/4528/pictures/SXOUJ13590_basliksiz_1.png"
+  ]
+ },
+ "SP175-HC-M": {
+  "ad": "Lexron 175 W Half-Cut TOPCon Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "https://platincdn.com/4528/pictures/WBYSB211914_panel.png"
+  ]
+ },
+ "LXR-HC-700T": {
+  "ad": "Lexron 700 W Çift Yüzlü Half-Cut TOPCon Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "https://platincdn.com/4528/pictures/DUKLA125529_halfc_b_700w.png"
+  ]
+ },
+ "LXR-HC-610T": {
+  "ad": "Lexron 610 W Half-Cut TOPCon Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "https://platincdn.com/4528/pictures/FDTSB225418_halfc_600w.png"
+  ]
+ },
+ "LXR-32M-140M": {
+  "ad": "Lexron 140 W Half-Cut TOPCon Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "https://platincdn.com/4528/pictures/FDTSB225418_halfc_600w.png"
+  ],
+  "temsili": true
+ },
+ "LXR-140BLCK": {
+  "ad": "Lexron 140 W Esnek Siyah TOPCon Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "https://platincdn.com/4528/pictures/JCTMG183522_ekran_resmi_2025_10_28_16_25_39.png"
+  ]
+ },
+ "LXR-110M": {
+  "ad": "Lexron 110 W Monokristal Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "https://platincdn.com/4528/pictures/MUKQV105039_110w_mono.png"
+  ]
+ },
+ "LXR-195WETFE": {
+  "ad": "Lexron Ecosol 195 W Esnek ETFE TOPCon Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/lxr-195wetfe.webp"
+  ],
+  "temsili": true
+ },
+ "LXR-85P": {
+  "ad": "Lexron 85 W Polikristal Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/lxr-85p.webp"
+  ]
+ },
+ "LXR-430M": {
+  "ad": "Lexron 430 W Monokristal Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "https://platincdn.com/4528/pictures/YCMJE43929_430w_mono.png"
+  ]
+ },
+ "LXR-160M": {
+  "ad": "Lexron 160 W Monokristal Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "https://platincdn.com/4528/pictures/SJNCL134530_160w_mono.png"
+  ]
+ },
+ "LXR24100L": {
+  "ad": "Lexron 25,6 V 100 Ah Lityum Akü",
+  "marka": "Lexron",
+  "alt": "lityum-aku",
+  "foto": [
+   "/bati-foto/lxr24100l.webp"
+  ],
+  "temsili": true
+ },
+ "LXR48100L": {
+  "ad": "Lexron 48 V 100 Ah Lityum Akü",
+  "marka": "Lexron",
+  "alt": "lityum-aku",
+  "foto": [
+   "/bati-foto/lxr48100l.webp"
+  ]
+ },
+ "LXR24200L": {
+  "ad": "Lexron 25,6 V 200 Ah Lityum Akü",
+  "marka": "Lexron",
+  "alt": "lityum-aku",
+  "foto": [
+   "/bati-foto/lxr24200l.webp"
+  ]
+ },
+ "LXR51.2314L": {
+  "ad": "Lexron Premium 51,2 V 314 Ah Lityum Akü",
+  "marka": "Lexron",
+  "alt": "lityum-aku",
+  "foto": [
+   "https://platincdn.com/4528/pictures/HQZZW4130_img_8129.png",
+   "https://platincdn.com/4528/pictures/HTZRH41315_img_8128.png",
+   "https://platincdn.com/4528/pictures/TRLAS4133_img_8103.png",
+   "https://platincdn.com/4528/pictures/GMPCE41312_img_8099.png"
+  ]
+ },
+ "EVE61kWh": {
+  "ad": "EVE 61,44 kWh Yüksek Gerilimli Lityum Batarya Sistemi",
+  "marka": "EVE",
+  "alt": "lityum-aku",
+  "foto": [
+   "https://platincdn.com/4528/pictures/OLICZ5433_34.png",
+   "https://platincdn.com/4528/pictures/DAWLM13035_33.png",
+   "https://platincdn.com/4528/pictures/USJUI143032_35.png"
+  ]
+ },
+ "EVE41kWh": {
+  "ad": "EVE 40,96 kWh Yüksek Gerilimli Lityum Batarya Sistemi",
+  "marka": "EVE",
+  "alt": "lityum-aku",
+  "foto": [
+   "https://platincdn.com/4528/pictures/NHMKT231643_32.png",
+   "https://platincdn.com/4528/pictures/WEBUD142936_30.png",
+   "https://platincdn.com/4528/pictures/EMJVP43241_31.png"
+  ]
+ },
+ "EVE21kWh": {
+  "ad": "EVE 20,48 kWh Yüksek Gerilimli Lityum Batarya Sistemi",
+  "marka": "EVE",
+  "alt": "lityum-aku",
+  "foto": [
+   "https://platincdn.com/4528/pictures/SBUEN3328_28.png",
+   "https://platincdn.com/4528/pictures/OJGNA142536_29.png"
+  ]
+ },
+ "LR42": {
+  "ad": "Lexron 12 V 42 Ah Nano Karbon Jel Akü",
+  "marka": "Lexron",
+  "alt": "jel-agm-aku",
+  "foto": [
+   "/bati-foto/lr42.webp"
+  ]
+ },
+ "LXR7": {
+  "ad": "Lexron 12 V 7 Ah AGM Kuru Akü",
+  "marka": "Lexron",
+  "alt": "jel-agm-aku",
+  "foto": [
+   "/bati-foto/lxr7.webp"
+  ]
+ },
+ "LXR7.2": {
+  "ad": "Lexron 12 V 7,2 Ah AGM Kuru Akü",
+  "marka": "Lexron",
+  "alt": "jel-agm-aku",
+  "foto": [
+   "/bati-foto/lxr7-2.webp"
+  ]
+ },
+ "LXR9": {
+  "ad": "Lexron 12 V 9 Ah AGM Kuru Akü",
+  "marka": "Lexron",
+  "alt": "jel-agm-aku",
+  "foto": [
+   "/bati-foto/lxr9.webp"
+  ],
+  "temsili": true
+ },
+ "LXR12": {
+  "ad": "Lexron 12 V 12 Ah AGM Kuru Akü",
+  "marka": "Lexron",
+  "alt": "jel-agm-aku",
+  "foto": [
+   "/bati-foto/lxr12.webp"
+  ]
+ },
+ "LXR105": {
+  "ad": "Lexron 12 V 105 Ah Nano Karbon Jel Akü",
+  "marka": "Lexron",
+  "alt": "jel-agm-aku",
+  "foto": [
+   "https://platincdn.com/4528/pictures/XBYBH41327_12v100_2.png"
+  ]
+ },
+ "LXR160": {
+  "ad": "Lexron 12 V 160 Ah Nano Karbon Jel Akü",
+  "marka": "Lexron",
+  "alt": "jel-agm-aku",
+  "foto": [
+   "https://platincdn.com/4528/pictures/WCMWP41320_12v160_2.png"
+  ]
+ },
+ "LXR210": {
+  "ad": "Lexron 12 V 210 Ah Nano Karbon Jel Akü",
+  "marka": "Lexron",
+  "alt": "jel-agm-aku",
+  "foto": [
+   "https://platincdn.com/4528/pictures/RKQPA41320_12v200_22.png"
+  ]
+ },
+ "LX65": {
+  "ad": "Lexron 12 V 65 Ah Nano Karbon Jel Akü",
+  "marka": "Lexron",
+  "alt": "jel-agm-aku",
+  "foto": [
+   "/bati-foto/lx65.webp"
+  ]
+ },
+ "LXR24": {
+  "ad": "Lexron 12 V 24 Ah Nano Karbon Jel Akü",
+  "marka": "Lexron",
+  "alt": "jel-agm-aku",
+  "foto": [
+   "/bati-foto/lxr24.webp"
+  ]
+ },
+ "LXR14": {
+  "ad": "Lexron 12 V 14 Ah Nano Karbon Jel Akü",
+  "marka": "Lexron",
+  "alt": "jel-agm-aku",
+  "foto": [
+   "/bati-foto/lxr14.webp"
+  ]
+ },
+ "LXR12100L": {
+  "ad": "Lexron 12,8 V 100 Ah Lityum Akü",
+  "marka": "Lexron",
+  "alt": "lityum-aku",
+  "foto": [
+   "/bati-foto/lxr12100l.webp"
+  ],
+  "temsili": true
+ },
+ "LXR512100L": {
+  "ad": "Lexron Premium 51,2 V 100 Ah Lityum Akü, Siyah Gövde",
+  "marka": "Lexron",
+  "alt": "lityum-aku",
+  "foto": [
+   "https://platincdn.com/4528/pictures/VTUNL01553_whatsapp_image_2025_02_26_at_11_16_31.png"
+  ]
+ },
+ "LXR12200L": {
+  "ad": "Lexron 12,8 V 200 Ah Lityum Akü",
+  "marka": "Lexron",
+  "alt": "lityum-aku",
+  "foto": [
+   "/bati-foto/lxr12200l.webp"
+  ]
+ },
+ "IMS200024L": {
+  "ad": "Lexron 24 V 2.000 W Modifiye Sinüs İnvertör",
+  "marka": "Lexron",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/ims200024l.webp"
+  ]
+ },
+ "SUN-80K-G02-HV": {
+  "ad": "Deye 80 kW Trifaze Yüksek Gerilim Hibrit İnvertör",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/TUISL35448_16_1_1.png",
+   "https://platincdn.com/4528/pictures/HSPKC41755_14_1.png",
+   "https://platincdn.com/4528/pictures/EMPCV41757_17.png",
+   "https://platincdn.com/4528/pictures/ILOHQ4183_13_1.png"
+  ]
+ },
+ "SUN-60K-G02-HV": {
+  "ad": "Deye 60 kW Trifaze Yüksek Gerilim Hibrit İnvertör",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/TUISL35448_16_1_1.png",
+   "https://platincdn.com/4528/pictures/HSPKC41755_14_1.png",
+   "https://platincdn.com/4528/pictures/EMPCV41757_17.png",
+   "https://platincdn.com/4528/pictures/ILOHQ4183_13_1.png"
+  ],
+  "temsili": true
+ },
+ "SUN-40K-G01-HV": {
+  "ad": "Deye 40 kW Trifaze Yüksek Gerilim Hibrit İnvertör",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/VAKCM1438_16.png",
+   "https://platincdn.com/4528/pictures/XYILR32828_13.png",
+   "https://platincdn.com/4528/pictures/NSFQF04144_15.png"
+  ]
+ },
+ "SUN-8K-G05P1-LV": {
+  "ad": "Deye 8 kW Monofaze Hibrit İnvertör 48 V",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/MATIW41331_sun_3_6_8k_sg05lp1_eu2.png",
+   "https://platincdn.com/4528/pictures/IVLXY41337_sun_3_6_8k_sg05lp1_eu.png",
+   "https://platincdn.com/4528/pictures/UXESK41334_8kw_sg05v3_538.png"
+  ]
+ },
+ "SUN-50K-G01-HV": {
+  "ad": "Deye 50 kW Trifaze Yüksek Gerilim Hibrit İnvertör",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/NSFQF04144_15.png",
+   "https://platincdn.com/4528/pictures/VAKCM1438_16.png",
+   "https://platincdn.com/4528/pictures/XYILR32828_13.png"
+  ]
+ },
+ "SUN-30K-G01-HV": {
+  "ad": "Deye 30 kW Trifaze Yüksek Gerilim Hibrit İnvertör",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/NSFQF04144_15.png",
+   "https://platincdn.com/4528/pictures/VAKCM1438_16.png",
+   "https://platincdn.com/4528/pictures/XYILR32828_13.png"
+  ]
+ },
+ "SUN-20K-G01-HV": {
+  "ad": "Deye 20 kW Trifaze Yüksek Gerilim Hibrit İnvertör",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/RVNQZ42831_sun_5_25k_sg01hp3_eu3.png",
+   "https://platincdn.com/4528/pictures/CQJIU42829_sun_5_25k_sg01hp3_eu2.png",
+   "https://platincdn.com/4528/pictures/WZUAO42833_20kw_alt.png"
+  ]
+ },
+ "SUN-15K-G05-LV": {
+  "ad": "Deye 15 kW Trifaze Hibrit İnvertör 48 V",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/LVPSH165950_lqlpkgntvgdawmnnd2fnf3cw2lqwcc3lmu8goc.png",
+   "https://platincdn.com/4528/pictures/JUMNU165953_chu_neng_san_xiang_di_ya_20kwxuan_ran_.png",
+   "https://platincdn.com/4528/pictures/LERVR165955_chu_neng_san_xiang_di_ya_20kwxuan_ran_.png"
+  ]
+ },
+ "SUN-20K-G05-LV": {
+  "ad": "Deye 20 kW Trifaze Hibrit İnvertör 48 V",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/LVPSH165950_lqlpkgntvgdawmnnd2fnf3cw2lqwcc3lmu8goc.png",
+   "https://platincdn.com/4528/pictures/JUMNU165953_chu_neng_san_xiang_di_ya_20kwxuan_ran_.png",
+   "https://platincdn.com/4528/pictures/LERVR165955_chu_neng_san_xiang_di_ya_20kwxuan_ran_.png"
+  ]
+ },
+ "SUN-12K-G04-LV": {
+  "ad": "Deye 12 kW Trifaze Hibrit İnvertör 48 V",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/QBAVH54935_sun_5_12k_sg02lp2_us_am2.png",
+   "https://platincdn.com/4528/pictures/DWNEE52522_sun_5_12k_sg02lp2_us_am22.png"
+  ]
+ },
+ "SUN-5K-G03-LV": {
+  "ad": "Deye 5 kW Monofaze Hibrit İnvertör 48 V",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/OPYPX101342_sun_3_6_6k_sg03lp12.png",
+   "https://platincdn.com/4528/pictures/NDGYB95933_sun_3_6_6k_sg03lp13.png"
+  ]
+ },
+ "MAX-E-11K": {
+  "ad": "Lexron 11 kW 2 MPPT Akıllı İnvertör 48 V",
+  "marka": "Lexron",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/max-e-11k.webp"
+  ]
+ },
+ "HMS-4.2K-MPPT": {
+  "ad": "Lexron 4,2 kW MPPT Akıllı İnvertör 24 V",
+  "marka": "Lexron",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/VUUWP111651_6_21.png",
+   "https://platincdn.com/4528/pictures/GOBNU111814_basliksiz.png"
+  ]
+ },
+ "HMS-6.2K-MPPT": {
+  "ad": "Lexron 6,2 kW MPPT Akıllı İnvertör 48 V",
+  "marka": "Lexron",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/XFFMS173332_6_21_1.png",
+   "https://platincdn.com/4528/pictures/YXNKU84546_basliksiz_1_EbnZkdX7A591EXwfFjStwaz6SqD.png"
+  ]
+ },
+ "HMS-3K-MPPT": {
+  "ad": "Lexron 3 kW MPPT Akıllı İnvertör 24 V",
+  "marka": "Lexron",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/HMSCJ141412_3k.png",
+   "https://platincdn.com/4528/pictures/OMAWV133813_3kw1.png"
+  ]
+ },
+ "SUN-3K-G": {
+  "ad": "Deye 3 kW Monofaze On-Grid İnvertör",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/sun-3k-g.webp"
+  ]
+ },
+ "SUN-5K-G": {
+  "ad": "Deye 5 kW Monofaze On-Grid İnvertör",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/sun-5k-g.webp"
+  ]
+ },
+ "SUN-10K-G": {
+  "ad": "Deye 10 kW Trifaze On-Grid İnvertör",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/sun-10k-g.webp"
+  ]
+ },
+ "SUN-20K-G": {
+  "ad": "Deye 20 kW Trifaze On-Grid İnvertör",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/sun-20k-g.webp"
+  ],
+  "temsili": true
+ },
+ "SUN-25K-G": {
+  "ad": "Deye 25 kW Trifaze On-Grid İnvertör",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/sun-25k-g.webp"
+  ]
+ },
+ "SUN-100K-G": {
+  "ad": "Deye 100 kW Trifaze On-Grid İnvertör",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/sun-100k-g.webp"
+  ]
+ },
+ "SUN-5K-G-P3": {
+  "ad": "Deye 5 kW Trifaze On-Grid İnvertör",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/sun-5k-g-p3.webp"
+  ]
+ },
+ "SUN-15K-G": {
+  "ad": "Deye 15 kW Trifaze On-Grid İnvertör",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/sun-15k-g.webp"
+  ]
+ },
+ "SUN-10K-G02": {
+  "ad": "Deye 10 kW Monofaze On-Grid İnvertör",
+  "marka": "Deye",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/sun-10k-g02.webp"
+  ]
+ },
+ "EASTRN": {
+  "ad": "Lexron Eastron Enerji Sayacı",
+  "marka": "Lexron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "/bati-foto/eastrn.webp"
+  ]
+ },
+ "LGGR": {
+  "ad": "Lexron Off-Grid İnvertör Veri Kaydedici",
+  "marka": "Lexron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "/bati-foto/lggr.webp"
+  ]
+ },
+ "DYLGGR": {
+  "ad": "Deye İnvertör Wi-Fi Veri Kaydedici",
+  "marka": "Deye",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "/bati-foto/dylggr.webp"
+  ]
+ },
+ "500WSA": {
+  "ad": "Lexron 500 W Solar Aydınlatma",
+  "marka": "Lexron",
+  "alt": "solar-aydinlatma",
+  "foto": [
+   "/bati-foto/500wsa.webp"
+  ]
+ },
+ "2400WSA": {
+  "ad": "Lexron 2.400 W Solar Aydınlatma",
+  "marka": "Lexron",
+  "alt": "solar-aydinlatma",
+  "foto": [
+   "/bati-foto/2400wsa.webp"
+  ]
+ },
+ "1200WSA": {
+  "ad": "Lexron 1.200 W Solar Aydınlatma",
+  "marka": "Lexron",
+  "alt": "solar-aydinlatma",
+  "foto": [
+   "/bati-foto/1200wsa.webp"
+  ]
+ },
+ "300WSA": {
+  "ad": "Lexron 300 W Solar Aydınlatma",
+  "marka": "Lexron",
+  "alt": "solar-aydinlatma",
+  "foto": [
+   "/bati-foto/300wsa.webp"
+  ]
+ },
+ "400WSP": {
+  "ad": "Lexron 400 W Solar Projektör",
+  "marka": "Lexron",
+  "alt": "solar-aydinlatma",
+  "foto": [
+   "/bati-foto/400wsp.webp"
+  ]
+ },
+ "200WSP": {
+  "ad": "Lexron 200 W Solar Projektör",
+  "marka": "Lexron",
+  "alt": "solar-aydinlatma",
+  "foto": [
+   "/bati-foto/200wsp.webp"
+  ]
+ },
+ "700WSA": {
+  "ad": "Lexron 700 W Solar Aydınlatma",
+  "marka": "Lexron",
+  "alt": "solar-aydinlatma",
+  "foto": [
+   "/bati-foto/700wsa.webp"
+  ]
+ },
+ "UL-10": {
+  "ad": "Lexron 10 A PWM Solar Şarj Kontrol Cihazı",
+  "marka": "Lexron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "/bati-foto/ul-10.webp"
+  ]
+ },
+ "80AHV": {
+  "ad": "Lexron 80 A MPPT 15-230 V Girişli Solar Şarj Kontrol Cihazı",
+  "marka": "Lexron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "/bati-foto/80ahv.webp"
+  ]
+ },
+ "MPPT180D": {
+  "ad": "Lexron 80 A MPPT Solar Şarj Kontrol Cihazı",
+  "marka": "Lexron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "/bati-foto/mppt180d.webp"
+  ]
+ },
+ "MPPT130D": {
+  "ad": "Lexron 30 A MPPT Solar Şarj Kontrol Cihazı",
+  "marka": "Lexron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "https://platincdn.com/4528/pictures/MZQLL20436_mppt130d_1.jpg",
+   "https://platincdn.com/4528/pictures/DOJNW204310_mppt130d_4.png",
+   "https://platincdn.com/4528/pictures/UEHMK20433_mppt130d_2.jpg"
+  ]
+ },
+ "UL-60": {
+  "ad": "Lexron 60 A PWM Solar Şarj Kontrol Cihazı",
+  "marka": "Lexron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "https://platincdn.com/4528/pictures/TIEBH62331_mavi_kasa_pwm_1.jpg",
+   "https://platincdn.com/4528/pictures/EWAHC103039_mavi_kasa_pwm_2.jpg"
+  ]
+ },
+ "UL-40": {
+  "ad": "Lexron 40 A PWM Solar Şarj Kontrol Cihazı",
+  "marka": "Lexron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "/bati-foto/ul-40.webp"
+  ]
+ },
+ "UL-30": {
+  "ad": "Lexron 30 A PWM Solar Şarj Kontrol Cihazı",
+  "marka": "Lexron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "/bati-foto/ul-30.webp"
+  ]
+ },
+ "LeXRon-HC-750M": {
+  "ad": "Lexron 750 W Çift Yüzlü Half-Cut TOPCon Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "https://platincdn.com/4528/pictures/MIUAF5297_whatsapp_image_2026_03_23_at_17_45_41.webp"
+  ]
+ },
+ "HVMPPT180D": {
+  "ad": "Lexron 80 A MPPT 15-230 V Girişli Solar Şarj Kontrol Cihazı (HVMPPT180D)",
+  "marka": "Lexron",
+  "alt": "sarj-kontrol",
+  "bekle": "80AHV ile aynı ürün"
+ },
+ "SLRPNL0560MNHC": {
+  "ad": "Soleron 560 W Half-Cut Monokristal Güneş Paneli",
+  "marka": "Soleron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/slrpnl0560mnhc.webp"
+  ]
+ },
+ "SLRPNL0700TPCHC": {
+  "ad": "Soleron 700 W Çift Yüzlü TOPCon Güneş Paneli",
+  "marka": "Soleron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/slrpnl0700tpchc.webp"
+  ]
+ },
+ "SLRPNL0750TPCHC": {
+  "ad": "Soleron 750 W Çift Yüzlü TOPCon Güneş Paneli",
+  "marka": "Soleron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/slrpnl0750tpchc.webp"
+  ],
+  "temsili": true
+ },
+ "SLRPNL0090": {
+  "ad": "Soleron 90 W TOPCon Güneş Paneli",
+  "marka": "Soleron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/slrpnl0090.webp"
+  ]
+ },
+ "SLRPNL0055": {
+  "ad": "Soleron 55 W TOPCon Güneş Paneli",
+  "marka": "Soleron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/slrpnl0055.webp"
+  ]
+ },
+ "SLRPNL0025": {
+  "ad": "Soleron 25 W TOPCon Güneş Paneli",
+  "marka": "Soleron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/slrpnl0025.webp"
+  ]
+ },
+ "SLRPNL0012": {
+  "ad": "Soleron 12 W TOPCon Güneş Paneli",
+  "marka": "Soleron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/slrpnl0012.webp"
+  ]
+ },
+ "SLRPNL0240": {
+  "ad": "Soleron 240 W TOPCon Güneş Paneli",
+  "marka": "Soleron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/slrpnl0240.webp"
+  ]
+ },
+ "SLRPNL0210": {
+  "ad": "Soleron 210 W TOPCon Güneş Paneli",
+  "marka": "Soleron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/slrpnl0210.webp"
+  ]
+ },
+ "SLRPNL0160": {
+  "ad": "Soleron 160 W TOPCon Güneş Paneli",
+  "marka": "Soleron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/slrpnl0160.webp"
+  ]
+ },
+ "SLRPNL0120": {
+  "ad": "Soleron 120 W TOPCon Güneş Paneli",
+  "marka": "Soleron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/slrpnl0120.webp"
+  ]
+ },
+ "SLRPNL0460MNHC": {
+  "ad": "Soleron 460 W Half-Cut Monokristal Güneş Paneli",
+  "marka": "Soleron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/slrpnl0460mnhc.webp"
+  ]
+ },
+ "SLRPNL0425MN": {
+  "ad": "Soleron 425 W Monokristal Güneş Paneli",
+  "marka": "Soleron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/slrpnl0425mn.webp"
+  ]
+ },
+ "SLRPNL0360MN": {
+  "ad": "Soleron 360 W Monokristal Güneş Paneli",
+  "marka": "Soleron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/slrpnl0360mn.webp"
+  ]
+ },
+ "SLRPNL0300PLY": {
+  "ad": "Soleron 300 W Polikristal Güneş Paneli",
+  "marka": "Soleron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/slrpnl0300ply.webp"
+  ],
+  "temsili": true
+ },
+ "CHSSGNVR50000HVHBR3F": {
+  "ad": "Chisage 50 kW Trifaze Yüksek Gerilim Hibrit İnvertör",
+  "marka": "Chisage",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/LQXKV14293_chisage_50kw_5xmppt_trifaze_paralellene.webp",
+   "https://platincdn.com/4528/pictures/SZDXK223330_chisage_50kw_5xmppt_trifaze_paralellen.webp"
+  ]
+ },
+ "PNTNVR400024MPPT": {
+  "ad": "Pantec 4 kW MPPT Akıllı İnvertör 24 V",
+  "marka": "Pantec",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/pntnvr400024mppt.webp"
+  ]
+ },
+ "PNTNVR300024MPPT": {
+  "ad": "Pantec 3 kW MPPT Akıllı İnvertör 24 V",
+  "marka": "Pantec",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/pntnvr300024mppt.webp"
+  ]
+ },
+ "PNTNVR160012MPPT": {
+  "ad": "Pantec 1,6 kW MPPT Akıllı İnvertör 12 V",
+  "marka": "Pantec",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/pntnvr160012mppt.webp"
+  ]
+ },
+ "SLRBAT12200JL": {
+  "ad": "Soleron 12 V 200 Ah Nano Karbon Jel Akü",
+  "marka": "Soleron",
+  "alt": "jel-agm-aku",
+  "foto": [
+   "https://platincdn.com/4528/pictures/LXHKS231314_screenshot_2026_09_07_104604.png"
+  ]
+ },
+ "LXR51.2100L": {
+  "ad": "Lexron Premium 51,2 V 100 Ah Lityum Akü, Beyaz Gövde",
+  "marka": "Lexron",
+  "alt": "lityum-aku",
+  "foto": [
+   "https://platincdn.com/4528/pictures/HQVJN6218_byz.webp",
+   "https://platincdn.com/4528/pictures/XCQKN21583_whatsapp_image_2026_03_25_at_15_23_05.webp"
+  ]
+ },
+ "EVE30kWh": {
+  "ad": "EVE 30,72 kWh Yüksek Gerilimli Lityum Batarya Sistemi",
+  "marka": "EVE",
+  "alt": "lityum-aku",
+  "foto": [
+   "/bati-foto/eve30kwh.webp"
+  ]
+ },
+ "PNTBAT12150JL": {
+  "ad": "Pantec 12 V 150 Ah Nano Karbon Jel Akü",
+  "marka": "Pantec",
+  "alt": "jel-agm-aku",
+  "foto": [
+   "https://platincdn.com/4528/pictures/UDQEM91258_screenshot_2026_07_22_222542.png"
+  ]
+ },
+ "SLRBAT12100JL": {
+  "ad": "Soleron 12 V 100 Ah Nano Karbon Jel Akü",
+  "marka": "Soleron",
+  "alt": "jel-agm-aku",
+  "foto": [
+   "https://platincdn.com/4528/pictures/EXAER91047_screenshot_2026_09_07_103838.png"
+  ]
+ },
+ "SLRBAT512314LTY": {
+  "ad": "Soleron 51,2 V 314 Ah Lityum Akü",
+  "marka": "Soleron",
+  "alt": "lityum-aku",
+  "foto": [
+   "/bati-foto/slrbat512314lty.webp"
+  ]
+ },
+ "PNTBAT512100LTY": {
+  "ad": "Pantec 51,2 V 100 Ah Lityum Akü",
+  "marka": "Pantec",
+  "alt": "lityum-aku",
+  "foto": [
+   "/bati-foto/pntbat512100lty.webp"
+  ]
+ },
+ "SLRBAT256200LTY": {
+  "ad": "Soleron 25,6 V 200 Ah Lityum Akü",
+  "marka": "Soleron",
+  "alt": "lityum-aku",
+  "foto": [
+   "https://platincdn.com/4528/pictures/IBQRA343_chatgpt_image_24_eyl_2026_10_15_20.png",
+   "https://platincdn.com/4528/pictures/XAGAH91824_chatgpt_image_24_eyl_2026_10_15_16.png"
+  ]
+ },
+ "SLRBAT256150LTY": {
+  "ad": "Soleron 25,6 V 150 Ah Lityum Akü",
+  "marka": "Soleron",
+  "alt": "lityum-aku",
+  "foto": [
+   "https://platincdn.com/4528/pictures/CFCHE33548_256v150ah_2.jpg"
+  ]
+ },
+ "SLRBAT256100LTY": {
+  "ad": "Soleron 25,6 V 100 Ah Lityum Akü",
+  "marka": "Soleron",
+  "alt": "lityum-aku",
+  "foto": [
+   "/bati-foto/slrbat256100lty.webp"
+  ]
+ },
+ "SLRBAT128200LTY": {
+  "ad": "Soleron 12,8 V 200 Ah Lityum Akü",
+  "marka": "Soleron",
+  "alt": "lityum-aku",
+  "foto": [
+   "https://platincdn.com/4528/pictures/NROJS35417_chatgpt_gorseli_13_eki_2026_16_01_42.png"
+  ]
+ },
+ "PNTBAT128150LTY": {
+  "ad": "Soleron 12,8 V 150 Ah Lityum Akü",
+  "marka": "Soleron",
+  "alt": "lityum-aku",
+  "foto": [
+   "https://platincdn.com/4528/pictures/JJBLD19215_chatgpt_gorseli_13_eki_2026_15_42_25.png"
+  ]
+ },
+ "PNTBAT128100LTY": {
+  "ad": "Soleron 12,8 V 100 Ah Lityum Akü",
+  "marka": "Soleron",
+  "alt": "lityum-aku",
+  "foto": [
+   "https://platincdn.com/4528/pictures/CTYME19318_chatgpt_gorseli_13_eki_2026_15_32_16.png"
+  ]
+ },
+ "EVE51kWh": {
+  "ad": "EVE 51,20 kWh Yüksek Gerilimli Lityum Batarya Sistemi",
+  "marka": "EVE",
+  "alt": "lityum-aku",
+  "foto": [
+   "/bati-foto/eve51kwh.webp"
+  ],
+  "temsili": true
+ },
+ "DYNVR1500048HBR3F": {
+  "ad": "Deye 15 kW Trifaze Hibrit İnvertör 48 V",
+  "marka": "Deye",
+  "alt": "invertor",
+  "bekle": "SUN-15K-G05-LV ile aynı ürün olabilir"
+ },
+ "DYNVR2000048HBR3F": {
+  "ad": "Deye 20 kW Trifaze Hibrit İnvertör 48 V",
+  "marka": "Deye",
+  "alt": "invertor",
+  "bekle": "SUN-20K-G05-LV ile aynı ürün olabilir"
+ },
+ "SLRTSU200024": {
+  "ad": "Soleron 12 V 2.000 W Tam Sinüs UPS İnvertör",
+  "marka": "Soleron",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/slrtsu200024.webp"
+  ]
+ },
+ "SLRTSU100012": {
+  "ad": "Soleron 12 V 1.000 W Tam Sinüs UPS İnvertör",
+  "marka": "Soleron",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/ALFYH11832_u1000_demain_0001.webp"
+  ]
+ },
+ "CHSSGNVR1400048HBR3F": {
+  "ad": "Chisage 14 kW Trifaze Hibrit İnvertör 48 V",
+  "marka": "Chisage",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/MBXYH8595_marsg2_bei_shi_tu_0001.png",
+   "https://platincdn.com/4528/pictures/VJLRC91828_marsg2_you_zhou_shi_tu_0001.webp"
+  ]
+ },
+ "PNTNVR1100048MPPT": {
+  "ad": "Pantec 11 kW MPPT Akıllı İnvertör 48 V",
+  "marka": "Pantec",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/pntnvr1100048mppt.webp"
+  ]
+ },
+ "PNTNVR620048MPPT": {
+  "ad": "Pantec 6,2 kW MPPT Akıllı İnvertör 48 V",
+  "marka": "Pantec",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/pntnvr620048mppt.webp"
+  ]
+ },
+ "SLRTS300012": {
+  "ad": "Soleron 12 V 3.000 W Tam Sinüs İnvertör",
+  "marka": "Soleron",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/slrts300012.webp"
+  ]
+ },
+ "SLRTS200012": {
+  "ad": "Soleron 12 V 2.000 W Tam Sinüs İnvertör",
+  "marka": "Soleron",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/slrts200012.webp"
+  ],
+  "temsili": true
+ },
+ "SLRTS100012": {
+  "ad": "Soleron 12 V 1.000 W Tam Sinüs İnvertör",
+  "marka": "Soleron",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/UIBKP9745_png1000_0002.webp",
+   "https://platincdn.com/4528/pictures/QLEJW85932_png1000_0001.png"
+  ]
+ },
+ "SLRTS60012": {
+  "ad": "Soleron 12 V 600 W Tam Sinüs İnvertör",
+  "marka": "Soleron",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/PJSXB85937_600_demain_0002.png",
+   "https://platincdn.com/4528/pictures/FFVSV85934_600_demain_0001.png"
+  ]
+ },
+ "SLRMS30012": {
+  "ad": "Soleron 12 V 300 W Modifiye Sinüs İnvertör",
+  "marka": "Soleron",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/slrms30012.webp"
+  ]
+ },
+ "SLRMS60012": {
+  "ad": "Soleron 12 V 600 W Modifiye Sinüs İnvertör",
+  "marka": "Soleron",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/XHNCG111832_m600_demain_0002.webp",
+   "https://platincdn.com/4528/pictures/LJEGC111018_m600_demain_0001.webp"
+  ]
+ },
+ "SLRMS120012": {
+  "ad": "Soleron 12 V 1.200 W Modifiye Sinüs İnvertör",
+  "marka": "Soleron",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/SJYSU85912_m1200_12v_demain_0002_1.webp",
+   "https://platincdn.com/4528/pictures/UPIWR9744_m1200_12v_demain_0001.webp"
+  ]
+ },
+ "SLRMS120024": {
+  "ad": "Soleron 24 V 1.200 W Modifiye Sinüs İnvertör",
+  "marka": "Soleron",
+  "alt": "invertor",
+  "foto": [
+   "https://platincdn.com/4528/pictures/ORXNE8596_m1200_24v_demain_0002.png",
+   "https://platincdn.com/4528/pictures/GNWSK8599_m1200_24v_demain_0001.png"
+  ]
+ },
+ "SLRMS200012": {
+  "ad": "Soleron 12 V 2.000 W Modifiye Sinüs İnvertör",
+  "marka": "Soleron",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/slrms200012.webp"
+  ]
+ },
+ "SLRMS200024": {
+  "ad": "Soleron 24 V 2.000 W Modifiye Sinüs İnvertör",
+  "marka": "Soleron",
+  "alt": "invertor",
+  "foto": [
+   "/bati-foto/slrms200024.webp"
+  ]
+ },
+ "PNTSRC22002203FSLR": {
+  "ad": "Pantec 2,2 kW (3 HP) Solar Pompa Sürücüsü 3 x 220 V",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "foto": [
+   "/bati-foto/pntsrc22002203fslr.webp"
+  ]
+ },
+ "PNTSRC550003803FSLR": {
+  "ad": "Pantec 55 kW (75 HP) Solar Pompa Sürücüsü 3 x 380 V",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "foto": [
+   "/bati-foto/pntsrc550003803fslr.webp"
+  ]
+ },
+ "PNTSRC450003803FSLR": {
+  "ad": "Pantec 45 kW (60 HP) Solar Pompa Sürücüsü 3 x 380 V",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "foto": [
+   "/bati-foto/pntsrc450003803fslr.webp"
+  ]
+ },
+ "PNTSRC300003803FSLR": {
+  "ad": "Pantec 30 kW (40 HP) Solar Pompa Sürücüsü 3 x 380 V",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "foto": [
+   "/bati-foto/pntsrc300003803fslr.webp"
+  ],
+  "temsili": true
+ },
+ "PNTSRC220003803FSLR": {
+  "ad": "Pantec 22 kW (30 HP) Solar Pompa Sürücüsü 3 x 380 V",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "foto": [
+   "/bati-foto/pntsrc220003803fslr.webp"
+  ]
+ },
+ "PNTSRC150003803FSLR": {
+  "ad": "Pantec 15 kW (20 HP) Solar Pompa Sürücüsü 3 x 380 V",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "foto": [
+   "/bati-foto/pntsrc150003803fslr.webp"
+  ],
+  "temsili": true
+ },
+ "PNTSRC110003803FSLR": {
+  "ad": "Pantec 11 kW (15 HP) Solar Pompa Sürücüsü 3 x 380 V",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "foto": [
+   "/bati-foto/pntsrc110003803fslr.webp"
+  ]
+ },
+ "PNTSRC75003803FSLR": {
+  "ad": "Pantec 7,5 kW (10 HP) Solar Pompa Sürücüsü 3 x 380 V",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "foto": [
+   "/bati-foto/pntsrc75003803fslr.webp"
+  ]
+ },
+ "PNTSRC55003803FSLR": {
+  "ad": "Pantec 5,5 kW (7,5 HP) Solar Pompa Sürücüsü 3 x 380 V",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "foto": [
+   "/bati-foto/pntsrc55003803fslr.webp"
+  ]
+ },
+ "PNTSRC40003803FSLR": {
+  "ad": "Pantec 4 kW (5,5 HP) Solar Pompa Sürücüsü 3 x 380 V",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "foto": [
+   "/bati-foto/pntsrc40003803fslr.webp"
+  ]
+ },
+ "PNTSRC40002203FSLR": {
+  "ad": "Pantec 4 kW (5,5 HP) Solar Pompa Sürücüsü 3 x 220 V",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "foto": [
+   "/bati-foto/pntsrc40002203fslr.webp"
+  ]
+ },
+ "PNTPMP1500DCY": {
+  "ad": "Pantec 1.500 W DC Yüzey Su Pompası",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "foto": [
+   "/bati-foto/pntpmp1500dcy.webp"
+  ]
+ },
+ "PNTPMP2200DCCLK": {
+  "ad": "Pantec 2.200 W DC Su Pompası, Paslanmaz Kademeli",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "foto": [
+   "/bati-foto/pntpmp2200dcclk.webp"
+  ]
+ },
+ "PNTPMP1500DCCLK": {
+  "ad": "Pantec 1.500 W DC Su Pompası, Paslanmaz Kademeli",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "foto": [
+   "/bati-foto/pntpmp1500dcclk.webp"
+  ]
+ },
+ "PNTPMP1300DCCLK": {
+  "ad": "Pantec 1.300 W DC Su Pompası, Paslanmaz Kademeli",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "foto": [
+   "/bati-foto/pntpmp1300dcclk.webp"
+  ]
+ },
+ "PNTPMP1500DC": {
+  "ad": "Pantec 1.500 W DC Su Pompası",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "foto": [
+   "/bati-foto/pntpmp1500dc.webp"
+  ]
+ },
+ "PNTPMP0750DC": {
+  "ad": "Pantec 750 W DC Su Pompası",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "bekle": "Kaynakta açılan fotoğraf yok"
+ },
+ "PNTPMP0210DC": {
+  "ad": "Pantec 210 W DC Su Pompası",
+  "marka": "Pantec",
+  "alt": "solar-pompa",
+  "bekle": "Kaynakta açılan fotoğraf yok"
+ },
+ "MSTSKC100122448MPPT": {
+  "ad": "Soleron Must 100 A MPPT Solar Şarj Kontrol Cihazı 12/24/48 V",
+  "marka": "Soleron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "https://platincdn.com/4528/pictures/NBXOP8558_image_20260712102021_87_145.webp",
+   "https://platincdn.com/4528/pictures/BCXQI9319_image_20260712102012_82_145.webp"
+  ]
+ },
+ "MSTSKC80122448MPPT": {
+  "ad": "Soleron Must 80 A MPPT Solar Şarj Kontrol Cihazı 12/24/48 V",
+  "marka": "Soleron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "https://platincdn.com/4528/pictures/NBXOP8558_image_20260712102021_87_145.webp",
+   "https://platincdn.com/4528/pictures/BCXQI9319_image_20260712102012_82_145.webp"
+  ]
+ },
+ "SLRSKC401224MPPT": {
+  "ad": "Soleron 40 A MPPT Solar Şarj Kontrol Cihazı 12/24 V",
+  "marka": "Soleron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "/bati-foto/slrskc401224mppt.webp"
+  ]
+ },
+ "SLRSKC301224MPPT": {
+  "ad": "Soleron 30 A MPPT Solar Şarj Kontrol Cihazı 12/24 V",
+  "marka": "Soleron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "/bati-foto/slrskc301224mppt.webp"
+  ]
+ },
+ "SLRSKC201224MPPT": {
+  "ad": "Soleron 20 A MPPT Solar Şarj Kontrol Cihazı 12/24 V",
+  "marka": "Soleron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "/bati-foto/slrskc201224mppt.webp"
+  ]
+ },
+ "SLRSKC60122448PWM": {
+  "ad": "Soleron 60 A PWM Solar Şarj Kontrol Cihazı 12/24/48 V",
+  "marka": "Soleron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "/bati-foto/slrskc60122448pwm.webp"
+  ]
+ },
+ "SLRSKC401224PWM": {
+  "ad": "Soleron 40 A PWM Solar Şarj Kontrol Cihazı 12/24 V",
+  "marka": "Soleron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "/bati-foto/slrskc401224pwm.webp"
+  ]
+ },
+ "SLRSKC301224PWM": {
+  "ad": "Soleron 30 A PWM Solar Şarj Kontrol Cihazı 12/24 V",
+  "marka": "Soleron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "/bati-foto/slrskc301224pwm.webp"
+  ],
+  "temsili": true
+ },
+ "SLRSKC201224PWM": {
+  "ad": "Soleron 20 A PWM Solar Şarj Kontrol Cihazı 12/24 V",
+  "marka": "Soleron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "/bati-foto/slrskc201224pwm.webp"
+  ]
+ },
+ "SLRSKC101224PWM": {
+  "ad": "Soleron 10 A PWM Solar Şarj Kontrol Cihazı 12/24 V",
+  "marka": "Soleron",
+  "alt": "sarj-kontrol",
+  "foto": [
+   "/bati-foto/slrskc101224pwm.webp"
+  ]
+ },
+ "SLRPKT3000P2": {
+  "ad": "Soleron 3 kW Hazır Güneş Enerjisi Sistemi, Paket 2",
+  "marka": "Soleron",
+  "alt": "hazir-sistem",
+  "bekle": "Paket fiyatı doğrulanmadı (dört pakette aynı fiyat)"
+ },
+ "SLRPKT3000P3": {
+  "ad": "Soleron 3 kW Hazır Güneş Enerjisi Sistemi, Paket 3",
+  "marka": "Soleron",
+  "alt": "hazir-sistem",
+  "bekle": "Paket fiyatı doğrulanmadı (dört pakette aynı fiyat)"
+ },
+ "SLRPKT6200P4": {
+  "ad": "Soleron 6,2 kW Hazır Güneş Enerjisi Sistemi, Paket 4",
+  "marka": "Soleron",
+  "alt": "hazir-sistem",
+  "bekle": "Paket fiyatı doğrulanmadı (dört pakette aynı fiyat)"
+ },
+ "SLRPKT11000P5": {
+  "ad": "Soleron 11 kW Hazır Güneş Enerjisi Sistemi, Paket 5",
+  "marka": "Soleron",
+  "alt": "hazir-sistem",
+  "bekle": "Paket fiyatı doğrulanmadı (dört pakette aynı fiyat)"
+ },
+ "LXR-HC16-240M": {
+  "ad": "Lexron 240 W Half-Cut TOPCon Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/lxr-hc16-240m.webp"
+  ]
+ },
+ "LXR-HC16-330M": {
+  "ad": "Lexron 330 W Half-Cut TOPCon Güneş Paneli",
+  "marka": "Lexron",
+  "alt": "gunes-paneli",
+  "foto": [
+   "/bati-foto/lxr-hc16-330m.webp"
+  ]
+ }
+}
