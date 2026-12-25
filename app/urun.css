@@ -132,7 +132,9 @@ body:has(.ur) .pk-footer{margin-top:0;background:#fff}
 .ur-daha{margin-top:16px;border-top:3px solid var(--pk-accent);text-align:center}.ur-daha[open]>summary{display:none}.ur-daha[open]{margin-top:0;border:0}.ur-daha .ur-bolumler{text-align:left}
 .ur-bilgi-son{margin:12px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}
 
-/* 8. Yorumlar, soru ve cevap */
+/* 8. Yorumlar, soru ve cevap: masaüstünde (≥1000 px) yan yana ve eşit yükseklikte */
+.ur-cift{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--bosluk);margin-top:clamp(32px,3.4vw,52px)}
+.ur-cift>.ur-bolge{display:flex;flex-direction:column;min-width:0;margin-top:0}.ur-cift .ur-kutu{flex:1}
 .ur :is(.ur-yorum,.ur-soru) h3:not(.pk-qa-form h3){margin:0 0 6px;font-size:20px}.ur :is(.ur-yorum,.ur-soru)>p{max-width:76ch;margin:0}
 .ur-puan{display:grid;justify-items:center;gap:6px;max-width:420px;margin:0 auto 20px;text-align:center;font-size:15px}.ur-puan>strong{font:400 52px/1 var(--bas)}.ur-puan .pk-stars{font-size:28px}
 .ur-soru .am-ask{margin-top:16px}
@@ -148,6 +150,7 @@ body:has(.ur) .pk-footer{margin-top:0;background:#fff}
   .ur-foto,.ur-sag,.ur-alt{grid-area:auto}
   .ur-sag{display:contents}.ur-alt{order:4}.ur-hizmet{order:5}
   .ur-hizmet>ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ur-cift{grid-template-columns:minmax(0,1fr);row-gap:clamp(32px,3.4vw,52px)}
   .ur-raf{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.ur-raf-diger>ul{grid-auto-columns:calc((100% - var(--bosluk))/1.6)}
 }
 @media (max-width:760px){

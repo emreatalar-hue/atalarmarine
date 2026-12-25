@@ -20,7 +20,7 @@ Bölümler, sıraları, sütunları ve bilgi yoğunluğu referansla aynı olur; 
 5. "Birlikte alınabilecekler": aynı ürünün aksesuarları (batarya, çanta, şarj vb. yalnız gerçekten uyumlu olanlar; yoksa bölüm yok), tek tek sepete eklenir.
 6. "Şu an baktığınız" + benzer ürün kartları yan yana, "Karşılaştırmayı göster" ile açılan tablo.
 7. Renkli bantlı "Açıklama": bölümler solda metin, sağda o ürünün fotoğrafı; uzun ise "Tüm ayrıntıları göster".
-8. Koyu bantlı "Yorumlar", "Soru ve cevap". Yorum yoksa dürüst boş durum.
+8. Koyu bantlı "Yorumlar" ve "Soru ve cevap": masaüstünde (≥ 1000 px) yan yana, eşit yükseklikte; dar ekranda alt alta (Emre'nin isteği, 2026-12-25). Yorum yoksa dürüst boş durum.
 
 ## Değişmez kurallar
 CLAUDE.md geçerlidir: 320–1920 px taşma yok, dokunma ≥ 44 px, metin ≥ 16 / yardımcı ≥ 14 px, kontrast ≥ 4,5, uydurma veri yok, tek h1, mevcut adresler, JSON-LD, KVKK ve sepet/teklif işlevleri korunur. JS kapalıyken süzgeç ve sıralama form/bağlantı ile çalışır. Sayfa HTML'i gereksiz büyümez (liste sayfası sıkıştırılmamış ≤ 700 KB).

@@ -507,46 +507,48 @@ export default async function ProductPage({ params }) {
           </section>
         )}
 
-        {/* 8. Yorumlar, soru ve cevap */}
-        <section className="ur-bolge" id="yorumlar" aria-labelledby="yorum-baslik">
-          <h2 className="ur-bant" id="yorum-baslik">Yorumlar</h2>
-          <div className="ur-kutu ur-yorum">
-            {reviewStats.count > 0 ? (
-              <>
-                <div className="ur-puan"><strong>{ratingText(p.review_avg)}</strong><Stars value={p.review_avg} /><span>{reviewStats.count} değerlendirme. Yalnız bu ürünü satın alıp teslim alan müşterilerimiz yazabilir.</span></div>
-                <ReviewList
-                  slug={p.slug}
-                  total={reviewStats.count}
-                  initial={reviews.map((r) => ({ id: Number(r.id), rating: r.rating, title: r.title, body: r.body, name: r.display_name, reply: r.reply, date: new Date(r.shown_at).toISOString(), edited: Boolean(r.edited_at) }))}
-                />
-              </>
-            ) : (
-              <>
-                <h3>Henüz yorum yok</h3>
-                <p>Bu ürün için yayınlanmış değerlendirme bulunmuyor. Değerlendirmeleri yalnız ürünü bizden satın alıp teslim alan müşterilerimiz, sipariş sayfalarından yazabilir.</p>
-              </>
-            )}
-          </div>
-        </section>
-        <section className="ur-bolge" id="sorular" aria-labelledby="soru-baslik">
-          <h2 className="ur-bant" id="soru-baslik">Soru ve cevap</h2>
-          <div className="ur-kutu ur-soru">
-            {questions.length ? (
-              <ul className="pk-qa-list">
-                {questions.map((q) => (
-                  <li key={q.id}>
-                    <p className="pk-qa-q"><strong>Soru:</strong> {q.question}</p>
-                    <p className="pk-qa-meta">{q.display_name || 'Ziyaretçi'}, {new Date(q.created_at).toLocaleDateString('tr-TR', { timeZone: 'Europe/Istanbul', day: 'numeric', month: 'long', year: 'numeric' })}</p>
-                    <p className="pk-qa-a"><strong>Cevap:</strong> {q.answer}</p>
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              <><h3>Henüz soru yok</h3><p>Ürünle ilgili merak ettiğinizi yazın; cevabı e-postanıza gelir, onaylanınca burada yayınlanır.</p></>
-            )}
-            <details className="am-ask"><summary className="am-btn">Soru sorun</summary><QuestionForm slug={p.slug} /></details>
-          </div>
-        </section>
+        {/* 8. Yorumlar, soru ve cevap: masaüstünde yan yana, dar ekranda alt alta */}
+        <div className="ur-cift">
+          <section className="ur-bolge" id="yorumlar" aria-labelledby="yorum-baslik">
+            <h2 className="ur-bant" id="yorum-baslik">Yorumlar</h2>
+            <div className="ur-kutu ur-yorum">
+              {reviewStats.count > 0 ? (
+                <>
+                  <div className="ur-puan"><strong>{ratingText(p.review_avg)}</strong><Stars value={p.review_avg} /><span>{reviewStats.count} değerlendirme. Yalnız bu ürünü satın alıp teslim alan müşterilerimiz yazabilir.</span></div>
+                  <ReviewList
+                    slug={p.slug}
+                    total={reviewStats.count}
+                    initial={reviews.map((r) => ({ id: Number(r.id), rating: r.rating, title: r.title, body: r.body, name: r.display_name, reply: r.reply, date: new Date(r.shown_at).toISOString(), edited: Boolean(r.edited_at) }))}
+                  />
+                </>
+              ) : (
+                <>
+                  <h3>Henüz yorum yok</h3>
+                  <p>Bu ürün için yayınlanmış değerlendirme bulunmuyor. Değerlendirmeleri yalnız ürünü bizden satın alıp teslim alan müşterilerimiz, sipariş sayfalarından yazabilir.</p>
+                </>
+              )}
+            </div>
+          </section>
+          <section className="ur-bolge" id="sorular" aria-labelledby="soru-baslik">
+            <h2 className="ur-bant" id="soru-baslik">Soru ve cevap</h2>
+            <div className="ur-kutu ur-soru">
+              {questions.length ? (
+                <ul className="pk-qa-list">
+                  {questions.map((q) => (
+                    <li key={q.id}>
+                      <p className="pk-qa-q"><strong>Soru:</strong> {q.question}</p>
+                      <p className="pk-qa-meta">{q.display_name || 'Ziyaretçi'}, {new Date(q.created_at).toLocaleDateString('tr-TR', { timeZone: 'Europe/Istanbul', day: 'numeric', month: 'long', year: 'numeric' })}</p>
+                      <p className="pk-qa-a"><strong>Cevap:</strong> {q.answer}</p>
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <><h3>Henüz soru yok</h3><p>Ürünle ilgili merak ettiğinizi yazın; cevabı e-postanıza gelir, onaylanınca burada yayınlanır.</p></>
+              )}
+              <details className="am-ask"><summary className="am-btn">Soru sorun</summary><QuestionForm slug={p.slug} /></details>
+            </div>
+          </section>
+        </div>
       </div>
       <StickyBuy mode={quote ? 'teklif' : buyable ? 'sepet' : 'haber'} wa={quoteWa} sku={p.sku} price={priced ? priceText(price) : ''} note={buyable ? priceNote(price) : 'Stokta yok'} info={addedInfo} ga={ga} />
     </div>
