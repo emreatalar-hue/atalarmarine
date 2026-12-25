@@ -57,7 +57,7 @@ const HERO = [
 ];
 
 /** public/ana fotoğraflarının sürümü: aynı adla dosya değişince artırılır, yoksa tarayıcı 7 gün eskisini gösterir. */
-const ANA_V = 2;
+const ANA_V = 3;
 
 /** Fotoğraf: [dosya, genişlikler, en, boy]; dosyalar public/ana altındadır. */
 function Photo({ f, w, width, height, alt, sizes = '100vw', className, eager = false }) {
@@ -98,7 +98,7 @@ export default async function HomePage() {
           <div>
             <div className="am-cover-box">
               <div className="am-cover">
-                <Photo f="kapak" w={[960, 1920, 2880]} width="1920" height="1200" sizes="(max-width: 760px) 160vw, 100vw" alt="Sakin bir koyun kumsalına çekilmiş Highfield şişme bot, arkada yeşil su ve orman" eager />
+                <Photo f="kapak" w={[960, 1920, 2880]} width="1920" height="1200" sizes="(max-width: 760px) 160vw, 100vw" alt="Turkuaz bir koyda demirli şişme bot ve yanında yüzen dalgıç, havadan görünüm" eager />
                 <h1 id="kapak-b" className="am-cover-w"><span>Deniz günü</span><span className="pk-sr">: motor, bot ve tekne malzemeleri</span></h1>
                 <Photo f="kapak-bot" w={[960, 1920, 2880]} width="1920" height="1200" sizes="(max-width: 760px) 160vw, 100vw" alt="" eager />
               </div>

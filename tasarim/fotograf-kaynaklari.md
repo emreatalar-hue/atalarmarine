@@ -111,7 +111,7 @@ Dosya aynı adla değişince `app/page.js` içindeki `ANA_V` artırılır (taray
 
 | Afiş | Ürün fotoğrafı (piksel) | Arka plan (piksel) |
 |---|---|---|
-| kapak (Deniz günü) | Highfield Ultralite, kumsalda; arka planla aynı kare, bot ayrı katman (kapak-bot) | highfieldboats.com DJI_20240518144638_0015_D.jpg (2560 × 1919; üreticideki en büyük kopya); sudaki kişiler silindi; 2880 px kopya 1,125 kat büyütmedir (bikübik) |
+| kapak (Deniz günü) | arka planla aynı kare; bot ayrı katman (kapak-bot) | highfieldboats.com highfield-boats-hero.webp (1920 × 1254; daha büyüğü yok), Real-ESRGAN ile 2880 × 1800. Emre 25.12.2026'da kumsaldaki bot fotoğrafını beğenmedi, bu kare geri kondu |
 | navbow | Sublue Navbow, sualtiscooter.com (2262 × 1446) | images.unsplash.com/photo-1583212292454-1fe6229603b7 (3600 × 2700) |
 | ultralite | highfieldboats.com UL290LG-W2.jpg (1920 × 1080) | images.unsplash.com/photo-1513553404607-988bf2703777 (3600 × 4800) |
 | vapor | store.sublue.com Vapor kırmızı (2000 × 2000) | images.unsplash.com/photo-1530053969600-caed2596d242 (3600 × 2700) |
