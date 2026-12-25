@@ -46,8 +46,12 @@ jobs:
             exit 1
           fi
           # Adres kayda yazılmaz: curl çıktısı ve hatası gizlenir, yalnız durum kodu görünür.
-          KOD=$(curl -s -o /dev/null -w '%{http_code}' --max-time 60 -X POST "$DAGIT_URL" 2>/dev/null || true)
-          echo "Easypanel yanıtı: $KOD"
+          # Panel bazen yanıt vermiyor (000): en çok 4 deneme.
+          for i in 1 2 3 4; do
+            KOD=$(curl -s -o /dev/null -w '%{http_code}' --max-time 60 -X POST "$DAGIT_URL" 2>/dev/null || true)
+            echo "Easypanel yanıtı ($i. deneme): $KOD"
+            case "$KOD" in 000*|5*) sleep 45;; *) break;; esac
+          done
           case "$KOD" in 2*) ;; *) echo "::error::Dağıtım isteği kabul edilmedi ($KOD)."; exit 1;; esac
       - name: Yeni sürüm canlıda mı
         env:

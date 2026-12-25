@@ -57,5 +57,5 @@ const start = (args, restart, mb) => {
   });
 };
 if (process.env.SYNC_DISABLED !== '1') start(['scripts/sync.mjs'], true, mem('SYNC_MEM_MB', 288));
-start(['node_modules/next/dist/bin/next', 'start', '-p', process.env.PORT || '3000', '-H', '0.0.0.0'], false, mem('NEXT_MEM_MB', 416));
+start(['--require', './scripts/bellek.cjs', 'node_modules/next/dist/bin/next', 'start', '-p', process.env.PORT || '3000', '-H', '0.0.0.0'], false, mem('NEXT_MEM_MB', 416));
 for (const sig of ['SIGTERM', 'SIGINT']) process.on(sig, () => children.forEach((c) => c.kill(sig)));

@@ -8,3 +8,4 @@ test
 *.zip
 .claude
 CLAUDE.md
+ca.crt
