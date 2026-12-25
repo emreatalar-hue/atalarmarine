@@ -1,7 +1,7 @@
 import { paySentence } from '@/lib/pay-text.js';
 import { sellerInfo } from '@/lib/shop.js';
 import { sellerLines } from '@/lib/legal.js';
-import { mapsHref, telHref, waHref } from '@/lib/contact.js';
+import { addressLines, mapsHref, telHref, waHref } from '@/lib/contact.js';
 import { SITE_EMAIL } from '@/lib/brand.js';
 import { SHIP_WITHIN } from '@/lib/policy.js';
 
@@ -37,7 +37,7 @@ export default function ContactPage() {
           {s.address && (
             <tr>
               <th scope="row">Adres</th>
-              <td>{s.address}{map && <><br /><a href={map} target="_blank" rel="noopener noreferrer">Google Haritalar'da aç</a></>}</td>
+              <td>{addressLines(s.address).map((l, i) => <span key={l}>{i > 0 && <br />}{l}</span>)}{map && <><br /><a href={map} target="_blank" rel="noopener noreferrer">Google Haritalar'da aç</a></>}</td>
             </tr>
           )}
         </tbody>

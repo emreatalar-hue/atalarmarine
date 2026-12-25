@@ -1,21 +1,20 @@
-import { payText } from '@/lib/pay-text.js';
 import './globals.css';
-import { feeText, thresholdText } from '@/lib/ui-money.js';
+import { thresholdText } from '@/lib/ui-money.js';
 import { lastSyncTime, menuGroups } from '@/lib/catalog.js';
 import { currentCustomer } from '@/lib/auth.js';
 import { CartLink } from '@/components/Cart.js';
 import { FavLink } from '@/components/Favorites.js';
 import { favoriteCount } from '@/lib/favorites.js';
 import { CompareTray } from '@/components/Compare.js';
-import CookieConsent, { CookieSettingsLink } from '@/components/CookieConsent.js';
+import CookieConsent from '@/components/CookieConsent.js';
 import AddedDialog from '@/components/AddedDialog.js';
+import SiteFooter from '@/components/SiteFooter.js';
 import Analytics from '@/components/Analytics.js';
 import { analyticsConfig } from '@/lib/analytics.js';
 import DeptMenu from '@/components/DeptMenu.js';
 import MobileMenu from '@/components/MobileMenu.js';
 import SearchBox from '@/components/SearchBox.js';
 import { toDepartments } from '@/lib/departments.js';
-import { shortStamp } from '@/lib/format.js';
 import { sellerInfo } from '@/lib/shop.js';
 import { headers } from 'next/headers';
 import { telHref, waHref } from '@/lib/contact.js';
@@ -106,57 +105,7 @@ export default async function RootLayout({ children }) {
         </header>
         <script type="application/ld+json" suppressHydrationWarning nonce={nonce} dangerouslySetInnerHTML={{ __html: JSON.stringify(orgLd).replace(/</g, '\\u003c') }} />
         <main id="icerik" tabIndex={-1}>{children}</main>
-        <footer className="pk-footer">
-          <div className="pk-wrap">
-            <div className="am-foot">
-              <div>
-                <a className="pk-logo" href="/"><img src="/marka/logo-kirpik.svg" width="252" height="31" alt={`${SITE_NAME} ana sayfa`} loading="lazy" /></a>
-                <address>
-                  {seller.address && <span>{seller.address}</span>}
-                  {seller.phone && <a href={telHref(seller.phone)}>{seller.phone}</a>}
-                  {seller.mobile && <a href={waHref(seller.mobile)} target="_blank" rel="noopener noreferrer">WhatsApp {seller.mobile}</a>}
-                  <a href={`mailto:${SITE_EMAIL}`}>{SITE_EMAIL}</a>
-                </address>
-              </div>
-              <nav aria-labelledby="alt-1">
-                <h2 id="alt-1">Alışveriş</h2>
-                <ul>
-                  <li><a href="/#magaza">Mağaza</a></li>
-                  <li><a href="/#kategoriler">Kategoriler</a></li>
-                  <li><a href="/siparis-takip">Sipariş takibi</a></li>
-                  <li><a href="/favoriler">Favoriler</a></li>
-                  <li><a href="/teklif">Toplu alım teklifi</a></li>
-                </ul>
-              </nav>
-              <nav aria-labelledby="alt-2">
-                <h2 id="alt-2">{SITE_NAME}</h2>
-                <ul>
-                  <li><a href="/hakkimizda">Hakkımızda</a></li>
-                  <li><a href="/blog">Blog</a></li>
-                  <li><a href="/iletisim">İletişim</a></li>
-                  <li><a href="/iade-ve-cayma">İade ve cayma</a></li>
-                </ul>
-              </nav>
-              <nav aria-labelledby="alt-3">
-                <h2 id="alt-3">Bilgilendirme</h2>
-                <ul>
-                  <li><a href="/on-bilgilendirme">Ön bilgilendirme formu</a></li>
-                  <li><a href="/mesafeli-satis-sozlesmesi">Mesafeli satış sözleşmesi</a></li>
-                  <li><a href="/uyelik-sozlesmesi">Üyelik sözleşmesi</a></li>
-                  <li><a href="/gizlilik">Gizlilik ve ödeme güvenliği</a></li>
-                  <li><a href="/kvkk">KVKK aydınlatma metni</a></li>
-                  <li><a href="/cerez-politikasi">Çerez politikası</a></li>
-                  <li><CookieSettingsLink /></li>
-                </ul>
-              </nav>
-            </div>
-            <div className="am-foot-end">
-              <p><strong>Ödeme:</strong> {payText()}</p>
-              <p>Fiyatlara KDV dahildir. {thresholdText()} ve üzeri ürünlerde kargo ücretsizdir; altındaki her ürün için {feeText()} kargo ücreti eklenir.{updated && <> Fiyat ve stok bilgisi {shortStamp(updated)} itibarıyla günceldir.</>}</p>
-              <p>© {new Date().getFullYear()} {SITE_NAME}{seller.title && <>. Satıcı: {seller.title}. <a href="/iletisim">Şirket bilgileri</a></>}</p>
-            </div>
-          </div>
-        </footer>
+        <SiteFooter seller={seller} updated={updated} />
         <CompareTray />
         <AddedDialog />
         <CookieConsent tracking={Boolean(ga)} />

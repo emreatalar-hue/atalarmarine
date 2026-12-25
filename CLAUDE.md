@@ -8,6 +8,8 @@ Site adı **Atalar Marine**. "peşin kaça", "pesinkaca", "Zentra", tarım/bilgi
 - Logo `public/marka/logo.svg` (Righteous yazı tipi; "ATALAR" lacivert #0B2545, "MARINE" turuncu #E07A3F, üç nokta). Tüm site logoya ve yazı karakterine uyumlu olur: başlıklar Righteous, gövde okunaklı bir sans; lacivert + turuncu + açık mavi/beyaz.
 - Kategori ve ürün sayfası düzeni: `tasarim/AGRIEURO-DUZENI.md` (agrieuro.com düzeni; metin, görsel ve marka alınmaz). Bu düzen Emre'nin isteğidir, sadeleştirilmez.
 - Küçük kategori görselleri tek settir (`lib/kategori-gorsel.js`, public/ana/set-*): yeni kategoriye aynı dilde görsel üretilir.
+- Kapak afişleri (`app/page.js` HERO, `lib/home.js` HERO_SKUS, `public/ana/afis-*`): Deniz günü, Navbow, Ultralite 290, Vapor, Kürek sörfü, Spirit 2, Buzdolabı, Balık bulucu. Ürün yazının önünde durur (arka plan + `-on` katmanı, 1920 x 1200).
+- Altbilgi (`components/SiteFooter.js`): lacivert zemin, üstte turuncu çizgi, beyaz yazılı logo (`logo-koyu-zemin.svg`), simgeli iletişim; adres `addressLines` ile düzgün satırlara bölünür.
 - Çerez şeridi çok küçük kalır (masaüstü ≤ 48 px).
 - 320–1920 px'te taşma, üst üste binme, okunmayan yazı olmaz. Dokunma hedefi ≥ 44 px, metin kontrastı ≥ 4,5. Gövde ≥ 16 px, yardımcı metin ≥ 14 px.
 

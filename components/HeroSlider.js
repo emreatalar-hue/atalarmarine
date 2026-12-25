@@ -47,6 +47,13 @@ export default function HeroSlider({ labels, children }) {
     }, WAIT);
     return () => clearInterval(t);
   }, [play, at, go]);
+  // Düğme sırası dar ekranda yana kayar: açık afişin düğmesi görünür yerde tutulur (sayfa kaydırılmaz).
+  const tabs = useRef(null);
+  useEffect(() => {
+    const ul = tabs.current;
+    const li = ul?.children[at];
+    if (li) ul.scrollTo({ left: li.offsetLeft - ul.offsetLeft - (ul.clientWidth - li.clientWidth) / 2, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }, [at]);
   const pick = (i) => {
     setPlay(false);
     go(i);
@@ -62,7 +69,7 @@ export default function HeroSlider({ labels, children }) {
         {Children.map(children, (c, i) => <div className="am-slide" role="group" aria-roledescription="afiş" aria-label={`${labels[i]} (${i + 1} / ${n})`} inert={i !== at}>{c}</div>)}
       </div>
       <div className="am-slider-nav">
-        <ul>
+        <ul ref={tabs}>
           {labels.map((l, i) => <li key={l}><button type="button" className={i === at ? 'is-on' : ''} aria-current={i === at ? 'true' : undefined} onClick={() => pick(i)}>{l}</button></li>)}
         </ul>
         <div>

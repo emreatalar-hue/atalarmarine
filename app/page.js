@@ -45,11 +45,15 @@ const BALLOONS = [
 ];
 const LOGOS = ['mercury', 'tohatsu', 'tomking', 'epropulsion', 'torqeedo', 'highfield', 'joker', 'x-cape', 'humminbird', 'vitrifrigo', 'connelly', 'sublue'];
 
-// Kapaktaki ürün afişleri. Değerler data/ozellik/su.json ile aynıdır; fiyat ve stok canlı okunur (lib/home.js heroProducts).
+// Kapaktaki ürün afişleri (sıra Emre'nin isteği, 2026-12-25). Değerler data/ozellik/su.json ya da ürünün teknik özellikleriyle aynıdır; fiyat ve stok canlı okunur (lib/home.js heroProducts).
 const HERO = [
   { key: 'navbow', label: 'Navbow', word: 'Navbow', name: 'Sublue Navbow', alt: 'Sublue Navbow su altı scooter', href: '/kategori/su-alti-scooter', facts: [['40 m', 'derinlik sınırı'], ['2 m/s', 'en yüksek hız'], ['4,5 kg', 'ağırlık']], text: 'İki pervane, tek elle kullanım. Şnorkelle gezerken palet çırpmadan ilerleyin.' },
+  { key: 'ultralite', label: 'Ultralite 290', word: 'Ultralite', name: 'Highfield Ultralite 290', alt: 'Highfield Ultralite 290 alüminyum tabanlı şişme bot, üstten görünüm', href: '/kategori/sisme-bot', facts: [['39 kg', 'ağırlık'], ['4 kişi', 'kapasite'], ['10 HP', 'en yüksek motor']], text: 'Alüminyum taban, 2,90 metre boy. Kıyıya çekmesi kolay, hafif servis botu.' },
   { key: 'vapor', label: 'Vapor', word: 'Vapor', name: 'Sublue Vapor', alt: 'Sublue Vapor su altı scooter, kırmızı siyah', href: '/kategori/su-alti-scooter', facts: [['2,8 m/s', 'en yüksek hız'], ['384,8 Wh', 'batarya'], ['40 m', 'derinlik sınırı']], text: 'Ekranı önünüzde, gücü elinizde. Hızı sevenler için tek gövdeli scooter.' },
+  { key: 'sup', label: 'Kürek sörfü', word: 'Kürek sörfü', name: 'X-Cape şişme kürek sörfü 330 cm', alt: 'X-Cape şişme kürek sörfü tahtası, üstten görünüm', href: '/kategori/tekne-su-sporu/kurek-sorfu', facts: [['330 cm', 'boy'], ['145 kg', 'en fazla yük'], ['12 kg', 'ağırlık']], text: 'Alüminyum kürek, fin, tamir kiti ve sırt çantası içinde. Havasını alın, teknede yer kaplamasın.' },
   { key: 'spirit2', label: 'Spirit 2', word: 'Spirit 2', name: 'ePropulsion Spirit 2', alt: 'ePropulsion Spirit 2 elektrikli dıştan takma motor, şaftı suda', href: '/kategori/deniz-motoru/elektrikli', facts: [['2 kW', 'güç'], ['1.539 Wh', 'çıkarılabilir batarya'], ['Yeke', 'kumanda']], text: 'Benzin taşımadan koydan koya. Bataryası üzerinde, küçük tekne ve şişme bot için.' },
+  { key: 'buzdolabi', label: 'Buzdolabı', word: 'Buzdolabı', name: 'Vitrifrigo portatif buzdolabı 45 litre', alt: 'Vitrifrigo 45 litre portatif buzdolabı ve dondurucu, tik güvertede', href: '/kategori/tekne-kabin/buzdolabi', facts: [['45 litre', 'hacim'], ['-22 °C', 'en düşük sıcaklık'], ['20,5 kg', 'ağırlık']], text: 'Soğutur da dondurur da. 12/24 V tekne aküsüyle ya da evdeki prizle çalışır.' },
+  { key: 'balik', label: 'Balık bulucu', word: 'Balık bulucu', name: 'Humminbird Helix 7 G4', alt: 'Humminbird Helix 7 balık bulucu, ekranında sonar ve harita', href: '/kategori/tekne-elektronik/humminbird-balik-bulucu', facts: [['7 inç', 'renkli ekran'], ['365 m', 'derinlik'], ['GPS', 'yerleşik']], text: 'CHIRP sonar ile harita aynı ekranda. Standart göndericisiyle gelir.' },
 ];
 
 /** Fotoğraf: [dosya, genişlikler, en, boy]; dosyalar public/ana altındadır. */

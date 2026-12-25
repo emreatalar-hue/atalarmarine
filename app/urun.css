@@ -2,7 +2,7 @@
    Yalnız app/urun/[slug]/page.js yükler. Ortak parçalar (düğme, form, yıldız, yapışık çubuk) app/globals.css'tedir. */
 .ur{--bosluk:clamp(12px,1.1vw,18px);--ic:clamp(16px,1.6vw,26px);padding-bottom:clamp(40px,5vw,72px);background:#EFF4F9}
 .ur .pk-crumbs{padding-block:14px}
-body:has(.ur) .pk-footer{margin-top:0;background:#fff}
+body:has(.ur) .pk-footer{margin-top:0}
 .ur-kutu{min-width:0;padding:var(--ic);background:#fff;box-shadow:0 1px 5px rgba(11,37,69,.13)}
 .ur-bolge{margin-top:clamp(32px,3.4vw,52px)}
 .ur-bolge>h2,.ur-raf h2{margin:0 0 14px;font-size:clamp(21px,1.75vw,27px)}
