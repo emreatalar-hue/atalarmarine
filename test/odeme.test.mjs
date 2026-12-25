@@ -72,6 +72,7 @@ test('sözleşme metni seçilen ödeme yöntemini yazar', () => {
 
 test('fiyat ve takvim kuralları', () => {
   assert.deepEqual([83421, 83995, 83996, 1240, 1295, 9996, 0].map(roundRetail), [83995, 83995, 84995, 1295, 1295, 10095, 0]);
+  assert.deepEqual([5.29, 6, 94.2, 499.5, 500, 500.01, 560].map(roundRetail), [6, 6, 95, 500, 500, 595, 595], '500 TL ve altı: yukarı tam lira');
   delete process.env.MARINTEK_INDIRIM;
   assert.equal(marintekRate(), 0);
   delete process.env.MARINTEK_SCHEDULE;
