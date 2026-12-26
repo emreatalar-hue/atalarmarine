@@ -1,0 +1,238 @@
+{
+  "slug": "tekne-pusulasi-sapma-hesabi",
+  "baslik": "Tekne pusulası neden yanlış gösterir? Sapma hesabı",
+  "aciklama": "GPS ile pusula arasındaki 5-6 derece her zaman arıza değildir. Doğal ve yapay sapma, kıyılarımız için tablo ve örnekli rota hesabı.",
+  "tarih": "2026-12-30T13:00:00+03:00",
+  "kategori": "tekne-navigasyon",
+  "ozet": "Haritadaki rotayla kadrandaki sayı neredeyse hiç aynı değildir. Farkın ne kadarı dünyadan, ne kadarı teknenizden geliyor, bir çizelgeyle ayıralım.",
+  "gorsel": {
+    "tip": "urun",
+    "sku": "2540051"
+  },
+  "govde": [
+    {
+      "t": "p",
+      "x": "Sisli bir sabah harita çizicinin ekranı karardı. Elinizde kâğıt harita ve pusula var, rota haritada tam doğu, yani 90°. Dümeni kadranda 90'a getirip gitmek yeterli mi? Değil. Aşağıdaki örnek teknede bu yolla 10 mil sonra hedefin yaklaşık 1,5 mil yanına çıkarsınız."
+    },
+    {
+      "t": "h2",
+      "x": "İki ayrı sapma, iki ayrı sebep"
+    },
+    {
+      "t": "ul",
+      "x": [
+        "Doğal sapma: Pusula coğrafi kuzeyi değil, manyetik kuzeyi gösterir. Aradaki açı bulunduğunuz yere bağlıdır ve aynı koydaki bütün teknelerde aynıdır.",
+        "Yapay sapma: Hoparlör, demir, kablo ve motor kendi manyetik alanıyla ibreyi çeker. Bu açı yalnız sizin teknenize aittir ve pruvanın yönüne göre değişir."
+      ]
+    },
+    {
+      "t": "p",
+      "x": "İlkini öğrenmek için hesap makinesi, ikincisi için bir saatlik sakin deniz gerekir. Kıyılarımızda doğal sapma doğu yönlüdür. Dünya Manyetik Modeli'nin (WMM2025) 2027 başı için verdiği değerler şöyledir:"
+    },
+    {
+      "t": "tablo",
+      "baslik": "Doğal sapma, 2027 başı (WMM2025 ile hesaplandı)",
+      "sutunlar": [
+        "Yer",
+        "Doğal sapma"
+      ],
+      "satirlar": [
+        [
+          "İstanbul",
+          "6,1° D"
+        ],
+        [
+          "Çanakkale",
+          "5,7° D"
+        ],
+        [
+          "İzmir",
+          "5,5° D"
+        ],
+        [
+          "Bodrum",
+          "5,4° D"
+        ],
+        [
+          "Marmaris",
+          "5,4° D"
+        ],
+        [
+          "Antalya",
+          "5,6° D"
+        ],
+        [
+          "Mersin",
+          "5,7° D"
+        ],
+        [
+          "Trabzon",
+          "6,7° D"
+        ]
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Değer bizde yılda 0,03-0,05° kadar artıyor. Eski haritanızdaki pusula gülünde yazan yılı bu yüzden kontrol edin. Bulunduğunuz koordinatın güncel sapmasını NOAA'nın ücretsiz hesaplayıcısı verir."
+    },
+    {
+      "t": "h2",
+      "x": "GPS başka, pusula başka: önce ayara bakın"
+    },
+    {
+      "t": "p",
+      "x": "En sık sorulan soru şudur: \"GPS 90 diyor, pusula 85, hangisi bozuk?\" Belki hiçbiri. Harita çizicinin yön ayarı gerçek (True) kuzeydeyse İzmir'de 5-6 derecelik fark beklenen sonuçtur. Karşılaştırmadan önce cihazı manyetik (Magnetic) yöne alın. Kalan fark, teknenizin yapay sapmasıdır."
+    },
+    {
+      "t": "p",
+      "x": "Bir tuzak daha var. GPS, teknenin baktığı yönü değil gittiği yönü gösterir. Yandan akıntı ya da rüzgâr varsa ikisi ayrılır. Dururken ise GPS yönü anlamsızdır. Ritchie, GPS ile yapılan ayarda en az 10 knot hız ister."
+    },
+    {
+      "t": "h2",
+      "x": "Sapma çizelgesi nasıl çıkarılır?"
+    },
+    {
+      "t": "ol",
+      "x": [
+        "Rüzgârsız ve akıntısız bir günde, trafikten uzak, geniş bir alan seçin. Yanınızda gözcülük edecek biri olsun.",
+        "Seyirde açık olan her şeyi açın: telsiz, ekran, fener. Telefonu ve anahtarlığı pusuladan uzaklaştırın.",
+        "GPS'i manyetik yöne alın. Kadranda 0° ile düz gidin, ibre otursun, GPS yönünü yazın.",
+        "Aynı işi 30° aralıklarla bütün çember boyunca yineleyin. Bu 12 ölçü eder.",
+        "GPS değeri pusuladan büyükse farkı doğu (D), küçükse batı (B) diye yazın.",
+        "Çizelgeyi dümenin yanına asın. Yanına yeni bir cihaz taktığınızda ve her sezon başında ölçüyü yenileyin."
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Aşağıdaki çizelge anlatım için kurgulanmış bir örnektir, yer kazanmak için yalnız dört yönü gösteriyor. Kendi teknenizin rakamları farklı çıkacaktır."
+    },
+    {
+      "t": "tablo",
+      "baslik": "Örnek teknenin yapay sapması",
+      "sutunlar": [
+        "Pusula",
+        "GPS (manyetik)",
+        "Yapay sapma"
+      ],
+      "satirlar": [
+        [
+          "Pusula 0°",
+          "2°",
+          "2° D"
+        ],
+        [
+          "Pusula 90°",
+          "93°",
+          "3° D"
+        ],
+        [
+          "Pusula 180°",
+          "178°",
+          "2° B"
+        ],
+        [
+          "Pusula 270°",
+          "267°",
+          "3° B"
+        ]
+      ]
+    },
+    {
+      "t": "h2",
+      "x": "Haritadan dümene: örnek hesap"
+    },
+    {
+      "t": "p",
+      "x": "Kural kısadır: pusuladan haritaya giderken doğu eklenir, batı çıkarılır. Haritadan pusulaya dönerken işlem tersine çevrilir. İzmir açıklarında, haritada 90° çizilmiş rotayı çözelim:"
+    },
+    {
+      "t": "ul",
+      "x": [
+        "Doğal sapma 5,5° D: 90 − 5,5 = 84,5° manyetik rota.",
+        "Bu yöndeki yapay sapma 3° D: 84,5 − 3 = 81,5°. Dümende tutacağınız sayı yaklaşık 82°'dir.",
+        "Ters yönde, kadranda 270° okuyorsunuz: 270 − 3 = 267° manyetik, 267 + 5,5 = 272,5° gerçek yön."
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Hesabı atlayıp kadranda 90° tutsaydınız gerçek yönünüz 90 + 3 + 5,5 = 98,5° olurdu. 8,5 derecelik hata, 10 mil yolda sizi rotadan yaklaşık 1,5 mil güneye düşürür. Kayalık bir burnu dönerken bu fark çok şey demektir."
+    },
+    {
+      "t": "h2",
+      "x": "Suçlu cihazı bağlıyken bulun"
+    },
+    {
+      "t": "p",
+      "x": "Tekne iskelede sıkı bağlıyken pusulaya bakın. Bir arkadaşınız telsizi, sileceği, seyir fenerini ve ekranı tek tek açıp kapatsın. İbre oynuyorsa o cihaz ya da kablosu fazla yakındır. Telsizin mikrofonunda da mıknatıs vardır, onu pusulanın yanından geçirip deneyin. Direksiyonu ve gaz kolunu da oynatın. Açılıp kapanınca değişen sapma çizelgeye yazılamaz, çünkü sabit değildir. Çare, cihazı uzaklaştırmak ve besleme kablosunun artı ile eksisini birbirine burmaktır."
+    },
+    {
+      "t": "h2",
+      "x": "Ayar vidası ne zaman çevrilir?"
+    },
+    {
+      "t": "p",
+      "x": "Pek çok pusulada hatayı azaltan iki ayar mili bulunur. [Ritchie Sport B-51](/urun/ritchie-sport-b-51-pusula-2540051) ve [Helmsman HF-743](/urun/ritchie-helmsman-hf-743-gomme-pusula-renk-siyah-2540073) bunlardandır. Millerden biri kuzey-güney, öteki doğu-batı hattında çevrilir. Çelik tornavida ibreyi çekeceği için manyetik olmayan bir uç kullanın. Hangi milin hangi hatta çalıştığını kılavuzunuz söyler. Ayardan sonra çizelgeyi baştan çıkarın, vida hatayı sıfırlamaz, küçültür."
+    },
+    {
+      "t": "p",
+      "x": "Güncel Ritchie kılavuzuna göre ana yönlerde 15 dereceyi aşan sapma vidanın işi değildir. Pusulanın yeri yanlıştır. Sac teknede ya da sapması büyük kalan teknede işi pusula ayarcısına bırakın."
+    },
+    {
+      "t": "h2",
+      "x": "Yenisini alırken"
+    },
+    {
+      "t": "p",
+      "x": "Yerinden emin değilseniz önce braketli modeli düşünün. B-51 brakete oturur, 70 mm kadranlıdır ve konsola büyük delik istemez. HF-743 gömülür, 95 mm kadranı uzaktan daha rahat okunur, karşılığında 102 mm delik ister. Deliği açmadan önce pusulayı aynı noktaya bantlayıp cihaz denemesini yapın. Yedek olarak çekmecede duran bir [el pusulası](/urun/ritchie-sportabout-x-11-el-pusulasi-2540011) hem arızada hem de sabit pusulayı sorgularken işe yarar. Onu motordan, hoparlörden ve demirden uzakta tutun. Tüm montaj tipleri [pusula](/kategori/tekne-navigasyon/pusula) sayfasındadır."
+    },
+    {
+      "t": "p",
+      "x": "Pusula ve kâğıt harita, [navigasyon](/kategori/tekne-navigasyon) cihazlarının yerine değil, yedeğine konur. Hesabı ilk kez siste değil, gördüğünüz iki burun arasında, açık havada deneyin."
+    },
+    {
+      "t": "urunler",
+      "sku": [
+        "2540051",
+        "2540073",
+        "2540011",
+        "2540052"
+      ]
+    }
+  ],
+  "sss": [
+    {
+      "s": "Telefondaki pusula yedek olur mu?",
+      "c": "Kaba bir fikir verir. Telefonun içindeki algılayıcı kılıftaki mıknatıstan ve çevredeki metalden kolay etkilenir, pili de biter. Teknede bağımsız bir pusula bulundurun."
+    },
+    {
+      "s": "Kürenin içinde kabarcık var, bozuk mu?",
+      "c": "Kabarcık sıvının eksildiğini gösterir. Küçükken okumayı pek etkilemez, büyürse kadranın sönümü bozulur. Kaçağın onarımı için servise danışın."
+    },
+    {
+      "s": "Otopilotun pusulası da sapar mı?",
+      "c": "Evet, elektronik algılayıcı da çevresindeki demirden etkilenir. Çoğu cihaz ağır ağır tam tur atılarak kendini ayarlar. Adımları cihazın kılavuzundan izleyin."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Ritchie Navigation: Compensation Instructions (PDF)",
+      "url": "https://www.ritchienavigation.com/wp-content/uploads/2019/02/compensation-instructions.pdf"
+    },
+    {
+      "ad": "Ritchie Navigation: Montaj kılavuzu SH-0221 (PDF)",
+      "url": "https://www.ritchienavigation.com/wp-content/uploads/2026/08/SH-0221-Rev-F.pdf"
+    },
+    {
+      "ad": "NOAA NCEI: Magnetic Declination",
+      "url": "https://www.ncei.noaa.gov/products/magnetic-declination"
+    },
+    {
+      "ad": "NOAA: Manyetik sapma hesaplayıcısı",
+      "url": "https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml"
+    },
+    {
+      "ad": "Power & Motoryacht: Is Your Compass Deviant?",
+      "url": "https://powerandmotoryacht.com/maintenance/how-care-your-compass/"
+    }
+  ]
+}

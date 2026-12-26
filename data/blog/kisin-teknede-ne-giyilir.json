@@ -1,0 +1,225 @@
+{
+  "slug": "kisin-teknede-ne-giyilir",
+  "baslik": "Kışın teknede ne giyilir? Hissedilen sıcaklık hesabı",
+  "aciklama": "Hava 8 °C ama bot 20 knot giderken ten kaç derece hisseder? Rüzgâr tablosu, üç seyir için giyim planı ve denize düşme uyarısı yazıda.",
+  "tarih": "2026-12-30T17:00:00+03:00",
+  "kategori": "tekne-giyim",
+  "ozet": "Güvertede üşüten şey termometredeki sayı değil, rüzgâr ve ıslaklıktır. Önce hissedilen sıcaklığı bulun, sonra dolaptan ne çıkaracağınıza karar verin.",
+  "gorsel": {
+    "tip": "urun",
+    "sku": "2415173"
+  },
+  "govde": [
+    {
+      "t": "p",
+      "x": "Ocak ayında güneşli bir öğle vakti, iskelede hava 8 °C. Montun önü açık, eller cepte, keyif yerinde. Bot marinadan çıkıp 20 knota ulaştığında aynı hava yüzünüzü yakmaya başlar. Bir süre sonra parmaklar uyuşur, halatı zor tutar. Havanın sıcaklığı değişmedi, teninizin çevresindeki ılık hava tabakası süpürüldü."
+    },
+    {
+      "t": "h2",
+      "x": "Teknenin kendi rüzgârını hesaba katın"
+    },
+    {
+      "t": "p",
+      "x": "Hava tahmini size karadaki ya da açık denizdeki rüzgârı söyler. Oysa üşüten, güvertede yüzünüze çarpan rüzgârdır. Kabaca şöyle bulunur: Rüzgâra karşı giderken tekne hızını rüzgâra ekleyin, rüzgârı arkadan alırken çıkarın. Rüzgârsız havada 20 knot giden bot, içindekilere 20 knot rüzgâr yaşatır."
+    },
+    {
+      "t": "p",
+      "x": "Tablo, ABD Ulusal Hava Servisi'nin de kullandığı hissedilen sıcaklık formülüyle hesaplandı. Değerler açıktaki kuru ten içindir, güneşi ve ıslaklığı saymaz."
+    },
+    {
+      "t": "tablo",
+      "baslik": "Yüzünüzün hissettiği sıcaklık",
+      "sutunlar": [
+        "Yüze gelen rüzgâr",
+        "Hava 10 °C iken",
+        "Hava 8 °C iken",
+        "Hava 5 °C iken"
+      ],
+      "satirlar": [
+        [
+          "5 knot",
+          "9 °C",
+          "6 °C",
+          "3 °C"
+        ],
+        [
+          "10 knot",
+          "8 °C",
+          "5 °C",
+          "1 °C"
+        ],
+        [
+          "20 knot",
+          "6 °C",
+          "3 °C",
+          "eksi 1 °C"
+        ],
+        [
+          "30 knot",
+          "5 °C",
+          "3 °C",
+          "eksi 2 °C"
+        ]
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Örnek: Hava 8 °C, karşıdan 10 knot esiyor, bot 20 knot gidiyor. Yüze gelen rüzgâr 30 knot olur ve ten yaklaşık 3 °C hisseder. Dönüşte aynı rüzgâr arkadan gelir, 20 − 10 = 10 knota düşer ve his yaklaşık 5 °C olur. Hava hiç değişmediği hâlde arada 2-3 derece fark vardır. Bu yüzden dönüşte açılan mont, gidişte kapalı olmalıdır."
+    },
+    {
+      "t": "p",
+      "x": "Hissedilen sıcaklık ten içindir. Motoru ya da su hortumunu dondurmaz, eşya havanın gerçek sıcaklığının altına inmez."
+    },
+    {
+      "t": "h2",
+      "x": "Islaklık tabloda yok, ama asıl hırsız odur"
+    },
+    {
+      "t": "p",
+      "x": "Islak kumaş ısıyı kurusundan hızlı kaçırır, üstündeki su buharlaşırken de vücuttan ısı çeker. Su iki yerden gelir: dışarıdan serpinti, içeriden ter. İkincisi çoğu zaman gözden kaçar. Çıpayı elle çekip terledikten sonra dümende hareketsiz oturan kişi, hiç terlemeyenden daha çabuk üşür."
+    },
+    {
+      "t": "p",
+      "x": "Çözüm, işten önce bir kat azaltmaktır. Demir alırken ara katı çıkarın, iş bitince yeniden giyin. Üşümeyi beklemeyin, soğuyan bedeni ısıtmak sıcak bedeni korumaktan zordur."
+    },
+    {
+      "t": "h2",
+      "x": "Üç seyir, üç plan"
+    },
+    {
+      "t": "tablo",
+      "baslik": "Hangi seyirde ne giyilir?",
+      "sutunlar": [
+        "Seyir",
+        "Tende",
+        "Arada",
+        "Dışta"
+      ],
+      "satirlar": [
+        [
+          "Marinada bakım, kuru ve rüzgârlı",
+          "İnce yün ya da polyester",
+          "İnce polar",
+          "Rüzgâr kesen softshell"
+        ],
+        [
+          "Kıyıda 2-3 saat, serpinti var",
+          "Uzun kollu yün ya da polyester",
+          "Polar",
+          "Su geçirmez kıyı montu ve salopet"
+        ],
+        [
+          "Gece ya da uzun geçiş",
+          "Kalın yün içlik, alt ve üst",
+          "İki ince ara kat",
+          "Açık deniz montu, salopet, çizme"
+        ]
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Pamuk bu tabloda yok. Teri emer, kurumaz ve tene soğuk bir bez gibi yapışır. Pahalı bir montun altındaki pamuklu tişört, montun işini boşa çıkarır. Katları sıkıştırmayın da: ısıyı tutan kumaş değil, arasındaki havadır."
+    },
+    {
+      "t": "p",
+      "x": "Kıyı seyrinde [The Cape Inshore ceket](/urun/the-cape-inshore-ceket-beden-l-2415123) su ve rüzgâr geçirmez, eteği büzülür, boyunluğunun içi polardır. Uzun geçiş için [Offshore ceket](/urun/the-cape-offshore-ceket-beden-l-2415173) nefes alabilen kumaşı, floresan başlığı ve reflektif bantlarıyla bir adım öndedir. İkisi arasında karar verirken fiyata değil, güvertede kesintisiz kaç saat kalacağınıza bakın."
+    },
+    {
+      "t": "h2",
+      "x": "Isı önce nereden kaçar?"
+    },
+    {
+      "t": "ul",
+      "x": [
+        "Boyun: Yakadan giren hava bütün katları soğutur. Boyunluğu kapatın, içine ince bir polar boyunluk takın.",
+        "Bel: Eğildiğinizde mont yukarı kayar ve sırt açılır. [Salopet](/urun/the-cape-inshore-salopet-beden-l-2415153) göğse kadar çıktığı için bu boşluğu kapatır.",
+        "Ayak: Kalın çorap çizmeyi sıkıyorsa kan dolaşımı azalır ve ayak daha çok üşür. [Çizmeyi](/urun/osculati-skipper-cizme-beden-44-2436444) kışlık çorabınızla deneyin, parmaklar içeride oynamalı.",
+        "El: [Yelken eldiveni](/kategori/tekne-giyim/eldiven) avucu halattan korumak içindir, ısıtma sözü vermez. Yanınızda kuru bir çift daha taşıyın ve ıslananı değiştirin. Parmağı sıkan eldiven eli soğutur.",
+        "Baş: Bere takın, terlediğinizde ilk onu çıkarın. En hızlı ısı ayarı odur."
+      ]
+    },
+    {
+      "t": "h2",
+      "x": "Hareketsiz yolcuyu unutmayın"
+    },
+    {
+      "t": "p",
+      "x": "Vinç çeviren üşümez, kıçta oturan misafir üşür. Ona güvertedekinden bir kat fazla giydirin ve rüzgâr almayan yere oturtun. Çocuk üşüdüğünü geç söyler, ellerine ve yüzüne siz bakın. Dümeni sırayla devredin, kabinde ısınma molası verin. Sıcak içecek ve atıştırmalık iyi gelir, alkol ise ısıtmaz, vücudun ısı kaybını artırır."
+    },
+    {
+      "t": "p",
+      "x": "Durmayan titreme, kelimeleri karıştırma, uyuşukluk ve sakarlık vücut ısısının düştüğünü gösterir. Hemen 112'yi arayın, denizdeyseniz telsizle kanal 16'dan acil çağrı yapın. Beklerken üşüyen kişiyi rüzgârdan çıkarın, ıslak giysisini kuruyla değiştirin ve önce gövdesini yavaşça ısıtın. Alkol vermeyin, kollarını ve bacaklarını ovmayın. Titremenin kesilmesi iyileşme sayılmaz, durum ağırlaşıyor olabilir."
+    },
+    {
+      "t": "h2",
+      "x": "Bu giysiler denize düşmeye göre değildir"
+    },
+    {
+      "t": "p",
+      "x": "Mont ve salopet sizi güvertede kuru tutar, suda tutmaz. Suyun 15 °C'nin altında olduğu yerde ani soğuk, nefesi kontrolsüz hızlandırır. Kış ortasında Marmara ve Karadeniz bu sınırın altına iner, Kuzey Ege'de de inebilir. Çıkmadan önce su sıcaklığına bakın. Düşerseniz çırpınmayın: sırtüstü durup bir, bir buçuk dakika yüzer hâlde kalın, nefesiniz düzelince yardım isteyin ya da tekneye yönelin."
+    },
+    {
+      "t": "p",
+      "x": "Bu yüzden [can yeleği](/kategori/tekne-guvenlik/can-yelegi) montun üstüne giyilir ve kayışları kışlık giysiyle yeniden ayarlanır. Hava sertse emniyet kemerinizi tekneye bağlayın. Kışın tek başınıza çıkmayın, dönüş saatinizi karadan birine bildirin. Islanmanın kesin olduğu sporlarda ise mont değil, su sıcaklığına göre seçilmiş dalgıç giysisi ya da kuru elbise gerekir."
+    },
+    {
+      "t": "h2",
+      "x": "Eve dönünce"
+    },
+    {
+      "t": "ol",
+      "x": [
+        "Mont ve salopeti tatlı suyla durulayın. Tuz nemi çeker, kumaş bir türlü kurumaz.",
+        "Gölgede, askıda ve fermuarları açık kurutun. Kaloriferin üstüne koymayın.",
+        "Yıkarken yumuşatıcı kullanmayın, etiketteki talimata uyun.",
+        "Su artık boncuk olup akmıyorsa kumaşın dış yüzünü uygun bir ürünle yenileyin.",
+        "Çizmenin içini gazete kâğıdıyla doldurun, ertesi gün kâğıdı değiştirin."
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Mont, salopet ve çizmeleri bedenleriyle birlikte [denizci giyimi](/kategori/tekne-giyim) sayfasında karşılaştırabilirsiniz. Beden seçerken ara katınızı üzerinize giyin, kolunuzu yukarı kaldırdığınızda bel açılmıyorsa doğru bedendesiniz."
+    },
+    {
+      "t": "urunler",
+      "sku": [
+        "2415123",
+        "2415153",
+        "2415173",
+        "2436444"
+      ]
+    }
+  ],
+  "sss": [
+    {
+      "s": "Kayak montu teknede işe yarar mı?",
+      "c": "Kuru ve soğuk günde yarar. Serpintide manşetinden ve cebinden su alabilir, tuz da kumaşını yıpratır. Düzenli çıkıyorsanız denizci montu daha doğru olur."
+    },
+    {
+      "s": "Hissedilen sıcaklık eksiyse donma olur mu?",
+      "c": "Ten ancak havanın gerçek sıcaklığı 0 °C'nin altındaysa donar. Artı derecelerde de vücut ısısı düşebilir, özellikle ıslaksanız."
+    },
+    {
+      "s": "Tek kalın mont mu, birkaç ince kat mı?",
+      "c": "Birkaç ince kat. Terlediğinizde birini çıkarır, durduğunuzda geri giyersiniz. Tek kalın montta yalnız iki seçenek vardır: terlemek ya da üşümek."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "ABD Ulusal Hava Servisi: Wind chill sık sorulan sorular",
+      "url": "https://www.weather.gov/safety/cold-faqs"
+    },
+    {
+      "ad": "RNLI: How to dress for cold weather",
+      "url": "https://rnli.org/magazine/magazine-featured-list/2021/february/how-to-dress-for-cold-weather"
+    },
+    {
+      "ad": "Yachting Monthly: What to wear for sailing during winter",
+      "url": "https://www.yachtingmonthly.com/gear/what-to-wear-for-sailing-during-winter-100953"
+    },
+    {
+      "ad": "RYA: Cold water shock",
+      "url": "https://www.rya.org.uk/water-safety/cold-water-shock-safety/cold-water-shock/"
+    }
+  ]
+}

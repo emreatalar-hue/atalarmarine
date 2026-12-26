@@ -1,0 +1,207 @@
+{
+  "slug": "usturmaca-olcusu-ve-sayisi-hesabi",
+  "baslik": "Usturmaça ölçüsü ve sayısı: lodosa göre örnek hesap",
+  "aciklama": "Teknenize kaç santim çapında, kaç usturmaça gerekir? Boya göre tablo, 40 knot rüzgârda bordaya binen yük ve doğru asma yüksekliği yazıda.",
+  "tarih": "2026-12-30T09:00:00+03:00",
+  "kategori": "tekne-guverte",
+  "ozet": "Yazın iki usturmaçayla idare eden tekne, kış lodosunda aynı donanımla bordasını iskeleye bırakır. Çapı, sayıyı ve asma yerini rakamla bulalım.",
+  "gorsel": {
+    "tip": "urun",
+    "sku": "3329168"
+  },
+  "govde": [
+    {
+      "t": "p",
+      "x": "Sabah marinaya gelirsiniz, tekne yerinde duruyor, halatlar sağlam. Bordada ise bir karış boyunda mat bir iz var. Gece rüzgâr dönmüş, usturmaçalardan biri vardavela boyunca kaymış, öteki iskelenin altına kaçmıştır. Jelkotu yalnız fırtına değil, yanlış çap ve yanlış düğüm de çizer."
+    },
+    {
+      "t": "h2",
+      "x": "Önce çap: metreyi 2,3 ile çarpın"
+    },
+    {
+      "t": "p",
+      "x": "ABD'li üretici Taylor Made, silindirik usturmaça için her 4-5 feet tekne boyuna 1 inç çap önerir. Metrik karşılığı, metre başına 1,7 ile 2,1 cm arasıdır. Bu rakam sakin bir havuz için iyi bir başlangıçtır. Rüzgâra açık yerde kışlayan tekne için biz 2,3 ile çarpıp çıkan sonucu bir üst standart ölçüye yuvarlıyoruz. Bu pay bizim planlama tercihimizdir."
+    },
+    {
+      "t": "tablo",
+      "baslik": "Silindirik usturmaça için örnek hesap",
+      "sutunlar": [
+        "Tekne boyu",
+        "Boy × 2,3",
+        "Seçilen ölçü",
+        "Yanaşılan bordada en az"
+      ],
+      "satirlar": [
+        [
+          "6,5 m",
+          "15,0 cm",
+          "15 x 58 cm",
+          "4 adet"
+        ],
+        [
+          "8 m",
+          "18,4 cm",
+          "21 x 62 cm",
+          "4 adet"
+        ],
+        [
+          "9 m",
+          "20,7 cm",
+          "21 x 62 cm",
+          "4 adet"
+        ],
+        [
+          "12 m",
+          "27,6 cm",
+          "30 x 90 cm",
+          "5 adet"
+        ]
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Ağır, yüksek bordalı ya da rüzgâr yüzeyi büyük teknede bir ölçü daha çıkın. Örneğin 9 metrelik yüksek kamaralı bir motoryatta [21 x 62 cm](/urun/majoni-usturmaca-ebat-21x62-cm-3329168) yerine [24 x 70 cm](/urun/majoni-usturmaca-ebat-24x70-cm-3329169) daha rahat bir seçimdir. Büyük çap, tekneyi iskeleden daha uzakta tutar ve ezildiğinde geriye daha çok pay bırakır."
+    },
+    {
+      "t": "h2",
+      "x": "Kıçtankara bağlıysanız sayıyı ikiye katlayın"
+    },
+    {
+      "t": "p",
+      "x": "Tablodaki adet tek borda içindir. Ülkemizdeki marinaların çoğunda tekne kıçtankara durur ve iki yanında komşu vardır. Bu durumda 9 metrelik tekneye 4 + 4 = 8, 12 metrelik tekneye 5 + 5 = 10 usturmaça gerekir. Kıç ile rıhtım arasına da ayrıca bir koruma düşünün. Komşunuzun usturmaçasına güvenmeyin: o tekne bir gün yerinden çıkar ve sizin bordanız açıkta kalır."
+    },
+    {
+      "t": "h2",
+      "x": "40 knot lodosta bordaya ne biner?"
+    },
+    {
+      "t": "p",
+      "x": "Sayının neden önemli olduğunu bir hesapla görelim. Yandan esen rüzgârın kuvveti yaklaşık 0,61 × yüzey × hızın karesidir. Yüzeyi metrekare, hızı m/s alırsanız sonuç newton çıkar. Yan yüzeyi 15 m² olan bir tekne düşünelim ve biçim katsayısını kolaylık için 1 sayalım."
+    },
+    {
+      "t": "tablo",
+      "baslik": "15 m² yan yüzeyde rüzgâr yükü",
+      "sutunlar": [
+        "Rüzgâr",
+        "Toplam yük",
+        "4 usturmaça çalışırsa",
+        "Yalnız 2'si çalışırsa"
+      ],
+      "satirlar": [
+        [
+          "20 knot",
+          "yaklaşık 100 kg",
+          "25 kg",
+          "50 kg"
+        ],
+        [
+          "40 knot",
+          "yaklaşık 400 kg",
+          "100 kg",
+          "200 kg"
+        ]
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Rüzgâr iki katına çıkınca yük dört katına çıkar. Bir usturmaça boşa düştüğünde ise payını ötekiler taşır. Üstelik bu durağan bir hesaptır. Tekne salınıp iskeleye vurduğunda anlık yük bunun üstüne çıkar. Bu yüzden usturmaça tek başına çözüm değildir. Asıl iş, tekneyi iskeleden açıkta tutan halatlarındır."
+    },
+    {
+      "t": "h2",
+      "x": "Nereye asılır, ne kadar aşağıya?"
+    },
+    {
+      "t": "ul",
+      "x": [
+        "İlk usturmaçayı teknenin en geniş yerine, iskeleye en çok yaklaşan noktaya asın. İkincisini onun yakınına koyun.",
+        "Kalanlardan birini baş omuzluğa, birini kıça yerleştirin. Baş omuzluk içeri doğru kaçtığı için orada [balon usturmaça](/urun/majoni-balon-usturmaca-ebat-45x62-cm-renk-beyaz-3329114) arayı daha iyi doldurur.",
+        "Yüzer iskele alçaktır ve tekneyle birlikte iner çıkar. Usturmaçanın altı suyun hemen üstünde kalsın.",
+        "Sabit ve yüksek rıhtımda usturmaçayı küpeşteye yakın tutun. Su seviyesi değiştiğinde yeniden bakın.",
+        "Yanınızda başka tekne varsa iki bordanın gerçekten değdiği yüksekliği ölçü alın. Komşunun bordası sizinkinden alçak olabilir."
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Rıhtımda dik kazıklar varsa dikey asılan usturmaça kazığın yanından kayar. Bu durumda usturmaçayı kazığın hizasında yatay bağlayın. Uzun süre bırakılan teknede daha sağlam yol, iki dikey usturmaçanın önüne kalın bir tahta asmaktır. Yük tahtaya, tahtadan da iki usturmaçaya dağılır."
+    },
+    {
+      "t": "h2",
+      "x": "Halat ve düğüm"
+    },
+    {
+      "t": "p",
+      "x": "Halatı vardavela teline bağlamayın. Tel yana çekilmek için yapılmamıştır ve düğüm tel boyunca kayar. En iyi yer koç boynuzudur, yoksa punteli dibinden kullanın. Kazık bağı çabuk atılır ama yük binip boşaldıkça gevşeyebilir. Üzerine bir iki yarım bağ ekleyin. Tekneyi haftalarca bırakacaksanız doğrudan koç boynuzuna volta edin."
+    },
+    {
+      "t": "p",
+      "x": "Halat boyunu da ölçün. Güverteden suya 1,1 m olan bir bordada 62 cm'lik usturmaçanın üst gözü güverteden yaklaşık 40 cm aşağıda kalır. Bağlama payıyla [1,5 m'lik 8 mm halat](/urun/osculati-usturmaca-halati-renk-beyaz-mm-8-0636623) buna yeter, yüksek bordada daha uzununu seçin. Yüksekliği sık değiştirenlere tutucu kolaylık sağlar: [Fender Tender II](/urun/davis-fender-tender-ii-usturmaca-tutucu-3318393) 22-25 mm'lik vardavela borusuna takılır, 6-9 mm halatla çalışır. Tutucuyu günlük yanaşma için kullanın, fırtına öncesinde halatı koç boynuzuna alın."
+    },
+    {
+      "t": "h2",
+      "x": "Hava basıncı: kışın yumuşar, yazın sertleşir"
+    },
+    {
+      "t": "p",
+      "x": "Usturmaça çok sert şişirilirse yükü emmez, tekneyi geri sıçratır. Çok yumuşaksa ezilir ve borda iskeleye değer. Üreticinin verdiği basınç esastır. Sıcaklığın etkisini de unutmayın. 5 °C'de 0,15 bar basınçla şişirilmiş, hacmi değişmeyen bir usturmaça 40 °C güneşte yaklaşık 0,3 bara çıkar. Gerçekte malzeme biraz esner ve artış daha az olur, ama yön aynıdır. Kışın hava eklediyseniz ilk sıcakta basıncı yeniden kontrol edin."
+    },
+    {
+      "t": "h2",
+      "x": "Fırtına uyarısı geldiğinde: 10 dakikalık tur"
+    },
+    {
+      "t": "p",
+      "x": "Bu turu hava bozmadan yapın. Şiddetli rüzgârda tekne ile iskele arasına elinizi ya da ayağınızı sokmayın. Yukarıdaki hesapta gördüğünüz yüzlerce kiloyu kimse kolla tutamaz. Uzaktaysanız marina ofisini arayın."
+    },
+    {
+      "t": "ol",
+      "x": [
+        "Her usturmaçanın üst gözüne ve halatına bakın. Çatlak göz ilk darbede kopar.",
+        "Düğümleri koç boynuzuna ya da puntel dibine taşıyın.",
+        "Rüzgârın iteceği bordaya karşı bordadan bir iki usturmaça aktarın. Komşu varsa o bordayı tümüyle boşaltmayın.",
+        "Bağlama halatlarını, tekne iskeleye değmeyecek ama salınabilecek kadar ayarlayın.",
+        "Bordayı ve usturmaçayı tatlı suyla yıkayın. Arada kalan kum, sürtünen yumuşak yüzeyi zımparaya çevirir."
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Bütün çapları, kılıfları ve tutucuları [usturmaça ve ekipmanı](/kategori/tekne-guverte/usturmaca-ve-ekipmani) sayfasında karşılaştırabilirsiniz."
+    },
+    {
+      "t": "urunler",
+      "sku": [
+        "3329168",
+        "3329169",
+        "3329114",
+        "3318393"
+      ]
+    }
+  ],
+  "sss": [
+    {
+      "s": "Usturmaçalar seyirde asılı kalabilir mi?",
+      "c": "Kalmasın. Dalgada bordaya vurur, halatı aşınır ve düşebilir. Limandan çıkar çıkmaz içeri alın."
+    },
+    {
+      "s": "Bir büyük mü, iki küçük mü daha iyi?",
+      "c": "Toplam yükü paylaştırmak için sayı, tekneyi açıkta tutmak için çap gerekir. Önce tablodaki çapı sağlayın, sonra sayıyı artırın. Çapı küçük tutup sayıyı çoğaltmak, ezilme payını artırmaz."
+    },
+    {
+      "s": "Kılıf şart mı?",
+      "c": "Şart değildir. Koyu renkli bordada sürtme izini ve gıcırtıyı azaltır. İçine kum dolan kılıf bordayı çizer, bu yüzden düzenli yıkanmalıdır."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Taylor Made: Boat Fender Buying Guide",
+      "url": "https://www.taylormadeproducts.com/blog/boat-fender-buying-guide/"
+    },
+    {
+      "ad": "Jimmy Green Marine: Fender Size Guide",
+      "url": "https://jimmygreen.com/content/183-fender-size-guide"
+    },
+    {
+      "ad": "Boating: How to Hang Your Fenders",
+      "url": "https://boatingmag.com/how-to-hang-your-fenders/"
+    }
+  ]
+}
