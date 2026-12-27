@@ -12,7 +12,7 @@
  "govde": [
   {
    "t": "p",
-   "x": "Koyda üçüncü akşam. Makarna suyu tam kaynayacakken alev küçülüyor, maviden sarkık bir titremeye dönüyor ve sönüyor. En yakın bakkal iki mil ötede ve kapalı. Tüpün ne zaman biteceğini tahmin etmek için sallamak da ağırlığını elle tartmak da gerekmez. Ocağın etiketindeki iki rakam ve bir mutfak saati yeter."
+   "x": "Koyda üçüncü akşam. Makarna suyu tam kaynayacakken mavi alev cılızlaşıyor, titriyor ve sönüyor. En yakın bakkal iki mil ötede ve kapalı. Tüpün ne zaman biteceğini tahmin etmek için sallamak ya da elde yoklamak gerekmez. Ocağın etiketindeki iki rakam ve bir mutfak saati yeter."
   },
   {
    "t": "h2",
@@ -109,7 +109,7 @@
   },
   {
    "t": "p",
-   "x": "Fırın varsa hesap değişir. Fırının gram değerini kılavuzundan ayrıca ekleyin, bir saatlik börek bütün bir günün kahvaltısından çok gaz yakabilir."
+   "x": "Fırın varsa hesap değişir. Fırının gram değerini kılavuzundan ayrıca ekleyin, bir saatlik börek sabah kahvaltısının tamamından çok gaz yakabilir."
   },
   {
    "t": "h2",
@@ -125,7 +125,7 @@
   },
   {
    "t": "p",
-   "x": "Aygaz, tüp gazının yaklaşık yüzde 70 bütan ve yüzde 30 propandan oluştuğunu yazar. Propan çok soğukta bile buharlaşır, saf bütan ise 0 °C dolayında buharlaşmayı neredeyse bırakır. Karışımdan önce daha çok propan çıkar, tüp azaldıkça kalan sıvıda bütanın payı büyür. Kışın yarıdan az kalmış tüpün sabah zayıf yanmasının nedeni budur. Tüpü sıcak suya koymayın, ısıtıcıya yaklaştırmayın, yan yatırmayın. Aygaz da bunların tehlikeli olduğunu belirtir. Kışın yedek tüpü erken takın, yarım kalanı ılık havaya saklayın."
+   "x": "Aygaz, tüp gazının yaklaşık yüzde 70 bütan ve yüzde 30 propandan oluştuğunu yazar. Propan çok soğukta bile buharlaşır, saf bütan ise 0 °C dolayında buharlaşmayı neredeyse bırakır. Karışımdan önce daha çok propan çıkar, tüp azaldıkça kalan sıvıda bütanın payı büyür. Kışın yarıdan az kalmış tüpün sabah zayıf yanmasının nedeni budur. Aygaz, son gazı almak için tüpü yatırmanın ve sıcak suya koymanın riskli olduğunu belirtir. Tüpü ısıtıcıya da yaklaştırmayın. Kışın dolu tüpü erken takın, yarım kalanı baharda kullanmak üzere yine tahliyeli dolapta tutun."
   },
   {
    "t": "h2",
@@ -146,19 +146,19 @@
   },
   {
    "t": "h2",
-   "x": "15 dakikalık kaçak testi"
+   "x": "Göstergeyle kaçak testi"
   },
   {
    "t": "p",
-   "x": "Hattınızda tüp vanasından hemen sonra takılmış bir basınç göstergesi varsa BoatUS'un anlattığı test evde de yapılır:"
+   "x": "Hattınızda tüp vanasından hemen sonra takılmış bir basınç göstergesi varsa BoatUS'un anlattığı testi teknede kendiniz yapabilirsiniz:"
   },
   {
    "t": "ol",
    "x": [
-    "Ocağı kısa süre yakın, sonra bütün bekleri kapatın. Varsa elektrikli gaz vanası açık kalsın.",
-    "Göstergeyi okuyun, tüpün vanasını kapatın ve 3 dakika sonra yeniden okuyun.",
-    "Değer aynıysa 15 dakika daha bekleyip son kez bakın.",
-    "En küçük düşüş kaçak demektir. Tüpü kapalı tutun, bağlantılara sabunlu su sürüp köpüren yeri bulun. Çakmak ya da kibritle asla aramayın."
+    "Bütün bekleri kapatın, tüpün vanasını açın. Varsa elektrikli gaz vanası da açık olsun.",
+    "Tüpün vanasını kapatın, göstergeyi okuyun. Basınç en az 3 dakika hiç değişmemelidir.",
+    "Küçük kaçağı da yakalamak için biz 15 dakika sonra bir kez daha bakmanızı öneririz.",
+    "En küçük düşüş kaçak demektir. Tüpü kapalı tutun, ocağı kullanmayın ve tesisatı yetkili ustaya gösterin. Usta kaçağı sabunlu suyla bulur. Çakmak ya da kibritle asla aramayın."
    ]
   },
   {
@@ -206,6 +206,10 @@
    "url": "https://kurumsal.aygaz.com.tr/en/cylindergas/frequently-asked-questions"
   },
   {
+   "ad": "Aygaz: Tüp kullanım talimatı",
+   "url": "https://kurumsal.aygaz.com.tr/en/cylindergas/instructions-for-use"
+  },
+  {
    "ad": "Aygaz: Tüp ürünleri",
    "url": "https://kurumsal.aygaz.com.tr/en/cylindergas/products"
   },
@@ -214,8 +218,8 @@
    "url": "https://www.rya.org.uk/water-safety/gas-safety-on-boats"
   },
   {
-   "ad": "BoatUS: Propane Systems",
-   "url": "https://www.boatus.com/expert-advice/expert-advice-archive/2012/july/propane-systems"
+   "ad": "BoatUS: How to handle propane on a boat",
+   "url": "https://www.boatus.com/expert-advice/expert-advice-archive/2018/december/how-to-handle-propane-on-a-boat"
   },
   {
    "ad": "Practical Boat Owner: Marine gas system maintenance",

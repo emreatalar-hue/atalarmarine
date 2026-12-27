@@ -58,7 +58,7 @@
   },
   {
    "t": "p",
-   "x": "Beşinci satır ötekilerden farklıdır, çünkü konfor değil güvenlik sorunudur. Su hattının altında duran bir tuvalet, açık vanadan denizi içeri alabilir ve tekneyi batırabilir. Kılavuz bu yüzden her kullanımdan sonra ve tekneden kısa süre bile ayrılırken iki vananın da kapatılmasını ister."
+   "x": "Çanağın kendi kendine dolması ötekilerden farklıdır, çünkü konfor değil güvenlik sorunudur. Su hattının altında duran bir tuvalet, açık vanadan denizi içeri alabilir ve tekneyi batırabilir. Kılavuz bu yüzden her kullanımdan sonra ve tekneden kısa süre bile ayrılırken iki vananın da kapatılmasını ister. Aynı kural onarım için de geçerlidir: pompayı ya da hortumu sökmeden önce iki vanayı da kapatın. Tekne denizdeyse ve vananın tuttuğundan emin değilseniz sökmeyin, işi karaya bırakın."
   },
   {
    "t": "h2",
@@ -117,7 +117,7 @@
   },
   {
    "t": "p",
-   "x": "Yarar, ama mucize beklemeyin. BoatUS ayda bir kez yarım litre kadar beyaz sirkeyi çanağa döküp 4-5 dakikada bir tek vuruşla ağır ağır ilerletmeyi önerir. Practical Boat Owner'ın denemesinde sirke bir midye kabuğunu ancak yaklaşık 36 saatte eritti, sertleşmiş eski kabukta ise etkisiz kaldı. Sonuç: sirke yeni birikimi önleyen bir alışkanlıktır, yılların kabuğunu sökmez. Onun için hortumu söküp mekanik temizlemek ya da yenilemek gerekir."
+   "x": "Yarar, ama mucize beklemeyin. BoatUS ayda bir kez yarım litre kadar beyaz sirkeyi çanağa döküp 4-5 dakikada bir tek vuruşla ağır ağır ilerletmeyi önerir. Practical Boat Owner'ın denemesinde sirke bir deniz kabuğunu ancak yaklaşık 36 saatte eritti, sertleşmiş eski kabukta ise etkisiz kaldı. Sonuç: sirke yeni birikimi önleyen bir alışkanlıktır, yılların kabuğunu sökmez. Onun için hortumu söküp mekanik temizlemek ya da yenilemek gerekir."
   },
   {
    "t": "p",
@@ -129,7 +129,7 @@
   },
   {
    "t": "p",
-   "x": "Tekne haftalarca kullanılmadıysa kolun sertliği kireçten değil, kuru silindirden de gelebilir. Kılavuzun yolu basittir. Çanağı yarıya kadar ılık tatlı suyla doldurun, sifon mandalı kapalıyken boşaltın. Pompa söküldüğünde silindirin içine ince bir kat vazelin sürün. Alt ve üst valf contalarına yağ sürmeyin, kılavuz bunu açıkça yasaklar. Mutfaktan ayçiçek yağı dökmek ise kalıcı bir bakım değildir."
+   "x": "Tekne haftalarca kullanılmadıysa kolun sertliği kireçten değil, kuru silindirden de gelebilir. Kılavuzun yolu basittir. Önce iki vanayı açın. Çanağı yarıya kadar ılık tatlı suyla doldurun, sifon mandalı kapalıyken boşaltın, sonra vanaları yeniden kapatın. Pompa söküldüğünde silindirin içine ince bir kat vazelin sürün. Alt ve üst valf contalarına yağ sürmeyin, kılavuz bunu açıkça yasaklar. Çanağa mutfak yağı dökmeyi de alışkanlık edinmeyin."
   },
   {
    "t": "h2",
@@ -157,7 +157,7 @@
   },
   {
    "t": "p",
-   "x": "Tuvalet su hattının altındaysa hortum, en yüksek su hattından en az 20 cm yukarı çıkan bir kavis yapmalı ve tepesinde [sifon kırıcı](/urun/jabsco-anti-sifon-model-29015-0000-5020111) bulunmalıdır. Giriş tarafında bu parça vana ile pompa arasına değil, pompa ile çanak arasına takılır. Yanlış yere konursa pompa hava emer. Ucundaki küçük valf tuzla yapışabilir, yılda bir ılık tatlı suyla yıkayın."
+   "x": "Çanağın kenarı su hattının altındaysa, su hattından 20 cm'den az yukarıdaysa ya da tekne yatınca altında kalabiliyorsa hortum, en yüksek su hattından en az 20 cm yukarı çıkan bir kavis yapmalı ve tepesinde sifon kırıcı bulunmalıdır. Bu hem giriş hem de denize açılan çıkış hattı için geçerlidir. [Jabsco 29015-0000 sifon kırıcı](/urun/jabsco-anti-sifon-model-29015-0000-5020111) 19 mm giriş hortumu içindir, 38 mm çıkışa kendi çapındaki model takılır. Giriş tarafında bu parça vana ile pompa arasına değil, pompa ile çanak arasına takılır. Yanlış yere konursa pompa hava emer. Ucundaki küçük valf tuzla yapışabilir, yılda bir ılık tatlı suyla yıkayın."
   },
   {
    "t": "h2",
@@ -175,7 +175,7 @@
   },
   {
    "t": "p",
-   "x": "Jabsco antifriz önermez. Mecbur kalırsanız yalnız glikol esaslı olanı kullanın. Suyu boşaltmak hem ucuz hem kesindir, donan su kalmayınca çatlayacak bir şey de kalmaz."
+   "x": "Jabsco antifriz önermez. Mecbur kalırsanız yalnız glikol esaslı ve zehirsiz (propilen glikol) olanı kullanın. Suyu boşaltmak daha ucuz ve temiz bir yoldur, çünkü pompada donacak su kalmaz."
   },
   {
    "t": "h2",
@@ -220,7 +220,7 @@
   },
   {
    "ad": "BoatUS: Head Maintenance",
-   "url": "https://www.boatus.com/boattech/casey/head-maintenance.asp"
+   "url": "https://www.boatus.com/expert-advice/expert-advice-archive/2012/july/head-maintenance"
   }
  ]
 }

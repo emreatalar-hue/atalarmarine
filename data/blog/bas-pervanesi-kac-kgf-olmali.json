@@ -12,7 +12,7 @@
  "govde": [
   {
    "t": "p",
-   "x": "Kıçtankara yanaşıyorsunuz, iki tekne arasındaki boşluk ancak size yetiyor. Yandan bir sağanak geliyor ve burun komşunun zincirine doğru kaymaya başlıyor. Baş pervanesinin düğmesine basıyorsunuz, motor uğulduyor ama burun yerinden oynamıyor. Pervane bozuk değildir. Büyük olasılıkla o rüzgâr için küçük seçilmiş ya da aküden gelen gerilim yolda erimiştir."
+   "x": "Kıçtankara yanaşıyorsunuz, iki tekne arasındaki boşluk ancak size yetiyor. Yandan bir sağanak geliyor ve burun komşunun zincirine doğru kaymaya başlıyor. Baş pervanesinin düğmesine basıyorsunuz, motor uğulduyor ama burun yerinden oynamıyor. Pervane çoğu zaman bozuk değildir. O rüzgâr için küçük seçilmiş ya da aküden gelen gerilim yolda erimiştir."
   },
   {
    "t": "h2",
@@ -98,38 +98,38 @@
   },
   {
    "t": "tablo",
-   "baslik": "375 A akımda kablo kaybı (gidiş ve dönüş toplam 10 m bakır kablo)",
+   "baslik": "375 A akımda 10 m kablo (gidiş ve dönüş toplamı) ve kılavuzun sınırı",
    "sutunlar": [
     "Kesit",
-    "Gerilim kaybı",
-    "Yüzde 10 sınırına göre"
+    "10 m'de yalnız bakırın kaybı",
+    "Kılavuzun izin verdiği toplam boy"
    ],
    "satirlar": [
     [
      "50 mm²",
      "1,3 V",
-     "Aşıyor"
+     "4,5 m'ye kadar"
     ],
     [
      "70 mm²",
      "0,9 V",
-     "Altında"
+     "6,4 m'ye kadar"
     ],
     [
      "95 mm²",
      "0,7 V",
-     "Altında"
+     "8,7 m'ye kadar"
     ],
     [
      "120 mm²",
      "0,5 V",
-     "Altında"
+     "11 m'ye kadar"
     ]
    ]
   },
   {
    "t": "p",
-   "x": "Hesap yalnız bakırın direncini sayar. Pabuç, sigorta ve ana şalter de kayıp ekler. Kesiti kendi modelinizin kılavuzundaki tablodan seçin. Üretici Sleipner da 12 V sistemlerde motora çoğu zaman 10-11 V ulaştığını, bu yüzden itiş değerine 10,5 V'ta bakılmasını önerir. En temiz çözüm, pervaneye yakın duran ayrı bir aküdür."
+   "x": "Yalnız bakırın kaybına bakınca 10 m için 70 mm² yeter görünür. Oysa pabuç, sigorta ve ana şalter de kayıp ekler ve Vetus bu boyda 120 mm² ister. Üreticinin tablosu esastır, kesiti ve sigortayı kendi modelinizin kılavuzundan seçin. Üretici Sleipner da 12 V sistemlerde motora çoğu zaman 10-11 V ulaştığını belirtir, bu yüzden itiş değerine 10,5 V'ta bakılmasını önerir. En temiz çözüm, pervaneye yakın duran ayrı bir aküdür."
   },
   {
    "t": "p",
@@ -169,7 +169,7 @@
    "x": [
     "Ana şalteri kapatın, akü bağlantısını ayırın. Ondan sonra elinizi tünele sokun.",
     "Tünelin içindeki midye ve kekamozu temizleyin. Dar bir tünelde ince bir tabaka bile akışı bozar.",
-    "Tutyaya bakın. 35, 45 ve 55 kgf Vetus modellerinin [yedek tutyası](/urun/vetus-yedek-tutya-uygun-bas-manevra-pervanesi-35-45-55-kgf-0266602b) ortaktır, yarısı eridiyse değiştirin.",
+    "Tutyaya bakın. 35, 45 ve 55 kgf Vetus modellerinin [yedek tutyası](/urun/vetus-yedek-tutya-uygun-bas-manevra-pervanesi-35-45-55-kgf-0266602b) için sipariş vermeden önce modelinizi etiketten doğrulayın. Yarısı eridiyse değiştirin.",
     "Kuyruk parçasına bakır oksitli zehirli boya sürmeyin, kılavuz bunu yasaklar. Tekne suya inmeden kablo pabuçlarının sıkılığını da kontrol edin."
    ]
   },
@@ -208,7 +208,7 @@
   },
   {
    "ad": "Vetus: BOW55D kurulum ve kullanım kılavuzu (PDF)",
-   "url": "https://vetus.com/wp-content/uploads/020522.11-r07-2025-01-BOW55D.pdf"
+   "url": "https://vetus.com/wp-content/uploads/020522.11-r08-2026-05-BOW55D.pdf"
   },
   {
    "ad": "Sleipner: How much power do I need from a boat thruster",
