@@ -1,0 +1,226 @@
+{
+ "slug": "tekne-tuvaleti-kolu-neden-sertlesir",
+ "baslik": "Tekne tuvaletinin kolu neden sertleşir? Teşhis ve kış bakımı",
+ "aciklama": "Pompa kolu ağırlaştıysa sebep kireç, conta ya da kapalı bir vana olabilir. Belirtiden arızaya tablo, hortum hesabı ve kışa hazırlık adımları.",
+ "tarih": "2026-12-31T13:00:00+03:00",
+ "kategori": "tekne-pis-su",
+ "ozet": "Kolu zorlayarak basmak arızayı büyütür. Belirtiyi okuyun, doğru parçaya bakın ve soğuklar bastırmadan pompadaki suyu boşaltın.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "5020121"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Manuel tekne tuvaleti dürüst bir makinedir. Bozulmadan önce haber verir: kol her hafta biraz daha ağırlaşır, çanağa bir parmak su geri gelir, kolun dibinde bir damla belirir. Bu işaretler okunmazsa haber, tatilin ortasında tıkanmış bir hortum olarak gelir. Kış, bu işi acelesiz yapmak için en iyi zamandır."
+  },
+  {
+   "t": "h2",
+   "x": "Belirtiden arızaya"
+  },
+  {
+   "t": "p",
+   "x": "Aşağıdaki tabloyu Jabsco'nun manuel tuvalet kılavuzundaki arıza listesinden yola çıkarak hazırladık. Başka markada parça adları değişir, mantık aynıdır."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Kol size ne söylüyor?",
+   "sutunlar": [
+    "Belirti",
+    "Önce bakılacak yer"
+   ],
+   "satirlar": [
+    [
+     "Aşağı basmak zor, çanak boşalmıyor",
+     "Çıkış vanası kapalı mı? Sonra çıkıştaki lastik çek valf ve hortumda tıkanma"
+    ],
+    [
+     "Yukarı çekmek zor, çanak boşalmıyor",
+     "Pompanın içinde tıkanma, pompa sökülür"
+    ],
+    [
+     "Kol çok rahat ama su gitmiyor",
+     "Piston contası (o-ring), alt valf contası, çek valf"
+    ],
+    [
+     "Kirli su çanağa geri geliyor",
+     "Çek valf ve alt valf contası"
+    ],
+    [
+     "Çanak kendi kendine doluyor",
+     "Vanaları hemen kapatın, sonra sifon kırıcıya bakın"
+    ],
+    [
+     "Kolun dibinden su sızıyor",
+     "Sap salmastrası aşınmış"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Beşinci satır ötekilerden farklıdır, çünkü konfor değil güvenlik sorunudur. Su hattının altında duran bir tuvalet, açık vanadan denizi içeri alabilir ve tekneyi batırabilir. Kılavuz bu yüzden her kullanımdan sonra ve tekneden kısa süre bile ayrılırken iki vananın da kapatılmasını ister."
+  },
+  {
+   "t": "h2",
+   "x": "Hortumun içinde ne birikiyor?"
+  },
+  {
+   "t": "p",
+   "x": "Kol yavaş yavaş ağırlaştıysa ilk şüpheli kireçtir. İdrardaki ürik asit deniz suyundaki kalsiyumla birleşir ve hortumun iç yüzünde sert bir kabuk bırakır. Tuzluluğu yüksek Akdeniz'de bu birikim daha hızlıdır. İnce görünen kabuğun etkisi ise büyüktür:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "38 mm çıkış hortumunda kalan geçit",
+   "sutunlar": [
+    "Kabuk kalınlığı",
+    "Kalan çap",
+    "Kalan kesit"
+   ],
+   "satirlar": [
+    [
+     "Yok",
+     "38 mm",
+     "Yüzde 100"
+    ],
+    [
+     "3 mm",
+     "32 mm",
+     "Yüzde 71"
+    ],
+    [
+     "5 mm",
+     "28 mm",
+     "Yüzde 54"
+    ],
+    [
+     "9,5 mm",
+     "19 mm",
+     "Yüzde 25"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Yani hortum yarı çapına indiğinde suyun geçeceği yerin dörtte üçü kapanmıştır. Bu noktada kolu daha sert basmak pompayı kırar, hortumu açmaz."
+  },
+  {
+   "t": "h2",
+   "x": "Yeterince pompalıyor musunuz?"
+  },
+  {
+   "t": "p",
+   "x": "Birikimin bir nedeni de atığın hortumda beklemesidir. Jabsco, çıkış hattının her metresi için 7 tam gidiş geliş ister. Çıkış hortumu 3 m olan bir teknede bu 3 × 7 = 21 tam pompalama demektir. Misafirin çoğu 5-6 kez basıp çıkar. Kendi rakamınızı hesaplayıp tuvaletin yanına yazın, hem koku hem kireç azalır. Kısa ve sert vuruş değil, uzun ve yumuşak vuruş yapın."
+  },
+  {
+   "t": "h2",
+   "x": "Sirke işe yarar mı?"
+  },
+  {
+   "t": "p",
+   "x": "Yarar, ama mucize beklemeyin. BoatUS ayda bir kez yarım litre kadar beyaz sirkeyi çanağa döküp 4-5 dakikada bir tek vuruşla ağır ağır ilerletmeyi önerir. Practical Boat Owner'ın denemesinde sirke bir midye kabuğunu ancak yaklaşık 36 saatte eritti, sertleşmiş eski kabukta ise etkisiz kaldı. Sonuç: sirke yeni birikimi önleyen bir alışkanlıktır, yılların kabuğunu sökmez. Onun için hortumu söküp mekanik temizlemek ya da yenilemek gerekir."
+  },
+  {
+   "t": "p",
+   "x": "Güçlü asitli ürünlerde etiketi ve tuvalet üreticisinin kılavuzunu okuyun, eldiven ve gözlük takın. Bir kural hiç değişmez: sirke dahil hiçbir asidi çamaşır suyuyla karıştırmayın, zehirli klor gazı çıkar. Jabsco çamaşır suyunu ve yoğun jel temizleyicileri zaten istemez, valflere ve contalara zarar verir. Çanak için plastik ve seramiğe uygun, conta dostu bir [çanak temizleyici](/urun/star-brite-tuvalet-canak-temizleyici-6543641) seçin."
+  },
+  {
+   "t": "h2",
+   "x": "Kuru silindir: iki dakikalık çözüm"
+  },
+  {
+   "t": "p",
+   "x": "Tekne haftalarca kullanılmadıysa kolun sertliği kireçten değil, kuru silindirden de gelebilir. Kılavuzun yolu basittir. Çanağı yarıya kadar ılık tatlı suyla doldurun, sifon mandalı kapalıyken boşaltın. Pompa söküldüğünde silindirin içine ince bir kat vazelin sürün. Alt ve üst valf contalarına yağ sürmeyin, kılavuz bunu açıkça yasaklar. Mutfaktan ayçiçek yağı dökmek ise kalıcı bir bakım değildir."
+  },
+  {
+   "t": "h2",
+   "x": "Hangi tamir takımı?"
+  },
+  {
+   "t": "p",
+   "x": "Benzer görünen iki Jabsco tuvaletin takımı farklı olabilir, önce model numarasına bakın:"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "29090-3, 29090-5, 29120-3 ve 29120-5 ile başlayan, kolu çevrilerek kilitlenen seriler: [29045-3000 tamir takımı](/urun/jabsco-29045-3000-manuel-tuvalet-tamir-takimi-5020129).",
+    "1998-2007 arası 29090-2 ve 29120-2 serileri: [29045-2000 tamir takımı](/urun/jabsco-29045-2000-manuel-tuvalet-tamir-takimi-5020954).",
+    "Yalnız kolun dibi sızdırıyorsa -3 ve -5 serileri için [29044-3000 sap salmastrası](/urun/jabsco-29044-3000-tuvalet-sap-salmastrasi-5020951)."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Pompa kırık, çanak çatlak ya da gövde yıpranmışsa takım yerine komple yenileme düşünülür. [Jabsco 29120-5000](/urun/jabsco-manuel-tuvalet-model-29120-5000-5020121) büyük çanaklıdır, girişi 19 mm, çıkışı 38 mm'dir. Eskisini sökmeden taban deliklerini ve bu iki çapı ölçün."
+  },
+  {
+   "t": "h2",
+   "x": "Sifon kırıcıyı gözden geçirin"
+  },
+  {
+   "t": "p",
+   "x": "Tuvalet su hattının altındaysa hortum, en yüksek su hattından en az 20 cm yukarı çıkan bir kavis yapmalı ve tepesinde [sifon kırıcı](/urun/jabsco-anti-sifon-model-29015-0000-5020111) bulunmalıdır. Giriş tarafında bu parça vana ile pompa arasına değil, pompa ile çanak arasına takılır. Yanlış yere konursa pompa hava emer. Ucundaki küçük valf tuzla yapışabilir, yılda bir ılık tatlı suyla yıkayın."
+  },
+  {
+   "t": "h2",
+   "x": "Kış uykusu: suyu boşaltın"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Tuvaleti bol suyla çalıştırın, çanağı tamamen boşaltın.",
+    "Giriş ve çıkış vanalarını kapatın. Tekne denizdeyse bir hortumu sökmeden önce vananın gerçekten tuttuğundan emin olun, emin değilseniz sökmeyin ve işi karaya çekilince yapın.",
+    "Tabandaki boşaltma tapasını açın, çıkış dirseğini pompadan ayırın.",
+    "Vana tarafındaki hortum uçlarını gevşetip çıkarın, kolu birkaç kez basarak pompada kalan suyu atın.",
+    "Vanaların üstüne \"Tuvalet sökük, açmayın\" yazan bir not bağlayın. Kılavuz, vana kollarının telle sabitlenmesini de ister."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Jabsco antifriz önermez. Mecbur kalırsanız yalnız glikol esaslı olanı kullanın. Suyu boşaltmak hem ucuz hem kesindir, donan su kalmayınca çatlayacak bir şey de kalmaz."
+  },
+  {
+   "t": "h2",
+   "x": "Atık nereye gidiyor?"
+  },
+  {
+   "t": "p",
+   "x": "Sirkeyi ve temizlik suyunu da denize değil, [pis su](/kategori/tekne-pis-su) tankına alın ve tankı atık alım tesisinde boşalttırın. Yasak bölgeler ve kayıt zorunluluğu bölgeye göre değişebilir, güncel kuralı marinanıza ya da liman başkanlığına sorun. Bütün modeller ve yedek parçalar [tuvalet](/kategori/tekne-pis-su/tuvalet) sayfasındadır."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "5020121",
+    "5020129",
+    "5020951",
+    "6543641"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Tamir takımını ne sıklıkla değiştirmeliyim?",
+   "c": "Kullanıma bağlıdır, kılavuzda takvim aramak yerine belirtiye bakın. Su geri geliyor ya da kol boşa çalışıyorsa zamanı gelmiştir. Uzun geziye çıkarken teknede yedek bir takım bulundurmak iyi bir alışkanlıktır."
+  },
+  {
+   "s": "Tuvalet kâğıdı atılır mı?",
+   "c": "Manuel tuvalette en güvenlisi kâğıdı ayrı bir kapaklı kutuda toplamaktır. Islak mendil, ped ve pamuk hiçbir tekne tuvaletine atılmaz."
+  },
+  {
+   "s": "Koku var ama arıza yok, neden?",
+   "c": "Çoğu zaman deniz suyunda kalan canlılar girişte çürür. Tekneden ayrılmadan önce hattı tatlı suyla yıkamak yardımcı olur. Koku sürüyorsa hortumun kendisi koku geçiriyor olabilir."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Jabsco: 29090 ve 29120 manuel tuvalet kılavuzu (PDF)",
+   "url": "https://sailing.mit.edu/wikiupload/7/7b/Jabsco_29090_29120_toilets_0406_data_sheet.pdf"
+  },
+  {
+   "ad": "Practical Boat Owner: Solutions to descale pipes on your boat",
+   "url": "https://www.pbo.co.uk/expert-advice/solutions-to-descale-pipes-on-your-boat-102152"
+  },
+  {
+   "ad": "BoatUS: Head Maintenance",
+   "url": "https://www.boatus.com/boattech/casey/head-maintenance.asp"
+  }
+ ]
+}

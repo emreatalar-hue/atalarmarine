@@ -1,0 +1,218 @@
+{
+ "slug": "bas-pervanesi-kac-kgf-olmali",
+ "baslik": "Baş pervanesi kaç kgf olmalı? Rüzgâra göre örnek hesap",
+ "aciklama": "Teknenin boyu tek başına yetmez. Yan yüzey, rüzgâr ve tünelin yeriyle gereken itişi hesaplayın, sonra akü kablosundaki kaybı kontrol edin.",
+ "tarih": "2026-12-31T09:00:00+03:00",
+ "kategori": "tekne-bas-pervanesi",
+ "ozet": "Baş pervanesi alırken sorulacak ilk soru teknenin boyu değil, burnunuzu kaç knot rüzgârda tutmak istediğinizdir. Cevabı kâğıt üzerinde bulalım.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "0266555B"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Kıçtankara yanaşıyorsunuz, iki tekne arasındaki boşluk ancak size yetiyor. Yandan bir sağanak geliyor ve burun komşunun zincirine doğru kaymaya başlıyor. Baş pervanesinin düğmesine basıyorsunuz, motor uğulduyor ama burun yerinden oynamıyor. Pervane bozuk değildir. Büyük olasılıkla o rüzgâr için küçük seçilmiş ya da aküden gelen gerilim yolda erimiştir."
+  },
+  {
+   "t": "h2",
+   "x": "Rüzgâr burnu nasıl çevirir?"
+  },
+  {
+   "t": "p",
+   "x": "Yandan esen rüzgâr teknenin su üstünde kalan yüzeyine basar. Bu kuvvetin yaklaşık olarak boyun ortasından etki ettiği kabul edilir. Baş pervanesi ise burna yakın bir yerden, kıçı dayanak noktası gibi kullanarak karşı koyar. Yani iki taraf da aynı kaldıracın üzerindedir ve pervane, kolun uzun ucunda olduğu için rüzgârdan daha az kuvvetle dengeyi kurar."
+  },
+  {
+   "t": "p",
+   "x": "Üretici Vetus'un seçim yöntemi de bu dengeye dayanır. Hesap üç adımdır:"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Rüzgâr basıncını bulun: yaklaşık 0,61 × hızın karesi. Hız m/s, sonuç N/m² olur. 20 knot, yani 10,3 m/s için yaklaşık 65 N/m² çıkar.",
+    "Döndürme etkisini bulun: basınç × yan yüzey × 0,75 × boyun yarısı. 0,75 katsayısı, üst yapının düz bir duvar olmamasının payıdır.",
+    "Sonucu tünelin kıça olan uzaklığına bölün. Çıkan newton değerini 9,81'e bölerseniz kgf bulursunuz."
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "Örnek: 10 metrelik motoryat, 20 knot"
+  },
+  {
+   "t": "p",
+   "x": "Yan yüzeyi 16 m², tüneli kıçtan 9,3 m önde olan bir tekne alalım. 65 × 16 × 0,75 × 5 = 3.900 Nm. Bunu 9,3'e bölünce yaklaşık 420 N, yani 43 kgf çıkar. Aynı işlemi üç tekne ve üç rüzgâr için yaptık. Yüzeyler örnektir, kendi teknenizinkini yandan çekilmiş bir fotoğraf ve bilinen bir boy ölçüsüyle kabaca çıkarabilirsiniz."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Burnu tutmak için gereken itiş (örnek hesap)",
+   "sutunlar": [
+    "Tekne",
+    "15 knot",
+    "20 knot",
+    "25 knot"
+   ],
+   "satirlar": [
+    [
+     "8 m, 11 m² yan yüzey, tünel 7,4 m'de",
+     "17 kgf",
+     "29 kgf",
+     "46 kgf"
+    ],
+    [
+     "10 m, 16 m² yan yüzey, tünel 9,3 m'de",
+     "24 kgf",
+     "43 kgf",
+     "66 kgf"
+    ],
+    [
+     "12 m, 24 m² yan yüzey, tünel 11,2 m'de",
+     "36 kgf",
+     "64 kgf",
+     "99 kgf"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Tablodaki rakamlar yalnız dengeyi gösterir. Burun bu itişle yerinde durur, rüzgâra karşı dönmez. Dönmesi için bir pay gerekir. Bir de şu ayrıntıya bakın: rüzgâr 15 knottan 25 knota çıkınca gereken itiş neredeyse üç katına ulaşıyor. Her havada iş görecek pervane aramak yerine, hangi rüzgâra kadar yanaşmayı deneyeceğinize karar verin. 20 knot çoğu gezi teknesi için makul bir başlangıçtır."
+  },
+  {
+   "t": "h2",
+   "x": "Sınıf seçerken bir üstünü okuyun"
+  },
+  {
+   "t": "p",
+   "x": "Örnekteki 10 metrelik tekneye 43 kgf gerekiyordu. [45 kgf sınıfı](/urun/vetus-bas-manevra-pervaneleri-guc-450-n-45-kgf-uygun-sigorta-200-a-0266532b) 7,5-11,5 m tekne için verilir ve kâğıt üzerinde yeter, ama geriye pay bırakmaz. [55 kgf sınıfı](/urun/vetus-bas-manevra-pervaneleri-guc-550-n-55-kgf-uygun-sigorta-250-a-0266555b) 8,5-12,5 m aralığındadır ve hem dönüş hem de gerilim kaybı için yer açar. 12 metrelik teknede 64 kgf çıkmıştı. Orada doğru başlangıç, 10,5-15 m için verilen [75 kgf sınıfıdır](/urun/vetus-bas-manevra-pervaneleri-guc-750-n-75-kgf-uygun-sigorta-355-a-0266575b)."
+  },
+  {
+   "t": "p",
+   "x": "Boy aralığının neden tek başına yetmediği de burada görülür. Aynı 10 metre, alçak bir yelkenlide de yüksek köprüüstlü bir motoryatta da 10 metredir. İkincisinin yan yüzeyi çok daha büyük olabilir."
+  },
+  {
+   "t": "h2",
+   "x": "Kablo ince ise kgf kâğıtta kalır"
+  },
+  {
+   "t": "p",
+   "x": "Baş pervanesi birkaç saniye çalışır ama o birkaç saniyede marş motoru gibi akım çeker. Vetus'un 55 kgf'lik BOW55D kılavuzunda 12 V için 375 A yazar. Bu akımda her santim kablo önemlidir. Aynı kılavuz, akü ile pervane arasındaki gerilim kaybının yüzde 10'u, yani 12 V'ta 1,2 V'u geçmemesini ister."
+  },
+  {
+   "t": "tablo",
+   "baslik": "375 A akımda kablo kaybı (gidiş ve dönüş toplam 10 m bakır kablo)",
+   "sutunlar": [
+    "Kesit",
+    "Gerilim kaybı",
+    "Yüzde 10 sınırına göre"
+   ],
+   "satirlar": [
+    [
+     "50 mm²",
+     "1,3 V",
+     "Aşıyor"
+    ],
+    [
+     "70 mm²",
+     "0,9 V",
+     "Altında"
+    ],
+    [
+     "95 mm²",
+     "0,7 V",
+     "Altında"
+    ],
+    [
+     "120 mm²",
+     "0,5 V",
+     "Altında"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Hesap yalnız bakırın direncini sayar. Pabuç, sigorta ve ana şalter de kayıp ekler. Kesiti kendi modelinizin kılavuzundaki tablodan seçin. Üretici Sleipner da 12 V sistemlerde motora çoğu zaman 10-11 V ulaştığını, bu yüzden itiş değerine 10,5 V'ta bakılmasını önerir. En temiz çözüm, pervaneye yakın duran ayrı bir aküdür."
+  },
+  {
+   "t": "p",
+   "x": "Harcanan enerji ise sanıldığı kadar büyük değildir. Bir yanaşmada düğmeye toplam 40 saniye bastığınızı düşünün: 375 × 40 / 3.600 = yaklaşık 4,2 Ah. Sorun akünün kaç Ah olduğu değil, o akımı gerilimi düşmeden verip veremediğidir."
+  },
+  {
+   "t": "h2",
+   "x": "Tünel: geniş, kısa ve olabildiğince önde"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Tünel ne kadar öndeyse aynı itiş o kadar çok döndürür. Hesaptaki bölen büyür, gereken kgf küçülür.",
+    "Kılavuz, tünel boyunun çapın 2-4 katı olmasını ister. 150 mm çap için bu 300-600 mm eder.",
+    "Sığan en geniş çap, suyu daha yavaş iter ve daha sessiz çalışır. Tünelin yeri ve derinliği için kılavuzdaki sınırlara uyun.",
+    "Motor, sintine suyunun çıkabileceği en yüksek düzeyin belirgin biçimde üstünde kalmalıdır."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Gövdeye su hattının altından delik açmak evde denenecek bir iş değildir. Laminasyonu ve elektrik hattını bu işi bilen bir tersaneye yaptırın."
+  },
+  {
+   "t": "h2",
+   "x": "Düğmeye basma alışkanlığı"
+  },
+  {
+   "t": "p",
+   "x": "BOW55D'nin fırçalı motoru en çok 4 dakika kesintisiz ya da saatte toplam 4 dakika çalışacak biçimde verilmiştir. Uzun basmak yerine kısa kısa basın, burnun ataletini bekleyin. Sağdan sola geçerken önce pervanenin durmasını bekleyin, tek hamlede ters çevirmeyin. Pervaneyi suyun dışında boşta çalıştırmayın. Tekne ileri yol aldıkça tünelin etkisi azalır, bu yüzden önce yavaşlayın. Basmadan önce mutlaka tünel ağızlarına bakın: yakında yüzen biri ya da küçük bir bot varsa pervane kullanılmaz."
+  },
+  {
+   "t": "h2",
+   "x": "Kışın karadayken dört kontrol"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Ana şalteri kapatın, akü bağlantısını ayırın. Ondan sonra elinizi tünele sokun.",
+    "Tünelin içindeki midye ve kekamozu temizleyin. Dar bir tünelde ince bir tabaka bile akışı bozar.",
+    "Tutyaya bakın. 35, 45 ve 55 kgf Vetus modellerinin [yedek tutyası](/urun/vetus-yedek-tutya-uygun-bas-manevra-pervanesi-35-45-55-kgf-0266602b) ortaktır, yarısı eridiyse değiştirin.",
+    "Kuyruk parçasına bakır oksitli zehirli boya sürmeyin, kılavuz bunu yasaklar. Tekne suya inmeden kablo pabuçlarının sıkılığını da kontrol edin."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "İtiş, tünel çapı ve voltaj seçeneklerini [Vetus](/kategori/tekne-bas-pervanesi/vetus-bas-pervanesi) ve [Quick](/kategori/tekne-bas-pervanesi/quick-bas-pervanesi) sayfalarında yan yana görebilirsiniz. Paneller, tüneller ve yedek parçalar [baş pervanesi](/kategori/tekne-bas-pervanesi) bölümündedir. Sormadan önce üç rakamı hazır edin: teknenin boyu, yaklaşık yan yüzeyi ve tünelin kıça uzaklığı."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "0266532B",
+    "0266555B",
+    "0266575B",
+    "0266602B"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "12 V mu, 24 V mu daha iyi?",
+   "c": "Aynı güçte 24 V yaklaşık yarı akım çeker, kablo kaybı da azalır. Teknenizde 24 V yoksa sırf bunun için ayrı akü grubu ve şarj düzeni gerekir. Küçük ve orta sınıflarda 12 V yaygındır, büyük sınıflarda 24 V öne çıkar."
+  },
+  {
+   "s": "Baş pervanesi iki motorlu teknede gerekir mi?",
+   "c": "Şart değildir, iki motorla tekne yerinde döndürülebilir. Yüksek bordalı ya da az kişiyle kullanılan teknede yandan rüzgârda yine de büyük kolaylık sağlar."
+  },
+  {
+   "s": "Eskisi zayıf kalıyor, hemen büyüğünü mü almalıyım?",
+   "c": "Önce pervane çalışırken motorun uçlarındaki gerilimi yetkili birine ölçtürün, tüneli ve tutyayı kontrol edin. Düşük gerilim ve kirli tünel, sağlam bir pervaneyi zayıf gösterir."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Vetus: How to choose bow and stern thrusters (PDF)",
+   "url": "https://cdn.shoplightspeed.com/shops/610564/files/15811777/how-to-choose-bow-and-stern.pdf"
+  },
+  {
+   "ad": "Vetus: BOW55D kurulum ve kullanım kılavuzu (PDF)",
+   "url": "https://vetus.com/wp-content/uploads/020522.11-r07-2025-01-BOW55D.pdf"
+  },
+  {
+   "ad": "Sleipner: How much power do I need from a boat thruster",
+   "url": "https://sleipnergroup.com/knowledge-hub/thrusters/how-much-power-do-i-need-from-a-boat-thruster"
+  }
+ ]
+}

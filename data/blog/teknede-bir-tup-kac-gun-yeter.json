@@ -1,0 +1,225 @@
+{
+ "slug": "teknede-bir-tup-kac-gun-yeter",
+ "baslik": "Teknede bir tüp kaç gün yeter? Ocak gücüyle gaz hesabı",
+ "aciklama": "Ocağın saatlik tüketimini gün içindeki pişirme süresiyle çarpın, tüpün kaç gün dayanacağını bulun. Kaçak testi ve soğuk hava notları yazıda.",
+ "tarih": "2026-12-31T17:00:00+03:00",
+ "kategori": "tekne-kabin",
+ "ozet": "Tüp hep çorba kaynarken biter. Ocağınızın gram değerini bilirseniz bitişi günler öncesinden görür, yedeği boşuna taşımazsınız.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "5094624"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Koyda üçüncü akşam. Makarna suyu tam kaynayacakken alev küçülüyor, maviden sarkık bir titremeye dönüyor ve sönüyor. En yakın bakkal iki mil ötede ve kapalı. Tüpün ne zaman biteceğini tahmin etmek için sallamak da ağırlığını elle tartmak da gerekmez. Ocağın etiketindeki iki rakam ve bir mutfak saati yeter."
+  },
+  {
+   "t": "h2",
+   "x": "Kural: 1 kW, saatte yaklaşık 73 gram"
+  },
+  {
+   "t": "p",
+   "x": "Tekne ocaklarında tüketim tam alevde, saatte kaç gram gaz yaktığıyla verilir. Tek gözlü [Eno Master 1](/urun/eno-master-1-gomme-tek-gozlu-gazli-ocak-5094310) 1,75 kW gücünde saatte 127 g yakar. İki gözlü [Eno Xtrem 2](/urun/eno-xtrem-2-cift-gozlu-gimbal-gazli-ocak-model-standart-5094624) 1,75 ve 2,5 kW'lık iki bekiyle toplam 309 g tüketir. İkisini de güce bölünce aynı sonuç çıkar: kilovat başına yaklaşık 73 g. Etiketinde yalnız güç yazan bir ocakta bu sayıyı kullanabilirsiniz."
+  },
+  {
+   "t": "h2",
+   "x": "Bir çaydanlık su kaç gram?"
+  },
+  {
+   "t": "p",
+   "x": "Bir litre suyu 15 dereceden kaynamaya getirmek yaklaşık 99 Wh ısı ister. Alevin ısısının bir bölümü tencerenin yanından kaçar. Yarısının suya geçtiğini varsayalım, bu bizim planlama kabulümüzdür. O zaman 198 Wh, yani yaklaşık 14 g gaz gider ve 1,75 kW'lık bekte su 7 dakika kadar sonra kaynar. Kapağı açık bırakmak ve rüzgârı içeri almak bu süreyi uzatır. Yalnız içeceğiniz kadar su koymak, gaz tasarrufunun en kolay yoludur."
+  },
+  {
+   "t": "h2",
+   "x": "Günlük tüketim: iki örnek ekip"
+  },
+  {
+   "t": "p",
+   "x": "Hesap, Xtrem 2'nin iki beki tam alevde yanıyormuş gibi yapıldı. Kısık ateşte pişen yemek daha az yakar, yani sonuç güvenli taraftadır. Küçük bek saatte 127 g, büyük bek 309 − 127 = 182 g alındı."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Bir günde yakılan gaz",
+   "sutunlar": [
+    "Öğün",
+    "İki kişi",
+    "Dört kişi"
+   ],
+   "satirlar": [
+    [
+     "Kahvaltı",
+     "Küçük bek 20 dk",
+     "Küçük 25 dk, büyük 10 dk"
+    ],
+    [
+     "Öğle kahvesi",
+     "Küçük bek 5 dk",
+     "Küçük 5 dk"
+    ],
+    [
+     "Akşam yemeği",
+     "Küçük 10 dk, büyük 20 dk",
+     "Küçük 20 dk, büyük 30 dk"
+    ],
+    [
+     "Gece çayı",
+     "Yok",
+     "Küçük 15 dk"
+    ],
+    [
+     "Toplam",
+     "Küçük 35 dk, büyük 20 dk",
+     "Küçük 65 dk, büyük 40 dk"
+    ],
+    [
+     "Gaz",
+     "Yaklaşık 135 g",
+     "Yaklaşık 259 g"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Türkiye'de evlerde en sık gördüğümüz iki boy, içindeki gaza göre 2 kg ve 12 kg'dır. Yüzde 25'i yedek ayırırsanız planlayacağınız miktar 1,5 kg ve 9 kg olur:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "Tüp kaç gün gider?",
+   "sutunlar": [
+    "Tüp",
+    "İki kişi, payla",
+    "Dört kişi, payla",
+    "Dört kişi, son grama kadar"
+   ],
+   "satirlar": [
+    [
+     "2 kg",
+     "11 gün",
+     "5 gün",
+     "7 gün"
+    ],
+    [
+     "12 kg",
+     "66 gün",
+     "34 gün",
+     "46 gün"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Fırın varsa hesap değişir. Fırının gram değerini kılavuzundan ayrıca ekleyin, bir saatlik börek bütün bir günün kahvaltısından çok gaz yakabilir."
+  },
+  {
+   "t": "h2",
+   "x": "Tüpte ne kaldığını tartıyla öğrenin"
+  },
+  {
+   "t": "p",
+   "x": "Basınç göstergesi kalan gazı söylemez, çünkü içeride sıvı bulunduğu sürece basınç neredeyse aynı kalır. Doğru yol tartmaktır. Tüpün üzerinde yazan boş ağırlığı, yani darayı bulun. Tarttığınız değerden darayı çıkarın. 2 kg'lık tüpte 700 g kaldıysa dört kişilik ekip için 700 / 259 = 2,7, yani iki günlük pişirmeniz var demektir. Bu rakamı her pazar seyir defterine yazın."
+  },
+  {
+   "t": "h2",
+   "x": "Soğuk sabahta alev neden küçülür?"
+  },
+  {
+   "t": "p",
+   "x": "Aygaz, tüp gazının yaklaşık yüzde 70 bütan ve yüzde 30 propandan oluştuğunu yazar. Propan çok soğukta bile buharlaşır, saf bütan ise 0 °C dolayında buharlaşmayı neredeyse bırakır. Karışımdan önce daha çok propan çıkar, tüp azaldıkça kalan sıvıda bütanın payı büyür. Kışın yarıdan az kalmış tüpün sabah zayıf yanmasının nedeni budur. Tüpü sıcak suya koymayın, ısıtıcıya yaklaştırmayın, yan yatırmayın. Aygaz da bunların tehlikeli olduğunu belirtir. Kışın yedek tüpü erken takın, yarım kalanı ılık havaya saklayın."
+  },
+  {
+   "t": "h2",
+   "x": "Tüpün yeri kabin değildir"
+  },
+  {
+   "t": "p",
+   "x": "LPG havadan ağırdır. Mutfakta sızan gaz havaya karışıp gitmez, sintineye çöker ve bir kıvılcım bekler. Bu yüzden tüp, kabine açılmayan, dibinden doğrudan denize tahliyesi olan ayrı bir dolapta dik ve bağlı durur. Tahliyeye ara sıra hortumla su tutup açık olduğunu görün. Yedek tüp de aynı kurala uyar. Üstüne ocak takılan küçük tüpü kabin içinde kullanmayın."
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Pişirme bitince vanayı tüpten kapatın. Bir beki yanık bırakıp tüpü kapatırsanız hortumdaki gaz da yanıp biter, sonra beki kapatın.",
+    "Hortumu üretim tarihinden 3 yıl sonra, çatlarsa hemen değiştirin. Aygaz basınç düşürücü için 10 yıl der, tuzlu havada paslananı beklemeyin.",
+    "Ocağın istediği basınca bakın. Eno modelleri 28-30 mbar ister, Aygaz'ın mutfak tipi basınç düşürücüsü 29 mbar verir.",
+    "Tesisatı tekne LPG işini bilen yetkili bir ustaya kurdurun, her yıl kontrol ettirin."
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "15 dakikalık kaçak testi"
+  },
+  {
+   "t": "p",
+   "x": "Hattınızda tüp vanasından hemen sonra takılmış bir basınç göstergesi varsa BoatUS'un anlattığı test evde de yapılır:"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Ocağı kısa süre yakın, sonra bütün bekleri kapatın. Varsa elektrikli gaz vanası açık kalsın.",
+    "Göstergeyi okuyun, tüpün vanasını kapatın ve 3 dakika sonra yeniden okuyun.",
+    "Değer aynıysa 15 dakika daha bekleyip son kez bakın.",
+    "En küçük düşüş kaçak demektir. Tüpü kapalı tutun, bağlantılara sabunlu su sürüp köpüren yeri bulun. Çakmak ya da kibritle asla aramayın."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Gaz kokusu alırsanız sıra şudur: tüpü kapatın, açık alevleri söndürün, hiçbir elektrik düğmesine dokunmayın, kapakları açıp havalandırın ve tekneyi boşaltın. Tesisat kontrol edilmeden yeniden kullanılmaz. Koku almadığınız saatler için alçağa bir [gaz alarmı](/kategori/tekne-guvenlik/gaz-alarmi) takın. [Xintex P-1BS-R](/urun/fireboy-xintex-p-1bs-r-propan-ve-lpg-dedektoru-2936786) kaçak gördüğünde alarm vermekle kalmaz, setteki solenoid valfle gazı da keser."
+  },
+  {
+   "t": "h2",
+   "x": "Ocak ısıtıcı değildir"
+  },
+  {
+   "t": "p",
+   "x": "Soğuk gecede kabini ocakla ısıtmak en tehlikeli kış alışkanlığıdır. Yanan alev havadaki oksijeni tüketir ve kokusuz karbonmonoksit üretebilir. Pişirirken bir kapağı aralık bırakın, uyumadan önce ocağı ve tüpü kapatın, kabine çalışan bir karbonmonoksit alarmı koyun."
+  },
+  {
+   "t": "p",
+   "x": "Seyirde pişirecekseniz yalpalı askılı, tencere tutuculu bir model seçin. Tek ve çok gözlü seçenekler [ocak](/kategori/tekne-kabin/ocak) sayfasında, mutfağın geri kalanı [kabin](/kategori/tekne-kabin) bölümündedir."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "5094624",
+    "5094310",
+    "2936786"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Elektrikli ocak daha mı mantıklı?",
+   "c": "Kıyı elektriği ya da jeneratör varsa gaz riskini kaldırır. Aküden çalıştırmak ise büyük akü ve invertör ister. Yalnız marinada pişiriyorsanız düşünmeye değer."
+  },
+  {
+   "s": "Yedek tüp taşımalı mıyım?",
+   "c": "Uzun gezide evet, ama kuralı aynıdır: denize tahliyeli dolapta, dik ve bağlı. Yeri yoksa yedek taşımak yerine tüpü yola çıkmadan tartıp değiştirin."
+  },
+  {
+   "s": "Alev sarı yanıyor, ne yapmalı?",
+   "c": "Sağlıklı alev mavidir. Beki temizleyin ve kuru takın, düzelmiyorsa ocağı kullanmayın ve yetkili birine gösterin. Sarı alev karbonmonoksit riskinin de işaretidir."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Aygaz: Tüplü gaz sık sorulan sorular",
+   "url": "https://kurumsal.aygaz.com.tr/en/cylindergas/frequently-asked-questions"
+  },
+  {
+   "ad": "Aygaz: Tüp ürünleri",
+   "url": "https://kurumsal.aygaz.com.tr/en/cylindergas/products"
+  },
+  {
+   "ad": "RYA: Gas safety on boats",
+   "url": "https://www.rya.org.uk/water-safety/gas-safety-on-boats"
+  },
+  {
+   "ad": "BoatUS: Propane Systems",
+   "url": "https://www.boatus.com/expert-advice/expert-advice-archive/2012/july/propane-systems"
+  },
+  {
+   "ad": "Practical Boat Owner: Marine gas system maintenance",
+   "url": "https://www.pbo.co.uk/expert-advice/marine-gas-system-maintenance-98656"
+  }
+ ]
+}
