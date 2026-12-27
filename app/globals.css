@@ -100,8 +100,9 @@ main:focus{outline:none}
   .pk-mnav-body{padding:4px 20px 32px}
   .pk-mnav-dept>summary,.pk-mnav-all,.pk-mnav-extra a{display:flex;align-items:center;gap:12px;min-height:52px;text-decoration:none;font-weight:600;list-style:none}
   .pk-mnav-dept,.pk-mnav-all{border-bottom:1px solid var(--pk-line)}
-  .pk-mnav-dept>summary>span{flex:1}
-  .pk-mnav-dept>summary::after{content:"";width:9px;height:9px;margin:-4px 5px 0 0;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .pk-mnav-dept>summary>span,.pk-mnav-all>span{flex:1}
+  .pk-mnav-dept>summary::after,.pk-mnav-all::after{content:"";width:9px;height:9px;margin:-4px 5px 0 0;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .pk-mnav-all::after{margin:0 7px 0 -2px;transform:rotate(-45deg)}
   .pk-mnav-dept[open]>summary::after{margin-top:4px;transform:rotate(-135deg)}
   .pk-mnav small{color:var(--pk-mute);font-weight:400}
   .pk-mnav ul{list-style:none;margin:0;padding:0}.pk-mnav-dept ul{padding:0 0 12px 16px}

@@ -130,9 +130,17 @@ export default function MobileMenu({ depts }) {
           )}
         </div>
         <div className="pk-mnav-body">
-                    {depts.map((d) => {
-            if (d.items.length === 1) return <a key={d.key} className="pk-mnav-all" href={`/kategori/${d.items[0].slug}`}>{d.name}</a>;
+          {depts.map((d) => {
             const total = d.items.reduce((s, c) => s + (Number(c.n) || 0), 0);
+            // Tek kategorili bölüm açılmaz, doğrudan kategoriye gider: aynı satır düzeni, ok sağa bakar.
+            if (d.items.length === 1) {
+              return (
+                <a key={d.key} className="pk-mnav-all" href={`/kategori/${d.items[0].slug}`}>
+                  <span>{d.name}</span>
+                  {total > 0 && <small>{nf(total)}<span className="pk-sr"> ürün</span></small>}
+                </a>
+              );
+            }
             return (
               <details key={d.key} className="pk-mnav-dept" name="pk-mnav-dept">
                 <summary>
