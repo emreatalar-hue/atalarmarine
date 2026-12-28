@@ -1053,4 +1053,4 @@ body:has(.pk-cc)::after{content:"";display:block;height:48px}
   .am-var-f,.am-var-s,.am-var-l{position:absolute;right:12px}.am-var-f{top:14px}.am-var-s{top:42px}.am-var-l{bottom:8px}
   .am-var .am-var-l{position:static}.am-var-l a,.am-var-l strong{position:absolute;right:12px;bottom:6px}.am-var-l strong{bottom:14px}.am-var-l a::after{inset:auto -12px -6px auto;width:100vw;height:112px}
 }
-.pk-fav-line{display:flex;flex-wrap:wrap;align-items:center}.pk-fav-line a{display:inline-flex;align-items:center}
+.pk-fav-line{display:flex;flex-wrap:wrap;align-items:center}.pk-fav-line a{display:inline-flex;align-items:center;min-height:44px}

@@ -89,7 +89,7 @@ test('çeşit düzeltme: denetim raporunun A bölümü', () => {
   for (const k of ['6970166', '6970167']) assert.equal(o(k)['Maksimum Çalışma Yükü'], null);
   assert.equal(o('5266104B')['A (mm)'], '2.500');
   assert.equal(o('5266106B')['Ø (mm)'], '30');
-  assert.equal(o('5266108B')['A (mm)'], null, 'kaynakta 3 m ve 2.500 mm çelişiyor: boy yazılmaz');
+  assert.equal(o('5266108B')['A (mm)'], 'Bize sorun', 'kaynakta 3 m ve 2.500 mm çelişiyor: değer yazılmaz');
   assert.equal(o('1966354B').Ø, '350 mm');
   assert.equal(o('0265400')['Maksimum Voltaj'], '48 V');
   assert.equal(o('1620434')['Sigorta değeri'], '13 A');
