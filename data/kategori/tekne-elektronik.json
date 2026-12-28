@@ -129,8 +129,8 @@
    "giris": "Listeyi kâğıt üzerinde çizerek çıkarın. Bağlanacak her cihaz ve bir güç girişi için birer T parçası, ana hattın iki ucuna bir erkek bir dişi sonlandırıcı, cihazlara inen ara kablolar ve T'ler arasında ana hat kablosu gerekir. Ara kabloları kısa tutun, standart tek bir ara kablo için 6 metreyi aşmamayı ister. Cihazları zincir gibi birbirine bağlamak ağı bozar. İleride eklenecek cihaz için bir boş T bırakmak sonradan sökme işini önler. Konnektörleri elle sıkın, boş uçları kapatın, güç kablosunu kendi sigortasıyla besleyin."
   },
   "oto-pilot": {
-   "kisa": "Hidrolik dümenle çalışan oto pilotlar için elektro hidrolik pompa ve ekipman.",
-   "giris": "Oto pilot üç parçadan oluşur: yönü ölçen pusula, kararı veren beyin ve dümeni çeviren güç ünitesi. Hidrolik dümende bu son işi elektrikle çalışan pompa yapar. Pompanın debisi silindir hacmine göre seçilir, küçük kalırsa dalgada dümen geç kalır, büyük kalırsa sert ve sinirli düzeltir. Silindirin hacmini etiketinden okuyup pompanın verdiği aralıkla karşılaştırın, voltajı da etiketten okuyun. Telli dümende bu pompa kullanılmaz, mekanik tahrik gerekir. Oto pilot devredeyken gözcülük bitmez, devreden çıkarma düğmesinin yerini herkes bilmelidir."
+   "kisa": "Hidrolik dümenle çalışan otopilotlar için elektro hidrolik pompa ve ekipman.",
+   "giris": "Otopilot üç parçadan oluşur: yönü ölçen pusula, kararı veren beyin ve dümeni çeviren güç ünitesi. Hidrolik dümende bu son işi elektrikle çalışan pompa yapar. Pompanın debisi silindir hacmine göre seçilir, küçük kalırsa dalgada dümen geç kalır, büyük kalırsa sert ve sinirli düzeltir. Silindirin hacmini etiketinden okuyup pompanın verdiği aralıkla karşılaştırın, voltajı da etiketten okuyun. Telli dümende bu pompa kullanılmaz, mekanik tahrik gerekir. Otopilot devredeyken gözcülük bitmez, devreden çıkarma düğmesinin yerini herkes bilmelidir."
   },
   "radar": {
    "kisa": "Radar ve ekran bağlantıları, ağ modülleri ve kablolar.",

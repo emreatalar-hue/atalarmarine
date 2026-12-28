@@ -3,7 +3,7 @@ import { ForgotForm } from '@/components/AccountRecovery.js';
 import { currentCustomer } from '@/lib/auth.js';
 import { resetMailReady, RESET_UNAVAILABLE_TEXT } from '@/lib/password-reset.js';
 
-export const metadata = { title: 'Şifremi unuttum', robots: { index: false } };
+export const metadata = { title: 'Parolamı unuttum', robots: { index: false } };
 export const dynamic = 'force-dynamic';
 
 export default async function ForgotPage() {
@@ -11,7 +11,7 @@ export default async function ForgotPage() {
   const ready = resetMailReady();
   return (
     <div className="pk-wrap pk-narrow">
-      <h1>Şifremi unuttum</h1>
+      <h1>Parolamı unuttum</h1>
       {ready ? (
         <>
           <p>Hesabınızın e-posta adresini yazın. Kayıtlıysa parolanızı yenilemeniz için 30 dakika geçerli bir bağlantı göndeririz.</p>

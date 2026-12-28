@@ -111,3 +111,13 @@ test('görünüm: sayfalardaki tutarlarda sayı ile TL bölünmez', async () => 
   const S = await import('../lib/shipping.js');
   assert.equal(S.feeText(), '300 TL', 'e-posta/belge metinleri değişmez');
 });
+
+test('menü: tek kategorili başlık (Bakım) alt kategorilerini listeler, alt kategorisi yoksa doğrudan bağlantıdır', async () => {
+  const { menuDepartments, SOLO_GROUPS } = await import('../lib/departments.js');
+  assert.ok(SOLO_GROUPS.includes('tekne-boya-bakim'));
+  const cat = { slug: 'tekne-boya-bakim', name: 'Tekne Boya ve Bakım', n: 9 };
+  const [b] = menuDepartments([{ ...cat, subs: [{ slug: 'vernik', name: 'Vernik', n: 6 }, { slug: 'kova', name: 'Kova', n: 3 }] }]);
+  assert.equal(b.n, 9);
+  assert.deepEqual(b.items.map((x) => x.href), ['/kategori/tekne-boya-bakim', '/kategori/tekne-boya-bakim/vernik', '/kategori/tekne-boya-bakim/kova']);
+  assert.deepEqual(menuDepartments([cat])[0].items.map((x) => x.href), ['/kategori/tekne-boya-bakim']);
+});

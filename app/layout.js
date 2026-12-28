@@ -14,7 +14,7 @@ import { analyticsConfig } from '@/lib/analytics.js';
 import DeptMenu from '@/components/DeptMenu.js';
 import MobileMenu from '@/components/MobileMenu.js';
 import SearchBox from '@/components/SearchBox.js';
-import { toDepartments } from '@/lib/departments.js';
+import { menuDepartments } from '@/lib/departments.js';
 import { sellerInfo } from '@/lib/shop.js';
 import { headers } from 'next/headers';
 import { telHref, waHref } from '@/lib/contact.js';
@@ -47,7 +47,7 @@ export default async function RootLayout({ children }) {
     currentCustomer().catch(() => null),
   ]);
   const favCount = customer ? await favoriteCount(customer.id).catch(() => 0) : 0;
-  const depts = toDepartments(menu);
+  const depts = menuDepartments(menu);
   const seller = sellerInfo();
   const nonce = (await headers()).get('x-nonce') || undefined;
   // GA4 / Google Ads: ortam değişkenleri boşsa hiçbir Google kodu eklenmez; doluysa yalnız çerez onayıyla yüklenir.

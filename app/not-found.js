@@ -6,7 +6,8 @@ export const metadata = { title: 'Sayfa bulunamadı', robots: { index: false, fo
 
 export default async function NotFound() {
   // Kategoriler okunamazsa (ör. veritabanı hatası) sayfa yine açılır, yalnız liste gösterilmez.
-  const cats = (await menuGroups().catch(() => []))
+  // Kopya sıralanır: menuGroups önbelleğindeki liste bütün sayfalarca paylaşılır.
+  const cats = [...(await menuGroups().catch(() => []))]
     .sort((a, b) => b.n - a.n)
     .slice(0, 8);
   return (

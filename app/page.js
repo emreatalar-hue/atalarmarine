@@ -74,7 +74,7 @@ export default async function HomePage() {
   const depts = toDepartments(menu);
   const names = Object.fromEntries(menu.map((c) => [c.slug, c.name]));
   const seller = sellerInfo();
-  const posts = livePosts().slice(0, 3);
+  const posts = livePosts().slice(0, 4);
   const blogProducts = await postProducts(posts).catch(() => new Map());
   const nonce = (await headers()).get('x-nonce') || undefined;
   const siteLd = websiteJsonLd(process.env.APP_URL || 'https://atalarmarine.com');
@@ -256,7 +256,7 @@ export default async function HomePage() {
       {posts.length > 0 && (
         <section className="pk-wrap am-blog" aria-labelledby="am-blog-b">
           <div className="am-blog-h"><h2 id="am-blog-b">Blogdan</h2><a className="am-more" href="/blog">Bütün yazılar</a></div>
-          <ul className="bl-list">{posts.map((p) => <BlogCard key={p.slug} post={p} img={postImage(p, blogProducts)} category={names[p.kategori]} h="h3" />)}</ul>
+          <ul className="bl-list is-home">{posts.map((p) => <BlogCard key={p.slug} post={p} img={postImage(p, blogProducts)} category={names[p.kategori]} h="h3" />)}</ul>
         </section>
       )}
 

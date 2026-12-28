@@ -136,7 +136,7 @@
   },
   {
    "t": "p",
-   "x": "Yalnız kırılma yükü yazıyorsa, bu iki örnekteki gibi yarısını üst sınır kabul edip mümkünse daha da altında kalın. [40 serisi bilyalı makara](/urun/ronstan-40-serisi-bilyali-makaralar-model-rf-40210-6970148) için 1.200 kg kırılma değeri böyle okunduğunda 600 kg çalışma demektir. Kesin rakamı üretici kataloğundan doğrulayın. Dalgada tramola atan yelkenin yarattığı ani yük, sakin havadaki ölçünün çok üzerine çıkar."
+   "x": "Kırılma yükünün yarısını çalışma yükü saymayın; oran makaradan makaraya değişir. [40 serisi bilyalı makarada](/urun/ronstan-40-serisi-bilyali-makaralar-model-rf-40210-6970148) kırılma yükü 1.200 kg, en yüksek çalışma yükü ise 350 kg'dır, yani üçte birinden az. Ürün bilgisinde yalnız kırılma yükü yazıyorsa bu değerin dörtte birini geçmeyin. Kesin rakamı üretici kataloğundan doğrulayın. Dalgada tramola atan yelkenin yarattığı ani yük, sakin havadaki ölçünün çok üzerine çıkar."
   },
   {
    "t": "h2",

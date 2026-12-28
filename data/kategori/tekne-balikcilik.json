@@ -47,7 +47,7 @@
    "baslik": "Makine numarası ve devir oranı",
    "paragraflar": [
     "Spinning makinede numara büyüdükçe makaranın misina kapasitesi artar, ama markalar arasında tam ortak bir ölçü yoktur. Devir oranı, kolun bir turunda makaranın kaç tur attığını gösterir. Yüksek oran yemi hızlı toplar, düşük oran ağır balığı daha az zorlanarak çeker.",
-    "Freni, misinanın çekerinin yaklaşık dörtte biri ile üçte biri arasında açılacak biçimde ayarlayın. Sıkı fren ilk hamlede bedeni koparır."
+    "Freni, misinanın çekerinin yaklaşık beşte biri ile dörtte biri arasında açılacak biçimde ayarlayın. Sıkı fren ilk hamlede bedeni koparır."
    ]
   },
   {
@@ -130,7 +130,7 @@
   },
   "kamis": {
    "kisa": "Spin, surf, bolo, casting ve jigging için olta kamışları.",
-   "giris": "Kamışta üç sayı okuyun: boy, atar ve parça sayısı. Uzun kamış uzağa atar, kısa kamış teknede çevik kalır ve balığa daha çok güç uygular. Teleskopik model araca ve motosiklete sığar, iki parçalı geçme kamış ise aynı fiyatta genellikle daha dengeli bükülür. Aksiyon da önemlidir. Uçtan bükülen kamış vuruşu çabuk iletir, ortadan bükülen yemi yumuşak atar ve balığı kaçırmaz. Karbon hafif ve duyarlı, cam elyaf ağır ama darbeye dayanıklıdır. Almadan önce elinizdeki makineyle ağırlık dengesini düşünün, burnu ağır takım bileği yorar."
+   "giris": "Kamışta üç sayı okuyun: boy, atar ve parça sayısı. Uzun kamış uzağa atar, kısa kamış teknede çevik kalır ve balığa daha çok güç uygular. Teleskopik model araca ve motosiklete sığar, iki parçalı geçme kamış ise aynı fiyatta genellikle daha dengeli bükülür. Aksiyon da önemlidir. Uçtan bükülen kamış vuruşu çabuk iletir, ortadan bükülen yemi yumuşak atar ve balığın kurtulmasını zorlaştırır. Karbon hafif ve duyarlı, cam elyaf ağır ama darbeye dayanıklıdır. Almadan önce elinizdeki makineyle ağırlık dengesini düşünün, burnu ağır takım bileği yorar."
   },
   "kamis-yuvasi": {
    "kisa": "Bordaya, vardavelaya ve yan yüzeye takılan kamış tutucular. Seyirde ve avda eli boşaltmak için.",

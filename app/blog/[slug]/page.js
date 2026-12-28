@@ -17,11 +17,15 @@ export const dynamic = 'force-dynamic';
 export async function generateMetadata({ params }) {
   const post = postBySlug((await params).slug);
   if (!post) return { title: 'Yazı bulunamadı', robots: { index: false } };
+  // Paylaşım görseli: yazının kendi görseli; okunamazsa sitenin genel görseli.
+  const img = postImage(post, await postProducts([post]).catch(() => new Map()));
+  const images = [img?.src || '/opengraph-image.png'];
   return {
     title: post.baslik,
     description: post.aciklama,
     alternates: { canonical: `/blog/${post.slug}` },
-    openGraph: { type: 'article', title: post.baslik, description: post.aciklama, publishedTime: post.tarih, url: `/blog/${post.slug}` },
+    openGraph: { type: 'article', title: post.baslik, description: post.aciklama, publishedTime: post.tarih, url: `/blog/${post.slug}`, siteName: SITE_NAME, locale: 'tr_TR', images },
+    twitter: { card: 'summary_large_image', images },
   };
 }
 

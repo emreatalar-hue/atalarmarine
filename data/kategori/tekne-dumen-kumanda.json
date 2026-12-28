@@ -84,7 +84,7 @@
  "altlar": {
   "direksiyon-ekipmani": {
    "kisa": "Dümen açı göstergesi, sabitleyici, topuz, yeke, hidrolik yağ ve tel bakım ürünleri.",
-   "giris": "Dümen sistemini tamamlayan küçük parçalar burada. Dümen açı göstergesi, kıçı görmeden manevra yapanlara dümenin ortada olup olmadığını söyler ve gönderici sensörle birlikte seçilir. Direksiyon topuzu tek elle çok tur çevirmeyi kolaylaştırır, hidrolik sistemde rahat, sert telli sistemde yorucudur. Sabitleyici, yekeyi kısa süre bırakmanızı sağlar, oto pilot yerine geçmez. Hidrolik yağı mevcut sistemin istediği tipte alın. Eskiyen teli değiştirmeden önce yağlama kitiyle rahatlatmayı deneyebilirsiniz, sertlik geçmiyorsa kılıf içi paslanmıştır ve tel yenilenmelidir."
+   "giris": "Dümen sistemini tamamlayan küçük parçalar burada. Dümen açı göstergesi, kıçı görmeden manevra yapanlara dümenin ortada olup olmadığını söyler ve gönderici sensörle birlikte seçilir. Direksiyon topuzu tek elle çok tur çevirmeyi kolaylaştırır, hidrolik sistemde rahat, sert telli sistemde yorucudur. Sabitleyici, yekeyi kısa süre bırakmanızı sağlar, otopilot yerine geçmez. Hidrolik yağı mevcut sistemin istediği tipte alın. Eskiyen teli değiştirmeden önce yağlama kitiyle rahatlatmayı deneyebilirsiniz, sertlik geçmiyorsa kılıf içi paslanmıştır ve tel yenilenmelidir."
   },
   "direksiyon-simidi": {
    "kisa": "Farklı çap ve kaplamada tekne direksiyon simitleri.",
@@ -104,7 +104,7 @@
   },
   "hidrolik-dumen-sistemi": {
    "kisa": "Pompa, silindir ve hortumdan oluşan hafif ve geri tepmesiz dümen setleri.",
-   "giris": "Uzun yolda bir saat direksiyon tutan herkes hidroliğin farkını anlar: pervane tekneyi çekse de simit elinizde sakin durur. Set seçiminde ilk soru motorun gücü ve sayısıdır, küçük güçler için ekonomik seriler, büyük ve çift motor için ağır hizmet serileri bulunur. Önden montajlı silindir dar motor kuyusunda yer kazandırır, yandan montajlı olan bazı eski motorlara daha iyi uyar. Hortum boyunu konsoldan motora ölçüp motorun tam dönüşü için pay ekleyin. İleride oto pilot takacaksanız pompanın buna uygun bağlantısı olmasına dikkat edin."
+   "giris": "Uzun yolda bir saat direksiyon tutan herkes hidroliğin farkını anlar: pervane tekneyi çekse de simit elinizde sakin durur. Set seçiminde ilk soru motorun gücü ve sayısıdır, küçük güçler için ekonomik seriler, büyük ve çift motor için ağır hizmet serileri bulunur. Önden montajlı silindir dar motor kuyusunda yer kazandırır, yandan montajlı olan bazı eski motorlara daha iyi uyar. Hortum boyunu konsoldan motora ölçüp motorun tam dönüşü için pay ekleyin. İleride otopilot takacaksanız pompanın buna uygun bağlantısı olmasına dikkat edin."
   },
   "kumanda-kolu": {
    "kisa": "Gaz ve vitesi tek ya da çift kolla yöneten, yandan veya üstten montajlı kumandalar.",

@@ -16,7 +16,7 @@
     ["Klima, küçük kabin", "0,5-1,5 kW", "Kısa süre birkaç katına çıkabilir", "Soğutma suyu pompasını ekleyin"],
     ["Su ısıtıcı ya da kahve makinesi", "1-2 kW", "Değişmez", "Kısa sürer, sıraya konabilir"],
     ["Elektrikli ocak gözü", "1-2 kW", "Değişmez", "Birden fazla göz toplamı büyütür"],
-    ["Boyler", "0,8-1,2 kW", "Değişmez", "Klimayla aynı anda çalışmayabilir"],
+    ["Boiler", "0,8-1,2 kW", "Değişmez", "Klimayla aynı anda çalışmayabilir"],
     ["Akü şarj cihazı", "0,5-1,5 kW", "Değişmez", "Aküler boşken en yüksek"],
     ["Su yapıcı", "Modele göre çok değişir", "Pompa kalkışı yüksektir", "Etiketi mutlaka okuyun"]
    ],
@@ -75,7 +75,7 @@
   {
    "baslik": "Karbonmonoksit uyarısı",
    "paragraflar": [
-    "Egzoz gazı kokusuz olabilir ve kabine dolabilir. Kamaraya karbonmonoksit alarmı koyun, egzoz hattını her sezon gözden geçirin. Taşınabilir benzinli jeneratörü kapalı alanda, güverte altında ya da havuzlukta çalıştırmayın."
+    "Egzozdaki karbonmonoksit kokusuz ve görünmezdir, kabine dolabilir. Kamaraya karbonmonoksit alarmı koyun, egzoz hattını her sezon gözden geçirin. Taşınabilir benzinli jeneratörü kapalı alanda, güverte altında ya da havuzlukta çalıştırmayın."
    ]
   },
   {

@@ -131,13 +131,12 @@ export default function MobileMenu({ depts }) {
         </div>
         <div className="pk-mnav-body">
           {depts.map((d) => {
-            const total = d.items.reduce((s, c) => s + (Number(c.n) || 0), 0);
             // Tek kategorili bölüm açılmaz, doğrudan kategoriye gider: aynı satır düzeni, ok sağa bakar.
             if (d.items.length === 1) {
               return (
-                <a key={d.key} className="pk-mnav-all" href={`/kategori/${d.items[0].slug}`}>
+                <a key={d.key} className="pk-mnav-all" href={d.items[0].href}>
                   <span>{d.name}</span>
-                  {total > 0 && <small>{nf(total)}<span className="pk-sr"> ürün</span></small>}
+                  {d.n > 0 && <small>{nf(d.n)}<span className="pk-sr"> ürün</span></small>}
                 </a>
               );
             }
@@ -145,12 +144,12 @@ export default function MobileMenu({ depts }) {
               <details key={d.key} className="pk-mnav-dept" name="pk-mnav-dept">
                 <summary>
                   <span>{d.name}</span>
-                  {total > 0 && <small>{nf(total)}<span className="pk-sr"> ürün</span></small>}
+                  {d.n > 0 && <small>{nf(d.n)}<span className="pk-sr"> ürün</span></small>}
                 </summary>
                 <ul>
                   {d.items.map((c) => (
-                    <li key={c.slug}>
-                      <a href={`/kategori/${c.slug}`}>
+                    <li key={c.key}>
+                      <a href={c.href}>
                         <span>{c.name}</span>
                         {c.n ? <small>{nf(c.n)}<span className="pk-sr"> ürün</span></small> : null}
                       </a>

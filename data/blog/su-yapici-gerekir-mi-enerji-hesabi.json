@@ -184,7 +184,7 @@
    "t": "ol",
    "x": [
     "[Safha 1](/urun/osculati-su-yapici-icin-bakim-kiti-safha-1-6536901): alkali temizleyici, yağlı ve organik kiri çözer.",
-    "[Safha 2](/urun/osculati-su-yapici-bakim-kiti-safha-2-6536902): asitli temizleyici, kireci söker ve ilk ürünün kalanını nötrler.",
+    "Safha 2: asitli temizleyici, kireci söker ve ilk ürünün kalanını nötrler. Bu ürün şu an mağazamızda yok.",
     "Bol suyla durulama.",
     "[Koruyucu](/urun/osculati-su-yapici-icin-bakim-kiti-koruyucu-6536903): yalnız cihaz uzun süre duracaksa. Bakterinin bahara kadar üremesini önler."
    ]
@@ -195,13 +195,12 @@
   },
   {
    "t": "p",
-   "x": "Üretim yıl ortasında düşerse şişeye uzanmadan önce ön filtreyi, akü gerilimini ve su sıcaklığını kontrol edin. Sebep çoğu zaman bu üçünden biridir. Bütün bakım ürünleri [su yapıcı](/kategori/tekne-su-yapici) sayfasındadır."
+   "x": "Üretim yıl ortasında düşerse şişeye uzanmadan önce ön filtreyi, akü gerilimini ve su sıcaklığını kontrol edin. Sebep çoğu zaman bu üçünden biridir. Safha 1 ve koruyucu [su yapıcı](/kategori/tekne-su-yapici) sayfasındadır."
   },
   {
    "t": "urunler",
    "sku": [
     "6536901",
-    "6536902",
     "6536903"
    ]
   }
