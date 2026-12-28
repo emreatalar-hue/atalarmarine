@@ -9,7 +9,7 @@
  },
  "@ac-ana-sigorta-230v-ac": {
   "short": "230 V AC girişini çift kutuplu olarak kesen, farklı amper değerleriyle sunulan ana sigorta paneli.",
-  "html": "<p>Sahil elektriği ya da jeneratör hattının tekneye girdiği noktada tüm AC tarafını koruyan küçük bir ana sigorta panelidir. Mevcut dağıtım panelinde ana kesici yoksa önüne eklenir.</p><h2>Çift kutuplu kesmenin farkı</h2><p>Tek kutuplu sigorta yalnız bir iletkeni ayırır. Çift kutuplu yapı ise iki iletkeni aynı anda keser; iskele elektriğinde kutupların ters gelebildiği durumlarda bu daha güvenli bir tercihtir.</p><h2>Amper seçimi</h2><p>Akım değeri çeşide göre 16 A veya 32 A'dır. Seçimi, iskele prizinizin verebildiği akıma ve kablo kesitinize göre yapın; aynı anda çalışacak cihazların toplamını da hesaba katın. Panel yüzü 95 x 67 mm ölçüsündedir.</p>"
+  "html": "<p>Sahil elektriği ya da jeneratör hattının tekneye girdiği noktada tüm AC tarafını koruyan küçük bir ana sigorta panelidir. Mevcut dağıtım panelinde ana kesici yoksa önüne eklenir.</p><h2>Çift kutuplu kesmenin farkı</h2><p>Tek kutuplu sigorta yalnız bir iletkeni ayırır. Çift kutuplu yapı ise iki iletkeni aynı anda keser; iskele elektriğinde kutupların ters gelebildiği durumlarda bu daha güvenli bir tercihtir.</p><h2>Amper seçimi</h2><p>Akım değeri çeşide göre 16 A veya 32 A'dır. Seçimi, iskele prizinizin verebildiği akıma ve kablo kesitinize göre yapın; aynı anda çalışacak cihazların toplamını da hesaba katın. Panel yüzü 95 x 67 mm ölçüsündedir; 1465149 kodlu 16 A panelde 95 x 133 mm'dir.</p>"
  },
  "@ac-kaynak-secme-paneli": {
   "short": "Teknedeki AC beslemenin hangi kaynaktan alınacağını seçmeye yarayan Blue Sea Systems paneli.",

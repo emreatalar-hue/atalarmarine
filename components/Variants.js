@@ -35,11 +35,11 @@ function Table({ keys, rows, photos }) {
         {rows.map((r) => (
           <tr key={r.slug} className={r.on ? 'is-on' : ''}>
             {photos && <td className="ur-cesit-f">{r.thumb && <SafeImg src={r.thumb} alt="" width="48" height="48" widths={[240]} sizes="48px" loading="lazy" decoding="async" />}</td>}
-            {r.cells.map((c, i) => <td key={keys[i]} className={`am-var-a${c ? '' : ' is-bos'}`} data-l={attrLabel(keys[i])}>{c ? unit(c) : 'Belirtilmemiş'}</td>)}
+            {r.ad ? <td className="am-var-a" colSpan={keys.length} data-l="Ürün">{r.ad}</td> : r.cells.map((c, i) => <td key={keys[i]} className={`am-var-a${c ? '' : ' is-bos'}`} data-l={attrLabel(keys[i])}>{c ? unit(c) : 'Belirtilmemiş'}</td>)}
             <td className="am-var-a" data-l="Kod">{r.code}</td>
             <td className="am-var-f">{r.price > 0 ? priceText(r.price) : 'Bize sorun'}</td>
             <td className="am-var-s"><span className={`pk-stock ${r.inStock ? 'is-in' : 'is-out'}`}>{r.inStock ? 'Stokta' : 'Stokta yok'}</span></td>
-            <td className="am-var-l">{r.on ? <strong>Bu ürün</strong> : <a href={`/urun/${r.slug}`} aria-label={`${r.cells.filter(Boolean).join(', ') || r.code}, seç`}>Seç</a>}</td>
+            <td className="am-var-l">{r.on ? <strong>Bu ürün</strong> : <a href={`/urun/${r.slug}`} aria-label={`${r.ad || r.cells.filter(Boolean).join(', ') || r.code}, seç`}>Seç</a>}</td>
           </tr>
         ))}
       </tbody>
