@@ -6,7 +6,7 @@ import { feeText, nbspTL, priceText, thresholdText } from '@/lib/ui-money.js';
 import { groupLabels } from '@/lib/catalog.js';
 import groups from '@/lib/sync/groups.js';
 import subTexts from '@/data/subgroup-texts.json';
-import { pageHref, isFiltered, isMinorSub, brandKey } from '@/lib/rows.js';
+import { pageHref, isFiltered, isMinorSub, brandKey, logoKey } from '@/lib/rows.js';
 import { plainText } from '@/lib/seo.js';
 import { brandLogos } from '@/lib/brand-logos.js';
 import { shipBySentence } from '@/lib/ship-date.js';
@@ -151,7 +151,7 @@ export default function CategoryView({ data, content, image = null, thumbs = {},
           <ScrollRow id="marka-seridi" label="markalar">
             {strip.map((b) => (
               <li key={b.key}><a href={`${pageHref(base, 1, { marka: [b.key] })}#urunler`} className={b.on ? 'is-on' : ''} aria-label={`${b.name}: ${b.n} ürün`}>
-                {logos.includes(b.key) ? <img src={`/ana/marka/${b.key}.webp`} width="110" height="50" alt="" decoding="async" /> : <span>{b.name}</span>}
+                {logos.includes(logoKey(b.key)) ? <img src={`/ana/marka/${logoKey(b.key)}.webp`} width="110" height="50" alt="" decoding="async" /> : <span>{b.name}</span>}
               </a></li>
             ))}
           </ScrollRow>

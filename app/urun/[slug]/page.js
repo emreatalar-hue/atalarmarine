@@ -45,7 +45,7 @@ import { ProductTools, AddOne, SpecFold } from '@/components/ProductTools.js';
 import { specGroups, specColumns } from '@/lib/spec-groups.js';
 import { togetherSkus } from '@/lib/together.js';
 import { brandLogos } from '@/lib/brand-logos.js';
-import { brandKey } from '@/lib/rows.js';
+import { logoKey } from '@/lib/rows.js';
 import { confirmDelivery, excludedNote, infoLink } from '@/lib/marka-bilgi.js';
 import '../../urun.css';
 
@@ -55,7 +55,7 @@ const plain = (html) => String(html || '').replace(/<[^>]+>/g, ' ').replace(/\s+
 const load = (slug) => (/^[a-z0-9-]{1,160}$/.test(slug) ? productBySlug(slug) : null);
 
 // Marka logosunun adresi; logosu yoksa '' (ad yazıyla gösterilir).
-const brandLogo = (b) => (brandLogos().includes(brandKey(b)) ? `/ana/marka/${brandKey(b)}.webp` : '');
+const brandLogo = (b) => (brandLogos().includes(logoKey(b)) ? `/ana/marka/${logoKey(b)}.webp` : '');
 const brandOf = (x, p) => (x.slug ? x.brand : p.brand) || '';
 
 // Aynı başlığı taşıyan başka görünür ürün var mı (Marintek'te onlarca "Menteşe" vardır)? Varsa <title>'a ürün kodu eklenir.

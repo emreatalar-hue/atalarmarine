@@ -1,6 +1,7 @@
 import './blog/blog.css';
 import BlogCard from '@/components/BlogCard.js';
 import { livePosts } from '@/lib/blog.js';
+import { brandLogos } from '@/lib/brand-logos.js';
 import { postImage, postProducts } from '@/lib/blog-data.js';
 import { headers } from 'next/headers';
 import ProductTile from '@/components/ProductTile.js';
@@ -85,10 +86,10 @@ export default async function HomePage() {
   };
   const balloons = BALLOONS.filter(([, , , need]) => names[need]);
   const brandKeys = new Set(data.brands.map((b) => b.key));
-  // Marka vitrini: logosu olan satıştaki markalar, ardından en çok ürünü olan diğer markalar (yazıyla), toplam en çok 18.
+  // Marka vitrini: yalnız logolar (Emre'nin isteği, 2026-12-28). Önce öne çıkan markalar, ardından ürünü en çok olanlar; logosu olmayan marka yazılmaz.
+  const withLogo = new Set(brandLogos());
   const nameOf = (k) => data.brands.find((b) => b.key === k)?.name || k;
-  const logos = LOGOS.filter((k) => brandKeys.has(k)).map((k) => ({ key: k, name: nameOf(k), logo: true }));
-  const words = data.brands.filter((b) => !LOGOS.includes(b.key) && b.name.length <= 18).slice(0, Math.max(0, 18 - logos.length));
+  const logos = [...LOGOS.filter((k) => brandKeys.has(k)), ...data.brands.map((b) => b.key).filter((k) => !LOGOS.includes(k))].filter((k) => withLogo.has(k)).slice(0, 24).map((k) => ({ key: k, name: nameOf(k) }));
   const { sabah, oglen, sualti, yankoy, aksam } = data.sections;
   return (
     <div className="am-home">
@@ -243,12 +244,11 @@ export default async function HomePage() {
         </section>
       )}
 
-      {logos.length + words.length > 0 && (
+      {logos.length > 0 && (
         <section className="pk-wrap am-sec am-brands" id="markalar">
           <h2>Markalar</h2>
           <ul>
             {logos.map((b) => <li key={b.key}><a href={`/ara?q=${encodeURIComponent(b.name)}`}><img src={`/ana/marka/${b.key}.webp`} width="220" height="100" alt={b.name} loading="lazy" decoding="async" /></a></li>)}
-            {words.map((b) => <li key={b.key}><a href={`/ara?q=${encodeURIComponent(b.name)}`}>{b.name}</a></li>)}
           </ul>
         </section>
       )}

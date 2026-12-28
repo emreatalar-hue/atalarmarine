@@ -4,7 +4,7 @@ import { nf, priceNote, priceText, feeText } from '@/lib/ui-money.js';
 import SafeImg from './SafeImg.js';
 import useFitPlaceholder from './useFitPlaceholder.js';
 import { SEARCH_PLACEHOLDERS, CATEGORY_PLACEHOLDERS } from '@/lib/fit-text.js';
-import { BANDS, pageHref, pageWindow, DEFAULT_FILTERS, CAT_PAGE, brandKey } from '@/lib/rows.js';
+import { BANDS, pageHref, pageWindow, DEFAULT_FILTERS, CAT_PAGE, logoKey } from '@/lib/rows.js';
 import { isShippingExtra } from '@/lib/shipping.js';
 import { attrLabel } from '@/lib/attr-label.js';
 import { COMPARE_MAX } from '@/lib/compare-rules.js';
@@ -98,7 +98,7 @@ function CompareAdd({ slug, name }) {
 function Row({ p, priority, shipBy, logos, label }) {
   const { add } = useCart();
   const url = `/urun/${p.slug}`;
-  const key = brandKey(p.brand);
+  const key = logoKey(p.brand);
   const specs = rowSpecs(p);
   const many = p.opts > 1;
   const buy = () => {
