@@ -74,7 +74,7 @@ export default async function BlogPost({ params }) {
         {img && <div className={`bl-hero ${img.product ? 'is-product' : ''}`}>{img.product ? <SafeImg src={img.src} alt="" width="720" height="480" widths={[400, 800]} sizes="(max-width: 760px) 92vw, 460px" /> : <img src={img.src} alt="" width="720" height="480" />}</div>}
       </div></header>
       <div className="pk-wrap bl-body">
-        {toc.length > 2 && <nav className="bl-toc" aria-labelledby="bl-ic"><h2 id="bl-ic">İçindekiler</h2><ol>{toc.map((b, i) => <li key={i}><a href={`#${anchor(b.x)}`}>{plain(b.x)}</a></li>)}</ol></nav>}
+        {toc.length > 2 && <nav className="bl-toc" aria-labelledby="bl-ic"><h2 id="bl-ic">İçindekiler</h2><ol>{toc.map((b, i) => <li key={i}><a href={`#${anchor(b.x)}`}>{plain(b.x).replace(/^\d+\.\s+/, '')}</a></li>)}</ol></nav>}
         <div className="bl-text">
           {post.govde.map((b, i) => <Block key={i} b={b} products={products} links={links} />)}
           {post.sss?.length > 0 && <section className="am-faq"><h2 id="sorular">Sık sorulan sorular</h2><div>{post.sss.map((x, i) => <details key={i}><summary>{x.s}</summary><p><Rich x={x.c} links={links} /></p></details>)}</div></section>}

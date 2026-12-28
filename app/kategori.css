@@ -166,7 +166,8 @@ body:has(.kt) .pk-footer{margin-top:0}
 .kt-faq summary::after{content:"";flex:none;width:10px;height:10px;margin:-6px 6px 0 0;border:solid var(--pk-accent-text);border-width:0 3px 3px 0;transform:rotate(45deg)}.kt-faq [open] summary::after{margin-top:6px;transform:rotate(225deg)}
 .kt-faq details p{padding:0 4px 8px}
 
-@media (min-width:1000px) and (max-width:1240px){.kt-top,.kt-list{grid-template-columns:260px minmax(0,1fr)}.kt-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px) and (max-width:1240px){.kt-top,.kt-list{grid-template-columns:260px minmax(0,1fr)}}
+@media (min-width:1000px) and (max-width:1599px){.kt-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* Dar listede özellik kutusu satırın altına tam genişlik iner. */
 @media (min-width:761px) and (max-width:1240px){
   .kt-row{grid-template-columns:200px minmax(0,1fr) 190px;grid-template-areas:"img head stock" "img price acts" "specs specs specs";grid-template-rows:auto 1fr auto}

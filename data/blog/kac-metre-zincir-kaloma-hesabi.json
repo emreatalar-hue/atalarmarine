@@ -6,8 +6,8 @@
  "kategori": "tekne-demirleme-rihtim",
  "ozet": "Ekranda 5 metre yazıyor diye 25 metre zincir dökmek çoğu teknede eksik kalır. Hesaba giren iki küçük ölçü ve gece uyutan bir salınma dairesi.",
  "gorsel": {
-  "tip": "urun",
-  "sku": "0136716"
+  "tip": "kategori",
+  "slug": "tekne-demirleme-rihtim"
  },
  "govde": [
   {

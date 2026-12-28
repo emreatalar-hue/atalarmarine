@@ -880,7 +880,7 @@ body:has(.pk-cc)::after{content:"";display:block;height:48px}
 .pk-rv-rate label:focus-within{outline:2px solid var(--pk-ink);outline-offset:2px}
 /* Sepeti paylaş (components/ShareCart.js), paylaşılan sepet (app/sepet/p) ve sepet hatırlatması kutusu (components/CartRemind.js) */
 .pk-share{margin:16px 0}
-.pk-share-btn{width:100%;border:1.5px solid var(--pk-ink);cursor:pointer;font:inherit;font-weight:600}
+.pk-share-btn{border:1.5px solid var(--pk-ink);cursor:pointer;font:inherit;font-weight:600}
 .pk-share-box{border:1px solid var(--pk-line);padding:12px;display:grid;gap:8px}
 .pk-share-box label{font-size:15px;font-weight:600}
 .pk-share-box input{min-height:44px;border:1px solid var(--pk-line);padding:0 10px;font:inherit;font-size:15px;width:100%}
@@ -1044,3 +1044,8 @@ body:has(.pk-cc)::after{content:"";display:block;height:48px}
 @media (max-width:420px){.pk-strip .pk-wrap{gap:0 10px;font-size:14px}}
 .am-spot figcaption a{color:inherit;text-underline-offset:3px}
 .pk-dept>a.pk-dept-btn{min-width:44px;justify-content:center}
+
+@media (max-width:760px){.pk-share-btn{width:100%}}
+.pk-fav-line a{margin-left:12px}
+.pk-fav-grid :is(.pk-alertbox,.pk-b2b) button{min-height:44px}
+.am-nowrap{white-space:nowrap}

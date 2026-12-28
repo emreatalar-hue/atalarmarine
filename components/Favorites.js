@@ -158,10 +158,10 @@ export function FavToggle({ id, name = '', inline = false }) {
   if (inline) {
     return (
       <p className="pk-meta pk-b2b pk-fav-line">
-        <button type="button" className={`pk-link pk-fav-inline ${on ? 'is-on' : ''}`} aria-pressed={on} onClick={click}>
-          <Heart on={on} /> Favorilere ekle
+        <button type="button" className={`pk-link pk-fav-inline ${on ? 'is-on' : ''}`} onClick={click}>
+          <Heart on={on} /> {on ? 'Favorilerden çıkar' : 'Favorilere ekle'}
         </button>
-        {on && <> · <span aria-hidden="true">Favorilerinizde</span> · <a href="/favoriler">Favorilerim</a></>}
+        {on && <>{' '}<a href="/favoriler">Favorilerim</a></>}
         <span className={warn && msg ? 'pk-fav-msg' : 'pk-sr'} role="status">{msg && warn ? ` · ${msg}` : msg}</span>
       </p>
     );
