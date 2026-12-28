@@ -615,5 +615,17 @@
  "0645112S": {"ozellik":{"Renk":"Siyah-Antrasit"}},
  "0645114S": {"ozellik":{"Renk":"Siyah-Antrasit"}},
  "4549383B": {"ad":"SeaStar Pro Hidrolik Dümen Pompası 2.0, HH5770-4","ozellik":{"Dümen Turu":"4,25 (HC6345-3 silindirle ölçülmüştür)","Sıvı hacmi":"2,0 in³ (32,77 ml)"}},
- "4549384B": {"ad":"SeaStar Pro Hidrolik Dümen Pompası 2.4, HH5772-4","ozellik":{"Dümen Turu":"3,5 (HC6345-3 silindirle ölçülmüştür)","Sıvı hacmi":"2,4 in³ (39,32 ml)"}}
+ "4549384B": {"ad":"SeaStar Pro Hidrolik Dümen Pompası 2.4, HH5772-4","ozellik":{"Dümen Turu":"3,5 (HC6345-3 silindirle ölçülmüştür)","Sıvı hacmi":"2,4 in³ (39,32 ml)"}},
+ "1364311": {"ad":"Hella Marine LED'li merdiven-havuz lambaları, 12 V, beyaz LED - Finisyon Çerçevesi Saten kromaj","ozellik":{"LED Rengi":"Beyaz"}},
+ "1364312": {"ad":"Hella Marine LED'li merdiven-havuz lambaları, 12 V, beyaz LED - Finisyon Çerçevesi Altın görünümlü","ozellik":{"LED Rengi":"Beyaz"}},
+ "1364313": {"ad":"Hella Marine LED'li merdiven-havuz lambaları, 12 V, beyaz LED - Finisyon Çerçevesi Beyaz plastik","ozellik":{"LED Rengi":"Beyaz"}},
+ "1364321": {"ad":"Hella Marine LED'li merdiven-havuz lambaları, 12 V, mavi LED - Finisyon Çerçevesi Saten kromaj","ozellik":{"LED Rengi":"Mavi"}},
+ "1364322": {"ad":"Hella Marine LED'li merdiven-havuz lambaları, 12 V, mavi LED - Finisyon Çerçevesi Altın görünümlü","ozellik":{"LED Rengi":"Mavi"}},
+ "1364323": {"ad":"Hella Marine LED'li merdiven-havuz lambaları, 12 V, mavi LED - Finisyon Çerçevesi Beyaz plastik","ozellik":{"LED Rengi":"Mavi"}},
+ "1364421": {"ad":"Hella Marine LED'li merdiven-havuz lambaları, 12 V, amber LED - Finisyon Çerçevesi Saten kromaj","ozellik":{"LED Rengi":"Amber"}},
+ "1364422": {"ad":"Hella Marine LED'li merdiven-havuz lambaları, 12 V, amber LED - Finisyon Çerçevesi Altın görünümlü","ozellik":{"LED Rengi":"Amber"}},
+ "1364423": {"ad":"Hella Marine LED'li merdiven-havuz lambaları, 12 V, amber LED - Finisyon Çerçevesi Beyaz plastik","ozellik":{"LED Rengi":"Amber"}},
+ "1364431": {"ad":"Hella Marine LED'li merdiven-havuz lambaları, 12 V, kırmızı LED - Finisyon Çerçevesi Saten kromaj","ozellik":{"LED Rengi":"Kırmızı"}},
+ "1364432": {"ad":"Hella Marine LED'li merdiven-havuz lambaları, 12 V, kırmızı LED - Finisyon Çerçevesi Altın görünümlü","ozellik":{"LED Rengi":"Kırmızı"}},
+ "1364433": {"ad":"Hella Marine LED'li merdiven-havuz lambaları, 12 V, kırmızı LED - Finisyon Çerçevesi Beyaz plastik","ozellik":{"LED Rengi":"Kırmızı"}}
 }
