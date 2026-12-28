@@ -119,3 +119,9 @@ Dosya aynı adla değişince `app/page.js` içindeki `ANA_V` artırılır (taray
 | spirit2 | ePropulsion Spirit 2, gerçek çekim, epropulsion.com BI PR 01.jpg (5712 × 4284) | aynı fotoğraf; başlığa yer açmak için gökyüzü yukarı, sol kenar yana doğru esnetildi |
 | buzdolabi | Vitrifrigo VF45P, jacksonsleisure.com (1109 × 1210) | images.unsplash.com/photo-1559827260-dc66d52bef19 (3600 × 2400); güverte çizimdir |
 | balik | Humminbird Helix 7 CHIRP DS (G4 ile aynı gövde; satıcı aynı fotoğrafı G4 DS sayfasında kullanıyor), nootica.com (4294 × 2934) | images.unsplash.com/photo-1559825481-12a05cc00344 (3600 × 4500) |
+| suex | Suex Goldfinder-XK, altın, sualtiscooter.com (1000 × 1000; altın rengin daha büyüğü yok, suex.it'te 700-1000 px), Real-ESRGAN ile netleştirildi; küçük model yazısı aslından | images.unsplash.com/photo-1559825481-12a05cc00344 (3600 × 4500) |
+| ringo | Connelly Hot Rod (7485794 ile aynı), boatersoutlet.com HotRod (1080 × 1080) | images.unsplash.com/photo-1484291470158-b8f8d608850d (3600 × 2400) |
+| mako | Asiwo Mako sarı (SAC-Mako), sualtiscooter.com (1600 × 1200) | images.unsplash.com/photo-1498747946579-bde604cb8f44 (4608 × 2592), mavi tonda |
+| mangal | Magma A10-205 (4830005 ile aynı kare), wholesalemarine.com (600 × 600; daha büyüğü bulunamadı), Real-ESRGAN ile netleştirildi. Kaynakta beyaza silinen montaj borusu ve gaz tüpünün altı çizimle tamamlandı | images.unsplash.com/photo-1439405326854-014607f694d7 (3600 × 2400) |
+
+Ringo, mako, mangal ve suex 28.12.2026'da eklendi (Emre'nin isteği: seçim satırının boş kalan yeri dolsun).
