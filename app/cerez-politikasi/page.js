@@ -1,3 +1,4 @@
+import { asistanEnabled } from '@/lib/asistan-config.js';
 import { sellerInfo } from '@/lib/shop.js';
 import { CONSENT_COOKIE, CONSENT_MAX_AGE } from '@/lib/consent.js';
 import { CookieSettingsLink } from '@/components/CookieConsent.js';
@@ -17,6 +18,12 @@ const COOKIES = [
   ['__Host-pk_a', 'Zorunlu', 'Yönetici oturumu: yalnız site yöneticilerinin paneline giriş için kullanılır; müşterilere yazılmaz.', 'En çok 12 saat; 30 dakika hareketsizlikte sona erer'],
   [CONSENT_COOKIE, 'Zorunlu', 'Çerez tercihiniz (analiz ve pazarlama çerezlerine izin verip vermediğiniz) ve tercihin tarihi.', `${Math.round(CONSENT_MAX_AGE / 86400 / 30.5)} ay`],
 ];
+// Yapay zekâ asistanı (components/AsistanPanel.js, components/AsistanLauncher.js): yalnız ASISTAN=1 ile açıkken listelenir; yalnız asistanı
+// kullanırsanız yazılır; izleme/reklam amacı yoktur.
+const ASISTAN_STORAGE = [
+  ['am_asistan_cid', 'Yalnız yapay zekâ asistanına mesaj yazdıysanız ya da asistan penceresinden destek formu gönderdiyseniz: konuşmanızın rastgele belirteci. Sayfa değiştirdiğinizde konuşmanın kaldığı yerden sürmesi için sunucuya gönderilir (sunucuda belirtecin kendisi değil, tek yönlü şifrelenmiş karşılığı tutulur). "Yeni konuşma" ile silinir; konuşma sunucuda saklama süresi sonunda silinir.'],
+  ['am_asistan_open (yalnız bu oturum)', 'Asistan penceresinin açık olup olmadığı; sekme kapanınca silinir.'],
+];
 const STORAGE = [
   ['pk_cart_v1', 'Sepetinizdeki ürünlerin kodları ve adetleri. Fiyat ve stok her seferinde sunucudan alınır.'],
   ['pk_compare_v1', 'Karşılaştırma listenize eklediğiniz ürünlerin adresleri.'],
@@ -34,6 +41,7 @@ const GOOGLE_COOKIES = [
 
 export default function CookiePolicy() {
   const s = sellerInfo();
+  const asistan = asistanEnabled();
   const ga = analyticsConfig();
   const gaCookies = GOOGLE_COOKIES.filter(([, kind]) => (kind.startsWith('Analiz') ? ga?.ga4 : ga?.ads));
   return (
@@ -42,7 +50,7 @@ export default function CookiePolicy() {
       <p>Bu politika, {s.title || 'satıcı'} tarafından işletilen atalarmarine.com'da hangi çerezlerin ve tarayıcı kayıtlarının kullanıldığını açıklar. Kişisel verilerinizin işlenmesine ilişkin ayrıntılar için <a href="/kvkk">KVKK aydınlatma metnine</a> bakabilirsiniz.</p>
 
       <h2>Çerez nedir?</h2>
-      <p>Çerezler, ziyaret ettiğiniz sitenin tarayıcınıza kaydettiği küçük metin dosyalarıdır. Bazı bilgiler ise çerez yerine tarayıcının yerel depolama alanında (localStorage) tutulur; bu kayıtlar sunucumuza gönderilmez, yalnız sizin tarayıcınızda kalır.</p>
+      <p>Çerezler, ziyaret ettiğiniz sitenin tarayıcınıza kaydettiği küçük metin dosyalarıdır. Bazı bilgiler ise çerez yerine tarayıcının yerel depolama alanında (localStorage) tutulur; bu kayıtlar{asistan ? ' (aşağıda belirtilen asistan konuşma belirteci dışında)' : ''} sunucumuza gönderilmez, yalnız sizin tarayıcınızda kalır.</p>
 
       <h2>Şu an kullanılan çerezler</h2>
       {gaCookies.length
@@ -60,7 +68,7 @@ export default function CookiePolicy() {
       <div className="pk-table-scroll">
         <table className="pk-specs pk-cookie-table">
           <thead><tr><th scope="col">Ad</th><th scope="col">Amaç</th></tr></thead>
-          <tbody>{[...STORAGE, ...(ga ? [['pk_ga_tx_<sipariş no>', 'Yalnız ölçüme onay verdiyseniz: siparişinizin ölçüm olayının (satın alma) bir kez gönderildiği bilgisi; aynı sipariş iki kez sayılmaz.']] : []), ...(ga?.ads ? [['_gcl_ls', 'Yalnız pazarlama çerezlerine onay verdiyseniz: Google Ads reklam tıklaması bilgisi (dönüşüm ölçümü için). Onayı geri alınca silinir.']] : [])].map(([name, why]) => <tr key={name}><td><code>{name}</code></td><td>{why}</td></tr>)}</tbody>
+          <tbody>{[...STORAGE, ...(asistan ? ASISTAN_STORAGE : []), ...(ga ? [['pk_ga_tx_<sipariş no>', 'Yalnız ölçüme onay verdiyseniz: siparişinizin ölçüm olayının (satın alma) bir kez gönderildiği bilgisi; aynı sipariş iki kez sayılmaz.']] : []), ...(ga?.ads ? [['_gcl_ls', 'Yalnız pazarlama çerezlerine onay verdiyseniz: Google Ads reklam tıklaması bilgisi (dönüşüm ölçümü için). Onayı geri alınca silinir.']] : [])].map(([name, why]) => <tr key={name}><td><code>{name}</code></td><td>{why}</td></tr>)}</tbody>
         </table>
       </div>
       <p>Oturumla sınırlı olanlar dışında bu kayıtlar siz silene kadar tarayıcınızda kalır; tarayıcınızın site verilerini temizleyerek silebilirsiniz. Adınız, e-postanız gibi kişisel verileriniz bu kayıtlarda tutulmaz.</p>

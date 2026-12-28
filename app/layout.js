@@ -12,6 +12,9 @@ import SiteFooter from '@/components/SiteFooter.js';
 import Analytics from '@/components/Analytics.js';
 import { analyticsConfig } from '@/lib/analytics.js';
 import DeptMenu from '@/components/DeptMenu.js';
+import AsistanSlot from '@/components/AsistanSlot.js';
+import { widgetConfig } from '@/lib/asistan-service.js';
+import { quoteWhatsapp } from '@/lib/quote-only.js';
 import MobileMenu from '@/components/MobileMenu.js';
 import SearchBox from '@/components/SearchBox.js';
 import { menuDepartments } from '@/lib/departments.js';
@@ -66,6 +69,9 @@ export default async function RootLayout({ children }) {
     email: SITE_EMAIL,
     address: seller.address ? { '@type': 'PostalAddress', streetAddress: seller.address, addressCountry: 'TR' } : undefined,
   };
+  // Yapay zekâ asistanı yalnız ASISTAN=1 ve ASISTAN_API_KEY varken eklenir (varsayılan kapalı); panel paketi tıklanınca yüklenir.
+  const asistan = widgetConfig();
+  const asistanCfg = asistan.enabled ? { welcome: asistan.welcome, maxChars: asistan.maxChars, waNumber: quoteWhatsapp(seller), phone: seller.phone || '', hours: seller.hours || '' } : null;
   const firstName = customer ? String(customer.name || customer.email || '').trim().split(/[\s@]/)[0].slice(0, 24) : '';
   return (
     <html lang="tr">
@@ -109,6 +115,8 @@ export default async function RootLayout({ children }) {
         <CompareTray />
         <AddedDialog />
         <CookieConsent tracking={Boolean(ga)} />
+        {/* Yapay zekâ asistanı ayrı paket: kapalıyken sayfaya asistan kodu inmez. */}
+        {asistanCfg && <AsistanSlot cfg={asistanCfg} />}
         {ga && <Analytics cfg={ga} nonce={nonce} />}
       </body>
     </html>

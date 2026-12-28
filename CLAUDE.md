@@ -32,6 +32,12 @@ Site adı **Atalar Marine**. "peşin kaça", "pesinkaca", "Zentra", tarım/bilgi
 - Uydurma yorum, puan, satış adedi, geri sayım ya da "son 3 ürün" baskısı yoktur.
 - Türkçe yazım: binlik nokta, ondalık virgül, sayı ile birim arasında boşluk. Uzun tire (—) kullanılmaz.
 
+## Yapay zekâ asistanı (Emre'nin isteği, 2026-12-28)
+- Peşinkaça'daki asistanın aynısıdır (`lib/asistan-*.js`, `components/Asistan*.js`, `app/api/asistan/[action]`, `/admin/asistan`). **Özel adı yoktur:** düğmede "Asistan", pencerede "Yapay zekâ asistanı" yazar; insan olduğunu söylemez.
+- Yalnız `ASISTAN=1` ve `ASISTAN_API_KEY` tanımlıysa açıktır; kapalıyken düğme, uçlar, KVKK ve çerez metnindeki bölümler yoktur. `ANTHROPIC_API_KEY` asistan için kullanılmaz (o anahtar otomatik ürün metni yazımını açar).
+- Ürün, fiyat ve stok yalnız katalog araçlarından; mağaza kuralları kod içindeki tek kaynaktan (`lib/shipping.js`, `lib/legal-docs.js`, `lib/pay-text.js`). Kart yalnız sanal POS tanımlıysa söylenir.
+- Anonim mod: kişisel bilgi istenmez, modele giden metinde gizlenir; dönüş isteyen destek formunu doldurur, form yapay zekâya gitmez. Yazışmalar şifreli, 90 gün. Günlük harcama tavanı 5 USD (`ASISTAN_GUNLUK_LIMIT_USD`).
+
 ## Blog
 - Her gün 3 yazı, 3 farklı kategoriden (`tasarim/BLOG-BICIMI.md`, `data/blog/`). Tarihi gelen yazı kendiliğinden görünür. Ürün / kategori adı geçince bağlantı verilir. Özgün içerik; kontrol ajanı onayı olmadan eklenmez.
 

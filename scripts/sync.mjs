@@ -9,6 +9,7 @@ import { warmImages } from '../lib/image-cache.js';
 import { applyRemovedProducts } from '../lib/removed.js';
 import { processOrderTasks } from '../lib/order-tasks.js';
 import { processEngageTasks } from '../lib/engage-tasks.js';
+import { processAsistanTasks } from '../lib/asistan-tasks.js';
 import { processGuestOrderTasks } from '../lib/guest-orders.js';
 import { runMarintekScan, scanDue, cleanupStaleScans } from '../lib/sync/marintek-store.js';
 
@@ -200,5 +201,20 @@ if (once) {
     }
   };
   setInterval(guestTick, 60_000);
+  // Yapay zekâ asistanı: destek talebi bildirimi, saklama süresi temizliği (saatte bir), 09:00 günlük özet. Dakikada bir.
+  let asistanBusy = false;
+  const asistanTick = async () => {
+    if (asistanBusy) return;
+    asistanBusy = true;
+    try {
+      await processAsistanTasks((m) => console.log(`[asistan ${stamp()}] ${m}`));
+    } catch (err) {
+      console.error(`[asistan ${stamp()}] ${err.message}`);
+    } finally {
+      asistanBusy = false;
+    }
+  };
+  setInterval(asistanTick, 60_000);
+  asistanTick();
   guestTick();
 }
