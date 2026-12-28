@@ -1144,11 +1144,12 @@ test('asistan anonim: tamamı büyük harfli adres, aralıklı e-posta ve kimlik
 });
 
 test('asistan: ölçü ve değerler plaka sayılmaz; karışık harfli adres gizlenir (kontrol, 2026-12-28)', () => {
-  for (const t of ['12 V 100 Ah lityum akü var mı?', '12 V 100 Ah', '12 V 1000 W ırgat', '24 V 4000 GPH pompa', '55 lbs 12 V motor', '16 A 230 V şarj', '50 m 1000 lm', 'Ø 22 VE 25 MM', 'Lexron 48 V 100 Ah Lityum Akü', 'Soleron 12 V 600 W Tam Sinüs İnvertör', 'Suzuki DF 20 ATL 20 Hp', '16 ile 43 kg arası can yeleği', '38 ila 85 mm', 'Jabsco SK880 Servis kiti', 'IRGAT SOK 8 MM', 'YAT SİTESİ', 'Protackle 23196 Yem Çantası'])
+  for (const t of ['12 V 100 Ah lityum akü var mı?', '12 V 100 Ah', '12 V 1000 W ırgat', '24 V 4000 GPH pompa', '55 lbs 12 V motor', '16 A 230 V şarj', '50 m 1000 lm', 'Ø 22 VE 25 MM', 'Lexron 48 V 100 Ah Lityum Akü', 'Soleron 12 V 600 W Tam Sinüs İnvertör', 'Suzuki DF 20 ATL 20 Hp', '16 ile 43 kg arası can yeleği', '38 ila 85 mm', 'Jabsco SK880 Servis kiti', 'IRGAT SOK 8 MM', 'YAT SİTESİ', 'Protackle 23196 Yem Çantası', 'Suzuki DF 60 ATL 2024', 'Tohatsu MFS 20 EL 20', '75 ohm 100 metre', '10 ile 20 arası', 'arabam için 12 V 100 Ah akü', 'aracıma 12 V 1000 W invertör', 'Fiyatı 35000 İzmir teslim'])
     assert.equal(T.redactPii(t), t);
   for (const [t, gizli] of [
     ['Gül SOKAK 5', /Gül|5/], ['Bağdat CADDESİ 450 Kadıköy', /Bağdat|450/], ['Atatürk CADDESİ No 12', /Atatürk|12/], ['ATATÜRK Caddesi NO:12', /ATATÜRK|12/], ['Cumhuriyet MAH. Gül SOKAK No:5', /Cumhuriyet|Gül|5/],
-    ['Aracım 35 ABC 123', /123/], ['35 K 1234', /1234/], ['Plaka: 34 V 1234', /1234/], ['Bornova 35040 İzmir', /35040/], ['TC 1000 0000 146', /146/],
+    ['Aracım 35 ABC 123', /123/], ['35 ABC 123 ve 34 AB 1234 araçlarla geleceğiz', /123/], ['Aracım 35 ABC 123 ve römorkum var', /123/], ['35 AB 123/Bornova', /123/], ['35 ABC 123 no lu araç', /ABC/], ['Taksi 34 T 1234', /1234/], ['35T1234', /1234/], ['arabam 34 F 1234', /1234/],
+    ['Moda 34710 Kadıköy', /34710/], ['100 000 001 46 0532 123 45 67', /100|0532/], ['1203 sk.5', /1203|5/], ['lale sk5', /lale|5/], ['atatürk CADDESİ 12', /atatürk|12/], ['35 K 1234', /1234/], ['Plaka: 34 V 1234', /1234/], ['Bornova 35040 İzmir', /35040/], ['TC 1000 0000 146', /146/],
   ]) assert.doesNotMatch(T.redactPii(t), gizli, `${t} → ${T.redactPii(t)}`);
 });
 
