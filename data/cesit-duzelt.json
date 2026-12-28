@@ -602,5 +602,8 @@
  "5266105B": {"ad":"Vetus pervane şaftı, 30 mm çap, 1.000 mm boy","ozellik":{"Ø (mm)":"30","G (mm)":"30","H (mm)":"75","I (mm)":"M20x1,5"}},
  "5266106B": {"ad":"Vetus pervane şaftı, 30 mm çap, 1.500 mm boy","ozellik":{"A (mm)":"1.500","Ø (mm)":"30","G (mm)":"30","H (mm)":"75","I (mm)":"M20x1,5"}},
  "5266107B": {"ad":"Vetus pervane şaftı, 30 mm çap, 2.000 mm boy","ozellik":{"A (mm)":"2.000","Ø (mm)":"30","G (mm)":"30","H (mm)":"75","I (mm)":"M20x1,5"}},
- "5266108B": {"ad":"Vetus pervane şaftı, 30 mm çap (5266108B)","ozellik":{"A (mm)":null,"Ø (mm)":"30","G (mm)":"30","H (mm)":"75","I (mm)":"M20x1,5"}}
+ "5266108B": {"ad":"Vetus pervane şaftı, 30 mm çap (5266108B)","ozellik":{"A (mm)":null,"Ø (mm)":"30","G (mm)":"30","H (mm)":"75","I (mm)":"M20x1,5"}},
+ "1620432": {"ozellik":{"Boyutlar":"205 mm uzunluk, 120 mm genişlik, 122 mm yükseklik","Maksimum Akım":"21 A","Sigorta değeri":"25 A"}},
+ "1966352B": {"ozellik":{"Ø":"350 mm"}},
+ "1620574": {"ozellik":{"Kapatma Basıncı":"25 psi (1,7 bar)"}}
 }
