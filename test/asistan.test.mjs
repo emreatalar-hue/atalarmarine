@@ -1160,3 +1160,10 @@ test('asistan: katalogdaki ürün adları gizleme kurallarına takılmaz', () =>
     for (const n of names) assert.equal(T.redactPii(n), T.normalizeSpace(n));
   }
 });
+
+test('asistan: bilgisayar, toner ve makine adları korunur; bitişik yazılan numara yine gizlenir (2026-12-28)', () => {
+  for (const t of ['1TB INTENSO MI500 3836460 GEN 4X4 5300/4500MB/s SSD', 'EliteBook 630 G10 i5-1335U 3.40 GHz 13 8GB 256GB SSD', 'Sarı Toner 16500 Sayfa', 'CLT-K804S Siyah 20000 Sayfa Toner', 'Butik Zeytinyağı Filtreleme Makinesi 20×20 cm 10 Plaka Filtreler dahil', 'Hikvision DS-2CD1021G2-LIUF 2MP 2.8MM Sesli IP Bullet Kamera', 'MS Windows 11 Pro 64 Bit Turkce OEM', 'IP-Com ANT12-5G360 5GHZ 12DBI 360 Derece Anten'])
+    assert.equal(T.redactPii(t), t);
+  for (const [t, gizli] of [['TEL5321234567', /532/], ['Telefonum05321234567', /532/], ['A05321234567', /532/], ['plaka: 35 A 12', /35 A/], ['aracımın plakası 34 KG 123', /123/], ['1203 sk5 bornova', /1203|sk5/], ['Bornova 35040 İzmir', /35040/]])
+    assert.doesNotMatch(T.redactPii(t), gizli, `${t} → ${T.redactPii(t)}`);
+});
