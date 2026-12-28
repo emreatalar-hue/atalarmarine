@@ -73,11 +73,11 @@
   },
   {
    "t": "p",
-   "x": "Şimdi iki sınırı çizin. Passagemaker dergisi dizel jeneratörün sürekli gücünün yüzde 65-75'i arasında çalışmasını önerir. WhisperPower'ın Piccolo kılavuzu normal yükün yüzde 70'i geçmemesini ister. Alt sınır için Fischer Panda kılavuzu yüzde 30'un üstünde kalmayı söyler."
+   "x": "Şimdi iki sınırı çizin. WhisperPower'ın Piccolo kılavuzu normal yükün yüzde 70 dolayında olmasını ister. Caterpillar, yedek ve ana güç sınıfındaki dizel jeneratörlerin yüzde 50-85 yük için tasarlandığını yazar. Alt sınır için Fischer Panda kılavuzu yüzde 30'un üstünde kalmayı söyler."
   },
   {
    "t": "p",
-   "x": "10 kW'lık jeneratör bu teknede her şey açıkken bile yüzde 38'de kalır, gece ise yüzde 12'ye iner. 3,5 kW'lık olan sabah yüzde 75 ile sınırda, gece yüzde 33 ile hâlâ kabul edilebilir yerdedir. Tek koşulu vardır: dört cihaz birlikte açılmaz. 5,5 kW bu özgürlüğü verir ama geceyi yüzde 21 ile geçirir. Burada doğru soru \"hangisi daha güçlü\" değil, \"hangi alışkanlığımı değiştirebilirim\" sorusudur."
+   "x": "10 kW'lık jeneratör bu teknede her şey açıkken bile yüzde 38'de kalır, gece ise yüzde 12'ye iner. 3,5 kW'lık olan sabah yüzde 75 ile hedefe yakın, gece yüzde 33 ile hâlâ kabul edilebilir yerdedir. Bir koşulu vardır: klima çalışırken ısıtıcı ile kahve makinesi birlikte açılmaz. 5,5 kW bu özgürlüğü verir ama geceyi yüzde 21 ile geçirir. Burada doğru soru \"hangisi daha güçlü\" değil, \"hangi alışkanlığımı değiştirebilirim\" sorusudur."
   },
   {
    "t": "h2",
@@ -89,7 +89,7 @@
   },
   {
    "t": "p",
-   "x": "Boyut seçerken pratik kural, çalışma gücünü 2,5 ile çarpmaktır. Örnekte 1.150 × 2,5 = 2.875 VA eder. Şarj cihazı o sırada çalışıyorsa 820 daha eklenir ve toplam 3.695 olur. Yani 3,5 kW'lık jeneratör klimayı rahat çalıştırır, ama şarj cihazı açıkken kaldırmakta zorlanabilir. Çözüm çoğu zaman daha büyük jeneratör değil, sıradır:"
+   "x": "Boyut seçerken pratik kural, çalışma gücünü 2,5 ile çarpmaktır. Örnekte 1.150 × 2,5 = 2.875 W eder. Şarj cihazı o sırada çalışıyorsa 820 W daha eklenir ve toplam 3.695 W olur. Yani 3,5 kW'lık jeneratör klimayı rahat çalıştırır, ama şarj cihazı açıkken kaldırmakta zorlanabilir. Çözüm çoğu zaman daha büyük jeneratör değil, sıradır:"
   },
   {
    "t": "ol",
@@ -130,7 +130,7 @@
   },
   {
    "t": "p",
-   "x": "[WhisperPower Piccolo](/urun/whisperpower-piccolo-serisi-marin-jeneratorler-1555005b-1555005b) serisi yedi, [SQ PRO](/urun/whisperpower-sq-pro-serisi-marin-jeneratorler-1555049c-1555049c) serisi beş çeşittir. Güç, ağırlık ve ölçüyü sipariş öncesinde bizimle netleştirin. Bize an tablonuzu gönderirseniz konuşmaya doğru yerden başlarız."
+   "x": "[WhisperPower Piccolo](/urun/whisperpower-piccolo-serisi-marin-jeneratorler-1555005b-1555005b) serisinde yedi seçenek vardır, bir de [SQ PRO](/urun/whisperpower-sq-pro-serisi-marin-jeneratorler-1555049c-1555049c) serisi bulunur. Güç, ağırlık ve ölçüyü sipariş öncesinde bizimle netleştirin. Bize an tablonuzu gönderirseniz konuşmaya doğru yerden başlarız."
   },
   {
    "t": "h2",
@@ -174,12 +174,12 @@
  ],
  "kaynaklar": [
   {
-   "ad": "Passagemaker: Genset Sizing and Load",
-   "url": "https://www.passagemaker.com/technical/mythbuster-3-genset-sizing-load"
+   "ad": "Caterpillar: The Impact of Generator Set Underloading",
+   "url": "https://www.cat.com/en_US/by-industry/electric-power/Articles/White-papers/the-impact-of-generator-set-underloading.html"
   },
   {
-   "ad": "WhisperPower: Piccolo kullanım kılavuzu",
-   "url": "https://manuals.online/whisperpower/portable-generator/piccolo-genverter/user-manual/n16m"
+   "ad": "WhisperPower: Piccolo 4 ve 5 kullanım kılavuzu (PDF)",
+   "url": "https://whisperpower-site.s3.eu-west-3.amazonaws.com/downloads/Manuals/EN/Piccolo+4%265+and+M-GV1+User+Manual.pdf"
   },
   {
    "ad": "WhisperPower: Piccolo 5 ürün sayfası",

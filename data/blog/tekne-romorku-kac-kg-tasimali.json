@@ -116,7 +116,7 @@
   },
   {
    "t": "p",
-   "x": "Burun yükü, römorkun çeki topuzuna bastığı ağırlıktır. Az olursa römork arkada yılan gibi kıvrılır. Çok olursa aracın arkası çöker, ön tekerlekler hafifler. Kaynaklar tek bir rakamda birleşmez: BoatTEST tekne römorkları için toplamın yüzde 5-7'sini, İngiliz yelken federasyonu RYA ise yaklaşık yüzde 10'unu yazar. 1.110 kg için bu, 56 ile 111 kg arasıdır."
+   "x": "Burun yükü, römorkun çeki topuzuna bastığı ağırlıktır. Az olursa römork arkada yılan gibi kıvrılır. Çok olursa aracın arkası çöker, ön tekerlekler hafifler. Kaynaklar tek bir rakamda birleşmez: BoatTEST tekne römorkları için toplamın yüzde 5-7'sini, etrailer ise genel olarak römorklar için yüzde 10-15'ini yazar. 1.110 kg'da ilk aralık 56-78 kg, ikincisi 111-167 kg eder. Tekne römorkunda ilk aralıktan başlayın."
   },
   {
    "t": "p",
@@ -145,7 +145,7 @@
   },
   {
    "t": "p",
-   "x": "Bunun da basit bir hesabı var. Taşınan ağırlığı kaydırdığınız mesafeyle çarpın, dingil ile kaplin arasındaki uzaklığa bölün. 30 kg'lık çıpa ve zinciri 2 metre öne alırsanız, dingil ile kaplin arası 4,5 metre olan bir römorkta burun yükü 30 × 2 / 4,5 = yaklaşık 13 kg artar. Çoğu ayar için dolap değiştirmek yeter. Fark büyükse vinç direği ve burun dayaması ayarlanır. Tekne kaydıktan sonra kıç aynasının altında hâlâ destek kaldığından emin olun."
+   "x": "Bunun da basit bir hesabı var. Taşınan ağırlığı kaydırdığınız mesafeyle çarpın, dingil ile kaplin arasındaki uzaklığa bölün. 35 kg'lık çıpa ve zinciri 2 metre öne alırsanız, dingil ile kaplin arası 4,5 metre olan bir römorkta burun yükü 35 × 2 / 4,5 = yaklaşık 16 kg artar. Çoğu ayar için dolap değiştirmek yeter. Fark büyükse vinç direği ve burun dayaması ayarlanır. Tekne kaydıktan sonra kıç aynasının altında hâlâ destek kaldığından emin olun."
   },
   {
    "t": "h2",
@@ -205,10 +205,6 @@
   {
    "ad": "BoatTEST: How to Measure Boat Trailer Tongue Weight",
    "url": "https://boattest.com/article/how-measure-boat-trailer-tongue-weight"
-  },
-  {
-   "ad": "RYA: How to safely tow a boat",
-   "url": "https://www.rya.org.uk/news/how-to-safely-tow-a-boat"
   },
   {
    "ad": "etrailer: How to Determine Trailer Tongue Weight",
