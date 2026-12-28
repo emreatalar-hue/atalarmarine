@@ -1013,13 +1013,6 @@ body:has(.pk-cc)::after{content:"";display:block;height:48px}
 
 @media (max-width:760px){
 
-  .am-var,.am-var tbody{display:block}.am-var thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-  .am-var tr{display:block;min-height:112px;padding:14px 142px 14px 12px;border-bottom:1px solid var(--pk-line)}
-  .am-var td,.am-var td:first-child{height:auto;padding:0;border:0}
-  .am-var .am-var-a.is-bos{display:none}
-  .am-var .am-var-a:not(.is-bos){display:inline;font-weight:600;line-height:1.55}.am-var-a::before{content:attr(data-l) ": ";font-weight:400;color:var(--pk-mute)}.am-var-a:has(+.am-var-a)::after{content:", "}
-  .am-var-f,.am-var-s,.am-var-l{position:absolute;right:12px}.am-var-f{top:14px}.am-var-s{top:42px}.am-var-l{bottom:8px}
-  .am-var .am-var-l{position:static}.am-var-l a,.am-var-l strong{position:absolute;right:12px;bottom:6px}.am-var-l strong{bottom:14px}.am-var-l a::after{inset:auto -12px -6px auto;width:100vw;height:112px}
 }
 
 /* Ana sayfa: öne çıkan kategoriler */
@@ -1049,3 +1042,15 @@ body:has(.pk-cc)::after{content:"";display:block;height:48px}
 .pk-fav-line a{margin-left:12px}
 .pk-fav-grid :is(.pk-alertbox,.pk-b2b) button{min-height:44px}
 .am-nowrap{white-space:nowrap}
+
+/* Çeşit tablosu: telefonda ve tablette satır satır (dar tabloda "Seç" sütunu ekran dışında kalmasın). */
+@media (max-width:880px){
+  .am-var,.am-var tbody{display:block}.am-var thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .am-var tr{display:block;min-height:112px;padding:14px 142px 14px 12px;border-bottom:1px solid var(--pk-line)}
+  .am-var td,.am-var td:first-child{height:auto;padding:0;border:0}
+  .am-var .am-var-a.is-bos{display:none}
+  .am-var .am-var-a:not(.is-bos){display:inline;font-weight:600;line-height:1.55}.am-var-a::before{content:attr(data-l) ": ";font-weight:400;color:var(--pk-mute)}.am-var-a:has(+.am-var-a)::after{content:", "}
+  .am-var-f,.am-var-s,.am-var-l{position:absolute;right:12px}.am-var-f{top:14px}.am-var-s{top:42px}.am-var-l{bottom:8px}
+  .am-var .am-var-l{position:static}.am-var-l a,.am-var-l strong{position:absolute;right:12px;bottom:6px}.am-var-l strong{bottom:14px}.am-var-l a::after{inset:auto -12px -6px auto;width:100vw;height:112px}
+}
+.pk-fav-line{display:flex;flex-wrap:wrap;align-items:center}.pk-fav-line a{display:inline-flex;align-items:center}

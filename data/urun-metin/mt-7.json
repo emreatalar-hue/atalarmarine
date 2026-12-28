@@ -441,7 +441,7 @@
  },
  "@ustun-vasifli-tik-yagi": {
   "short": "Star Brite üstün vasıflı tik yağı, tik güverteyi güneşe karşı uzun süre korur, altın rengini öne çıkarır ve çabuk kurur.",
-  "html": "<p>Güneşte kalan tik zamanla rengini yitirir. Star Brite'ın bu yağı güverteyi güneş ışınlarına karşı korurken ahşaba doğal altın tonunu kazandırır.</p><h2>Uygulaması nasıl</h2><p>Sürmesi kolaydır ve çabuk kurur.</p><ul><li>Kullanım yeri: tik güverte</li><li>Etki: güneşe karşı koruma, altın rengi</li><li>Seçenek kodları: 6543510, 6543511, 6543513</li></ul><p>Seçenekler aynı ürünün farklı kodlarıdır; ambalaj bilgisini siparişten önce sorabilirsiniz.</p>",
+  "html": "<p>Güneşte kalan tik zamanla rengini yitirir. Star Brite'ın bu yağı güverteyi güneş ışınlarına karşı korurken ahşaba doğal altın tonunu kazandırır.</p><h2>Uygulaması nasıl</h2><p>Sürmesi kolaydır ve çabuk kurur.</p><ul><li>Kullanım yeri: tik güverte</li><li>Etki: güneşe karşı koruma, altın rengi</li><li>Seçenek kodları: 6543510, 6543511, 6543513</li></ul><p>Seçenekler aynı ürünün farklı kodlarıdır.</p>",
   "ogut": true
  },
  "@tik-yagi": {
@@ -601,12 +601,12 @@
  },
  "@govde-temizleyici-2": {
   "short": "Pas lekesi, kir izi ve su hattındaki ince yosun için kuvvetli asit içermeyen Star Brite gövde temizleyici.",
-  "html": "<p>Su hattı boyunca oluşan sarımsı çizgi, ince yosun ve paslanmaz donanımdan akan izler gövdeyi olduğundan eski gösterir. Star Brite gövde temizleyici özellikle bu üç soruna yöneliktir.</p><h2>Asit konusunda bilinmesi gereken</h2><p>Bileşiminde kuvvetli asit yoktur ve kullanımı tehlikesizdir.</p><ul><li>Pas lekeleri</li><li>Kir izleri</li><li>Su hattındaki ince yosun</li></ul><p>Ürün iki ayrı kodla listelenir. Ambalaj hacmini siparişten önce bize sorabilirsiniz.</p>",
+  "html": "<p>Su hattı boyunca oluşan sarımsı çizgi, ince yosun ve paslanmaz donanımdan akan izler gövdeyi olduğundan eski gösterir. Star Brite gövde temizleyici özellikle bu üç soruna yöneliktir.</p><h2>Asit konusunda bilinmesi gereken</h2><p>Bileşiminde kuvvetli asit yoktur ve kullanımı tehlikesizdir.</p><ul><li>Pas lekeleri</li><li>Kir izleri</li><li>Su hattındaki ince yosun</li></ul><p>Ürün iki ayrı kodla listelenir.</p>",
   "ogut": true
  },
  "@kaymaz-guverte-temizleyici": {
   "short": "Kaymaz desenli güvertedeki kir ve lekeyi köpüğüyle çabuk temizleyen Star Brite temizleyici.",
-  "html": "<p>Kaymaz güvertenin pürüzlü dokusu ayağı tutar, ama kiri de tutar. Bu ürün özellikle böyle yüzeyler için üretilmiştir.</p><h2>Köpük girintilere ulaşır</h2><p>Kir ve leke köpük yardımıyla çözülür, böylece güverte kısa sürede temizlenir.</p><ul><li>Yüzey: kaymaz güverte</li><li>Etki biçimi: köpüklü temizlik</li></ul><p>İki farklı kodla satılır. Ambalaj büyüklüğünü siparişten önce sorabilirsiniz.</p>",
+  "html": "<p>Kaymaz güvertenin pürüzlü dokusu ayağı tutar, ama kiri de tutar. Bu ürün özellikle böyle yüzeyler için üretilmiştir.</p><h2>Köpük girintilere ulaşır</h2><p>Kir ve leke köpük yardımıyla çözülür, böylece güverte kısa sürede temizlenir.</p><ul><li>Yüzey: kaymaz güverte</li><li>Etki biçimi: köpüklü temizlik</li></ul><p>İki farklı kodla satılır.</p>",
   "ogut": true
  },
  "@ptef-katkili-vinil-koruyucu": {
@@ -666,7 +666,7 @@
  },
  "@tuz-giderici": {
   "short": "Gövde, güverte, dalış ve olta donanımındaki tuzu çözen, teflon katkısıyla yüzeyi koruyan Star Brite Salt Off.",
-  "html": "<p>Tatlı suyla durulamak kurumuş tuzun hepsini almayabilir. Star Brite Salt Off, birikmiş tuzu ve ardında kalan kalıntıyı giderir; içindeki teflon ise yüzeyde koruyucu etki bırakır.</p><h2>Seyir ve dalış dönüşünde</h2><ul><li>Gövde ve güverte</li><li>Vardavela</li><li>Dalış ekipmanı</li><li>Olta takımı</li></ul><p>Diğer deniz yüzeylerinde de kullanılabilir. Ürün iki ayrı kodla listelenir; ambalaj hacmini siparişten önce sorabilirsiniz.</p>",
+  "html": "<p>Tatlı suyla durulamak kurumuş tuzun hepsini almayabilir. Star Brite Salt Off, birikmiş tuzu ve ardında kalan kalıntıyı giderir; içindeki teflon ise yüzeyde koruyucu etki bırakır.</p><h2>Seyir ve dalış dönüşünde</h2><ul><li>Gövde ve güverte</li><li>Vardavela</li><li>Dalış ekipmanı</li><li>Olta takımı</li></ul><p>Diğer deniz yüzeylerinde de kullanılabilir. Ürün iki ayrı kodla listelenir.</p>",
   "ogut": true
  },
  "@tekne-temizlik-deterjani": {

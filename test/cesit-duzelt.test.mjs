@@ -129,3 +129,13 @@ test('aile kartı ve çeşit seçici: aksesuar ortak adı bozmaz, kendi adıyla 
   const sade = variantTable(variantOptions([u(1, 'Ocak (1)', 900, {}), u(2, 'Ocak için gimbal kit', 100, {}, true)], 1));
   assert.deepEqual([sade.keys, sade.rows.map((r) => r.cells[0])], [['Ürün'], ['Ocak', 'Ocak için gimbal kit']]);
 });
+
+test('arama kartı: aile, eşleşen çeşitlerin kimliklerini taşır; çeşit tablosu ölçüler ayırmıyorsa adı yazar', async () => {
+  const { collapseFamilies } = await import('../lib/search.js');
+  const [f] = collapseFamilies([['a', 'g', true, 10, false, 1, 5], ['b', 'g', true, 12, false, 1, 5]]);
+  assert.deepEqual(f.ids, ['a', 'b']);
+  const { variantTable } = await import('../lib/variants.js');
+  const row = (name, c) => ({ slug: name, code: name, name, thumb: '', cells: [c] });
+  assert.deepEqual(variantTable({ keys: ['Volt'], rows: [row('Rozet, yanıyorum', '12'), row('Rozet, batıyorum', '12')] }).rows.map((r) => r.cells[0]), ['Rozet, yanıyorum', 'Rozet, batıyorum']);
+  assert.deepEqual(variantTable({ keys: ['Volt'], rows: [row('Lamba', '12'), row('Lamba', '24')] }).keys, ['Volt']);
+});

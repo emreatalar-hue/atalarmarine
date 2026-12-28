@@ -163,7 +163,6 @@ body:has(.ur) .pk-footer{margin-top:0}
   .ur-katla{margin-top:-18px}.ur-katla-d{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:50px;padding:8px 18px;border:0;background:var(--pk-ink);color:#fff;font-weight:700;text-align:left}
   .ur-katla-d::after{content:"";width:9px;height:9px;margin-top:-5px;border:solid currentColor;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}.is-acik>.ur-katla-d::after{margin-top:5px;transform:rotate(225deg)}
   .ur-katla:not(.is-acik) .ur-katla-i{display:none}.is-acik>.ur-katla-i{margin-top:12px}
-  .am-var .ur-cesit-f{position:absolute;left:12px;top:14px;width:48px}.am-var tr:has(.ur-cesit-f){padding-left:72px}
   .pk-sticky.is-teklif .pk-btn{flex:1 1 0;padding-inline:8px;white-space:nowrap}.pk-sticky .is-wa{border-color:var(--pk-ink);background:#fff}
   .ur-hizli{gap:20px 14px}.ur-hizli>div{grid-template-columns:32px minmax(0,1fr);gap:0 10px}.ur-hizli svg{width:32px;height:32px}.ur-hizli dd{font-size:16px}
   .ur-birlikte{grid-template-columns:minmax(0,1fr);justify-items:center;gap:12px}.ur-birlikte ul{width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}.ur-bu{width:min(100%,260px)}.ur-birlikte-not{grid-column:auto;margin:0}
@@ -182,4 +181,7 @@ body:has(.ur) .pk-footer{margin-top:0}
   .ur-arac,.pk-crumbs,.ur .pk-gal-thumbs,.ur .pk-gal-arrow,.ur .pk-gal-count,.ur .pk-addcart,.ur-haber,.ur .pk-pb-more,.ur-benzer,.ur-birlikte .ur-dugme,#yorumlar,#sorular,.ur-daha>summary{display:none!important}
   .ur .pk-pb-help,.ur-hizmet,.ur-raf{display:none}.ur .pk-gallery:not(.is-tek){grid-template-columns:minmax(0,1fr)}.ur .pk-gal-stage{grid-area:auto;height:8cm;aspect-ratio:auto}.ur-tablolar{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ur-bant,.ur-grup h3{-webkit-print-color-adjust:exact;print-color-adjust:exact}.ur-grup dl>div,.ur-hizli>div,.ur-bolum{break-inside:avoid}
+}
+@media (max-width:880px){
+  .am-var .ur-cesit-f{position:absolute;left:12px;top:14px;width:48px}.am-var tr:has(.ur-cesit-f){padding-left:72px}
 }
