@@ -28,7 +28,7 @@ const store = {
 
 function Inline({ nodes }) {
   return nodes.map((n, i) => {
-    if (n.t === 'text') return <span key={i}>{n.v}</span>;
+    if (n.t === 'text') return <span key={i}>{n.v.replace(/(\d) TL(?!\p{L})/gu, '$1\u00a0TL')}</span>;
     if (n.t === 'br') return <br key={i} />;
     if (n.t === 'b') return <strong key={i}><Inline nodes={n.c} /></strong>;
     if (n.t === 'a')
@@ -52,6 +52,12 @@ export function Md({ text, hosts = null }) {
     return <L key={i}>{b.items.map((c, j) => <li key={j}><Inline nodes={c} /></li>)}</L>;
   });
 }
+
+/** Akan yanıtta henüz kapanmamış bağlantı ve kalın yazı işaretleri görünmez. */
+const liveText = (t) => {
+  const s = t.replace(/\[[^\]\n]*(?:\](?:\([^)\n]*)?)?$/, '').replace(/\*$/, (m, i, all) => (all[i - 1] === '*' ? m : ''));
+  return (s.split('**').length - 1) % 2 ? s.slice(0, s.lastIndexOf('**')) + s.slice(s.lastIndexOf('**') + 2) : s;
+};
 
 /** SSE metnini olaylara böler (akış ve tek parça yanıt için ortak). */
 function sseEvents(buf, onEvent) {
@@ -363,7 +369,7 @@ export default function AsistanPanel({ cfg, onClose }) {
         ))}
         {live && (
           <div className="pk-asistan-msg is-bot">
-            {live.text ? <Md text={live.text.replace(/\[[^\]\n]*(?:\](?:\([^)\n]*)?)?$/, '')} /> : null}
+            {live.text ? <Md text={liveText(live.text)} /> : null}
             {(!live.text || live.status) && (
               <p className="pk-asistan-typing">
                 <span className="pk-asistan-dots" aria-hidden="true"><i /><i /><i /></span>

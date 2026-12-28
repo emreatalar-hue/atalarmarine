@@ -1114,6 +1114,7 @@ body:has(.pk-cc)::after{content:"";display:block;height:48px}
 .pk-asistan-form input,.pk-asistan-form textarea{font-weight:400}
 .pk-asistan-form input:not([type=checkbox]),.pk-asistan-form textarea{font:inherit;font-size:16px;min-height:44px;padding:8px 10px;border:1.5px solid var(--pk-field);border-radius:10px;background:#fff;color:var(--pk-ink)}
 .pk-asistan-form textarea{resize:vertical}
+.pk-asistan-form :is(input,textarea){scroll-margin:40px 0 16px}
 .pk-asistan-form .pk-asistan-kvkk{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400}
 .pk-asistan-form .pk-asistan-kvkk input{flex:0 0 22px;width:22px;height:22px;margin:1px 0 0}
 .pk-asistan-form .pk-btn{min-height:48px;border:0;font:inherit;font-weight:700;cursor:pointer}

@@ -953,13 +953,13 @@ test('veritabanı: şifreli yazışma, araçlar, akış, destek talebi, hız sı
     PT2.resetSummaryMemoryForTests();
     assert.equal(await PT2.dailySummary(() => {}, new Date('2031-03-02T08:00:00Z')), null, 'boş gün: e-posta yok');
     assert.equal((await one('SELECT count(*)::int AS n FROM asistan_daily_mail')).n, markers, 'boş günde işaret satırı yazılmaz');
-    const savedPeka = process.env.ASISTAN;
+    const savedAsistan = process.env.ASISTAN;
     Object.assign(process.env, { ASISTAN: '', SMTP_HOST: '127.0.0.1', SMTP_USER: 'u', SMTP_PASS: 'p' });
     const before = (await one('SELECT count(*)::int AS n FROM asistan_support WHERE notify_tries > 0')).n;
     await PT2.processAsistanTasks(() => {});
     assert.equal((await one('SELECT count(*)::int AS n FROM asistan_support WHERE notify_tries > 0')).n, before, 'kapalıyken bildirim denenmez');
     assert.equal((await one('SELECT count(*)::int AS n FROM asistan_daily_mail')).n, markers);
-    process.env.ASISTAN = savedPeka;
+    process.env.ASISTAN = savedAsistan;
     delete process.env.SMTP_HOST;
 
     // Yönetici silme: konuşma + mesajlar + bağlı destek talepleri.
@@ -1141,4 +1141,21 @@ test('asistan anonim: tamamı büyük harfli adres, aralıklı e-posta ve kimlik
   ]) assert.doesNotMatch(T.redactPii(t), gizli, `${t} → ${T.redactPii(t)}`);
   for (const t of ['SOLAR SOKAK LAMBASI 100W', 'LED SOKAK LAMBASI VAR MI?', 'LED CADDE ARMATÜRÜ 50 W', 'ADRESİM DEĞİŞTİ NE YAPMALIYIM', 'ADRES DEĞİŞİKLİĞİ MÜMKÜN MÜ?', 'QUICK IRGAT 1000 W 12 V FİYATI', 'BMW CD ÇALAR', 'YAMAHA F20 MOTOR İÇİN SAC KAPAK', 'SİPARİŞ NO AM-261224-01234', 'OSMOSIS 3 M @ 12 V pompa', 'hız 2 @ 5.5 knot', '316 KALİTE PASLANMAZ ZİNCİR 8 MM', 'VETUS BOW THRUSTER 125 KGF'])
     assert.equal(T.redactPii(t), t);
+});
+
+test('asistan: ölçü ve değerler plaka sayılmaz; karışık harfli adres gizlenir (kontrol, 2026-12-28)', () => {
+  for (const t of ['12 V 100 Ah lityum akü var mı?', '12 V 100 Ah', '12 V 1000 W ırgat', '24 V 4000 GPH pompa', '55 lbs 12 V motor', '16 A 230 V şarj', '50 m 1000 lm', 'Ø 22 VE 25 MM', 'Lexron 48 V 100 Ah Lityum Akü', 'Soleron 12 V 600 W Tam Sinüs İnvertör', 'Suzuki DF 20 ATL 20 Hp', '16 ile 43 kg arası can yeleği', '38 ila 85 mm', 'Jabsco SK880 Servis kiti', 'IRGAT SOK 8 MM', 'YAT SİTESİ', 'Protackle 23196 Yem Çantası'])
+    assert.equal(T.redactPii(t), t);
+  for (const [t, gizli] of [
+    ['Gül SOKAK 5', /Gül|5/], ['Bağdat CADDESİ 450 Kadıköy', /Bağdat|450/], ['Atatürk CADDESİ No 12', /Atatürk|12/], ['ATATÜRK Caddesi NO:12', /ATATÜRK|12/], ['Cumhuriyet MAH. Gül SOKAK No:5', /Cumhuriyet|Gül|5/],
+    ['Aracım 35 ABC 123', /123/], ['35 K 1234', /1234/], ['Plaka: 34 V 1234', /1234/], ['Bornova 35040 İzmir', /35040/], ['TC 1000 0000 146', /146/],
+  ]) assert.doesNotMatch(T.redactPii(t), gizli, `${t} → ${T.redactPii(t)}`);
+});
+
+test('asistan: katalogdaki ürün adları gizleme kurallarına takılmaz', () => {
+  for (const f of ['data/bati-urun.json', 'data/cesit-duzelt.json']) {
+    const names = [...read(f).matchAll(/"ad"\s*:\s*"((?:[^"\\]|\\.)*)"/g)].map((m) => JSON.parse(`"${m[1]}"`));
+    assert.ok(names.length > 20, `${f}: ${names.length}`);
+    for (const n of names) assert.equal(T.redactPii(n), T.normalizeSpace(n));
+  }
 });
