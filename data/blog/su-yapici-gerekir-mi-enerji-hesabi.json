@@ -1,0 +1,241 @@
+{
+ "slug": "su-yapici-gerekir-mi-enerji-hesabi",
+ "baslik": "Teknede su yapıcı gerekir mi? Enerji hesabı ve kış bakımı",
+ "aciklama": "Su yapıcı bir litre su için kaç Wh harcar, akünüz bunu kaldırır mı? Mürettebata göre hesap, yıkama payı ve membranı kışa hazırlama sırası.",
+ "tarih": "2027-01-01T09:00:00+03:00",
+ "kategori": "tekne-su-yapici",
+ "ozet": "Su yapıcı alma kararı musluktan değil aküden başlar. Önce günlük litreyi enerjiye çevirin, sonra cihazın kışı nasıl geçireceğini planlayın.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "6536903"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Koyda dördüncü gün. Tank göstergesi çeyreğin altında, en yakın su iskelesi iki saat uzakta. \"Bir su yapıcımız olsaydı\" cümlesi genellikle bu anda kurulur. Oysa cihaz denizden bedava su çıkarmaz, akünüzdeki elektriği suya çevirir. Kararı da bu dönüşümün oranı verir."
+  },
+  {
+   "t": "h2",
+   "x": "Bir litre su kaç watt saat?"
+  },
+  {
+   "t": "p",
+   "x": "Deniz suyu yüksek basınçla çok ince bir zardan, yani membrandan geçirilir. Tuz geride kalır. Basıncı üretmek enerji ister ve iki sistem burada ayrılır. Enerji geri kazanımlı cihaz, dışarı attığı tuzlu suyun basıncını yeniden kullanır. Yachting Monthly bu tip için litre başına 4-5 Wh yazar. Practical Sailor'ın karşılaştırmasında 12 V ile çalışan klasik bir yüksek basınçlı model 8,5 Wh dolayındadır."
+  },
+  {
+   "t": "p",
+   "x": "Bunu mürettebatınıza uygulayın. Tabloda geri kazanımlı cihaz için 4,5 Wh, klasik cihaz için 8,5 Wh aldık. Üretim süresi saatte 60 litrelik bir cihaza göredir."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Dört kişi için günlük su, süre ve 12 V aküden çekilen enerji (örnek hesap)",
+   "sutunlar": [
+    "Günlük su",
+    "Süre",
+    "Geri kazanımlı",
+    "Klasik"
+   ],
+   "satirlar": [
+    [
+     "48 L (kişi başı 12 L)",
+     "48 dakika",
+     "216 Wh, 18 Ah",
+     "408 Wh, 34 Ah"
+    ],
+    [
+     "100 L (kişi başı 25 L)",
+     "1 saat 40 dakika",
+     "450 Wh, 38 Ah",
+     "850 Wh, 71 Ah"
+    ],
+    [
+     "160 L (kişi başı 40 L)",
+     "2 saat 40 dakika",
+     "720 Wh, 60 Ah",
+     "1.360 Wh, 113 Ah"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Orta satıra bakın. Rahat kullanan dört kişinin günlük suyu geri kazanımlı cihazda 38 Ah ister. Bu, birçok teknede buzdolabının günlük payına yakın bir yüktür ve her gün yerine konması gerekir. Klasik cihazda aynı su 71 Ah eder, bu yüzden bu tip çoğu zaman jeneratör ya da çalışan ana motorla birlikte düşünülür. Kendi rakamınızı [akü kapasitesi hesabımızdaki](/blog/teknede-aku-kapasitesi-hesabi) listeye bir satır olarak ekleyin."
+  },
+  {
+   "t": "h2",
+   "x": "Etiketteki litre her denizde çıkmaz"
+  },
+  {
+   "t": "p",
+   "x": "Schenker, Smart 60 modelinin saatte 60 litrelik değerini 25 °C su ve litrede 35 gram tuz için verir, üstüne de yüzde 20 oynama payı koyar. Aynı kılavuz, soğuk suyu düşük üretimin nedenleri arasında sayar. Yani ilkbaharda açtığınız cihaz ağustostaki kadar vermeyebilir. Bu bir arıza değildir. Süre hesabını en az yüzde 20 payla yapın: 100 litre için 1 saat 40 dakika değil, 2 saat ayırın."
+  },
+  {
+   "t": "h2",
+   "x": "Kimsenin saymadığı 10 litre"
+  },
+  {
+   "t": "p",
+   "x": "Üretim bitince membranda tuzlu su bırakılmaz, sistem tatlı suyla yıkanır. Smart 60 kılavuzu yıkama için dakikada en az 10 litre su ister ve yıkama yaklaşık bir dakika sürer. Bu 10 litre kendi tankınızdan çıkar. Az az üretmek bu yüzden pahalıdır:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "Her çalıştırmada 10 L yıkama payı düşünce",
+   "sutunlar": [
+    "Üretilen",
+    "Tankta kalan",
+    "Kazanç oranı"
+   ],
+   "satirlar": [
+    [
+     "20 L",
+     "10 L",
+     "Yüzde 50"
+    ],
+    [
+     "60 L",
+     "50 L",
+     "Yüzde 83"
+    ],
+    [
+     "120 L",
+     "110 L",
+     "Yüzde 92"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Her gün 20 dakika yerine iki günde bir uzun çalıştırmak hem suyu hem enerjiyi korur. Tek şart, aradaki yıkamayı atlamamaktır."
+  },
+  {
+   "t": "h2",
+   "x": "Size gerekir mi?"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Hafta sonu ve üç günlük turlar: çoğu zaman gerekmez. [Üç günlük su hesabı](/blog/uc-gunluk-tur-icin-su-hesabi) ve doğru boyda bir [su tankı](/kategori/tekne-tatli-su/plastik-su-tanklari) daha az bakım ister.",
+    "Bir haftadan uzun, iskeleye uğramayan geziler: anlamlı olmaya başlar. Tankı büyütmek ağırlık ekler, su yapıcı ise günlük enerji ister.",
+    "Yılda iki hafta kullanılan tekne: iki kez düşünün. Cihaz kalan elli haftada da bakım bekler."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Su yapıcı alsanız bile kapalı şişede yedek içme suyu taşıyın. Tek bir sigorta ya da tıkanmış bir filtre bütün üretimi durdurabilir."
+  },
+  {
+   "t": "h2",
+   "x": "Nerede çalıştırılmaz?"
+  },
+  {
+   "t": "p",
+   "x": "Marina içinde, yakıt filmi görünen suda ve kalabalık demir yerinde çalıştırmayın. Üretici kılavuzu da kirli suda kullanmamayı ister. Ön filtre bulanık suda çabuk dolar ve içinde bakteri üreyebilir. Açıkta, temiz suda üretin. Çıkan suyu tuzluluk ölçerle izleyin: 500 ppm altı içmeye uygundur, iyi kurulmuş bir sistemden 200-300 ppm beklenir. Rakam haftadan haftaya yükseliyorsa membran size bir şey anlatıyordur."
+  },
+  {
+   "t": "h2",
+   "x": "Klor: en sessiz hata"
+  },
+  {
+   "t": "p",
+   "x": "Marinanın hortumundan gelen su klorlu olabilir ve klor membrana kalıcı zarar verir. Yıkama suyunu tanka iskeleden aldıysanız araya karbon filtre koyun. Cihazın kendi ürettiği su klorsuzdur, yıkama için en temiz kaynak odur."
+  },
+  {
+   "t": "h2",
+   "x": "Ne kadar bekleyecekse o kadar hazırlık"
+  },
+  {
+   "t": "tablo",
+   "baslik": "Kullanılmayacak süreye göre yapılacak iş",
+   "sutunlar": [
+    "Ara",
+    "Ne yapılır?"
+   ],
+   "satirlar": [
+    [
+     "Birkaç gün",
+     "Tatlı suyla yıkama"
+    ],
+    [
+     "Bir iki hafta",
+     "Klorsuz tatlı suyla yıkama"
+    ],
+    [
+     "Bir aydan uzun, kışlama",
+     "Temizlik ve koruyucu uygulaması"
+    ],
+    [
+     "Don ihtimali",
+     "Kılavuzun izin verdiği antifriz ile koruma"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Bu tablo genel düzendir, süreyi ve kimyasalı kendi cihazınızın kılavuzundan doğrulayın. Schenker kılavuzu 5 °C altı için propilen glikol ister, zehirli olan etilen glikolü yasaklar. Araba antifrizinin çoğu ikinci gruptandır."
+  },
+  {
+   "t": "h2",
+   "x": "Üç şişe, tek sıra"
+  },
+  {
+   "t": "p",
+   "x": "Osculati'nin bakım düzeni üç üründen oluşur. Önce uyarı: bu kitler enerji geri kazanımlı cihazlarda, örneğin Schenker ve Spectra'da kullanılmaz. O cihazların kendi temizlik ürünleri vardır. Klasik yüksek basınçlı cihazda sıra şöyledir:"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "[Safha 1](/urun/osculati-su-yapici-icin-bakim-kiti-safha-1-6536901): alkali temizleyici, yağlı ve organik kiri çözer.",
+    "[Safha 2](/urun/osculati-su-yapici-bakim-kiti-safha-2-6536902): asitli temizleyici, kireci söker ve ilk ürünün kalanını nötrler.",
+    "Bol suyla durulama.",
+    "[Koruyucu](/urun/osculati-su-yapici-icin-bakim-kiti-koruyucu-6536903): yalnız cihaz uzun süre duracaksa. Bakterinin bahara kadar üremesini önler."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Her ürün 20 dakika bekletilir. İki temizleyici aynı kapta karıştırılmaz, asit ile alkali tepkimeye girer. Eldiven ve gözlük takın, bölmeyi havalandırın. İlkbaharda sistemi bol suyla durulayın, ilk çıkan suyu tanka vermeyin."
+  },
+  {
+   "t": "p",
+   "x": "Üretim yıl ortasında düşerse şişeye uzanmadan önce ön filtreyi, akü gerilimini ve su sıcaklığını kontrol edin. Sebep çoğu zaman bu üçünden biridir. Bütün bakım ürünleri [su yapıcı](/kategori/tekne-su-yapici) sayfasındadır."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "6536901",
+    "6536902",
+    "6536903"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Su yapıcının suyu içilir mi?",
+   "c": "Tuzluluk ölçümü uygun, membran sağlam ve tank temizse içilir. İlk dakikalarda çıkan suyu tanka göndermeyin. Bakım kimyasalından sonra koku ve tat tamamen kaybolana kadar suyu dışarı verin."
+  },
+  {
+   "s": "Güneş paneliyle çalışır mı?",
+   "c": "Geri kazanımlı cihaz çalışabilir. Dört kişinin 100 litresi günde yaklaşık 450 Wh ister, panelinizin diğer yüklerden sonra bu kadar fazla verip vermediğine bakın. Öğle saatinde çalıştırmak aküyü en az yoran yoldur."
+  },
+  {
+   "s": "Safha 1 ve Safha 2 her yıl uygulanmalı mı?",
+   "c": "Üretim düştüğünde ya da cihaz kışa bırakılırken uygulanır. Gereksiz kimyasal yıkama yarar sağlamaz. Son sözü cihazınızın kılavuzu söyler."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Yachting Monthly: Everything you need to know about watermakers",
+   "url": "https://www.yachtingmonthly.com/gear/everything-you-need-to-know-about-watermakers-92817"
+  },
+  {
+   "ad": "Practical Sailor: Energy Recovery Watermakers",
+   "url": "https://www.practical-sailor.com/systems-propulsion/plumbing/energy-recovery-watermakers-running-a-watermaker-on-solar-and-batteries/"
+  },
+  {
+   "ad": "Schenker: Smart 60 kılavuzu (PDF)",
+   "url": "https://www.marinea.fi/files/products/MANUAL-SMART60-12-24V-BASIC.pdf"
+  },
+  {
+   "ad": "Nautica Basile: Osculati su yapıcı bakım düzeni",
+   "url": "https://www.nauticabasile.it/eng/osculati/maintenance-cycle-for-desalinators-4308"
+  }
+ ]
+}

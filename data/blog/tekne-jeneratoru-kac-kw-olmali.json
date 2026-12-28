@@ -1,0 +1,201 @@
+{
+ "slug": "tekne-jeneratoru-kac-kw-olmali",
+ "baslik": "Tekne jeneratörü kaç kW olmalı? Klima kalkışıyla örnek hesap",
+ "aciklama": "Büyük jeneratör her zaman güvenli seçim değildir. Aynı anda çalışan cihazları toplayın, klima kalkışını ekleyin ve gece yükünü kontrol edin.",
+ "tarih": "2027-01-01T13:00:00+03:00",
+ "kategori": "tekne-jenerator",
+ "ozet": "Jeneratörü en kalabalık ana göre seçerseniz günün geri kalanında boşta döner. Doğru güç, iki sınırın arasındadır.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "1555005B"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Jeneratör seçerken yapılan en pahalı hata küçük almak değildir. Küçük jeneratör sizi uyarır: klima devreye girerken şalter atar, kahve makinesi beklemek zorunda kalır. Büyük jeneratör ise uyarmaz. Yıllarca düşük yükte döner, egzozu kurum bağlar ve derdini servis faturasında anlatır."
+  },
+  {
+   "t": "h2",
+   "x": "Önce kW ile kVA'yı ayırın"
+  },
+  {
+   "t": "p",
+   "x": "Etikette iki rakam görebilirsiniz. kVA jeneratörün taşıyabildiği akımı, kW ise gerçekten iş gören gücü anlatır. Güç katsayısı 0,8 olan bir jeneratörde 5 kVA, 5 × 0,8 = 4 kW demektir. Cihazlarınızın etiketinde watt yazar, bu yüzden toplamı kW ile karşılaştırın. Bakacağınız değer kısa süreli tepe gücü değil, sürekli kW değeridir."
+  },
+  {
+   "t": "h2",
+   "x": "Cihazları değil, anları toplayın"
+  },
+  {
+   "t": "p",
+   "x": "Teknedeki her cihazı alt alta yazıp toplamak kâğıt üzerinde düzgün görünür ama kimse hepsini aynı anda çalıştırmaz. Günü anlara bölün. Örnek teknemizde şu yükler var: 16.000 BTU klima 1.150 W, 12 V 50 A akü şarj cihazı yaklaşık 820 W, su ısıtıcı 800 W, kahve makinesi 1.000 W. Kendi teknenizde etiketteki değerleri kullanın."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Aynı yük, üç farklı jeneratörde yüzde kaç eder? (örnek hesap)",
+   "sutunlar": [
+    "An",
+    "Yük",
+    "3,5 kW",
+    "5,5 kW",
+    "10 kW"
+   ],
+   "satirlar": [
+    [
+     "Gece: yalnız klima",
+     "1.150 W",
+     "33",
+     "21",
+     "12"
+    ],
+    [
+     "Akşam: klima ve şarj",
+     "1.970 W",
+     "56",
+     "36",
+     "20"
+    ],
+    [
+     "Sabah: ısıtıcı, şarj, kahve",
+     "2.620 W",
+     "75",
+     "48",
+     "26"
+    ],
+    [
+     "Hepsi birden",
+     "3.770 W",
+     "108",
+     "69",
+     "38"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Şimdi iki sınırı çizin. Passagemaker dergisi dizel jeneratörün sürekli gücünün yüzde 65-75'i arasında çalışmasını önerir. WhisperPower'ın Piccolo kılavuzu normal yükün yüzde 70'i geçmemesini ister. Alt sınır için Fischer Panda kılavuzu yüzde 30'un üstünde kalmayı söyler."
+  },
+  {
+   "t": "p",
+   "x": "10 kW'lık jeneratör bu teknede her şey açıkken bile yüzde 38'de kalır, gece ise yüzde 12'ye iner. 3,5 kW'lık olan sabah yüzde 75 ile sınırda, gece yüzde 33 ile hâlâ kabul edilebilir yerdedir. Tek koşulu vardır: dört cihaz birlikte açılmaz. 5,5 kW bu özgürlüğü verir ama geceyi yüzde 21 ile geçirir. Burada doğru soru \"hangisi daha güçlü\" değil, \"hangi alışkanlığımı değiştirebilirim\" sorusudur."
+  },
+  {
+   "t": "h2",
+   "x": "Klimanın ilk saniyesi"
+  },
+  {
+   "t": "p",
+   "x": "Kompresör dururken yola çıkmak için çalışırken çektiğinin birkaç katını ister. Coastal Climate Control'ün ölçümünde, çalışırken 9-10 A çeken 115 V'luk 16.000 BTU klimalar kalkışta anlık 72 A'ya çıkmış. Yumuşak yol verici takılınca aynı tepe 32 A'ya inmiş. 230 V'luk cihazlarda amperler yaklaşık yarıya iner, oran benzer kalır."
+  },
+  {
+   "t": "p",
+   "x": "Boyut seçerken pratik kural, çalışma gücünü 2,5 ile çarpmaktır. Örnekte 1.150 × 2,5 = 2.875 VA eder. Şarj cihazı o sırada çalışıyorsa 820 daha eklenir ve toplam 3.695 olur. Yani 3,5 kW'lık jeneratör klimayı rahat çalıştırır, ama şarj cihazı açıkken kaldırmakta zorlanabilir. Çözüm çoğu zaman daha büyük jeneratör değil, sıradır:"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Jeneratörü çalıştırın, ısınmasını bekleyin.",
+    "Önce klimayı açın ve kompresörün oturmasını bekleyin.",
+    "Sonra şarj cihazını devreye alın.",
+    "Isıtıcı ile kahve makinesini arka arkaya çalıştırın, birlikte değil."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "İki [klima](/kategori/tekne-elektrik/klima) varsa kompresörlerin aynı anda kalkmasını önleyen bir gecikme ayarı olup olmadığına bakın."
+  },
+  {
+   "t": "h2",
+   "x": "Gece için başka bir yol"
+  },
+  {
+   "t": "p",
+   "x": "Düşük yük kaçınılmazsa ara sıra jeneratörü gerçekten çalıştırın. Piccolo kılavuzu, düşük yükte geçen her 10 saatin bir saatinde yükü en az yüzde 70'e çıkarmayı ister. Bunun için uygun an, akü şarjıyla su ısıtmayı birleştirdiğiniz sabahtır. Durdurmadan önce de yükü azaltıp yaklaşık 5 dakika döndürün."
+  },
+  {
+   "t": "p",
+   "x": "Yakıt tarafı da ilginçtir. Üretici, Piccolo 5 modeli için yüksüz saatte 0,8 litre, tam yükte 1,2 litre verir. Boşta dönen jeneratör, tam yükteki yakıtın üçte ikisini zaten harcıyor demektir. Buzdolabı, aydınlatma ve telefon şarjı gibi küçük yükleri aküye ve bir [invertöre](/kategori/aku-gunes-enerjisi/invertor) bırakın. Jeneratörü günde bir ya da iki kez, dolu dolu çalıştırın."
+  },
+  {
+   "t": "h2",
+   "x": "Seriyi seçmeden önce ölçün"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Yer: gövdenin yanı sıra filtreye, impellere ve yağ çubuğuna elinizin girmesi gerekir.",
+    "Egzoz ve soğutma suyu: çıkış su hattına yakınsa sifon kırıcı gerekebilir. Yanlış kurulumda motora deniz suyu dolar.",
+    "Model adı: parçalar modele özeldir. [Montaj tabanı](/urun/whisper-power-montaj-tabani-jenerator-m-sc-3-5-1555137) M-SC 3.5 ile M-SC 6/8 için ayrı, [yedek parça setleri](/urun/whisper-power-jeneratorler-icin-yedek-parca-setleri-model-a-kit-1555140b-1555140b) ise seriye göre hazırlanır."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "[WhisperPower Piccolo](/urun/whisperpower-piccolo-serisi-marin-jeneratorler-1555005b-1555005b) serisi yedi, [SQ PRO](/urun/whisperpower-sq-pro-serisi-marin-jeneratorler-1555049c-1555049c) serisi beş çeşittir. Güç, ağırlık ve ölçüyü sipariş öncesinde bizimle netleştirin. Bize an tablonuzu gönderirseniz konuşmaya doğru yerden başlarız."
+  },
+  {
+   "t": "h2",
+   "x": "Karbonmonoksit: kokmaz, görünmez"
+  },
+  {
+   "t": "p",
+   "x": "Jeneratör egzozundaki karbonmonoksit öldürür. Amerikan sağlık kurumu CDC, jeneratörü çalışan en yakın tekneden en az 6 metre uzakta durmayı, egzoz çıkışını hiçbir zaman kapatmamayı ve yüzme platformunda egzozdan uzak kalmayı önerir. Kabine deniz kullanımına uygun bir karbonmonoksit alarmı takın. LPG ve benzin buharı için satılan [gaz dedektörleri](/kategori/tekne-guvenlik/gaz-alarmi) bu işi görmez, algılayıcı türü farklıdır. Baş ağrısı, baş dönmesi ve bulantı varsa herkesi açık havaya çıkarın ve 112'yi arayın. Taşınabilir benzinli jeneratörü güvertede ya da kabinde çalıştırmayın."
+  },
+  {
+   "t": "h2",
+   "x": "Kışa bırakırken"
+  },
+  {
+   "t": "p",
+   "x": "Yağı ve filtreleri sezon sonunda değiştirin, kirli yağ kışı motorda geçirmesin. Soğutma hattını kılavuzdaki gibi tatlı suyla yıkayın, don bekleniyorsa zehirsiz antifrizle koruyun. Impelleri çıkarıp kontrol edin. Tekne denizde kalıyorsa jeneratörü ayda bir kısa süre çalıştırmak iyi bir alışkanlıktır. Süreyi ve sırayı kendi kılavuzunuzdan alın. Paneller, kitler ve yedekler [jeneratör](/kategori/tekne-jenerator) bölümündedir."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "1555005B",
+    "1555049C",
+    "1555137",
+    "1555140B"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Jeneratör yerine daha çok akü yeter mi?",
+   "c": "Klima ve su ısıtma yoksa çoğu zaman yeter. Örnekteki klima gece boyunca aralıksız çalışsa saatte 1.150 Wh ister, bu yük akü grubunu birkaç saatte boşaltabilir. Uzun süreli yüksek yükte jeneratör öne çıkar."
+  },
+  {
+   "s": "Yumuşak yol verici her klimaya takılır mı?",
+   "c": "Hayır. İnvertörlü kompresörler zaten yumuşak kalkar, diğerlerinde klima üreticisinin onayı gerekir. Kurulumu yetkili bir elektrikçiye yaptırın."
+  },
+  {
+   "s": "Yeni jeneratörde ilk saatler neden önemlidir?",
+   "c": "WhisperPower'ın Piccolo kılavuzu ilk 50 saatte sürekli yükün yüzde 70'i geçmemesini ister. Kendi modelinizin alıştırma süresini kılavuzundan okuyun."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Passagemaker: Genset Sizing and Load",
+   "url": "https://www.passagemaker.com/technical/mythbuster-3-genset-sizing-load"
+  },
+  {
+   "ad": "WhisperPower: Piccolo kullanım kılavuzu",
+   "url": "https://manuals.online/whisperpower/portable-generator/piccolo-genverter/user-manual/n16m"
+  },
+  {
+   "ad": "WhisperPower: Piccolo 5 ürün sayfası",
+   "url": "https://whisperpower.com/diesel-generators/4-4-kva-generator"
+  },
+  {
+   "ad": "Fischer Panda: 5.5e kılavuzu (PDF)",
+   "url": "https://fischerpanda.com/wp-content/uploads/2026/08/5.5e-Manual-08_04_26.pdf"
+  },
+  {
+   "ad": "Coastal Climate Control: Marine air conditioning start-up",
+   "url": "https://coastalclimatecontrol.com/blog/start-em-up-marine-air-conditioning"
+  },
+  {
+   "ad": "CDC: CO Poisoning on Your Boat",
+   "url": "https://www.cdc.gov/carbon-monoxide/about/boating.html"
+  }
+ ]
+}

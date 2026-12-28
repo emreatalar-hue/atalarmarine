@@ -1,0 +1,230 @@
+{
+ "slug": "tekne-romorku-kac-kg-tasimali",
+ "baslik": "Tekne römorku kaç kg taşımalı? Ağırlık ve burun yükü hesabı",
+ "aciklama": "Katalogdaki tekne ağırlığı römork seçmeye yetmez. Yüklü ağırlığı toplayın, burun yükünü evdeki tartıyla ölçün ve römorku kışa hazırlayın.",
+ "tarih": "2027-01-01T17:00:00+03:00",
+ "kategori": "tekne-romork",
+ "ozet": "Yolda savrulan römorkun nedeni çoğu zaman lastik değil, yanlış yerde duran ağırlıktır. İki tartım ve bir toplama işlemi sorunu yola çıkmadan gösterir.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "7757192C"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Kış, römorkun unutulduğu mevsimdir. Tekne üstünde, branda çekili, lastikler aynı noktanın üzerinde aylarca bekler. İlkbaharda ilk rampaya inerken akla gelen sorular ise hep aynıdır: Bu römork bu tekneyi gerçekten taşıyor mu? Arkada neden sallanıyor? İkisinin de cevabı şimdi, garajda bulunabilir."
+  },
+  {
+   "t": "h2",
+   "x": "Katalog ağırlığı yalnız başlangıçtır"
+  },
+  {
+   "t": "p",
+   "x": "Üreticinin yazdığı ağırlık genellikle boş gövdenindir. Yolda ise motor, yakıt, akü, çıpa ve dolaplarda unutulanlar da gelir. Boyu 5,5 metre dolayında bir tekne için örnek toplam:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "Yüklü tekne ağırlığı (örnek hesap)",
+   "sutunlar": [
+    "Kalem",
+    "Ağırlık"
+   ],
+   "satirlar": [
+    [
+     "Boş gövde",
+     "620 kg"
+    ],
+    [
+     "Dıştan takma motor",
+     "115 kg"
+    ],
+    [
+     "Yakıt, 70 L × 0,75",
+     "53 kg"
+    ],
+    [
+     "Akü",
+     "20 kg"
+    ],
+    [
+     "Çıpa ve zincir",
+     "35 kg"
+    ],
+    [
+     "Can yeleği, halat, eşya",
+     "40 kg"
+    ],
+    [
+     "Toplam",
+     "883 kg"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "620 diye başlayan tekne 883 kg oldu, yani yüzde 42 ağırlaştı. Römorku gövde ağırlığına göre seçseydiniz ilk günden sınırı aşardınız. Yakıtı ve suyu yola boş çıkarmak iyi bir alışkanlıktır, ama hesabı dolu duruma göre yapın."
+  },
+  {
+   "t": "h2",
+   "x": "Kapasite başka, azami yüklü ağırlık başka"
+  },
+  {
+   "t": "p",
+   "x": "Römorkun taşıma kapasitesi üstüne koyabileceğiniz yüktür. Aracınızın çekme sınırı ise römork ile yükün toplamına bakar. İkisini karıştırmak en sık yapılan yanlıştır."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Üç Load Rite römorkta tam yüklü toplam",
+   "sutunlar": [
+    "Römork",
+    "Taşır",
+    "Kendisi",
+    "Toplam"
+   ],
+   "satirlar": [
+    [
+     "Traversli, jet ski ve bot",
+     "450 kg",
+     "82 kg",
+     "532 kg"
+    ],
+    [
+     "Tek dingilli roller, 580 cm'ye kadar",
+     "1.000 kg",
+     "227 kg",
+     "1.227 kg"
+    ],
+    [
+     "Torsiyon dingilli roller, 670 cm'ye kadar",
+     "1.400 kg",
+     "272 kg",
+     "1.672 kg"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Örnek teknemiz [tek dingilli roller römorkun](/urun/load-rite-tek-dingilli-roller-romork-7757192c) kapasitesinin yüzde 88'ini kullanır ve römorkla birlikte 1.110 kg eder. Tekneye bir buzluk, ikinci akü ya da daha ağır motor eklenecekse payın çoğu gider. O durumda [torsiyon dingilli model](/urun/load-rite-torsiyon-dingilli-roller-romork-7757223c) daha rahat bir başlangıçtır. Jet ski ve küçük bot için [traversli römork](/urun/load-rite-galvanizli-celik-traversli-jet-ski-bot-romorku-7757100c) yeter."
+  },
+  {
+   "t": "p",
+   "x": "750 kg burada önemli bir eşiktir. Azami yüklü ağırlığı bunu geçen römorkta tescil, fren ve sürücü belgesi koşulları değişir. Yukarıdaki tek dingilli modelde fren yoktur, torsiyon dingilli modelde donanım siparişten önce teyit edilir. Satın almadan önce aracınızın ruhsatındaki frenli ve frensiz çekme sınırına bakın, güncel koşulu trafik tescil biriminden doğrulayın."
+  },
+  {
+   "t": "h2",
+   "x": "Burun yükü: savrulmanın ayarı"
+  },
+  {
+   "t": "p",
+   "x": "Burun yükü, römorkun çeki topuzuna bastığı ağırlıktır. Az olursa römork arkada yılan gibi kıvrılır. Çok olursa aracın arkası çöker, ön tekerlekler hafifler. Kaynaklar tek bir rakamda birleşmez: BoatTEST tekne römorkları için toplamın yüzde 5-7'sini, İngiliz yelken federasyonu RYA ise yaklaşık yüzde 10'unu yazar. 1.110 kg için bu, 56 ile 111 kg arasıdır."
+  },
+  {
+   "t": "p",
+   "x": "Son sözü her zaman aracın kılavuzu ve çeki demirinin etiketi söyler. Orada 75 kg yazıyorsa yüzde 10 hedefi sizin için geçersizdir, tavanınız 75 kg'dır."
+  },
+  {
+   "t": "h2",
+   "x": "Evdeki tartıyla nasıl ölçülür?"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Römorku düz zemine alın, tekerleklere iki yönden takoz koyun. Tekne yola çıkacağı gibi yüklü olsun.",
+    "Sağlam bir takozla tartıyı, kaplin seyirdeki yüksekliğinde duracak biçimde yerleştirin.",
+    "[Ön destek tekerleğini](/urun/osculati-romork-on-destek-tekerlegi-govde-mm-48-0236739) yavaşça yukarı alın, yük tartıya binsin. Rakamı okuyun.",
+    "Yük tartının sınırını aşacaksa kaldıraç kurun: bir kalasın bir ucunu tartıya, öbür ucunu aynı yükseklikte bir tuğlaya oturtun. Kaplin tuğladan 30 cm, tartıdan 60 cm uzakta dursun. Okuduğunuz değeri 3 ile çarpın."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Tartı 28 kg gösteriyorsa gerçek burun yükü 28 × 3 = 84 kg'dır. Ölçüm sırasında ayağınızı ve elinizi kaplinin altına sokmayın, yanınızda bir kişi daha bulunsun."
+  },
+  {
+   "t": "h2",
+   "x": "Düzeltmek için ne kadar taşımalı?"
+  },
+  {
+   "t": "p",
+   "x": "Bunun da basit bir hesabı var. Taşınan ağırlığı kaydırdığınız mesafeyle çarpın, dingil ile kaplin arasındaki uzaklığa bölün. 30 kg'lık çıpa ve zinciri 2 metre öne alırsanız, dingil ile kaplin arası 4,5 metre olan bir römorkta burun yükü 30 × 2 / 4,5 = yaklaşık 13 kg artar. Çoğu ayar için dolap değiştirmek yeter. Fark büyükse vinç direği ve burun dayaması ayarlanır. Tekne kaydıktan sonra kıç aynasının altında hâlâ destek kaldığından emin olun."
+  },
+  {
+   "t": "h2",
+   "x": "Vinç rampada ne çeker?"
+  },
+  {
+   "t": "p",
+   "x": "Rampanın eğimi vince binen yükü belirler. 883 kg'lık teknede yalnız ağırlığın eğim yönündeki payı 1/8 rampada 110 kg, 1/5 rampada 173 kg, 1/4 rampada 214 kg eder. Makaraların sürtünmesi ve gövdenin ilk oturuşu bunun üstüne eklenir. [450 kg kapasiteli vinç](/urun/osculati-romork-vinci-kapasite-450-kg-0210510) bu örnekte pay bırakır, ama sıkışmış ya da kuru makarada o pay hızla erir. Vinç zorlanıyorsa kolu uzatmayın, makaraya bakın."
+  },
+  {
+   "t": "p",
+   "x": "Vinç tekneyi rampada çeker, yolda tutmaz. Yolda burun için ayrı bir bağ, kıç için iki [kayışlı gergi](/urun/osculati-kayisli-gergi-boy-400-cm-0236201) gerekir. Kayışın üstündeki 900 kg kopma yüküdür, çalışma yükü bunun epey altındadır. Rampada da vinç kancasını tekne suya girmeden çözmeyin."
+  },
+  {
+   "t": "h2",
+   "x": "Kış için beş iş"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Rulmanlar: Mercury, koruyucu kapak olsa bile üç ile beş sezonda bir açılıp yeniden greslenmesini önerir. Tuzlu suya sık giriyorsanız her yıl baktırın.",
+    "Sıcak göbek: yoldan gelen römorku hemen suya sokmayın. Isınan göbek soğuk suda aniden büzülen havayla içine su çeker. Önce soğutun.",
+    "Lastik: yan yüzdeki son dört rakam üretim haftası ve yılıdır. Dişi iyi görünse de altı yaşını geçen lastiği değiştirin. Kışın basıncı düşer, bahara kadar bir iki kez kontrol edin.",
+    "Lamba: çalışmayan [lamba kitinde](/urun/osculati-romork-lamba-kiti-0236311) önce şase bağlantısını temizleyin, arızanın en sık nedeni odur.",
+    "Tuz: son kullanımdan sonra profil içlerini, göbekleri ve vinci tatlı suyla yıkayın, kuruduktan sonra örtün."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Kaplin, topuz, makara ve destek tekerleği için [römork](/kategori/tekne-romork) bölümüne bakın. Sipariş vermeden önce üç ölçüyü not edin: çeki profilinin kesiti, destek tekerleğinin boru çapı ve topuzun çapı."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "7757192C",
+    "7757223C",
+    "0210510",
+    "0236739"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Yolda römork savrulursa ne yapmalıyım?",
+   "c": "Ani fren yapmayın ve direksiyonla düzeltmeye çalışmayın. Gazı yavaşça kesip direksiyonu düz tutun. Güvenli bir yerde durup yükün yerini, lastik basıncını ve kayışları kontrol edin."
+  },
+  {
+   "s": "Tekneyi kantarda tartmak gerekir mi?",
+   "c": "En doğru yol odur. Römorku tekneyle bir kez, boş olarak bir kez tartarsanız aradaki fark yüklü teknenin gerçek ağırlığıdır. Kâğıt üzerindeki toplam unutulan eşyayı göstermez."
+  },
+  {
+   "s": "Roller mı, traversli mi seçmeliyim?",
+   "c": "Rampanıza bakın. Sığ ve kısa rampada makaralı römork tekneyi daha kolay kaydırır. Hafif bot ve jet skide traversli yapı daha sadedir. İkisinde de destekler gövdenin kuvvetli yerlerine denk gelmelidir."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "BoatTEST: How to Measure Boat Trailer Tongue Weight",
+   "url": "https://boattest.com/article/how-measure-boat-trailer-tongue-weight"
+  },
+  {
+   "ad": "RYA: How to safely tow a boat",
+   "url": "https://www.rya.org.uk/news/how-to-safely-tow-a-boat"
+  },
+  {
+   "ad": "etrailer: How to Determine Trailer Tongue Weight",
+   "url": "https://www.etrailer.com/faq-how-to-determine-trailer-tongue-weight.aspx"
+  },
+  {
+   "ad": "Mercury Marine: Basic Trailer Maintenance",
+   "url": "https://www.mercurymarine.com/au/en/parts-and-service/maintenance/maintenance-made-easy/basic-trailer-maintenance"
+  },
+  {
+   "ad": "Discover Boating: Boat Trailer Maintenance",
+   "url": "https://www.discoverboating.com/ownership/towing-and-trailering/boat-trailer-maintenance"
+  },
+  {
+   "ad": "Texas A&M AgriLife: Boat Trailer Maintenance (PDF)",
+   "url": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/10/Boat-Trailer-Maintenance.pdf"
+  }
+ ]
+}
