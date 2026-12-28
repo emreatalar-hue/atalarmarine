@@ -1073,6 +1073,7 @@ body:has(.pk-cc)::after{content:"";display:block;height:48px}
   body:has(.pk-sticky.is-on):has(.pk-cmp-tray) .pk-asistan-fab{bottom:calc(148px + env(safe-area-inset-bottom))}
   body:has(.pk-cc) .pk-asistan-fab{display:none}
 }
+.pk-asistan:focus{outline:none}
 .pk-asistan{position:fixed;right:16px;bottom:16px;z-index:60;width:380px;height:min(560px,calc(100vh - 32px));height:min(560px,calc(100dvh - 32px));display:flex;flex-direction:column;background:#fff;color:var(--pk-ink);border:1px solid var(--pk-line);border-radius:16px;box-shadow:0 16px 48px rgba(11,37,69,.28);overflow:hidden;font-size:15px;line-height:1.5}
 @media (max-width:600px){.pk-asistan{inset:0;width:100%;height:100%;height:100dvh;border:0;border-radius:0;padding-bottom:env(safe-area-inset-bottom)}}
 .pk-asistan-head{display:flex;align-items:center;gap:10px;padding:10px 8px 10px 14px;background:var(--pk-ink);color:#fff}
@@ -1090,7 +1091,7 @@ body:has(.pk-cc)::after{content:"";display:block;height:48px}
 .pk-asistan-msg p{margin:0}
 .pk-asistan-msg p+p,.pk-asistan-msg p+ul,.pk-asistan-msg ul+p,.pk-asistan-msg p+ol,.pk-asistan-msg ol+p{margin-top:8px}
 .pk-asistan-msg ul,.pk-asistan-msg ol{margin:0;padding-left:20px}
-.pk-asistan-msg li+li{margin-top:4px}
+.pk-asistan-msg li+li{margin-top:8px}
 .pk-asistan-msg a{font-weight:600;color:var(--pk-ink)}
 .pk-asistan-msg.is-bot{align-self:flex-start;background:#fff;border:1px solid var(--pk-line);border-bottom-left-radius:4px}
 .pk-asistan-msg.is-user{align-self:flex-end;background:var(--pk-ink);color:#fff;border-bottom-right-radius:4px;white-space:pre-wrap}
@@ -1123,7 +1124,7 @@ body:has(.pk-cc)::after{content:"";display:block;height:48px}
 .pk-asistan-send:disabled{opacity:.45;cursor:default}
 .pk-asistan-send:focus-visible{outline:3px solid var(--pk-accent);outline-offset:2px}
 .pk-asistan-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;padding:0 12px 8px;background:#fff;font-size:14px;color:var(--pk-mute)}
-.pk-asistan-foot a{color:var(--pk-mute)}
+.pk-asistan-foot a{color:var(--pk-mute);display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px}
 .pk-asistan-foot .pk-link{min-height:44px;font-size:14px;font-weight:700;white-space:nowrap}
 .pk-admin-search{display:flex;align-items:flex-end;gap:8px;flex-wrap:wrap;margin:8px 0}
 .pk-admin-search label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}

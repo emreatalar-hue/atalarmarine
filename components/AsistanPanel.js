@@ -106,7 +106,7 @@ function SupportForm({ note, cid, onDone, onCid, onCancel }) {
   const nameRef = useRef(null);
   const id = useId();
   useEffect(() => {
-    nameRef.current?.focus();
+    nameRef.current?.focus({ preventScroll: true });
   }, []);
   async function submit(e) {
     e.preventDefault();
@@ -193,8 +193,20 @@ export default function AsistanPanel({ cfg, onClose }) {
 
   useEffect(() => {
     const el = list.current;
-    if (el) el.scrollTop = el.scrollHeight;
+    if (!el) return;
+    // Destek formu açılınca başı görünür (form listeden uzundur; en alta kaydırılırsa başlık ve ilk alan görünmez kalır).
+    const f = form && el.querySelector('.pk-asistan-form');
+    el.scrollTop = f ? f.offsetTop - el.offsetTop - 8 : el.scrollHeight;
   }, [msgs, live, form, handoff, budget]);
+
+  // Odak pencere dışında (body) kalsa da Esc kapatır.
+  useEffect(() => {
+    const esc = (e) => {
+      if (e.key === 'Escape' && !e.defaultPrevented && document.activeElement === document.body) onClose();
+    };
+    document.addEventListener('keydown', esc);
+    return () => document.removeEventListener('keydown', esc);
+  }, [onClose]);
 
   // Odak tuzağı ve Esc.
   const onKey = useCallback(
@@ -235,6 +247,8 @@ export default function AsistanPanel({ cfg, onClose }) {
 
   function askHuman() {
     setHandoff(true);
+    // Basılan düğme kaybolur: odak pencerede kalsın.
+    setTimeout(() => input.current?.focus(), 0);
     if (cid) fetch('/api/asistan/temsilci', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ cid }) }).catch(() => {});
   }
 
@@ -313,7 +327,7 @@ export default function AsistanPanel({ cfg, onClose }) {
 
   const over = text.length > cfg.maxChars;
   return (
-    <div className="pk-asistan" role="dialog" aria-modal="true" aria-labelledby={titleId} ref={box} onKeyDown={onKey}>
+    <div className="pk-asistan" role="dialog" aria-modal="true" aria-labelledby={titleId} ref={box} tabIndex={-1} onKeyDown={onKey}>
       <header className="pk-asistan-head">
         <span className="pk-asistan-avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H10l-5 4v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z" /><circle cx="8" cy="10" r="1.4" fill="#E07A3F" /><circle cx="12" cy="10" r="1.4" fill="#E07A3F" /><circle cx="16" cy="10" r="1.4" fill="#E07A3F" /></svg></span>
         <h2 className="pk-asistan-title" id={titleId}>Yapay zekâ asistanı<span className="pk-sr">, </span><span className="pk-asistan-sub">Atalar Marine</span></h2>
@@ -349,7 +363,7 @@ export default function AsistanPanel({ cfg, onClose }) {
         ))}
         {live && (
           <div className="pk-asistan-msg is-bot">
-            {live.text ? <Md text={live.text} /> : null}
+            {live.text ? <Md text={live.text.replace(/\[[^\]\n]*(?:\](?:\([^)\n]*)?)?$/, '')} /> : null}
             {(!live.text || live.status) && (
               <p className="pk-asistan-typing">
                 <span className="pk-asistan-dots" aria-hidden="true"><i /><i /><i /></span>
@@ -374,6 +388,7 @@ export default function AsistanPanel({ cfg, onClose }) {
             onDone={(t) => {
               setForm(null);
               setMsgs((m) => [...m, { role: 'assistant', text: t }]);
+              setTimeout(() => input.current?.focus(), 0);
             }}
           />
         )}

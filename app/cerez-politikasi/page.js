@@ -21,7 +21,7 @@ const COOKIES = [
 // Yapay zekâ asistanı (components/AsistanPanel.js, components/AsistanLauncher.js): yalnız ASISTAN=1 ile açıkken listelenir; yalnız asistanı
 // kullanırsanız yazılır; izleme/reklam amacı yoktur.
 const ASISTAN_STORAGE = [
-  ['am_asistan_cid', 'Yalnız yapay zekâ asistanına mesaj yazdıysanız ya da asistan penceresinden destek formu gönderdiyseniz: konuşmanızın rastgele belirteci. Sayfa değiştirdiğinizde konuşmanın kaldığı yerden sürmesi için sunucuya gönderilir (sunucuda belirtecin kendisi değil, tek yönlü şifrelenmiş karşılığı tutulur). "Yeni konuşma" ile silinir; konuşma sunucuda saklama süresi sonunda silinir.'],
+  ['am_asistan_cid', 'Yalnız yapay zekâ asistanına mesaj yazdıysanız ya da asistan penceresinden destek formu gönderdiyseniz: konuşmanızın rastgele belirteci. Sayfa değiştirdiğinizde konuşmanın kaldığı yerden sürmesi için sunucuya gönderilir (sunucuda belirtecin kendisi değil, tek yönlü şifrelenmiş karşılığı tutulur). Asistan penceresindeki "Yeni" düğmesiyle silinir; konuşma sunucuda saklama süresi sonunda silinir.'],
   ['am_asistan_open (yalnız bu oturum)', 'Asistan penceresinin açık olup olmadığı; sekme kapanınca silinir.'],
 ];
 const STORAGE = [
