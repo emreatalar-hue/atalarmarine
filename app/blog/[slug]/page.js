@@ -55,7 +55,7 @@ export default async function BlogPost({ params }) {
   const toc = post.govde.filter((b) => b.t === 'h2');
   const nonce = (await headers()).get('x-nonce') || undefined;
   const base = (process.env.APP_URL || 'https://atalarmarine.com').replace(/\/+$/, '');
-  const org = { '@type': 'Organization', name: SITE_NAME, url: `${base}/`, logo: `${base}/logo.png` };
+  const org = { '@type': 'OnlineStore', '@id': `${base}/#magaza`, name: SITE_NAME, url: `${base}/`, logo: `${base}/icon-512.png` };
   const ld = [
     { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: post.baslik, description: post.aciklama, datePublished: post.tarih, dateModified: post.guncelleme || post.tarih, inLanguage: 'tr', mainEntityOfPage: `${base}/blog/${post.slug}`, author: org, publisher: org, ...(img ? { image: new URL(img.src, `${base}/`).href } : {}) },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Ana sayfa', '/'], ['Blog', '/blog'], [post.baslik, `/blog/${post.slug}`]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${base}${u}` })) },

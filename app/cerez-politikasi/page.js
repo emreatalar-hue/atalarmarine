@@ -6,7 +6,7 @@ import { analyticsConfig } from '@/lib/analytics.js';
 
 export const metadata = {
   title: 'Çerez politikası',
-  description: 'Atalar Marine’de kullanılan çerezler ve tarayıcı kayıtları: oturum, sepet, karşılaştırma ve çerez tercihi. Analiz çerezleri yalnız onayınızla.',
+  description: 'Atalar Marine’de kullanılan çerezler ve tarayıcı kayıtları: oturum, sepet, karşılaştırma ve çerez tercihi. Analiz ve pazarlama çerezleri yalnız onayınızla.',
   alternates: { canonical: '/cerez-politikasi' },
 };
 export const dynamic = 'force-dynamic';

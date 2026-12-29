@@ -24,7 +24,7 @@ import { many, one } from '@/lib/db.js';
 import { isShippingExtra, handlingText } from '@/lib/shipping.js';
 import Carriers from '@/components/Carriers.js';
 import { carrierLogos } from '@/lib/carrier-logos.js';
-import { productTitle, productJsonLd, isPriced } from '@/lib/seo.js';
+import { productTitle, productJsonLd, variantGroup, isPriced } from '@/lib/seo.js';
 import { warrantyLine } from '@/lib/warranty.js';
 import { shipBySentence } from '@/lib/ship-date.js';
 import { isThinOutOfStock } from '@/lib/thin-page.js';
@@ -209,7 +209,7 @@ export default async function ProductPage({ params }) {
   const quoteWa = quote ? waHref(quoteWhatsapp(seller), quoteWhatsappText(p, `${base}/urun/${p.slug}`)) : '';
   const jsonLd = productJsonLd(p, base, plain(p.short_html) || plain(p.description_html).slice(0, 500), reviewJsonLd(reviewStats, reviews), {
     category: [labels[p.group_slug], subName].filter(Boolean).join(' > '),
-    group: family?.length > 1 && p.family ? p.family : '',
+    group: variantGroup(p, family),
   });
   const images = [...new Set((p.images?.length ? p.images : [p.thumb]).filter(Boolean))];
   const badges = specBadges(p.attrs, 12, 48);

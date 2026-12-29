@@ -69,6 +69,17 @@ test('ürün başlığı: marka eklenir, sığmazsa sırayla kısalır; fiyat ra
   assert.doesNotMatch(JSON.stringify([productTitle('Sublue Mix', 12999), productTitle(long, 5)]), /TL/);
 });
 
+test('kategori şablonları: ada çoğul eki binmez, teklifli motorda fiyat vaadi yok, 2. sayfa ayrışır', async () => {
+  const { categoryFallback, subgroupTitle, META_MAX } = await import('../lib/seo.js');
+  assert.equal(categoryFallback('sisme-bot', ['Şişme Botlar'], 2), 'Atalar Marine’de Şişme Botlar: KDV dahil güncel fiyatlar, stok durumu ve teknik özellikler. Sayfa 2.');
+  assert.doesNotMatch(categoryFallback('deniz-motoru', ['Deniz Motorları', 'Benzinli'], 2, 'benzinli'), /KDV|güncel fiyat/);
+  assert.equal(subgroupTitle('sisme-bot', 'ahsap', 'Şişme Botlar', 'Ahşap tabanlı'), 'Ahşap tabanlı şişme bot fiyatları');
+  assert.equal(subgroupTitle('tekne-giyim', 'mont', 'Giyim', 'Mont'), 'Mont fiyatları, Giyim');
+  const { SUBGROUPS } = await import('../lib/sync/subgroups.js');
+  const groups = (await import('../lib/sync/groups.js')).default;
+  for (const g of groups) for (const s of SUBGROUPS[g.slug] || []) assert.ok(categoryFallback(g.slug, [g.name, s.name], 12, s.slug).length <= META_MAX + 10, s.name);
+});
+
 test('site adı: WebSite ve mağaza verisi, ana sayfa başlığı ve H1 "Atalar Marine"; alan adı ad olarak verilmez', async () => {
   const { storeJsonLd, productJsonLd, categoryDescription, META_MAX } = await import('../lib/seo.js');
   const { websiteJsonLd, HOME_TITLE, HOME_DESCRIPTION } = await import('../lib/brand.js');
@@ -89,6 +100,12 @@ test('site adı: WebSite ve mağaza verisi, ana sayfa başlığı ve H1 "Atalar 
   const ld = productJsonLd(p, base, 'd', {}, { category: 'Güverte > Menteşe', group: 'mt:a' });
   assert.deepEqual([ld.mpn, ld.category, ld.inProductGroupWithID, ld.offers.seller['@id']], ['M1', 'Güverte > Menteşe', 'mt:a', store['@id']]);
   assert.ok(!('gtin' in ld) && !('inProductGroupWithID' in productJsonLd(p, base, 'd')));
+  assert.ok(!('mpn' in productJsonLd({ ...p, mpn: '1' }, base, 'd')), 'stok koduyla aynı kod üretici kodu değildir');
+  const { variantGroup } = await import('../lib/seo.js');
+  const f = [{ id: 1 }, { id: 2 }, { id: 3, yan: true }];
+  assert.deepEqual([1, 2, 3].map((id) => variantGroup({ id, family: 'mt:x' }, f)), ['mt:x', 'mt:x', ''], 'yedek parça çeşit değildir');
+  assert.equal(variantGroup({ id: 1, family: 'mt:x' }, [{ id: 1 }, { id: 3, yan: true }]), '', 'tek ana ürün');
+  assert.equal(variantGroup({ id: 1, family: 'mt:x' }, []), '');
   const d = categoryDescription('Islak egzoz için hortum, su kilidi, kuğu boynu, döner bağlantı ve kelepçeler.', 'x');
   assert.ok(d.includes('Atalar Marine') && d.length <= META_MAX, d);
 });

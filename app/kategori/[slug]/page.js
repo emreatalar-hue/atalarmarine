@@ -5,7 +5,7 @@ import { headers } from 'next/headers';
 import { categoryPage, categoryMeta, groupThumbs, departmentOf, guidePicks, hasStock, menuGroups } from '@/lib/catalog.js';
 import { DEPARTMENTS } from '@/lib/departments.js';
 import { categoryContent, categoryPhoto, faqLd } from '@/lib/category-content.js';
-import { categoryDescription, categoryCrumbLd } from '@/lib/seo.js';
+import { categoryFallback, categoryDescription, categoryCrumbLd } from '@/lib/seo.js';
 import groups from '@/lib/sync/groups.js';
 import { parsePage, pageHref, parseCatFilters, isFiltered } from '@/lib/rows.js';
 
@@ -24,7 +24,7 @@ export async function generateMetadata({ params, searchParams }) {
   // Her sayfa kendi adresini canonical gösterir (1. sayfa yalın adres); başlıkta sayfa numarası yer alır.
   const suffix = page > 1 ? `, sayfa ${page}` : '';
   // Başlık ve açıklama içerik dosyasından; yoksa kategori yazısından (düz metin, ≤155 karakter). 2. sayfadan sonra şablon (açıklama tekrar etmesin).
-  const fallback = `Atalar Marine’de ${name} ürünleri: KDV dahil güncel fiyatlar, stok durumu ve teknik özellikler.${page > 1 ? ` Sayfa ${page}.` : ''}`;
+  const fallback = categoryFallback(slug, [name], page);
   const cat = page === 1 && !content.description ? await categoryMeta(slug).catch(() => null) : null;
   return {
     title: `${content.title || `${name} fiyatları`}${suffix}`,
