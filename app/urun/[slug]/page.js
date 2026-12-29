@@ -8,6 +8,7 @@ import { headers } from 'next/headers';
 import { productBySlug, similarProducts, familyOf, subgroupName, slugRedirect, row, COLS } from '@/lib/catalog.js';
 import { sellerInfo } from '@/lib/shop.js';
 import StickyBuy from '@/components/StickyBuy.js';
+import ViewCount from '@/components/ViewCount.js';
 import { telHref, waHref } from '@/lib/contact.js';
 import { AddToCart } from '@/components/Cart.js';
 import { GaEvent } from '@/components/Analytics.js';
@@ -550,6 +551,7 @@ export default async function ProductPage({ params }) {
           </section>
         </div>
       </div>
+      <ViewCount slug={p.slug} />
       <StickyBuy mode={quote ? 'teklif' : buyable ? 'sepet' : 'haber'} wa={quoteWa} sku={p.sku} price={priced ? priceText(price) : ''} note={buyable ? priceNote(price) : 'Stokta yok'} info={addedInfo} ga={ga} />
     </div>
   );

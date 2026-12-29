@@ -10,6 +10,7 @@ import { applyRemovedProducts } from '../lib/removed.js';
 import { processOrderTasks } from '../lib/order-tasks.js';
 import { processEngageTasks } from '../lib/engage-tasks.js';
 import { processAsistanTasks } from '../lib/asistan-tasks.js';
+import { purgeViews } from '../lib/sayac.js';
 import { processGuestOrderTasks } from '../lib/guest-orders.js';
 import { runMarintekScan, scanDue, cleanupStaleScans } from '../lib/sync/marintek-store.js';
 
@@ -203,9 +204,15 @@ if (once) {
   setInterval(guestTick, 60_000);
   // Yapay zekâ asistanı: destek talebi bildirimi, saklama süresi temizliği (saatte bir), 09:00 günlük özet. Dakikada bir.
   let asistanBusy = false;
+  let viewsDay = '';
   const asistanTick = async () => {
     if (asistanBusy) return;
     asistanBusy = true;
+    // Görüntülenme sayacının eski günleri (günde bir).
+    if (stamp().slice(0, 10) !== viewsDay) {
+      viewsDay = stamp().slice(0, 10);
+      await purgeViews().catch((err) => console.error(`[sayac ${stamp()}] ${err.message}`));
+    }
     try {
       await processAsistanTasks((m) => console.log(`[asistan ${stamp()}] ${m}`));
     } catch (err) {

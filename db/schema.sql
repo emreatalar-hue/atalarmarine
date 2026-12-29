@@ -841,3 +841,10 @@ CREATE TABLE IF NOT EXISTS asistan_daily_mail (
   day      date PRIMARY KEY,
   sent_at  timestamptz NOT NULL DEFAULT now()
 );
+-- Ürün sayfası görüntülenme sayacı (ürün + İstanbul günü başına toplam; kişisel veri, IP ya da ziyaretçi kimliği yok; lib/sayac.js).
+CREATE TABLE IF NOT EXISTS product_views (
+  product_id  uuid NOT NULL REFERENCES products (id) ON DELETE CASCADE,
+  day         date NOT NULL,
+  views       int NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, product_id)
+);

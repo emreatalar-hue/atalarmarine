@@ -11,7 +11,7 @@ import { menuGroups } from '@/lib/catalog.js';
 import { catThumb } from '@/lib/kategori-gorsel.js';
 import { waHref, telHref } from '@/lib/contact.js';
 import { toDepartments } from '@/lib/departments.js';
-import { homeData, heroProducts, TOP_CATEGORIES } from '@/lib/home.js';
+import { homeData, heroProducts, visibleHero, TOP_CATEGORIES } from '@/lib/home.js';
 import { priceText } from '@/lib/ui-money.js';
 import HeroSlider from '@/components/HeroSlider.js';
 import { nf } from '@/lib/ui-money.js';
@@ -78,6 +78,7 @@ const Tiles = ({ items }) => (items?.length ? <ul className="am-tiles">{items.ma
 export default async function HomePage() {
   // Ürünler okunamazsa (ör. veritabanı hatası) sayfa ürünsüz de açılır.
   const [hero, data, menu] = await Promise.all([heroProducts().catch(() => ({})), homeData().catch(() => ({ sections: {}, tabs: [], brands: [] })), menuGroups().catch(() => [])]);
+  const afisler = visibleHero(HERO, hero);
   const depts = toDepartments(menu);
   const names = Object.fromEntries(menu.map((c) => [c.slug, c.name]));
   const seller = sellerInfo();
@@ -101,7 +102,7 @@ export default async function HomePage() {
     <div className="am-home">
       <script type="application/ld+json" suppressHydrationWarning nonce={nonce} dangerouslySetInnerHTML={{ __html: JSON.stringify(siteLd).replace(/</g, '\\u003c') }} />
       <section className="pk-wrap am-first" aria-label="Kapak">
-        <HeroSlider labels={['Deniz günü', ...HERO.map((h) => h.label)]}>
+        <HeroSlider labels={['Deniz günü', ...afisler.map((h) => h.label)]}>
           <div>
             <div className="am-cover-box">
               <div className="am-cover">
@@ -116,7 +117,7 @@ export default async function HomePage() {
               <a className="am-btn" href="#magaza">Mağazaya geçin</a>
             </div>
           </div>
-          {HERO.map((h) => {
+          {afisler.map((h) => {
             const p = hero[h.key];
             return (
               <div key={h.key}>
