@@ -1,0 +1,241 @@
+{
+ "slug": "dizel-tekne-motoru-sogukta-zor-calisiyor",
+ "baslik": "Dizel tekne motoru soğukta zor çalışıyor: ısıtma bujisi testi",
+ "aciklama": "Soğuk sabahta marş dönüyor ama motor almıyorsa önce ısıtma bujilerini ölçün. Kızdırma süreleri, direnç ve pens ampermetre testi, belirti tablosu.",
+ "tarih": "2027-01-02T13:00:00+03:00",
+ "kategori": "tekne-vetus-motor",
+ "ozet": "Marş motoru güçlü dönüyor, egzozdan duman geliyor ama dizel bir türlü tutuşmuyor. Bujileri yerinden sökmeden yapılan iki ölçüm nedeni gösterir.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "VED/STM6265"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Dizel motorda ateşleme kıvılcımı yoktur. Hava sıkışır, ısınır, püskürtülen mazot kendiliğinden tutuşur. Soğuk bir kış sabahında silindir duvarı buz gibiyken bu ısının bir kısmı metale kaçar. Isıtma bujisi aradaki farkı kapatır. Biri bozulduğunda motor yazın bunu belli etmez, ilk soğuk sabahta size söyler."
+  },
+  {
+   "t": "h2",
+   "x": "Önce doğru kızdırma süresi"
+  },
+  {
+   "t": "p",
+   "x": "Birçok kişi anahtarı bir an bekletip marşa basar. Oysa süre havaya göre değişir. Vetus'un M2.C5, M2.D5, M2.06 ve M3.09 kılavuzundaki tablo şöyledir:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "Vetus M2.C5, M2.D5, M2.06 ve M3.09 için ön ısıtma",
+   "sutunlar": [
+    "Ortam sıcaklığı",
+    "Kızdırma süresi"
+   ],
+   "satirlar": [
+    [
+     "+5 °C'nin üstü",
+     "yaklaşık 6 saniye"
+    ],
+    [
+     "+5 ile −5 °C arası",
+     "yaklaşık 12 saniye"
+    ],
+    [
+     "−5 °C'nin altı",
+     "yaklaşık 18 saniye"
+    ],
+    [
+     "Hiçbir koşulda aşılmaz",
+     "1 dakika"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Bir dakikayı geçmek motoru daha kolay çalıştırmaz, bujiyi yakabilir. Farklı bir motorunuz varsa kendi kılavuzunuzdaki süreyi kullanın. Aynı kılavuz marşa basmadan önce kolun boşta ve yarım gazda olmasını ister. Soğukta kolay atlanan bir ayrıntıdır, gaz kolunu rölantide bırakmayın."
+  },
+  {
+   "t": "h2",
+   "x": "Marşa kaç saniye basılır?"
+  },
+  {
+   "t": "p",
+   "x": "Motor 10 saniyede almadıysa anahtarı bırakın, marş motoru tamamen durana kadar bekleyin, sonra yeniden kızdırıp deneyin. Kılavuzun kesintisiz marş sınırı 30 saniyedir. Pek çok teknede uzun marşın ikinci bir bedeli vardır: motor çalışmadığı hâlde deniz suyu pompası döner ve egzozdaki susturucuyu doldurur. Üst üste sonuçsuz denemede durun, su kilidini kontrol etmeden devam etmeyin."
+  },
+  {
+   "t": "p",
+   "x": "Isıtma bujili motora çabuk çalıştırma spreyi sıkmayın. Kılavuz, ön ısıtmayla birlikte başka bir madde kullanmanın kazaya yol açabileceğini açıkça yazar."
+  },
+  {
+   "t": "h2",
+   "x": "Duman neyi anlatır?"
+  },
+  {
+   "t": "tablo",
+   "baslik": "Belirtiye göre ilk bakılacak yer",
+   "sutunlar": [
+    "Belirti",
+    "Olası neden",
+    "İlk iş"
+   ],
+   "satirlar": [
+    [
+     "Marş ağır dönüyor",
+     "Zayıf akü, gevşek kutup, soğukta koyulaşan yağ",
+     "Akü gerilimi ve kutup başları"
+    ],
+    [
+     "Marş iyi, egzozda hiç duman yok",
+     "Yakıt gelmiyor",
+     "Vana, depo, filtre, stop düzeneği"
+    ],
+    [
+     "Marş iyi, duman var, motor almıyor",
+     "Isıtma bujisi, yakıtta hava, enjektör",
+     "Aşağıdaki buji testi"
+    ],
+    [
+     "Çalışıyor, ilk dakikada tekliyor",
+     "Bir buji bozuk ya da yakıtta su, hava",
+     "Buji testi, su ayırıcı"
+    ]
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "Birinci test: pens ampermetre"
+  },
+  {
+   "t": "p",
+   "x": "En hızlı yöntem, bujileri sökmeden toplam akıma bakmaktır. Cruising World'ün teknik yazısına göre bir ısıtma bujisi 5-7 A çeker. Üç silindirli motorda sağlam takım 3 × 5 = 15 A ile 3 × 7 = 21 A arasında okunmalıdır."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Üç silindirli motorda pens ampermetre okuması (örnek)",
+   "sutunlar": [
+    "Durum",
+    "Beklenen toplam akım"
+   ],
+   "satirlar": [
+    [
+     "3 buji çalışıyor",
+     "15-21 A"
+    ],
+    [
+     "2 buji çalışıyor",
+     "10-14 A"
+    ],
+    [
+     "1 buji çalışıyor",
+     "5-7 A"
+    ],
+    [
+     "Hiçbiri çalışmıyor",
+     "0 A: röle, sigorta ya da kabloya bakın"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "[DC akım ölçen bir pens multimetreyi](/urun/blue-sea-systems-pens-multimetre-1465110) buji barasına giden tek kablonun çevresine kapatın. Yardımcınız anahtarı kızdırma konumunda 6 saniye tutsun. Akım ilk saniyede yüksek başlayıp düşer, buji ısındıkça direnci artar. Oturan değeri okuyun. Kablonun yalnız buji akımını taşıdığından emin olun, aynı kabloda başka bir yük varsa sonuç şişer. Sıradan multimetreyi amper kademesinde araya sokmayın, çoğu 10 A'da sigortasını atar."
+  },
+  {
+   "t": "h2",
+   "x": "İkinci test: tek tek direnç"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Anahtarı kapatın, ana şalteri kesin, motorun soğumasını bekleyin.",
+    "Bujileri birbirine bağlayan barayı ya da kabloyu sökün. Sökmezseniz hepsini birlikte ölçersiniz.",
+    "Ölçü uçlarını birbirine değdirip cihazın kendi direncini okuyun, örneğin 0,2 Ω.",
+    "Bir ucu bujinin tepesine, diğerini temiz bir motor metaline değdirin.",
+    "Okumadan cihazın payını düşün. 1,7 − 0,2 = 1,5 Ω gibi."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Cruising World sağlam bujide 1,5 Ω dolayını verir. Denso ise sınırın motora göre değiştiğini, çoğunda 6 Ω'u geçmediğini ve takımın birbirine yakın okunması gerektiğini yazar. Sonsuz direnç kopuk demektir. Kesin sınır için motorun servis değerine bakın."
+  },
+  {
+   "t": "p",
+   "x": "Barayı sökmenin neden önemli olduğunu hesap gösterir. Paralel üç sağlam buji 1,5 ÷ 3 = 0,5 Ω okunur. Biri kopuksa 1,5 ÷ 2 = 0,75 Ω. Aradaki 0,25 Ω, ucuz bir cihazda hata payının içinde kaybolur."
+  },
+  {
+   "t": "h2",
+   "x": "Bujiler sağlam, motor yine nazlı"
+  },
+  {
+   "t": "p",
+   "x": "O zaman gerilimi ölçün. Kızdırma sırasında akü kutbunda 12,4 V, buji barasında 10,1 V okuyorsanız yolda 2,3 V kayboluyor demektir. Isıtma gücü gerilimin karesiyle değişir: (10,1 ÷ 12,4)² = 0,66. Bujiler ısının üçte birini kaybetmiştir. Kayıp genellikle paslı röle ayağında, eski sigorta yuvasında ya da motor şasesindedir."
+  },
+  {
+   "t": "p",
+   "x": "Kızdırma aküyü bitirir korkusu ise yersizdir. 21 A'yı 18 saniye çekmek 21 × 18 ÷ 3.600 = yaklaşık 0,1 Ah eder. 200 A çektiğini varsaydığımız bir marş motorunun 10 saniyesi 0,56 Ah tüketir. Doğru kızdırma marşı kısalttığı için aküyü yormaz, korur."
+  },
+  {
+   "t": "h2",
+   "x": "Yeni buji alırken"
+  },
+  {
+   "t": "p",
+   "x": "Isıtma bujileri dıştan benzer, ama boyu ve gerilimi motora özeldir. Yanlış boy pistona değebilir. Vetus'ta [M2.04, M2.C5, M2.D5, M2.06 ve M3.09 bujisi](/urun/vetus-isitma-bujisi-uygun-motor-modeli-m2-04-m2-c5-m2-d5-m2-06-m3-09-ved-stm6265) ile [M3.10 ve M4.14 bujisi](/urun/vetus-isitma-bujisi-uygun-motor-modeli-m3-10-m4-14-ved-stm1658) ayrı parçalardır. Motor plakasındaki modeli okuyup [Vetus yedek parça](/kategori/tekne-vetus-motor/yedek-parca) sayfasında eşleştirin."
+  },
+  {
+   "t": "p",
+   "x": "Yukarıdaki kılavuz M10 buji için 17,5 Nm (± 2,5) sıkma torku verir. Bu küçük bir değerdir, uzun kolla göz kararı sıkmayın. Sıkışmış bujiyi zorlamayın, silindir kapağında kırılırsa iş büyür. O noktada servise bırakın. Biri bittiyse diğerleri de aynı saattedir, takım olarak değiştirmek mantıklıdır."
+  },
+  {
+   "t": "h2",
+   "x": "Soğuk gelmeden dört hazırlık"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Yağ: aynı Vetus kılavuzu SAE 10W40'ı −25 ile +30 °C, 15W40'ı −20 ile +35 °C arası için verir. Yağla birlikte [M2, M3, M4 yağ filtresini](/urun/vetus-yag-filtreleri-uygun-motor-modeli-m2-m3-m4-ved-stm0051) de yenileyin.",
+    "Yakıttaki su: ayırıcının suyunu 100 çalışma saatinde bir ve kış öncesinde boşaltın. [Yakıt filtresi](/urun/vetus-yakit-filtreleri-uygun-motor-modeli-m2-m3-m4-p4-17-p4-19-vh4-65-vh4-80-ved-stm3690) için kılavuzdaki aralık 500 saattir, en az yılda bir değiştirin.",
+    "Akü: kutupları temizleyin, tam dolu tutun. Soğukta akü daha az akım verir, motor ise daha çok ister.",
+    "Soğutma: antifriz oranını kontrol edin. Deniz suyu devresinde kalan su da donar, tekneyi bırakırken onu da koruyun."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Motor çalıştığında egzozdan soğutma suyu geldiğine hemen bakın. Gelmiyorsa durdurun. Vanayı kış için kapatıp unutmuş olabilirsiniz."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "VED/STM6265",
+    "VED/STM1658",
+    "1465110",
+    "VED/STM3690"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Bütün dizel motorlarda ısıtma bujisi var mı?",
+   "c": "Hayır. Bazı direkt püskürtmeli motorlarda buji yerine emme havasını ısıtan bir düzenek bulunur, bazılarında hiç yoktur. Motorunuzun kılavuzundaki çalıştırma bölümüne bakın."
+  },
+  {
+   "s": "Kızdırma lambası yanıyor, bujiler sağlam mı demektir?",
+   "c": "Hayır. Lamba çoğu panelde yalnız devreye komut gittiğini gösterir. Bujinin gerçekten akım çektiğini pens ampermetre ya da direnç ölçümü söyler."
+  },
+  {
+   "s": "Isıtma bujisi ne sıklıkla değişir?",
+   "c": "Sabit bir ömrü yoktur. Cruising World 1.000-1.500 çalışma saatinde değişimi düşünmeyi önerir. Her kış başında akım ölçümü yapmak, takvime bakmaktan daha güvenilirdir."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Vetus: M2.C5, M2.D5, M2.06, M3.09 Operation Manual (PDF)",
+   "url": "https://vetus.com/cms/wp-content/uploads/340102.04_r04_12-09_M2C5D506_M309_EN.pdf"
+  },
+  {
+   "ad": "Cruising World: Heat 'Er Up, Start 'Er Up",
+   "url": "https://www.cruisingworld.com/how/heat-er-start-er/"
+  },
+  {
+   "ad": "Denso: How to diagnose faulty glow plugs in 10 steps",
+   "url": "https://www.denso-am.eu/news/deneur20_28_diagnosing-a-glow-plug"
+  }
+ ]
+}

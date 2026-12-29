@@ -1,0 +1,265 @@
+{
+ "slug": "trolling-motor-kablo-kesiti-ve-sigorta",
+ "baslik": "Trolling motor kablosu kaç mm² olmalı? Kesit ve sigorta hesabı",
+ "aciklama": "Aküyü kıçta, trolling motoru pruvada tutanlar için gerilim kaybı hesabı, metrik kablo kesiti tablosu, sigorta değeri ve bağlantıyı suda deneme adımları.",
+ "tarih": "2027-01-02T09:00:00+03:00",
+ "kategori": "tekne-minn-kota-aksesuar",
+ "ozet": "Motor yeni, akü dolu ama tekne ağır yürüyor. Suçlu çoğu zaman aradaki kablodur. Beş metrelik bir örnekle kesiti ve sigortayı birlikte seçiyoruz.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "0265060"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Trolling motoru pruvaya, aküyü kıça koyan herkes aynı soruyla karşılaşır: Araya hangi kablo çekilecek? Elde kalan parçayla yapılan ek ilk gün çalışır. Sonra tam güçte itiş zayıflar, fiş ısınır, sigorta en olmadık anda atar. Kışın tekne karadayken bu hattı bir kez doğru kurmak, sezonun tamamını rahatlatır."
+  },
+  {
+   "t": "h2",
+   "x": "Neden bu kadar kalın kablo?"
+  },
+  {
+   "t": "p",
+   "x": "Aynı gücü 12 voltla taşımak, 220 volta göre yaklaşık 18 kat fazla akım demektir. Akım büyüdükçe kablonun direnci küçük de olsa ciddi gerilim yer. Hesabı bir satırdır:"
+  },
+  {
+   "t": "p",
+   "x": "Kayıp (V) = 2 × kablo boyu (m) × akım (A) × 0,0175 ÷ kesit (mm²)"
+  },
+  {
+   "t": "p",
+   "x": "Baştaki 2, akımın artı kablodan gidip eksiden dönmesindendir. 0,0175 ise bakırın 20 °C'deki özdirencidir. Kablo ısındıkça direnç artar, yani gerçek kayıp hesaptan biraz büyük çıkar."
+  },
+  {
+   "t": "h2",
+   "x": "Örnek: 55 lb motor, 5 metre mesafe"
+  },
+  {
+   "t": "p",
+   "x": "Minn Kota'nın kılavuz tablosunda 50 ve 55 lb itişli 12 V motorların en yüksek akımı 50 A olarak verilir. Akü ile motorun kendi kablosu arasında 5 metre olsun:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "12 V, 50 A ve 5 m için gerilim kaybı",
+   "sutunlar": [
+    "Kesit",
+    "Kayıp",
+    "12 V'a oranı",
+    "Kabloda ısıya giden güç"
+   ],
+   "satirlar": [
+    [
+     "6 mm²",
+     "1,46 V",
+     "%12,2",
+     "73 W"
+    ],
+    [
+     "10 mm²",
+     "0,88 V",
+     "%7,3",
+     "44 W"
+    ],
+    [
+     "16 mm²",
+     "0,55 V",
+     "%4,6",
+     "27 W"
+    ],
+    [
+     "25 mm²",
+     "0,35 V",
+     "%2,9",
+     "18 W"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Üreticinin sınırı tam güçte yüzde 5 kayıptır. 12 V'ta bu 0,6 V eder. 16 mm² sınırı kâğıt üzerinde kıl payı geçer, ama ısınan bakır, pabuçlar, fiş ve kesici de kendi payını alır. Bu mesafede doğru cevap 25 mm²'dir."
+  },
+  {
+   "t": "h2",
+   "x": "Metrik kesit tablosu"
+  },
+  {
+   "t": "p",
+   "x": "Üreticinin tablosu Amerikan AWG ölçüsüyle yazılmıştır. Aşağıda her değeri, ondan ince olmayan ilk yaygın metrik kesite çevirdik. Mesafe tek yöndür, akü ile motor kablosunun ucu arasındaki yoldur."
+  },
+  {
+   "t": "tablo",
+   "baslik": "İtiş ve mesafeye göre en küçük kesit (mm²) ile devre kesici",
+   "sutunlar": [
+    "Motor",
+    "En yüksek akım",
+    "1,5 m",
+    "3 m",
+    "4,5 m",
+    "6 m",
+    "7,5 m",
+    "Kesici"
+   ],
+   "satirlar": [
+    [
+     "30 lb, 12 V",
+     "30 A",
+     "6",
+     "6",
+     "10",
+     "16",
+     "25",
+     "50 A"
+    ],
+    [
+     "40-45 lb, 12 V",
+     "42 A",
+     "6",
+     "10",
+     "16",
+     "25",
+     "25",
+     "50 A"
+    ],
+    [
+     "50-55 lb, 12 V",
+     "50 A",
+     "10",
+     "16",
+     "25",
+     "25",
+     "35",
+     "60 A"
+    ],
+    [
+     "70 lb, 24 V",
+     "42 A",
+     "6",
+     "6",
+     "10",
+     "10",
+     "16",
+     "50 A"
+    ],
+    [
+     "80 lb, 24 V",
+     "56 A",
+     "10",
+     "10",
+     "10",
+     "16",
+     "16",
+     "60 A"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Tablo üç koşula bağlıdır: kablo yalıtımı 105 °C'ye dayanır, aynı kılıfta ikiden fazla iletken yoktur ve hat makine dairesinden geçmez. Ara değerde bir üst sütunu seçin. 7,5 metreyi aşan mesafede üretici işi deniz elektrikçisine bırakmanızı ister. Motorunuzun kendi kılavuzu farklı bir değer yazıyorsa o geçerlidir."
+  },
+  {
+   "t": "p",
+   "x": "Hattı yarıya kadar kalın, kalanını ince kabloyla tamamlamayın. İnce parça hem kaybı büyütür hem de sigortanın koruyamadığı zayıf halka olur. Akü tarafında [25 mm² akü kablosu](/urun/osculati-aku-kablosu-mm-25-renk-kirmizi-1436740) kullanacaksanız pabucu da [aynı kesite uygun](/urun/osculati-aku-kablosu-terminali-kablo-25-mm-1436420) olmalıdır. Hangi kabloyu alırsanız alın, yalıtım sıcaklığını da sorun."
+  },
+  {
+   "t": "h2",
+   "x": "24 volt neyi değiştirir?"
+  },
+  {
+   "t": "p",
+   "x": "600 watt çeken bir motor 12 V'ta 50 A, 24 V'ta 25 A ister. Aynı 5 metrede ve 10 mm² kabloda kayıp 0,88 V'tan 0,44 V'a iner. Oran olarak bakarsanız yüzde 7,3'ten yüzde 1,8'e, yani dörtte bire. Uzun teknelerde ve ağır yüklerde 24 V'un tercih edilmesinin asıl nedeni budur. [Minn Kota E0-24](/urun/minnkota-e0-24-elektrikli-distan-takma-motor-7453306) gibi modeller iki adet 12 V aküyü seri bağlayarak çalışır. Diğer seçenekler için [trolling motor](/kategori/deniz-motoru/trolling) sayfasına bakabilirsiniz."
+  },
+  {
+   "t": "h2",
+   "x": "Sigorta motoru değil, kabloyu korur"
+  },
+  {
+   "t": "p",
+   "x": "Kablo bir yerde ezilip gövdeye ya da eksiye değerse akü saniyeler içinde yüzlerce amper verebilir. Kesicinin görevi o anda hattı ayırmaktır. Bu yüzden değeri keyfe göre büyütülmez, yeri de pruva değildir."
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Yeri: akünün artı kutbuna olabildiğince yakın. Akü ile kesici arasındaki parça korumasız kalır, kısa tutun.",
+    "Değeri: tablodaki kesici. 60 A isteyen hatta [Blue Sea 60 A otomatik sigorta](/urun/blue-sea-systems-otomatik-sigorta-amper-60-a-0265060), 50 A isteyen hatta [EGIS 50 A devre kesici](/urun/egis-termal-devre-kesici-sigorta-amper-50-a-1463051) örnek alınabilir.",
+    "Gerilimi: kesicinin DC çalışma gerilimi sisteminizi karşılamalıdır. 36 V motorda bunu ayrıca kontrol edin.",
+    "Atarsa: büyüğünü takmayın. Önce pervaneye dolanmış misinaya, ezilmiş kabloya ve gevşek pabuca bakın."
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "Fiş ve ekler: kaybın saklandığı yer"
+  },
+  {
+   "t": "p",
+   "x": "Hesap düz kablo içindir. Gevşek bir vida ya da yeşillenmiş bir pabuç, beş metre kablodan fazla gerilim yiyebilir. Pruvada sökülebilir bağlantı istiyorsanız akım değeri motorunuzu karşılayan bir ürün seçin. [70 A'lık trolling fiş ve prizi](/urun/marinco-trolling-motorlar-icin-fis-ve-priz-70-a-1432700) tablodaki beş motorun da en yüksek akımının üstündedir. Almadan önce fişin kabul ettiği kablo kesitini sorun, kalın kablo her yuvaya girmez."
+  },
+  {
+   "t": "p",
+   "x": "Kalın pabuç normal penseyle sıkılmaz, uygun sıkma aparatı ister. Sıktıktan sonra elinizle sertçe çekin, kımıldıyorsa kesip yeniden yapın. Üstünü ısıyla daralan makaronla kapatın."
+  },
+  {
+   "t": "h2",
+   "x": "Suda beş dakikalık deneme"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Aküyü tam doldurun ve bir saat dinlendirin.",
+    "Motor kapalıyken gerilimi motor tarafındaki fişte ölçün ve yazın.",
+    "Tekne bağlıyken, pervane suyun içindeyken motoru tam güce alın. Çevrede yüzen ya da ip olmadığından emin olun.",
+    "Aynı noktada yeniden ölçün. Minn Kota düşüşün yüzde 5'in altında kalmasını ister: 12 V'ta 0,6 V, 24 V'ta 1,2 V.",
+    "Düşüş büyükse ölçümü akünün kutuplarında tekrarlayın. Orada da büyükse akü zayıftır. Kutupta küçük, fişte büyükse kayıp hattadır.",
+    "Motoru durdurun, kesiciyi açın ve bağlantılara dokunun. Belirgin sıcak olan ek yenilenmelidir."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Örnek okuma: Dinlenmede 12,7 V, tam güçte kutupta 12,3 V, fişte 11,4 V. Aküdeki düşüş 0,4 V, hattaki kayıp 12,3 − 11,4 = 0,9 V. Akü sağlam, kablo ya da ekler sorunlu."
+  },
+  {
+   "t": "h2",
+   "x": "Alışverişten önce dört not"
+  },
+  {
+   "t": "p",
+   "x": "Motorun itişini ve voltajını, kablonun izleyeceği gerçek yolu, akü kutup vidasının çapını ve fişin takılacağı yeri yazın. Yolu iple ölçün, küpeşte altındaki dönüşler kuş uçuşu mesafeye kolayca bir metre ekler. Fiş, kesici, braket ve pervane için [Minn Kota aksesuar](/kategori/tekne-minn-kota-aksesuar) bölümüne bakabilirsiniz. Akü bağlantısına başlamadan önce eksi kutbu ayırın, emin olmadığınız yerde deniz elektrikçisine danışın."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "0265060",
+    "1463051",
+    "1436740",
+    "1432700"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Akü takviye kablosu ya da kaynak kablosu kullanılır mı?",
+   "c": "Önerilmez. Teknede nem ve titreşim vardır. Kalaylı bakır telli, yalıtım sıcaklığı üstünde yazan marin kablo daha uzun dayanır. Kesiti belli olmayan kabloyu hiç kullanmayın."
+  },
+  {
+   "s": "Marş aküsünden trolling motor beslenir mi?",
+   "c": "Kısa süre çalışır, ama marş aküsü derin boşalmaya göre yapılmamıştır. Üstelik günün sonunda ana motoru çalıştıracak akü kalmayabilir. Ayrı bir derin deşarj aküsü kullanın."
+  },
+  {
+   "s": "Motorun kendi kablosunu kesip kısaltabilir miyim?",
+   "c": "Kılavuz açıkça izin vermiyorsa kesmeyin. Minn Kota, örneğin 30 lb Endura modelinde akü uçlarının değiştirilmemesini ister. Uzatmayı motor kablosunun ucundan sonra yapın."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Minn Kota: Battery & Wiring Installation, kablo ve devre kesici tablosu (PDF)",
+   "url": "https://in-depthoutdoors.com/wp-content/uploads/2022/05/min_productmanual_batt-wire-selct-gde1.pdf"
+  },
+  {
+   "ad": "Minn Kota: Amp Draw, Circuit Breakers, Fuses, and Extending the Battery Leads",
+   "url": "https://minnkota-help.johnsonoutdoors.com/hc/en-us/articles/24943541720471-Trolling-Motor-Amp-Draw-Circuit-Breakers-Fuses-and-Extending-the-Battery-Leads"
+  },
+  {
+   "ad": "Minn Kota: Troubleshooting Power",
+   "url": "https://minnkota-help.johnsonoutdoors.com/hc/en-us/articles/6474092980759-Troubleshooting-Power"
+  }
+ ]
+}

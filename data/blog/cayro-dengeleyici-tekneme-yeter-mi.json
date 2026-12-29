@@ -1,0 +1,243 @@
+{
+ "slug": "cayro-dengeleyici-tekneme-yeter-mi",
+ "baslik": "Cayro dengeleyici tekneme yeter mi? Tork ve enerji hesabı",
+ "aciklama": "16.350 Nm tork teknenizde neye karşılık gelir? Deplasmana göre örnek hesap, hazırlık süresi, gece enerjisi ve montaj öncesi sorulacak sorular.",
+ "tarih": "2027-01-02T17:00:00+03:00",
+ "kategori": "tekne-cayro-dengeleyici",
+ "ozet": "Katalogdaki tork ve açısal moment değerleri tek başına bir şey anlatmaz. İkisini teknenizin ağırlığına, gecenizin enerjisine ve makine dairesine çeviriyoruz.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "0339016D"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Demirdesiniz, rüzgâr dinmiş, ama eski dalga koya yandan giriyor. Tabaklar kayıyor, kimse uyuyamıyor. [Cayro dengeleyici](/kategori/tekne-cayro-dengeleyici) tam bu durum için vardır. Karar ise zordur, çünkü katalog Nm ve Nms konuşur, siz tekneyi ton ve metreyle bilirsiniz. Montaj için en uygun mevsim kış olduğuna göre çeviriyi şimdi yapalım."
+  },
+  {
+   "t": "h2",
+   "x": "Katalogdaki iki sayı"
+  },
+  {
+   "t": "p",
+   "x": "Örnek olarak [Quick MC²X 16k](/urun/quick-mc-x-cayro-dengeleyici-model-mc-x-16k-0339016d) modelini alalım. Açısal momenti 5.325 Nms, çıkış torku 16.350 Nm."
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Açısal moment volanın ağırlığı ve devriyle ilgilidir. Cihazın dalga boyunca ne kadar iş çıkarabileceğini anlatır.",
+    "Çıkış torku, tekneyi doğrultmak için bir anda verebildiği en yüksek momenttir. Dalganın her saniyesinde bu değeri beklemeyin."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "16.350 Nm'yi gözünüzde canlandırmak için şöyle düşünün: 75 kiloluk bir kişi orta hattan 2 metre yana geçtiğinde tekneye 75 × 9,81 × 2 = yaklaşık 1.470 Nm uygular. Cihazın tepe torku, 11 kişinin aynı anda bir bordaya geçmesine yakındır. Farkı, bunu dalgayla uyum içinde sağa sola yapabilmesidir."
+  },
+  {
+   "t": "h2",
+   "x": "Tekneyi yana yatıran moment ne kadar?"
+  },
+  {
+   "t": "p",
+   "x": "Kaba bir ilk bakış için dalganın yüzeyini hafif bir yokuş gibi düşünün. Tekne o yokuşa dik durmak ister. Bu isteğin büyüklüğü deplasman, stabilite ve eğimle hesaplanır:"
+  },
+  {
+   "t": "p",
+   "x": "Moment (Nm) = deplasman (kg) × 9,81 × GM (m) × sin(eğim)"
+  },
+  {
+   "t": "p",
+   "x": "GM, teknenin ilk stabilitesini anlatan metasantr yüksekliğidir. Aşağıdaki GM değerleri yalnız örnek varsayımdır, sizinkini tersane ya da gemi mühendisi verir."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Yandan gelen dalga eğimine göre yatırma momenti (örnek hesap)",
+   "sutunlar": [
+    "Yüklü tekne",
+    "Varsayılan GM",
+    "3° eğim",
+    "5° eğim",
+    "10° eğim"
+   ],
+   "satirlar": [
+    [
+     "10 ton",
+     "1,1 m",
+     "5.600 Nm",
+     "9.400 Nm",
+     "18.700 Nm"
+    ],
+    [
+     "16 ton",
+     "1,2 m",
+     "9.900 Nm",
+     "16.400 Nm",
+     "32.700 Nm"
+    ],
+    [
+     "25 ton",
+     "1,3 m",
+     "16.700 Nm",
+     "27.800 Nm",
+     "55.400 Nm"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Tablo şunu söyler: 16.350 Nm'lik tork, 16 tonluk örnek teknede yaklaşık 5 derecelik eğimin momentine denktir. 10 tonluk teknede aynı eğimde bol pay kalır. 25 tonluk teknede ise 3 derecelik eğimi bile tam karşılamaz, ikinci cihaz ya da büyük model konuşulur."
+  },
+  {
+   "t": "p",
+   "x": "Bu hesap cihaz seçtirmez, konuşmanın başlangıcını kurar. Gerçek dalgada teknenin salınım periyodu, gövdenin sönümü ve dalganın sıklığı da işin içindedir. Bir dergi denemesi fikir verir: yaklaşık 16 tonluk bir motoryatta, serinin 18.700 Nm'lik 19k modeli yandan dalgada neredeyse hiç yalpa bırakmamış, cihazsız kardeş tekne ise 35 dereceyi aşan yalpa yapmıştır. Tek bir gün ve tek bir teknedir, sizin için söz değildir."
+  },
+  {
+   "t": "h2",
+   "x": "Sallanmayı ölçün: periyot testi"
+  },
+  {
+   "t": "p",
+   "x": "Üreticiye \"çok sallanıyor\" demek yerine sayı verin. FAO'nun küçük tekneler için anlattığı yöntem evde uygulanabilir:"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Rüzgârsız bir günde, durgun suda halatları boşlayın. Tekne ne iskeleye ne dibe değsin.",
+    "İki kişi bir bordadan diğerine ritimle geçerek tekneyi hafifçe salladıktan sonra ortada dursun.",
+    "Serbest salınımda, tekne en yana yattığı anda kronometreye basın. Aynı yana dört kez dönmesini sayın.",
+    "Süreyi dörde bölün, ölçümü en az iki kez daha yapıp ortalamasını alın."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Dört tam salınım 13,2 saniye sürdüyse periyot 3,3 saniyedir. Bu değeri yüklü ağırlık ve tekne eniyle birlikte yazın. Tekneniz alışılmadık biçimde ağır ve uzun yatıyorsa cayro almadan önce stabilitesini bir gemi mühendisine gösterin. Cayro yalpayı azaltır, stabilite eksiğini gidermez."
+  },
+  {
+   "t": "h2",
+   "x": "Koya varmadan 25 dakika önce"
+  },
+  {
+   "t": "p",
+   "x": "Volan anahtara basınca hazır olmaz. 16k modelde dengelemeye başlaması 25 dakika, tam devre çıkması 35 dakika sürer. Saat 19.00'da demirleyecekseniz 18.35'te başlatmış olmalısınız. Kapatma da aniden bitmez. Quick'in seri kılavuzu, enerji kesildikten sonra volanın bir saate kadar dönebileceğini yazar. Volanın tamamen durduğunu kumanda ekranından doğrulamadan cihaza dokunmayın. Koruyucu kapakları ise hiç açmayın, o iş yetkili servisindir."
+  },
+  {
+   "t": "h2",
+   "x": "Gece kaç kWh ister?"
+  },
+  {
+   "t": "p",
+   "x": "Güç gereksinimi en çok 2.200 W. İlk 25 dakikanın üst sınırı 2,2 × 25 ÷ 60 = 0,92 kWh. Tam devirden sonra çekiş genellikle azalır, ama elinizde kararlı çalışma değeri yoksa hesabı tavandan yapın:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "2.200 W tavan değeriyle elektrik hesabı",
+   "sutunlar": [
+    "Soru",
+    "Hesap",
+    "Sonuç"
+   ],
+   "satirlar": [
+    [
+     "230 V'ta akım",
+     "2.200 ÷ 230",
+     "9,6 A"
+    ],
+    [
+     "12 V aküden, %90 verimli invertörle",
+     "2.200 ÷ 12 ÷ 0,9",
+     "204 A"
+    ],
+    [
+     "8 saatlik gece, üst sınır",
+     "2,2 × 8",
+     "17,6 kWh"
+    ],
+    [
+     "Aynı invertörle 12,8 V 100 Ah lityum akü",
+     "17,6 ÷ 0,9 ÷ 1,28",
+     "15,3, yani en az 16 adet"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Son satır neden çoğu teknede [jeneratörün](/kategori/tekne-jenerator) gündeme geldiğini açıklar. Kararlı çekiş tavanın yarısı olsa bile sekiz akü gerekir. Akşam iki üç saat sofra keyfi içinse [lityum akü](/kategori/aku-gunes-enerjisi/lityum-aku) ve güçlü bir [invertör](/kategori/aku-gunes-enerjisi/invertor) konuşulabilir. Üreticiden mutlaka kararlı çalışma gücünü isteyin, bütün planı bu sayı değiştirir."
+  },
+  {
+   "t": "h2",
+   "x": "Yer, ağırlık, yatak"
+  },
+  {
+   "t": "p",
+   "x": "16k modelin gövdesi 610 × 610 × 663 mm, ağırlığı 500 kg. 16 tonluk teknede bu yüzde 3,1 demektir. Bir tarafa konan 500 kilo tekneyi yatırır, kıça konan kıçı oturtur. Seri kılavuzundan montajdan önce bilinmesi gerekenler:"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Cihaz teknenin enine eksenine paralel, mümkünse gövdenin alçak bölümüne yerleştirilir. Su hattına göre eğim ± 2° içinde kalmalıdır.",
+    "Yatak yalnız 500 kiloyu değil, ürettiği momenti de taşır. Kılavuz taşıyıcı yapının doğrulanmasını, şüphede gemi mühendisinin hesabını ister.",
+    "Yer kuru ve havalandırmalı olmalıdır. Kılavuz 16k gövdesinin üstünde 210 mm, dört yanında 200 mm boşluk ister. Sürücü ünitesinin çevresinde en az 10 cm boşluk bırakılır.",
+    "Kontroller 1.000 saatte ya da yılda bir yapılır. Vidalar montajdan yaklaşık bir hafta sonra yeniden kontrol edilir. Periyodik bakım ve ilk çalıştırma yetkili servisin işidir."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Dümen başındaki [5 inç dokunmatik panel](/urun/quick-mc-x-dokunmatik-ekranli-kontrol-paneli-0339115d) ve kablosu ayrı sipariş edilir. Kablo 12 metredir, güzergâhı önceden iple ölçün."
+  },
+  {
+   "t": "h2",
+   "x": "Belki de cayroya gerek yok"
+  },
+  {
+   "t": "p",
+   "x": "Rahatsızlık yalnız seyirde, tekne bir yana yatık giderken oluyorsa sorun yük dağılımı ya da rüzgâr olabilir. Bunu [trim tab](/kategori/tekne-motor-aksami/trim-tab) çok daha basit çözer, ama demirde işe yaramaz. Demirde ara sıra sallanıyorsanız kıçtan ikinci bir demirle pruvayı dalgaya çevirmeyi deneyin. Yer darsa ve komşular tek demirdeyse bunu yapmayın, tekneler farklı salınır."
+  },
+  {
+   "t": "h2",
+   "x": "Teklif isterken bu listeyi gönderin"
+  },
+  {
+   "t": "p",
+   "x": "Marka, model, boy, en ve dolu depoyla ağırlık. Ölçtüğünüz periyot. Jeneratörün kW değeri ve akü kapasitesi. Düşünülen yerin en, boy, yükseklik ölçüsü ve birkaç fotoğrafı. En çok nerede kullanacağınız: demirde mi, yavaş balık seyrinde mi? [Bize yazdığınızda](/iletisim) bu bilgilerle doğru modeli konuşmak çok daha kolay olur."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "0339016D",
+    "0339115D"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Cayro kapanırsa tekne tehlikeye girer mi?",
+   "c": "Teknenin kendi stabilitesi değişmez, yalnız yalpa geri gelir. Güvertede ayakta duranlar buna hazır olmayabilir, kapatmadan önce haber verin. Cihazı her zaman kendi panelinden durdurun."
+  },
+  {
+   "s": "Baş kıç vurmayı da azaltır mı?",
+   "c": "Hayır. Bu cihazlar sancak iskele yalpasına karşı çalışır. Dalgaya baştan giderken oluşan vurmada hız, rota açısı ve trim ayarı belirleyicidir."
+  },
+  {
+   "s": "İki küçük cihaz mı, bir büyük mü?",
+   "c": "İkisi de olabilir. İki cihaz ağırlığı bölüştürür ve biri durursa diğeri çalışır, ama iki yatak ve iki kablo hattı ister. Quick kılavuzu birden çok ünitede volanların ters yönlerde dönmesini ister."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Quick: MC²X serisi AC kullanım ve montaj kılavuzu (PDF)",
+   "url": "https://cdn.shopify.com/s/files/1/0720/9343/4159/files/CMMC2XACEN00_Man_MC2_SERIE_X_AC_EN_rev002A_06_2022.pdf"
+  },
+  {
+   "ad": "Yachting News: On Test, Quick MC2 X",
+   "url": "https://www.yachtingnews.com/quick-mc2-x-stabilizers/"
+  },
+  {
+   "ad": "BoatTEST: Gyroscopic Stabilizers, AC Powered Units",
+   "url": "https://boattest.com/article/gyroscopic-stabilizers-part-2-ac-powered-units.md"
+  },
+  {
+   "ad": "FAO: küçük balıkçı tekneleri için yalpa periyodu testi (PDF)",
+   "url": "https://www.fao.org/docrep/pdf/011/i0625e/i0625e03b.pdf"
+  }
+ ]
+}
