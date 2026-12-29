@@ -123,5 +123,7 @@ Dosya aynı adla değişince `app/page.js` içindeki `ANA_V` artırılır (taray
 | ringo | Connelly Hot Rod (7485794 ile aynı), boatersoutlet.com HotRod (1080 × 1080) | images.unsplash.com/photo-1484291470158-b8f8d608850d (3600 × 2400) |
 | mako | Asiwo Mako sarı (SAC-Mako), sualtiscooter.com (1600 × 1200) | images.unsplash.com/photo-1498747946579-bde604cb8f44 (4608 × 2592), mavi tonda |
 | mangal | Magma A10-205 (4830005 ile aynı kare), wholesalemarine.com (600 × 600; daha büyüğü bulunamadı), Real-ESRGAN ile netleştirildi. Kaynakta beyaza silinen montaj borusu ve gaz tüpünün altı çizimle tamamlandı | images.unsplash.com/photo-1439405326854-014607f694d7 (3600 × 2400) |
+| irgat | Quick Regal RG5, tamburlu, güverte üstü (0239577B ile aynı kare), quickitaly.com Regal2300DX_b_TOP_02.jpg (1042 × 1024; üreticinin en büyüğü) | images.unsplash.com/photo-1468581264429-2548ef9eb732 (3600 × 2400); güverte çizimdir |
+| pusula | Ritchie FD-600 (2540600C ile aynı kare), ritchienavigation.com FD-600.jpg (1200 × 1200). Gömme montaj olduğu için panelin altında kalan siyah gövde gösterilmez | images.unsplash.com/photo-1518837695005-2083093ee35b (3600 × 2400); dümen paneli çizimdir |
 
-Ringo, mako, mangal ve suex 28.12.2026'da eklendi (Emre'nin isteği: seçim satırının boş kalan yeri dolsun).
+Ringo, mako, mangal ve suex 28.12.2026'da eklendi (Emre'nin isteği: seçim satırının boş kalan yeri dolsun). Irgat ve pusula 29.12.2026'da eklendi (Emre'nin isteği: iki afiş daha).
