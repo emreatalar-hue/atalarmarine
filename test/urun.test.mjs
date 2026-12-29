@@ -78,8 +78,8 @@ test('marka adı ve ana sayfa SEO: tek biçim, uzunluk sınırları, WebSite + S
   const ld = websiteJsonLd('https://atalarmarine.com/');
   assert.equal(ld['@type'], 'WebSite');
   assert.equal(ld.url, 'https://atalarmarine.com/');
-  assert.deepEqual(ld.alternateName, ['atalarmarine.com']);
-  assert.deepEqual(SITE_ALT_NAMES, ['atalarmarine.com']);
+  assert.deepEqual(ld.alternateName, ['AtalarMarine']);
+  assert.ok(!SITE_ALT_NAMES.some((n) => /\.com/.test(n)), 'alan adı ad olarak verilmez');
   assert.equal(ld.potentialAction.target.urlTemplate, 'https://atalarmarine.com/ara?q={search_term_string}');
   assert.equal(ld.potentialAction['query-input'], 'required name=search_term_string');
 });

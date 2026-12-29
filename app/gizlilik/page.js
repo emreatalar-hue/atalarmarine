@@ -2,7 +2,7 @@ import { sellerInfo } from '@/lib/shop.js';
 
 export const metadata = {
   title: 'Gizlilik ve ödeme güvenliği',
-  description: 'atalarmarine.com’da kişisel bilgilerin korunması, kartla ödemenin nasıl yapıldığı, kart bilgilerinin neden bizde bulunmadığı ve güvenli alışveriş önerileri.',
+  description: 'Atalar Marine’de kişisel bilgilerin korunması, kartla ödemenin nasıl yapıldığı, kart bilgilerinin neden bizde bulunmadığı ve güvenli alışveriş.',
   alternates: { canonical: '/gizlilik' },
 };
 export const dynamic = 'force-dynamic';

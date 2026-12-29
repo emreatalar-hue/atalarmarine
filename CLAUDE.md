@@ -28,6 +28,10 @@ Site adı **Atalar Marine**. "peşin kaça", "pesinkaca", "Zentra", tarım/bilgi
 ## Ödeme
 - Kredi kartı (sanal POS firması seçilebilir; anahtarlar yalnız sunucu ortamında) ve havale / EFT. Kart bilgisi sitemize girilmez, saklanmaz.
 
+## Arama motoru (SEO; Emre'nin kararı, 2026-12-29: "Başlık: Atalar Marine olacak")
+- Site adı her yerde **Atalar Marine** (`lib/brand.js`): ana sayfa başlığı ve H1 bu adla başlar, WebSite / mağaza verisinde `name` budur, alternatif adlara alan adı yazılmaz. Meta metinlerde "atalarmarine.com" yerine ad kullanılır.
+- Ürün başlığı "{ad} fiyatı | Atalar Marine" (65 karaktere sığan biçim, `lib/seo.js` `productTitle`); fiyat rakamı başlığa yazılmaz, fiyat her gün değişir.
+
 ## İçerik
 - Tüm açıklamalar özgündür; tedarikçi metni kopyalanmaz. Kaynakta olmayan ölçü, güç, sertifika, garanti süresi uydurulmaz. Kategori metinlerinde karşılaştırma öne çıkar.
 - Uydurma yorum, puan, satış adedi, geri sayım ya da "son 3 ürün" baskısı yoktur.

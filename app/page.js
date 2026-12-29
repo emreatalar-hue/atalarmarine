@@ -107,7 +107,7 @@ export default async function HomePage() {
             <div className="am-cover-box">
               <div className="am-cover">
                 <Photo f="kapak" w={[960, 1920, 2880]} width="1920" height="1200" sizes="(max-width: 760px) 160vw, 100vw" alt="Turkuaz bir koyda demirli şişme bot ve yanında yüzen dalgıç, havadan görünüm" eager />
-                <h1 id="kapak-b" className="am-cover-w"><span>Deniz günü</span><span className="pk-sr">: motor, bot ve tekne malzemeleri</span></h1>
+                <h1 id="kapak-b" className="am-cover-w"><span className="pk-sr">Atalar Marine, motor, bot ve tekne malzemeleri: </span><span>Deniz günü</span></h1>
                 <Photo f="kapak-bot" w={[960, 1920, 2880]} width="1920" height="1200" sizes="(max-width: 760px) 160vw, 100vw" alt="" eager />
               </div>
               <ul className="am-cover-days">{DAY.map(([id, t]) => <li key={id}><a href={`#${id}`}>{t}</a></li>)}</ul>

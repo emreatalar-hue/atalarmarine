@@ -28,7 +28,7 @@ export async function generateMetadata({ params, searchParams }) {
   const own = page === 1 ? categoryContent(slug).altlar[alt]?.kisa || old : '';
   return {
     title: `${name} fiyatları, ${group}${suffix}`,
-    description: categoryDescription(own, `${group}, ${name}: KDV dahil güncel fiyatlar ve stok bilgisi.${page > 1 ? ` Sayfa ${page}.` : ''}`),
+    description: categoryDescription(own, `Atalar Marine’de ${name} modelleri (${group}): KDV dahil güncel fiyatlar, stok durumu ve teknik özellikler.${page > 1 ? ` Sayfa ${page}.` : ''}`),
     alternates: { canonical: pageHref(`/kategori/${slug}/${alt}`, page) },
     ...((await hasStock(slug, alt).catch(() => true)) ? {} : { robots: { index: false, follow: true } }),
   };

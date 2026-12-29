@@ -24,7 +24,7 @@ export async function generateMetadata({ params, searchParams }) {
   // Her sayfa kendi adresini canonical gösterir (1. sayfa yalın adres); başlıkta sayfa numarası yer alır.
   const suffix = page > 1 ? `, sayfa ${page}` : '';
   // Başlık ve açıklama içerik dosyasından; yoksa kategori yazısından (düz metin, ≤155 karakter). 2. sayfadan sonra şablon (açıklama tekrar etmesin).
-  const fallback = `${name}: KDV dahil güncel fiyatlar ve stok bilgisi.${page > 1 ? ` Sayfa ${page}.` : ''}`;
+  const fallback = `Atalar Marine’de ${name} ürünleri: KDV dahil güncel fiyatlar, stok durumu ve teknik özellikler.${page > 1 ? ` Sayfa ${page}.` : ''}`;
   const cat = page === 1 && !content.description ? await categoryMeta(slug).catch(() => null) : null;
   return {
     title: `${content.title || `${name} fiyatları`}${suffix}`,

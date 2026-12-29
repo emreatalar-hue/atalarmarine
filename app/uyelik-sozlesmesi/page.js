@@ -3,7 +3,7 @@ import { sellerInfo } from '@/lib/shop.js';
 
 export const metadata = {
   title: 'Üyelik sözleşmesi',
-  description: 'atalarmarine.com üyelik koşulları: hesabın açılması ve kapatılması, tarafların yükümlülükleri, hesap güvenliği ve uyuşmazlık hâlinde başvuru yolları.',
+  description: 'Atalar Marine üyelik koşulları: hesabın açılması ve kapatılması, tarafların yükümlülükleri, hesap güvenliği ve uyuşmazlık hâlinde başvuru yolları.',
   alternates: { canonical: '/uyelik-sozlesmesi' },
 };
 export const dynamic = 'force-dynamic';

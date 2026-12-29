@@ -56,14 +56,41 @@ test('teslim süresi ayarı: varsayılan 1–3 iş günü, ortamdan değiştiril
   assert.equal(handlingText({ min: 2, max: 2 }), '2 iş günü');
 });
 
-test('ürün başlığı: 60 karakteri aşarsa site eki atılır', async () => {
-  const { productTitle, TITLE_SUFFIX } = await import('../lib/seo.js');
-  assert.equal(productTitle('Sublue Mix', 12999), 'Sublue Mix fiyatı: 12.999 TL');
-  assert.equal(('Sublue Mix fiyatı: 12.999 TL' + TITLE_SUFFIX).length <= 60, true);
+test('ürün başlığı: marka eklenir, sığmazsa sırayla kısalır; fiyat rakamı yazılmaz', async () => {
+  const { productTitle, TITLE_SUFFIX, PRODUCT_TITLE_MAX } = await import('../lib/seo.js');
+  assert.equal(TITLE_SUFFIX, ' | Atalar Marine');
+  assert.equal(productTitle('Sublue Mix', 12999), 'Sublue Mix fiyatı');
+  const mid = 'Southco Beetle kulplu kilit, model siyah, 16 mm'; // "fiyatı" sığmaz, marka sığar
+  assert.ok((`${mid} fiyatı` + TITLE_SUFFIX).length > PRODUCT_TITLE_MAX && (mid + TITLE_SUFFIX).length <= PRODUCT_TITLE_MAX);
+  assert.equal(productTitle(mid, 100), mid);
   const long = 'Husqvarna 135R Benzinli Tırpan Profesyonel Seri Uzun Model';
-  assert.deepEqual(productTitle(long, 21500.5), { absolute: `${long} fiyatı: 21.500,50 TL` });
-  assert.equal(productTitle('Ürün X', 0), 'Ürün X', 'fiyatsız üründe "0 TL" yazılmaz');
-  assert.doesNotMatch(JSON.stringify(productTitle(long, 0)), /0 TL/);
+  assert.deepEqual(productTitle(long, 21500.5), { absolute: long });
+  assert.equal(productTitle('Ürün X', 0), 'Ürün X', 'fiyatsız üründe "fiyatı" yazılmaz');
+  assert.doesNotMatch(JSON.stringify([productTitle('Sublue Mix', 12999), productTitle(long, 5)]), /TL/);
+});
+
+test('site adı: WebSite ve mağaza verisi, ana sayfa başlığı ve H1 "Atalar Marine"; alan adı ad olarak verilmez', async () => {
+  const { storeJsonLd, productJsonLd, categoryDescription, META_MAX } = await import('../lib/seo.js');
+  const { websiteJsonLd, HOME_TITLE, HOME_DESCRIPTION } = await import('../lib/brand.js');
+  const base = 'https://atalarmarine.com';
+  const store = storeJsonLd(base, { title: 'X Ltd. Şti.', address: 'Mansuroğlu Mah. 288 Sokak No: 31-A Demir Plaza, Bayraklı / İzmir', phone: '+90' });
+  const site = websiteJsonLd(base);
+  for (const x of [store, site]) {
+    assert.equal(x.name, 'Atalar Marine');
+    assert.doesNotMatch(JSON.stringify(x.alternateName), /\.com/);
+    assert.equal(x.url, `${base}/`);
+  }
+  assert.equal(site.publisher['@id'], store['@id']);
+  assert.deepEqual([store.address.streetAddress, store.address.addressLocality, store.address.addressRegion], ['Mansuroğlu Mah. 288 Sokak No: 31-A Demir Plaza', 'Bayraklı', 'İzmir']);
+  assert.equal(storeJsonLd(base, { address: 'Tek satır adres' }).address.streetAddress, 'Tek satır adres');
+  assert.ok(HOME_TITLE.startsWith('Atalar Marine') && HOME_DESCRIPTION.startsWith('Atalar Marine'));
+  assert.match(read('app/page.js'), /<h1[^>]*><span className="pk-sr">Atalar Marine/);
+  const p = { slug: 'a', name: 'A', sku: '1', mpn: 'M1', price: 10, in_stock: true, images: [] };
+  const ld = productJsonLd(p, base, 'd', {}, { category: 'Güverte > Menteşe', group: 'mt:a' });
+  assert.deepEqual([ld.mpn, ld.category, ld.inProductGroupWithID, ld.offers.seller['@id']], ['M1', 'Güverte > Menteşe', 'mt:a', store['@id']]);
+  assert.ok(!('gtin' in ld) && !('inProductGroupWithID' in productJsonLd(p, base, 'd')));
+  const d = categoryDescription('Islak egzoz için hortum, su kilidi, kuğu boynu, döner bağlantı ve kelepçeler.', 'x');
+  assert.ok(d.includes('Atalar Marine') && d.length <= META_MAX, d);
 });
 
 test('ürün JSON-LD: durum, kargo süresi, iade politikası; 0 fiyat yazılmaz', async () => {

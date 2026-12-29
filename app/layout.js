@@ -21,7 +21,8 @@ import { menuDepartments } from '@/lib/departments.js';
 import { sellerInfo } from '@/lib/shop.js';
 import { headers } from 'next/headers';
 import { telHref, waHref } from '@/lib/contact.js';
-import { SITE_NAME, SITE_ALT_NAMES, SITE_EMAIL, HOME_TITLE, HOME_DESCRIPTION } from '@/lib/brand.js';
+import { SITE_NAME, HOME_TITLE, HOME_DESCRIPTION } from '@/lib/brand.js';
+import { storeJsonLd } from '@/lib/seo.js';
 
 export const metadata = {
   metadataBase: new URL(process.env.APP_URL || 'https://atalarmarine.com'),
@@ -56,19 +57,7 @@ export default async function RootLayout({ children }) {
   // GA4 / Google Ads: ortam değişkenleri boşsa hiçbir Google kodu eklenmez; doluysa yalnız çerez onayıyla yüklenir.
   const ga = analyticsConfig();
   const base = process.env.APP_URL || 'https://atalarmarine.com';
-  // Mağaza bilgisi (arama motorları için): şirket unvanı, adres, telefon ve e-posta.
-  const orgLd = {
-    '@context': 'https://schema.org',
-    '@type': 'OnlineStore',
-    name: SITE_NAME,
-    alternateName: [...SITE_ALT_NAMES],
-    url: base,
-    logo: `${base}/logo.png`,
-    image: `${base}/icon-512.png`,
-    telephone: seller.phone || seller.mobile || undefined,
-    email: SITE_EMAIL,
-    address: seller.address ? { '@type': 'PostalAddress', streetAddress: seller.address, addressCountry: 'TR' } : undefined,
-  };
+  const orgLd = storeJsonLd(base, seller);
   // Yapay zekâ asistanı yalnız ASISTAN=1 ve ASISTAN_API_KEY varken eklenir (varsayılan kapalı); panel paketi tıklanınca yüklenir.
   const asistan = widgetConfig();
   const asistanCfg = asistan.enabled ? { welcome: asistan.welcome, maxChars: asistan.maxChars, waNumber: quoteWhatsapp(seller), phone: seller.phone || '', hours: seller.hours || '' } : null;
