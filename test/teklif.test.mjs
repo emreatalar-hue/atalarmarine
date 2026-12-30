@@ -229,7 +229,7 @@ test('teklif: fiyatsız ürün kuralları (WhatsApp, JSON-LD, feed, vitrin, sepe
   assert.deepEqual([l.unpriced, l.inStock], [true, false]);
   assert.match(read('lib/shop.js'), /if \(p\.quote_only\) \{\s*line\.quote = true;\s*line\.price = 0;/);
   // Açıklaması yeniden yazılmaz; eşitleme fiyat korumasıyla stok dışı yapmaz.
-  assert.match(read('lib/rewrite.js'), /source NOT IN \('kbk', 'replaced', 'teklif'\)/);
+  assert.match(read('lib/rewrite.js'), /source NOT IN \('kbk', 'replaced', 'teklif', 'deka'\)/);
   assert.match(read('lib/sync/run.js'), /WHERE in_stock AND price <= 0 AND NOT quote_only/);
 });
 
