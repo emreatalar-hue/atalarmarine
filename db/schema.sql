@@ -700,6 +700,16 @@ CREATE TABLE IF NOT EXISTS sacar_details (
   tried_at  timestamptz NOT NULL DEFAULT now()
 );
 -- Süreçler arası istek aralığı kapısı (Saçar robots.txt Crawl-delay 30: tarayıcı ve gösterildikçe inen fotoğraflar aynı kapıdan geçer).
+-- dekamarine.com liste taramaları (lib/sync/deka.js); items yalnız son geçerli taramada durur.
+CREATE TABLE IF NOT EXISTS deka_scans (
+  id          bigserial PRIMARY KEY,
+  started_at  timestamptz NOT NULL DEFAULT now(),
+  finished_at timestamptz,
+  status      text NOT NULL DEFAULT 'running',
+  total       integer NOT NULL DEFAULT 0,
+  note        text NOT NULL DEFAULT '',
+  items       jsonb
+);
 CREATE TABLE IF NOT EXISTS source_gates (
   host     text PRIMARY KEY,
   last_at  timestamptz NOT NULL DEFAULT 'epoch'

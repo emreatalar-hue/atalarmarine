@@ -12,6 +12,7 @@ import { processEngageTasks } from '../lib/engage-tasks.js';
 import { processAsistanTasks } from '../lib/asistan-tasks.js';
 import { purgeViews } from '../lib/sayac.js';
 import { processGuestOrderTasks } from '../lib/guest-orders.js';
+import { runDekaScan, dekaDue } from '../lib/sync/deka.js';
 import { runMarintekScan, scanDue, cleanupStaleScans } from '../lib/sync/marintek-store.js';
 
 const once = process.argv.includes('--once');
@@ -72,6 +73,7 @@ async function marintekScan() {
 }
 
 if (once && process.argv.includes('--marintek') && process.env.MARINTEK !== '0') await marintekScan();
+if (once && process.argv.includes('--deka') && process.env.DEKA !== '0') await runDekaScan({ log: (m) => console.log(`[deka ${stamp()}] ${m}`) });
 if (once) {
   await run();
   await pool().end();
@@ -137,6 +139,26 @@ if (once) {
     mtTick();
   }
   setInterval(mtTick, 60_000);
+  // dekamarine.com listesi (~4 dk): her gün 19:20 İstanbul (DEKA_SCHEDULE; lib/sync/deka.js), bitince eşitleme çalışır.
+  let dekaBusy = false;
+  const dekaTick = async () => {
+    if (dekaBusy || process.env.DEKA === '0') return;
+    dekaBusy = true;
+    try {
+      if (!(await dekaDue()).due) return;
+      const r = await runDekaScan({ log: (m) => console.log(`[deka ${stamp()}] ${m}`) });
+      if (r.status === 'done') {
+        while (running) await new Promise((ok) => setTimeout(ok, 30_000));
+        await guarded();
+      }
+    } catch (err) {
+      console.error(`[deka ${stamp()}] ${err.message}`);
+    } finally {
+      dekaBusy = false;
+    }
+  };
+  dekaTick();
+  setInterval(dekaTick, 60_000);
   // Yönetici panelinden istenen elle eşitleme: dakikada bir bekleyen istek var mı bakılır.
   setInterval(async () => {
     if (running) return;
