@@ -253,7 +253,7 @@ export default async function HomePage() {
 
       {logos.length > 0 && (
         <section className="pk-wrap am-sec am-brands" id="markalar">
-          <h2>Markalar</h2>
+          <div className="am-blog-h"><h2>Markalar</h2><a className="am-more" href="/markalar">Bütün markalar</a></div>
           <ul>
             {logos.map((b) => <li key={b.key}><a href={`/ara?q=${encodeURIComponent(b.name)}`}><img src={`/ana/marka/${b.key}.webp`} width="220" height="100" alt={b.name} loading="lazy" decoding="async" /></a></li>)}
           </ul>

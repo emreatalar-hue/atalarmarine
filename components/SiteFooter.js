@@ -15,7 +15,7 @@ const Icon = ({ d }) => <svg viewBox="0 0 24 24" width="22" height="22" fill="no
 
 const MENUS = [
   ['Alışveriş', [['Mağaza', '/#magaza'], ['Kategoriler', '/#kategoriler'], ['Sipariş takibi', '/siparis-takip'], ['Favoriler', '/favoriler'], ['Toplu alım teklifi', '/teklif']]],
-  [SITE_NAME, [['Hakkımızda', '/hakkimizda'], ['Blog', '/blog'], ['İletişim', '/iletisim'], ['İade ve cayma', '/iade-ve-cayma']]],
+  [SITE_NAME, [['Hakkımızda', '/hakkimizda'], ['Markalar', '/markalar'], ['Blog', '/blog'], ['İletişim', '/iletisim'], ['İade ve cayma', '/iade-ve-cayma']]],
   ['Bilgilendirme', [['Ön bilgilendirme formu', '/on-bilgilendirme'], ['Mesafeli satış sözleşmesi', '/mesafeli-satis-sozlesmesi'], ['Üyelik sözleşmesi', '/uyelik-sozlesmesi'], ['Gizlilik ve ödeme güvenliği', '/gizlilik'], ['KVKK aydınlatma metni', '/kvkk'], ['Çerez politikası', '/cerez-politikasi']]],
 ];
 
