@@ -1,0 +1,233 @@
+{
+ "slug": "batmaz-anahtarlik-kac-anahtar-tasir",
+ "baslik": "Batmaz anahtarlık kaç anahtar taşır? Yüzdürme hesabı",
+ "aciklama": "Anahtar denize düşünce yüzer mi? Mutfak terazisi ve bir kova suyla ölçün. Ardından telefon kılıfı için hava payı, IPX tablosu ve sızdırmazlık testi.",
+ "tarih": "2027-01-03T13:00:00+03:00",
+ "kategori": "tekne-hediyelik",
+ "ozet": "Üstünde \"batmaz\" yazan anahtarlık, beş anahtar takınca batabilir. Sınırı evde nasıl bulacağınızı ve telefon kılıfını nasıl deneyeceğinizi anlatıyoruz.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "3336825"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "İskeleden bota geçerken cebinizden bir şıngırtı gelir, sonra küçük bir \"cup\" sesi. Kontak anahtarı gitmiştir. Batmaz anahtarlık tam bu an içindir, ama her yükü taşımaz. Taşıyıp taşımadığını iskelede değil, mutfakta öğrenmek gerekir. Aynı kovayla telefon kılıfını da sınayabilirsiniz."
+  },
+  {
+   "t": "h2",
+   "x": "Anahtar suda ne kadar ağır?"
+  },
+  {
+   "t": "p",
+   "x": "Suya giren her cisim, yerini aldığı su kadar hafifler. Pirinç anahtarın santimetreküpü yaklaşık 8,5 gramdır. 10 gramlık bir anahtar 1,18 ml yer kaplar, tatlı suda 1,2 gram hafifler ve geriye 8,8 gram kalır. Çelikte sonuç neredeyse aynıdır. Kısa yolu şudur:"
+  },
+  {
+   "t": "p",
+   "x": "Yüzdürülecek yük = metal parçaların toplam ağırlığı × 0,88"
+  },
+  {
+   "t": "p",
+   "x": "Uzaktan kumandalı anahtarda durum değişir. Plastik gövdenin içi kısmen hava doludur, aynı ağırlıktaki metalden çok daha az yük bindirir. Onu hesapla değil, denemeyle bulun. Tabii denemeyi kumandanın kendisiyle değil, eşit yükle yapın, çünkü çoğu suya dayanıklı değildir."
+  },
+  {
+   "t": "h2",
+   "x": "Örnek demetler"
+  },
+  {
+   "t": "tablo",
+   "baslik": "Metal anahtar demetinin sudaki yükü (örnek ağırlıklar)",
+   "sutunlar": [
+    "Demet",
+    "Terazide",
+    "Suda kalan yük",
+    "Aranacak en az kapasite"
+   ],
+   "satirlar": [
+    [
+     "1 kontak anahtarı ve halka",
+     "15 g",
+     "13 g",
+     "17 g"
+    ],
+    [
+     "2 anahtar, halka, küçük kilit anahtarı",
+     "31 g",
+     "27 g",
+     "36 g"
+    ],
+    [
+     "5 anahtar ve halka",
+     "56 g",
+     "49 g",
+     "64 g"
+    ],
+    [
+     "5 anahtar, halka, 40 g şişe açacağı",
+     "96 g",
+     "84 g",
+     "110 g"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Son sütunda yükün üstüne yüzde 30 pay ekledik. Bu pay bizim önerimizdir. Köpük zamanla ezilir, kumaş kılıf su çeker, siz de bir gün demete yeni bir anahtar eklersiniz. Tablonun son satırı en sık yapılan hatayı gösterir: tek bir süs, yükü 49 gramdan 84 grama çıkarır."
+  },
+  {
+   "t": "h2",
+   "x": "Kapasiteyi evde ölçün"
+  },
+  {
+   "t": "p",
+   "x": "Ambalajda taşıma değeri yazmıyorsa beş dakikada kendiniz bulun. Gerekenler: mutfak terazisi, bir kova su, küçük bir poşet, bir avuç çelik vida ya da somun."
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Anahtarlığı poşetle birlikte suya bırakın. Poşetin ağzı açık olsun, içinde hava kalmasın.",
+    "Poşete vidaları birer birer ekleyin.",
+    "Anahtarlık tamamen suya gömülüp batmaya başladığı anda durun.",
+    "Son vidayı çıkarın, kalanları kurulayıp tartın ve 0,87 ile çarpın."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Örnek: 62 gram vidada hâlâ yüzüyor, bir vida daha konunca batıyor. Kapasite 62 × 0,87 = 54 gramdır. Tablodaki ikinci demeti rahat taşır. 5 anahtarlı demetin yükü 49 gram olduğundan onu da yüzdürür, ama aradığımız payı bırakmaz. Musluk suyunda yaptığınız deneme güvenli taraftadır. Deniz suyu daha yoğundur ve biraz daha fazla kaldırır."
+  },
+  {
+   "t": "h2",
+   "x": "Yüzmek yetmez, görünmesi gerekir"
+  },
+  {
+   "t": "p",
+   "x": "Kapasitesinin sınırında yüzen anahtarlığın yalnız ucu su üstünde kalır. Hafif bir çırpıntıda beş metreden bile zor seçilir. Sarı ve turuncu, lacivert suda en kolay seçilen renklerdir. [Osculati batmaz anahtarlığın Muz modeli](/urun/osculati-batmaz-anahtarlik-model-muz-3336825) fotoğrafta birkaç renkte görünür, hangi rengin geleceğini siparişten önce bize sorun. [Çıpa modeli](/urun/osculati-batmaz-anahtarlik-model-cipa-3336822) gibi seçenekler [anahtarlık](/kategori/tekne-hediyelik/anahtarlik) sayfasında."
+  },
+  {
+   "t": "p",
+   "x": "Düşürmemek ise her zaman daha iyidir. [Sustalı kilitli Wichard anahtarlık](/urun/wichard-sustali-kilitli-anahtarlik-3362305) yüzdürme için değil, kemere ya da çanta halkasına bağlamak içindir. İkisini birlikte kullanabilirsiniz: seyirde bağlı, elden ele geçerken yüzer. Yalnız metal kilidin ağırlığını da yüke ekleyin."
+  },
+  {
+   "t": "p",
+   "x": "Karıştırılmaması gereken bir şey var: dıştan takma motorun acil stop kordonu anahtarlık değildir. Kordonu üretici nasıl istiyorsa öyle, sürücünün üstüne takın, ucuna süs bağlamayın."
+  },
+  {
+   "t": "h2",
+   "x": "Telefon kılıfı: IPX harfleri ne diyor?"
+  },
+  {
+   "t": "p",
+   "x": "Kılıfın üstündeki kod, hangi suya karşı denendiğini söyler. X, toz için ayrı bir değer verilmediğini gösterir."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Teknede IPX değerini okuma",
+   "sutunlar": [
+    "Kod",
+    "Deneme",
+    "Teknede karşılığı"
+   ],
+   "satirlar": [
+    [
+     "IPX4",
+     "Her yönden sıçrama",
+     "Hafif yağmur, el yıkarken sıçrayan su"
+    ],
+    [
+     "IPX6",
+     "Güçlü su püskürtme",
+     "Serpinti, güverte yıkama"
+    ],
+    [
+     "IPX7",
+     "1 metreye kadar suda 30 dakika",
+     "Düşüp hemen alınan telefon"
+    ],
+    [
+     "IPX8",
+     "1 metreden derin; derinlik ve süreyi üretici belirler",
+     "Ürünün üstündeki iki sayıyı okuyun"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Bu denemeler tatlı suyla ve yeni ürünle yapılır. Aquapac, zamanla yıpranan contanın korumayı düşürdüğünü ve tuzlu suyun denemeye dahil olmadığını açıkça yazar. Eski kılıfa ilk günkü kadar güvenmeyin."
+  },
+  {
+   "t": "h2",
+   "x": "Telefon kılıfta yüzer mi?"
+  },
+  {
+   "t": "p",
+   "x": "147 × 72 × 8 mm ölçülerinde, 190 gramlık bir telefon yaklaşık 85 ml yer kaplar. Boş kılıf da 50 gram ve 40 ml olsun. Toplam 240 gramı 125 ml hacim taşıyamaz, telefon batar. Yüzmesi için içeride en az 115 ml hava kalmalıdır, bu da yarım su bardağından biraz fazladır. Kılıfı kapatırken havanın tamamını sıkıp çıkarırsanız yüzme payını da çıkarmış olursunuz."
+  },
+  {
+   "t": "p",
+   "x": "Yüzdürme pedi verilen kılıflarda iş kolaylaşır. Aquapac kendi kilitli kılıflarında 200 grama kadar çoğu cihazın bu pedle yüzdüğünü belirtir, yine de sığ suda denenmesini ister. Ağır telefonda deneme şarttır."
+  },
+  {
+   "t": "h2",
+   "x": "Beş dakikalık sızdırmazlık testi"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Kilit çevresindeki kum, tüy ve saçı silin. Tek bir kum tanesi yol açar.",
+    "Kılıfın içine telefon yerine kuru bir kâğıt mendil koyun ve kapatın.",
+    "Beş dakika suyun altında tutun, bu sırada elinizle hafifçe bastırın.",
+    "Dışını iyice kurulayın, ağzı aşağı bakacak biçimde açın.",
+    "Mendilde tek bir nem lekesi varsa kılıfı elektronik için kullanmayın."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Testi her sezon başında ve kılıf sert bir darbe aldıktan sonra yineleyin. Tuzlu sudan çıkınca kapalıyken tatlı suyla durulayın, kurulamadan açmayın. Güneşte bırakmayın, kapalı kılıfın içinde telefon hızla ısınır."
+  },
+  {
+   "t": "h2",
+   "x": "Hangi eşya için hangi kılıf?"
+  },
+  {
+   "t": "p",
+   "x": "[Aquapac telefon ve GPS kılıfında](/urun/aquapac-telefon-gps-kilifi-2646098-2646098) cihazınızın boyunu kapağıyla birlikte ölçüp iç ölçüyle karşılaştırın. Kamera için ayrı bir [kamera kılıfı](/urun/aquapac-kamera-kilifi-2646468) vardır, merceğin önünde düz ve saydam bir yüzey kalıp kalmadığına bakın. Cüzdan, evrak ve yedek anahtar [su geçirmez çantaya](/urun/osculati-su-gecirmez-canta-2636401-2636401) girer. Bütün boylar [su geçirmez çanta](/kategori/tekne-hediyelik/su-gecirmez-canta) sayfasında. Bir tekneciye hediye arıyorsanız anahtarlıkla kılıfı birlikte verin, yanına da bir kâğıt mendil koyun. Testi hemen yapacaktır."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "3336825",
+    "3362305",
+    "2646098",
+    "2636401"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Batmaz anahtarlık çocuk için can güvenliği sağlar mı?",
+   "c": "Hayır. Yalnız birkaç gramlık anahtarı yüzdürür. Suda insan güvenliği için bedene uygun, kapalı ve kontrol edilmiş can yeleği gerekir."
+  },
+  {
+   "s": "Telefonum zaten IP68, kılıfa gerek var mı?",
+   "c": "Kılıf batan telefonu yüzdürebilir ve tuzdan uzak tutar, telefonun kendi dayanımı bunları yapmaz. Üstelik üreticilerin verdiği derinlik ve süre modele göre değişir, ekranı çatlak ya da onarım görmüş telefonda geçerli sayılmaz."
+  },
+  {
+   "s": "Uzaktan kumandalı anahtar suya düşerse ne yapmalı?",
+   "c": "Çalıştırmayı denemeden pilini çıkarın, tatlı suyla hızla durulayıp kurutun. Tuz devreyi günler içinde aşındırabilir. Teknede her zaman kuru yerde duran bir yedek bulundurun."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Aquapac: About Waterproofing",
+   "url": "https://aquapac.net/pages/about-waterproofing"
+  },
+  {
+   "ad": "Aquapac: Waterproof Phone Cases Guide",
+   "url": "https://aquapac.net/blogs/adventures/waterproof-phone-cases-guide"
+  },
+  {
+   "ad": "Aquapac: Instructions, Cases with 115mm Aquaclips",
+   "url": "https://aquapac.net/pages/instructions-cases-115mm-aquaclips"
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "slug": "tekne-seyir-defteri-nasil-tutulur",
+ "baslik": "Tekne seyir defteri nasıl tutulur? Yakıt hesaplı örnek sayfa",
+ "aciklama": "Üç bölümlü sade bir defter, örnek seyir satırları, tüketim artışını yakalayan hesap, yakıt göstergesini düzeltme tablosu ve bakım saati takibi.",
+ "tarih": "2027-01-03T17:00:00+03:00",
+ "kategori": "tekne-kitap",
+ "ozet": "Defter tutmak kâğıt işi değil, teknenin size bir şey söylemesini sağlamaktır. Dört çıkışlık bir örnekle hangi sayının ne anlattığını gösteriyoruz.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "3350001"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "\"Yağı en son ne zaman değiştirdik?\" sorusuna teknede genellikle üç kişi üç ayrı yanıt verir. Defter bu tartışmayı bitirir, ama asıl işi başkadır. Aynı rotada tüketim yavaş yavaş artıyorsa bunu ne kulağınız ne göstergeniz söyler. Yan yana duran iki satır söyler. Kış, bu defteri kurmak için iyi bir zamandır."
+  },
+  {
+   "t": "h2",
+   "x": "Bir defter, üç bölüm"
+  },
+  {
+   "t": "p",
+   "x": "Bütün bilgiyi tek listeye yazmak ikinci hafta bıktırır. Kalın kapaklı, sayfaları dikişli bir defteri üçe ayırın:"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Seyir: nereden nereye, kiminle, hangi havada. Her çıkışta doldurulur.",
+    "Motor ve yakıt: saat, mil, alınan litre. Her çıkışta bir satır.",
+    "Bakım: ne yapıldı, hangi motor saatinde, hangi parça numarasıyla. Yalnız iş yapıldığında."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Suya dayanıklı, silinmeyen mürekkepli bir kalem kullanın. Dolma kalem ve su bazlı mürekkep ıslak elde dağılır. [Kalem ve pergellik](/urun/topoplastic-kalem-ve-pergellik-2059619) harita masasının yanında dursun. Kalemi aramak zorunda kalan kimse defter tutmaz."
+  },
+  {
+   "t": "h2",
+   "x": "Seyir satırında ne olmalı?"
+  },
+  {
+   "t": "p",
+   "x": "Günlük kısa çıkışta altı bilgi yeter: çıkış saati ve yeri, teknedeki kişi sayısı, varılacak yer, rüzgâr yönü ve kuvveti, varış saati, sıra dışı bir olay. Uzun geçişte belirlediğiniz aralıkla, örneğin saat başı, konumu, pusula rotasını, hızı ve barometreyi de ekleyin."
+  },
+  {
+   "t": "p",
+   "x": "Saat başı konumun pratik değeri şudur: elektronik kapanırsa son bilinen noktanız en fazla bir saat eskidir. 6 knot hızla bir saatte 6 mil gidersiniz. Son konumu, rotayı ve geçen süreyi [rota cetveli](/urun/osculati-rota-cetveli-2636285) ile haritaya taşıdığınızda aranacak alan küçülür. Yarım saat geçtiyse o noktadan rota boyunca 3 mil ölçün, [pergel](/urun/osculati-pergel-2636160) bunun içindir. Akıntı ve rüzgâr sonucu kaydırır, bunu bir tahmin sayın."
+  },
+  {
+   "t": "p",
+   "x": "Demirlediğiniz koyları da yazın: derinlik, dip cinsi, dökülen zincir, gece hangi rüzgârda tuttuğu. İki yaz sonra elinizde hiçbir kitapta olmayan bir koy rehberi olur."
+  },
+  {
+   "t": "h2",
+   "x": "Motor sayfası: dört çıkışlık örnek"
+  },
+  {
+   "t": "tablo",
+   "baslik": "Dolu tankla başlayan dönem (örnek)",
+   "sutunlar": [
+    "Çıkış",
+    "Motor saati",
+    "Mil",
+    "Not"
+   ],
+   "satirlar": [
+    [
+     "1",
+     "2,1",
+     "14",
+     "Sakin"
+    ],
+    [
+     "2",
+     "3,4",
+     "23",
+     "Dönüşte karşı rüzgâr"
+    ],
+    [
+     "3",
+     "1,8",
+     "11",
+     "Sakin"
+    ],
+    [
+     "4",
+     "2,7",
+     "18",
+     "6 kişi"
+    ],
+    [
+     "Toplam",
+     "10,0",
+     "66",
+     "Tankı doldurmak için 68 L alındı"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Tüketim 68 ÷ 10,0 = saatte 6,8 litre, 68 ÷ 66 = mil başına 1,03 litredir. Hesabın tek koşulu, dönemin başında ve sonunda tankı aynı çizgiye kadar doldurmaktır. Tek çıkışlık ölçüm yanıltır, küçük bir dolum farkı sonucu oynatır. On saat dolayında biriktirin."
+  },
+  {
+   "t": "h2",
+   "x": "İkinci dönem gelince defter konuşur"
+  },
+  {
+   "t": "tablo",
+   "baslik": "Aynı tekne, iki ay sonra",
+   "sutunlar": [
+    "Değer",
+    "İlk dönem",
+    "İkinci dönem",
+    "Fark"
+   ],
+   "satirlar": [
+    [
+     "Motor saati",
+     "10,0",
+     "10,0",
+     "0"
+    ],
+    [
+     "Mil",
+     "66",
+     "60",
+     "%9 az"
+    ],
+    [
+     "Alınan yakıt",
+     "68 L",
+     "79 L",
+     "%16 fazla"
+    ],
+    [
+     "Saatte tüketim",
+     "6,8 L",
+     "7,9 L",
+     "%16 fazla"
+    ],
+    [
+     "Mil başına tüketim",
+     "1,03 L",
+     "1,32 L",
+     "%28 fazla"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Yalnız saatlik tüketime bakan yüzde 16 görür, mil başına bakan yüzde 28. Tekne hem daha çok yakıyor hem daha az yol alıyor. İlk bakılacak yer karinadaki yosun ve midye, ardından pervane ağzı, sonra taşınan fazla yüktür. Bunlar temizse motorun kendisi incelenir. Hava farkını da unutmayın, not sütunu bunun için var."
+  },
+  {
+   "t": "p",
+   "x": "Fark menzile doğrudan yansır. 120 litrelik tankın üçte biri yedek kalsın, 80 litre kullanılsın. İlk dönemde 80 ÷ 1,03 = yaklaşık 78 mil, ikincide 80 ÷ 1,32 = yaklaşık 61 mil gidersiniz. Yazın güvenle yaptığınız rota, eylülde yedeği yer. Yedek payının mantığını [yakıt tankı yazısında](/blog/portatif-yakit-tanki-kac-litre) anlattık."
+  },
+  {
+   "t": "h2",
+   "x": "Yakıt göstergeniz doğru mu söylüyor?"
+  },
+  {
+   "t": "p",
+   "x": "Çoğu şamandıra yüksekliği ölçer, litreyi değil. Teknenin V biçimli karnına uyan bir tank aşağıda daralır, ibre yarıyı gösterdiğinde yakıtın yarısı kalmamıştır. Her dolumda ibrenin yerini ve alınan litreyi yazarsanız kendi tablonuz çıkar:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "120 litrelik daralan tank için örnek kayıt",
+   "sutunlar": [
+    "İbre",
+    "Doldurmak için alınan",
+    "Demek ki kalan",
+    "Gerçek doluluk"
+   ],
+   "satirlar": [
+    [
+     "3/4",
+     "36 L",
+     "84 L",
+     "%70"
+    ],
+    [
+     "1/2",
+     "71 L",
+     "49 L",
+     "%41"
+    ],
+    [
+     "1/4",
+     "101 L",
+     "19 L",
+     "%16"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Bu tabloyu kumanda konsoluna yapıştırın. Yanlış okuyan gösterge, bilinen bir yanlışla okuduğunda işe yarar. İbre takılıyorsa değiştirin, uygun modeller [tank şamandırası](/kategori/tekne-yakit-sistemi/samandira) sayfasında."
+  },
+  {
+   "t": "h2",
+   "x": "Bakım sayfası geleceği yazar"
+  },
+  {
+   "t": "p",
+   "x": "Bakım satırına yapılan işi yazarken bir sonrakinin saatini de yazın. Örnek: yağ 412. saatte değişti, kılavuz 100 saat istiyor, sıradaki 512. Şimdi 468. saatteyseniz 44 saatiniz var. Yılda 60 saat yapan biri için bu yaklaşık dokuz aydır. Kılavuz ayrıca \"yılda bir\" diyorsa hangisi önce gelirse o geçerlidir."
+  },
+  {
+   "t": "p",
+   "x": "Parça numaralarını, filtre markasını, kayış ölçüsünü ve sigorta değerlerini son sayfaya toplayın. Temmuzda yabancı bir limanda parça ararken en çok bu sayfayı açarsınız. Tekneyi satarken de düzenli bir bakım geçmişi, sözle anlatılandan inandırıcıdır."
+  },
+  {
+   "t": "h2",
+   "x": "Kış akşamına uygun okuma"
+  },
+  {
+   "t": "p",
+   "x": "Defteri kurarken kavramları tazelemek isterseniz Türkçe ve 518 sayfalık [Sorensen'in Motorlu Tekne Rehberi](/urun/sorensen-in-motorlu-tekne-rehberi-kitap-3350001) iyi bir eşlikçidir. Defteriniz motorun ömrünün sonuna yaklaştığını söylüyorsa İngilizce [Replacing Your Boat's Engine](/urun/replacing-your-boat-s-engine-mike-westin-138-sayfa-kitap-3350273) motor yenilemeyi konu alır. Eski basımlarda ilkelere güvenin, kural ve liman bilgisini güncel kaynaktan doğrulayın. Diğerleri [kitap](/kategori/tekne-kitap) bölümünde."
+  },
+  {
+   "t": "p",
+   "x": "Bir de sınırı çizelim: bu yazıdaki defter kendi düzeniniz içindir. Ticari kullanımda, yurt dışı seferinde ya da bayrağa göre resmî kayıt yükümlülüğü doğabilir. Sizin için neyin zorunlu olduğunu liman başkanlığına sorun."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "3350001",
+    "2636285",
+    "2636160",
+    "2059619"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Telefon uygulaması yetmez mi?",
+   "c": "Rota ve mil için çok pratiktir. Ancak telefon ıslanır, şarjı biter ya da uygulama kapanır. Uygulamayı kullanın, motor saati, yakıt ve bakımı yine deftere geçirin."
+  },
+  {
+   "s": "Motor saati göstergem yok, ne yapabilirim?",
+   "c": "Marş ve durdurma saatini yazıp farkı alın. Rölantide geçen süre de sayılır. Küçük motorda yıl sonunda birkaç saatlik hata bakım planını bozmaz."
+  },
+  {
+   "s": "Yanlış yazdığım satırı silmeli miyim?",
+   "c": "Silmeyin. Üstünü tek çizgiyle çizin, doğrusunu yanına yazın. Okunabilen bir yanlış, sonradan silinmiş bir boşluktan daha güven vericidir."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Practical Boat Owner: Log your engine hours",
+   "url": "https://www.pbo.co.uk/expert-advice/tip-of-the-day-repairs-and-advice/log-your-engine-hours-7960"
+  },
+  {
+   "ad": "Good Old Boat: The Ship's Log",
+   "url": "https://goodoldboat.com/the-ships-log/"
+  },
+  {
+   "ad": "Giornale della Vela: Logbook, how to fill it out well",
+   "url": "https://www.giornaledellavela.com/2025/10/26/logbook-how-to-fill-it-out-well-and-why-it-is-important/?lang=en"
+  },
+  {
+   "ad": "Pennsylvania Fish and Boat Commission: Safe Fueling (PDF)",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/fishandboat/documents/education/activitiesandeducationportal/safefueling.pdf"
+  }
+ ]
+}

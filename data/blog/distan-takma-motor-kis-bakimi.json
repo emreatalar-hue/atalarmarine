@@ -1,0 +1,211 @@
+{
+ "slug": "distan-takma-motor-kis-bakimi",
+ "baslik": "Dıştan takma motor kışa nasıl hazırlanır? Sıralı bakım",
+ "aciklama": "Yıkama, katkılı yakıtla son çalıştırma, kuyruk yağı, koruyucu yağ ve dik saklama. Neden 10 dakika çalıştırılır, katkı kaç ml konur? Hesabıyla anlattık.",
+ "tarih": "2027-01-03T09:00:00+03:00",
+ "kategori": "deniz-motoru",
+ "ozet": "Baharda çalışmayan motorun sorunu çoğu zaman kışın başlar. Bir öğleden sonrada biten bakımı doğru sırayla ve küçük hesaplarla yapıyoruz.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "4735355"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Ocak geldi, motor son çıkıştan beri kıçta ya da garajda duruyor. İçinde tuzlu su izi, tankta bekleyen benzin, kuyrukta belki biraz su var. Bunların hiçbiri bugün ses çıkarmaz, nisanda çıkarır. İyi haber: gecikmiş kış bakımı, hiç yapılmamış olandan iyidir ve küçük bir motorda bir öğleden sonra sürer."
+  },
+  {
+   "t": "h2",
+   "x": "Sıra neden önemli?"
+  },
+  {
+   "t": "p",
+   "x": "İşler birbirine bağlıdır. Yağ ılıkken kolay akar, bu yüzden motor önce çalışır. Katkılı yakıt karbüratöre ya da enjektöre ancak motor dönerken ulaşır. Silindire koruyucu yağ ise en son verilir, çünkü arkasından yapılacak her çalıştırma onu yakar. Sıra şöyledir: katkılı yakıt, tatlı suyla çalıştırma, koruyucu yağ, suyu boşaltma, yağ değişimi, gresleme, saklama."
+  },
+  {
+   "t": "h2",
+   "x": "1. Katkı kaç mililitre?"
+  },
+  {
+   "t": "p",
+   "x": "Uzun süre bekleyen benzine dengeleyici katkı konur. Oran markadan markaya çok değişir, göz kararı bu yüzden işe yaramaz. Üreticilerin verdiği iki örneği litreye çevirdik:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "12 litrelik tank için iki ayrı katkı oranı",
+   "sutunlar": [
+    "Üreticinin oranı",
+    "Litre başına",
+    "12 litre benzine"
+   ],
+   "satirlar": [
+    [
+     "Yamaha dengeleyicisi (depolama oranı): 1 galona 1 ons",
+     "7,8 ml",
+     "94 ml"
+    ],
+    [
+     "Star Tron: 15 galona 1 ons",
+     "0,52 ml",
+     "6 ml"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Aradaki fark on beş kattır. Bir katkıyı diğerinin ölçüsüyle koymak ya hiç korumaz ya da ürünü boşa harcar. [Star Tron benzin katkısı](/urun/star-tron-benzin-katkisi-6543351-6543351) kullanırken de şişenin üstündeki oranı esas alın, ambalaja göre değişebilir. Katkıya güvenip bayat benzini saklamayın. Tanktaki yakıt aylardır bekliyorsa önce onu yetkili atık noktasına verin, taze benzinle başlayın. Portatif tankı kışın boş saklayacaksanız son çalıştırma için bir iki litre katkılı benzin yeter."
+  },
+  {
+   "t": "h2",
+   "x": "2. Neden iki dakika değil, 10-15 dakika?"
+  },
+  {
+   "t": "p",
+   "x": "Yamaha'nın F8 kılavuzu depolama öncesi motorun boşta, yüksekçe rölantide 10-15 dakika çalıştırılmasını ister. Mercury de katkılı yakıt için aynı süreyi verir. Nedenini kabaca hesaplayalım. İç çapı 8 mm, boyu 2,5 metre olan yakıt hortumunun içinde yaklaşık 126 ml benzin vardır. Küçük bir motor bu devirde saatte 0,9 litre yaksın (bizim varsayımımız):"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "2 dakikada 30 ml yakar. Katkılı yakıt daha hortumun ilk çeyreğindedir.",
+    "10 dakikada 150 ml yakar. Hortumdaki eski benzin yeni bitmiştir.",
+    "15 dakikada 225 ml yakar. Filtre ve karbüratör için de pay kalır."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Motoru susuz çalıştırmayın, birkaç saniye bile su pompasının kanatçığını yakabilir. Su girişine oturan bir [yıkama kulaklığı](/urun/osculati-universal-distan-takma-motor-yikama-aparati-model-buyuk-a-28-cm-4735355) ya da su seviyesi kavitasyon plakasının üstünde kalan geniş bir kova kullanın. Önce suyu açın, sonra marşa basın. Kontrol deliğinden su gelmiyorsa hemen durdurun."
+  },
+  {
+   "t": "p",
+   "x": "Üç güvenlik kuralı: iş açık havada yapılır, çünkü egzozda karbonmonoksit vardır. Pervane sökülür ya da çevresi boş tutulur. Vites boştadır. Bazı motorlarda kaputun altında ayrıca bahçe hortumu bağlantısı bulunur. F8 kılavuzu o bağlantıyla yıkarken motorun kapalı olmasını ister, iki yöntemi karıştırmayın."
+  },
+  {
+   "t": "h2",
+   "x": "3. Koruyucu yağ"
+  },
+  {
+   "t": "p",
+   "x": "Silindir duvarında kalan ince yağ filmi, aylarca süren neme karşı tek korumadır. Karbüratörlü F8'de kılavuz, motor durdurulmadan hemen önce koruyucu yağın karbüratöre ya da susturucu kapağındaki deliğe sıkılmasını anlatır. Doğru yapıldığında motor bol duman çıkarır ve durmaya yaklaşır. Enjeksiyonlu motorlarda yöntem farklıdır, yağ çoğunlukla yakıta karıştırılarak verilir. Kendi kılavuzunuzda yazmayan bir yere sprey sıkmayın. Uygun [motor yağı ve koruyucuları](/kategori/tekne-motor-aksami/yag) tek sayfada bulabilirsiniz."
+  },
+  {
+   "t": "p",
+   "x": "Motoru durdurunca çalışma konumunda, yani tam aşağıda dik bırakın. Soğutma kanallarındaki su kendi ağırlığıyla akar. Su donunca hacmi yaklaşık yüzde 9 büyür, kapalı bir kanalda bunun gideceği yer yoktur."
+  },
+  {
+   "t": "h2",
+   "x": "4. Kuyruk yağı size ne söylüyor?"
+  },
+  {
+   "t": "p",
+   "x": "Altına kap koyun, önce alt tapayı çok az gevşetin. Su yağdan ağır olduğu için dibe iner, varsa ilk damlalar su olur. Sonra üst tapayı da açın ve tamamını boşaltın."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Boşalan kuyruk yağını okuma",
+   "sutunlar": [
+    "Görünüm",
+    "Olası anlamı",
+    "Ne yapmalı?"
+   ],
+   "satirlar": [
+    [
+     "Koyu ama saydam",
+     "Normal eskime",
+     "Yenisini doldurun"
+    ],
+    [
+     "Sütlü, köpüklü ya da ilk damlalar su",
+     "Keçe ya da tapa contası su alıyor",
+     "Motoru kullanmadan önce servise baktırın"
+    ],
+    [
+     "Tapa mıknatısında ince gri macun",
+     "Olağan aşınma",
+     "Silin, seneye karşılaştırın"
+    ],
+    [
+     "Parmakla hissedilen metal parçaları",
+     "Dişli ya da yatak hasarı",
+     "Yağ doldurup geçmeyin, servise gösterin"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "[Kuyruk yağını](/urun/star-brite-kuyruk-sanziman-yagi-80w90-6543712-6543712) alttaki delikten basın, üst delikten taşınca önce üst tapayı kapatın, sonra pompayı çekip alt tapayı takın. Yukarıdan doldurursanız içeride hava kalır ve seviye yanıltır. İki tapanın pulunu da yenileyin. Numara ve miktar için motorun kılavuzuna bakın."
+  },
+  {
+   "t": "p",
+   "x": "Dört zamanlı motorda karter yağını ve filtreyi de şimdi değiştirin. Kullanılmış yağ asit ve nem taşır, bütün kış yatakların üstünde durmasın. Viskoziteyi kılavuz belirler, [10W30 dört zamanlı yağ](/urun/star-brite-pro-star-sentetik-mineral-4-zamanli-motor-yagi-sinif-10w30-6543836) her motora uygun demek değildir."
+  },
+  {
+   "t": "h2",
+   "x": "5. Pervane mili, gresler, tutya"
+  },
+  {
+   "t": "p",
+   "x": "Pervaneyi söküp milin çevresine bakın. Sarılmış misina keçeyi keser, sütlü yağın sık görülen nedenidir. Mili temizleyip [marin gres](/urun/osculati-beyaz-marin-gres-6536090) sürün, gres nipellerine de basın. Tutya yarıya indiyse baharı beklemeyin. Ölçüyü [tutya yazımızda](/blog/tutya-ne-zaman-degisir) anlattık."
+  },
+  {
+   "t": "h2",
+   "x": "6. Dik saklayın"
+  },
+  {
+   "t": "p",
+   "x": "Dört zamanlı motoru rastgele yan yatırmak karterdeki yağı silindire yürütebilir. F8 kılavuzu, soğutma suyu tamamen boşalmadan motorun yan konmamasını, yan taşınacaksa önce motor yağının boşaltılıp altına yastık konmasını ister. Garajda en rahatı [motor arabası](/urun/odesea-tx-65-distan-takma-motor-arabasi-4736265) ya da sağlam bir sehpadır. Taşıma sınırını motorun ağırlığıyla karşılaştırın. Yer kuru ve havadar olsun, kaputu naylonla sıkıca sarmayın. Marş aküsünü ayırıp serin ve kuru yerde, bakım şarjında tutun."
+  },
+  {
+   "t": "h2",
+   "x": "Etikete dört satır yazın"
+  },
+  {
+   "t": "p",
+   "x": "Kaputun içine bir bant yapıştırın: bakım tarihi, konan yağlar, katkının tarihi, eksik kalan iş. \"Pervane takılı değil\" ya da \"yağ boş\" notu, baharda motoru yanlışlıkla çalıştırmanızı önler. Bu yazı genel sırayı anlatır, modelinizin kılavuzu farklı diyorsa kılavuz geçerlidir. Elektrikli bir motorunuz varsa yakıt ve katkı adımları düşer, bataryanın bekleme şarjı öne çıkar. O değeri de üreticinin kılavuzundan alın. Seçenekleri [deniz motoru](/kategori/deniz-motoru) sayfasında karşılaştırabilirsiniz."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "4735355",
+    "6543351",
+    "6543712",
+    "4736265"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Motoru kışın ayda bir çalıştırmak bakımın yerine geçer mi?",
+   "c": "Geçmez. Kısa çalıştırmada motor tam ısınmaz, içeride yoğuşan nem kalır ve silindirdeki koruyucu yağ yanar. Ya düzenli olarak denize çıkın ya da bakımı yapıp bahara kadar bırakın."
+  },
+  {
+   "s": "Tank dolu mu kalsın, boş mu?",
+   "c": "Sabit tankta Mercury yaklaşık yüzde 95 doluluk ve dengeleyici katkı önerir, havası az tankta daha az nem yoğuşur. Küçük portatif tankı boşaltıp kuru saklamak daha kolaydır. Benzini yaşam alanında tutmayın."
+  },
+  {
+   "s": "Motor suda kalıyorsa ne yapmalıyım?",
+   "c": "Kuyruğu suda bırakmak don riskini azaltır ama tutya ve boya çalışmaya devam eder. Kaldırırsanız kanallarda su kalmamalı. Hangisinin doğru olduğu modele ve bölgenin soğuğuna bağlıdır, kılavuza ya da servise danışın."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Yamaha F8 kullanım kılavuzu: depolama ve yıkama",
+   "url": "https://www.manualslib.com/manual/1162789/Yamaha-F8.html?page=57"
+  },
+  {
+   "ad": "Yamaha F8 kullanım kılavuzu: dengeleyici oranı ve saklama konumu",
+   "url": "https://www.manualslib.com/manual/1162789/Yamaha-F8.html?page=56"
+  },
+  {
+   "ad": "Yamaha Outboards: How to Winterize Your Yamaha Four-Cylinder Outboard",
+   "url": "https://yamahaoutboards.com/blog/maintenance/how-to-winterize-your-yamaha-four-cylinder-outboard"
+  },
+  {
+   "ad": "Mercury Marine: 7 Mistakes to Avoid When Winterizing Your Mercury Outboard",
+   "url": "https://www.mercurymarine.com/us/en/lifestyle/dockline/7-mistakes-to-avoid-when-winterizing-your-mercury-outboard"
+  },
+  {
+   "ad": "Star brite: Star Tron Enzyme Fuel Treatment",
+   "url": "https://www.starbrite.com/products/star-tron-enzyme-fuel-treatment"
+  }
+ ]
+}
