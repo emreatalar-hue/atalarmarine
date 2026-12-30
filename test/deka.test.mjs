@@ -62,7 +62,7 @@ test('deka: ürün dosyalarında yer, marka, fotoğraf ve metin geçerli; Seçer
   for (const [k, t] of Object.entries(metin)) {
     const all = [t.ozet, t.baslik, t.yer, ...(t.soru || []).flat()];
     if (all.some((x) => typeof x !== 'string' || !x.trim())) bad.push(`${k} boş alan`);
-    if (/—|seçerken|dekamarine|deka marin/i.test(all.join(' '))) bad.push(`${k} yasak ifade`);
+    if (/—|seçerken|dekamarine|deka marin|kaynakta|\bkaynak (?:yalnız|metn|diyor)|elimizdeki (?:ürün )?bilgi|kavelet|lumboz/i.test(all.join(' '))) bad.push(`${k} yasak ifade`);
   }
   assert.deepEqual(bad.slice(0, 20), []);
 });

@@ -12,7 +12,7 @@ import { processEngageTasks } from '../lib/engage-tasks.js';
 import { processAsistanTasks } from '../lib/asistan-tasks.js';
 import { purgeViews } from '../lib/sayac.js';
 import { processGuestOrderTasks } from '../lib/guest-orders.js';
-import { runDekaScan, dekaDue } from '../lib/sync/deka.js';
+import { runDekaScan, dekaDue, closeStaleDeka } from '../lib/sync/deka.js';
 import { runMarintekScan, scanDue, cleanupStaleScans } from '../lib/sync/marintek-store.js';
 
 const once = process.argv.includes('--once');
@@ -157,6 +157,7 @@ if (once) {
       dekaBusy = false;
     }
   };
+  await closeStaleDeka().catch((err) => console.error(`[deka ${stamp()}] ${err.message}`));
   dekaTick();
   setInterval(dekaTick, 60_000);
   // Yönetici panelinden istenen elle eşitleme: dakikada bir bekleyen istek var mı bakılır.
