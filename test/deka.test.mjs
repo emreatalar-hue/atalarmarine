@@ -45,7 +45,8 @@ test('deka: yukarı yuvarlama, listeden kalkan ürün stok dışı, şüpheli fi
   assert.equal(r.odd.length, 1);
   assert.deepEqual(r.noText, ['K4']);
   assert.equal(r.waiting, 1);
-  assert.match(r.items[0].desc, /^<p>Deneme 10 mm: özet "tırnak" &#x3C;b&#x3E;\.<\/p><h2>Yeri<\/h2><p>Metin\.<\/p><h3>Soru\?<\/h3>/);
+  assert.match(r.items[0].desc, /^<h2>Yeri<\/h2><p>Metin\.<\/p><h3>Soru\?<\/h3>/);
+  assert.equal(r.items[0].short, '<p>Deneme 10 mm: özet "tırnak" &lt;b&gt;.</p>');
   assert.ok(dekaItems({ listing, catalog, existing, stale: true }).items.every((x) => !x.inStock));
 });
 

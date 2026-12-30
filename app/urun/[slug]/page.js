@@ -432,7 +432,7 @@ export default async function ProductPage({ params }) {
             </div>
             </SpecFold>
           </section>
-          {how && (
+          {how && p.source !== 'deka' && (
               <section className="ur-kutu ur-nasil" id="nasil-secilir">
                 <h2>Nasıl seçilir?</h2>
                 <p>{nbspTL(how.giris[0])}</p>
