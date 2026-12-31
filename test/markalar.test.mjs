@@ -20,3 +20,9 @@ test('marka logoları: ölçü 440 x 200 ya da 220 x 100; logosuz listesindeki m
   }
   for (const n of JSON.parse(readFileSync('data/marka-logosuz.json', 'utf8'))) assert.ok(!files.includes(`${logoKey(n)}.webp`), n);
 });
+
+test('markalar: aynı markanın iki yazımı tek satır', async () => {
+  const { splitBrands } = await import('../lib/markalar.js');
+  const r = splitBrands([{ name: 'Marine Town' }, { name: 'Marinetown' }, { name: 'Fireboy-Xintex' }], ['marinetown']);
+  assert.deepEqual([...r.withLogo, ...r.textOnly].map((b) => b.name), ['Marinetown', 'Fireboy-Xintex']);
+});
