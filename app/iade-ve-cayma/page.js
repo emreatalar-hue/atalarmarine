@@ -1,6 +1,6 @@
 import { sellerInfo } from '@/lib/shop.js';
 import { PAY_DAYS } from '@/lib/shop-rules.js';
-import { telHref, waHref } from '@/lib/contact.js';
+import { telHref, waAsk, waHref } from '@/lib/contact.js';
 import { PrintButton } from '@/components/PrintButton.js';
 import { MAX_DELIVERY_DAYS, REFUND_DAYS, RETURN_SEND_DAYS, SHIP_WITHIN, WITHDRAWAL_DAYS, WITHDRAWAL_EXCEPTIONS } from '@/lib/policy.js';
 
@@ -73,7 +73,7 @@ export default function ReturnsPage() {
       <h2 id="iletisim">Bize ulaşın</h2>
       <p>
         {s.email && <>E-posta: <a href={`mailto:${s.email}`}>{s.email}</a><br /></>}
-        {s.mobile && <>WhatsApp: <a href={waHref(s.mobile, 'Merhaba, iade / cayma hakkında bilgi almak istiyorum.')} target="_blank" rel="noopener noreferrer">{s.mobile}</a><br /></>}
+        {s.mobile && <>WhatsApp: <a href={waHref(s.mobile, waAsk('İade / cayma'))} target="_blank" rel="noopener noreferrer">{s.mobile}</a><br /></>}
         {s.phone && <>Telefon: <a href={telHref(s.phone)}>{s.phone}</a>{s.hours ? ` (${s.hours})` : ''}<br /></>}
         Tüm iletişim bilgileri: <a href="/iletisim">İletişim</a> · Ayrıntılı koşullar: <a href="/on-bilgilendirme">Ön bilgilendirme formu</a>, <a href="/mesafeli-satis-sozlesmesi">Mesafeli satış sözleşmesi</a>
       </p>

@@ -2,7 +2,7 @@ import { CookieSettingsLink } from './CookieConsent.js';
 import { payText } from '@/lib/pay-text.js';
 import { feeText, thresholdText } from '@/lib/ui-money.js';
 import { shortStamp } from '@/lib/format.js';
-import { addressLines, mapsHref, telHref, waHref } from '@/lib/contact.js';
+import { addressLines, mapsHref, telHref, waAsk, waHref } from '@/lib/contact.js';
 import { SITE_EMAIL, SITE_NAME } from '@/lib/brand.js';
 
 const ICONS = {
@@ -35,7 +35,7 @@ export default function SiteFooter({ seller, updated }) {
                 </a>
               )}
               {seller.phone && <a href={telHref(seller.phone)}><Icon d={ICONS.phone} /><span>{seller.phone}</span></a>}
-              {seller.mobile && <a href={waHref(seller.mobile)} target="_blank" rel="noopener noreferrer"><Icon d={ICONS.chat} /><span>WhatsApp {seller.mobile}</span></a>}
+              {seller.mobile && <a href={waHref(seller.mobile, waAsk('Ürünleriniz'))} target="_blank" rel="noopener noreferrer"><Icon d={ICONS.chat} /><span>WhatsApp {seller.mobile}</span></a>}
               <a href={`mailto:${SITE_EMAIL}`}><Icon d={ICONS.mail} /><span>{SITE_EMAIL}</span></a>
             </address>
           </div>

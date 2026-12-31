@@ -3,7 +3,7 @@ import { shownCode } from '@/lib/quote-only.js';
 import { lineShipLabel, priceText } from '@/lib/ui-money.js';
 import { cardProvider, lastAttempt } from '@/lib/payments/index.js';
 import { orderForViewer, sellerInfo } from '@/lib/shop.js';
-import { waHref } from '@/lib/contact.js';
+import { WA_HELLO, waAsk, waHref } from '@/lib/contact.js';
 import { ORDER_NO_RE, bankStatus, BANK_UNAVAILABLE_TEXT, PAY_DAYS } from '@/lib/shop-rules.js';
 import { currentCustomer } from '@/lib/auth.js';
 import { CopyButton } from '@/components/CopyButton.js';
@@ -134,7 +134,7 @@ export default async function OrderPage({ params, searchParams }) {
         <section className="pk-bank" aria-labelledby="pk-pay-title">
           <h2 id="pk-pay-title">Havale / EFT ile ödeme</h2>
           <p>Siparişinizi aldık. Ödenecek tutar: <strong>{priceText(o.total)}</strong>. Hesap bilgisi için sizi arayacağız; beklemek istemezseniz sipariş numaranızla bize yazın.</p>
-          {sellerInfo().mobile && <p><a className="pk-btn pk-btn-wa" href={waHref(sellerInfo().mobile, `Merhaba, ${o.orderNo} numaralı siparişim için hesap bilgisi rica ediyorum.`)} target="_blank" rel="noopener noreferrer">WhatsApp&apos;tan hesap bilgisi isteyin</a></p>}
+          {sellerInfo().mobile && <p><a className="pk-btn pk-btn-wa" href={waHref(sellerInfo().mobile, waAsk(`${o.orderNo} numaralı siparişimin hesap bilgisi`))} target="_blank" rel="noopener noreferrer">WhatsApp&apos;tan hesap bilgisi isteyin</a></p>}
         </section>
       )}
 
@@ -173,7 +173,7 @@ export default async function OrderPage({ params, searchParams }) {
               <p><strong>Havaleyi yaptınız mı?</strong> Dilerseniz WhatsApp&apos;tan da haber verin; sipariş numaranız mesaja otomatik eklenir, dekontu da aynı mesaja ekleyebilirsiniz.</p>
               <a
                 className="pk-btn pk-btn-wa"
-                href={waHref(sellerInfo().mobile, `Merhaba, ${o.orderNo} numaralı siparişimin havalesini yaptım. Tutar: ${priceText(o.total)}${o.shipping > 0 ? ` (${priceText(o.shipping)} kargo dahil)` : ''}.`)}
+                href={waHref(sellerInfo().mobile, `${WA_HELLO} ${o.orderNo} numaralı siparişimin havalesini yaptım. Tutar: ${priceText(o.total)}${o.shipping > 0 ? ` (${priceText(o.shipping)} kargo dahil)` : ''}.`)}
                 target="_blank"
                 rel="noopener noreferrer"
               >

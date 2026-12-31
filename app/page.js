@@ -9,7 +9,7 @@ import RouteMap from '@/components/RouteMap.js';
 import Tabs from '@/components/Tabs.js';
 import { menuGroups } from '@/lib/catalog.js';
 import { catThumb } from '@/lib/kategori-gorsel.js';
-import { waHref, telHref } from '@/lib/contact.js';
+import { waHref, waAsk, telHref } from '@/lib/contact.js';
 import { toDepartments } from '@/lib/departments.js';
 import { homeData, heroProducts, visibleHero, TOP_CATEGORIES } from '@/lib/home.js';
 import { priceText } from '@/lib/ui-money.js';
@@ -271,7 +271,7 @@ export default async function HomePage() {
         <div>
           <h2>Hangi motor, hangi bot?</h2>
           <p>Teknenizin boyunu ve ağırlığını yazın, uygun motoru birlikte seçelim.</p>
-          {seller.mobile && <a className="am-btn" href={waHref(seller.mobile, 'Merhaba, tekneme uygun motor için yardım almak istiyorum.')} target="_blank" rel="noopener noreferrer">WhatsApp'tan yazın</a>}
+          {seller.mobile && <a className="am-btn" href={waHref(seller.mobile, waAsk('Tekneme uygun motor'))} target="_blank" rel="noopener noreferrer">WhatsApp'tan yazın</a>}
         </div>
         <div>
           <h2>Yerinde görün</h2>

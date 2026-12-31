@@ -20,7 +20,7 @@ import SearchBox from '@/components/SearchBox.js';
 import { menuDepartments } from '@/lib/departments.js';
 import { sellerInfo } from '@/lib/shop.js';
 import { headers } from 'next/headers';
-import { telHref, waHref } from '@/lib/contact.js';
+import { telHref, waAsk, waHref } from '@/lib/contact.js';
 import { SITE_NAME, HOME_TITLE, HOME_DESCRIPTION } from '@/lib/brand.js';
 import { storeJsonLd } from '@/lib/seo.js';
 
@@ -73,7 +73,7 @@ export default async function RootLayout({ children }) {
         <a className="am-skip" href="#icerik">İçeriğe geç</a>
         <div className="pk-strip">
           <div className="pk-wrap">
-            {seller.mobile && <a href={waHref(seller.mobile)} target="_blank" rel="noopener noreferrer">WhatsApp<span className="am-wide-only">: {seller.mobile}</span></a>}
+            {seller.mobile && <a href={waHref(seller.mobile, waAsk('Ürünleriniz'))} target="_blank" rel="noopener noreferrer">WhatsApp<span className="am-wide-only">: {seller.mobile}</span></a>}
             {seller.phone && <a className="am-wide-only" href={telHref(seller.phone)}>Telefon: {seller.phone}</a>}
             <span className="am-strip-end"><span className="am-wide-only">KDV dahil fiyat, </span>{thresholdText()} ve üzeri ürünlerde kargo ücretsiz</span>
           </div>

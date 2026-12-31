@@ -9,7 +9,7 @@ import { productBySlug, similarProducts, familyOf, subgroupName, slugRedirect, r
 import { sellerInfo } from '@/lib/shop.js';
 import StickyBuy from '@/components/StickyBuy.js';
 import ViewCount from '@/components/ViewCount.js';
-import { telHref, waHref } from '@/lib/contact.js';
+import { telHref, waAsk, waHref } from '@/lib/contact.js';
 import { AddToCart } from '@/components/Cart.js';
 import { GaEvent } from '@/components/Analytics.js';
 import { gaItem } from '@/lib/analytics.js';
@@ -251,7 +251,7 @@ export default async function ProductPage({ params }) {
     })),
     ...(cmpNote.some(Boolean) ? [{ key: 'Öne çıkan özellik', cells: cmpNote.map((t) => t || NO_VALUE) }] : []),
   ];
-  const wa = seller.mobile ? waHref(seller.mobile, `Merhaba, ${p.name} (Kod: ${shownCode(p)}) hakkında bilgi almak istiyorum.`) : '';
+  const wa = seller.mobile ? waHref(seller.mobile, waAsk(`${p.name} (Kod: ${shownCode(p)})`)) : '';
   // Çizelgeler: hızlı özellikler (simgeli), gruplanmış teknik tablolar.
   const catName = subName || labels[p.group_slug] || '';
   const code = shownCode(p);

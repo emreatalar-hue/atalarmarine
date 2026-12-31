@@ -123,3 +123,8 @@ test('menü: tek kategorili başlık (Bakım) alt kategorilerini listeler, alt k
   assert.deepEqual(b.items.map((x) => x.href), ['/kategori/tekne-boya-bakim', '/kategori/tekne-boya-bakim/vernik', '/kategori/tekne-boya-bakim/kova']);
   assert.deepEqual(menuDepartments([cat])[0].items.map((x) => x.href), ['/kategori/tekne-boya-bakim']);
 });
+
+test('WhatsApp mesajı: "Merhaba Atalar Marine ekibi! … hakkında bilgi alabilir miyim?"', async () => {
+  const { waAsk } = await import('../lib/contact.js');
+  assert.equal(waAsk('Vapor'), 'Merhaba Atalar Marine ekibi! Vapor hakkında bilgi alabilir miyim?');
+});

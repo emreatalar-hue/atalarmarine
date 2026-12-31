@@ -45,6 +45,8 @@ Site adı **Atalar Marine**. "peşin kaça", "pesinkaca", "Zentra", tarım/bilgi
 - Ürün, fiyat ve stok yalnız katalog araçlarından; mağaza kuralları kod içindeki tek kaynaktan (`lib/shipping.js`, `lib/legal-docs.js`, `lib/pay-text.js`). Kart yalnız sanal POS tanımlıysa söylenir.
 - Anonim mod: kişisel bilgi istenmez, modele giden metinde gizlenir; dönüş isteyen destek formunu doldurur, form yapay zekâya gitmez. Yazışmalar şifreli, 90 gün. Günlük harcama tavanı 5 USD (`ASISTAN_GUNLUK_LIMIT_USD`).
 
+- **WhatsApp mesajı (Emre'nin kararı, 2026-12-31):** bütün WhatsApp düğmeleri "Merhaba Atalar Marine ekibi! … hakkında bilgi alabilir miyim?" metniyle açılır (`lib/contact.js` `waAsk`); ürün sayfasında ürünün adı ve kodu gelir. Havale bildirimi ve asistandan aktarma aynı selamla başlar.
+
 ## Blog
 - Her gün 3 yazı, 3 farklı kategoriden (`tasarim/BLOG-BICIMI.md`, `data/blog/`). Tarihi gelen yazı kendiliğinden görünür. Ürün / kategori adı geçince bağlantı verilir. Özgün içerik; kontrol ajanı onayı olmadan eklenmez.
 

@@ -1,7 +1,7 @@
 import { paySentence } from '@/lib/pay-text.js';
 import { sellerInfo } from '@/lib/shop.js';
 import { sellerLines } from '@/lib/legal.js';
-import { addressLines, mapsHref, telHref, waHref } from '@/lib/contact.js';
+import { addressLines, mapsHref, telHref, waAsk, waHref } from '@/lib/contact.js';
 import { SITE_EMAIL } from '@/lib/brand.js';
 import { SHIP_WITHIN } from '@/lib/policy.js';
 
@@ -22,7 +22,7 @@ export default function ContactPage() {
       <p>Ürün, sipariş, ödeme, kargo ya da iade ile ilgili tüm sorularınız için bize aşağıdaki kanallardan ulaşabilirsiniz.{s.hours ? <> Çalışma saatlerimiz: <strong>{s.hours}</strong>.</> : ''}</p>
 
       <div className="pk-contact-btns">
-        {s.mobile && <a className="pk-btn" href={waHref(s.mobile, 'Merhaba, bilgi almak istiyorum.')} target="_blank" rel="noopener noreferrer">WhatsApp'tan yazın</a>}
+        {s.mobile && <a className="pk-btn" href={waHref(s.mobile, waAsk('Ürünleriniz'))} target="_blank" rel="noopener noreferrer">WhatsApp'tan yazın</a>}
         {s.phone && <a className="pk-btn is-ghost" href={telHref(s.phone)}>Arayın: {s.phone}</a>}
         <a className="pk-btn is-ghost" href={`mailto:${SITE_EMAIL}`}>E-posta gönderin</a>
       </div>
@@ -30,7 +30,7 @@ export default function ContactPage() {
       <h2>İletişim bilgileri</h2>
       <table className="pk-specs">
         <tbody>
-          {s.mobile && <tr><th scope="row">Mobil / WhatsApp</th><td><a href={waHref(s.mobile)} target="_blank" rel="noopener noreferrer">{s.mobile}</a></td></tr>}
+          {s.mobile && <tr><th scope="row">Mobil / WhatsApp</th><td><a href={waHref(s.mobile, waAsk('Ürünleriniz'))} target="_blank" rel="noopener noreferrer">{s.mobile}</a></td></tr>}
           {s.phone && <tr><th scope="row">Telefon</th><td><a href={telHref(s.phone)}>{s.phone}</a></td></tr>}
           <tr><th scope="row">E-posta</th><td><a href={`mailto:${SITE_EMAIL}`}>{SITE_EMAIL}</a></td></tr>
           {s.hours && <tr><th scope="row">Çalışma saatleri</th><td>{s.hours}</td></tr>}
