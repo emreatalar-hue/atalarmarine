@@ -15,7 +15,7 @@ export default async function SharedCartPage({ params }) {
   // Geçersiz ya da süresi dolmuş kod: 404 (sitenin "sayfa bulunamadı" sayfası).
   if (!share) notFound();
   const { lines, missing, subtotal } = await pricedShare(share.items);
-  const addable = lines.filter((l) => l.inStock).map((l) => ({ sku: l.sku, qty: l.qty }));
+  const addable = lines.filter((l) => l.inStock).map((l) => ({ sku: l.sku, qty: l.qty, max: l.max }));
   const out = lines.filter((l) => !l.inStock && !l.quote).length;
   const quoted = lines.filter((l) => l.quote).length;
   return (
@@ -32,7 +32,7 @@ export default async function SharedCartPage({ params }) {
                 <small>Kod: {shownCode(l)} · {l.quote ? <>Fiyatı teklifle verilir; <a href={`/urun/${l.slug}#teklif`}>fiyat teklifi alın</a></> : l.unpriced ? 'Fiyat bilgisi için bize ulaşın' : `${priceText(l.price)} · KDV dahil`}</small>
                 {!l.inStock && !l.quote && <strong className="pk-warn">Bu ürün şu an stokta yok; sepete eklenmez.</strong>}
               </div>
-              <span className="pk-line-qty">{l.qty} adet</span>
+              <span className="pk-line-qty">{l.qty} {l.metre ? 'metre' : 'adet'}</span>
               {l.unpriced ? <span className="pk-line-sum">Fiyat teklifi</span> : <strong className="pk-line-sum">{priceText(l.price * l.qty)}</strong>}
             </li>
           ))}

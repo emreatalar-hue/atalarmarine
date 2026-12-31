@@ -72,7 +72,7 @@ function Row({ o }) {
       </summary>
       <div className="pk-order-body">
         <ul>
-          {o.items.map((i) => <li key={i.sku}>{i.qty} × {i.name} ({i.sku}) · {priceText(i.price * i.qty)}</li>)}
+          {o.items.map((i) => <li key={i.sku}>{i.qty}{i.metre ? ' metre' : ''} × {i.name} ({i.sku}) · {priceText(i.price * i.qty)}</li>)}
         </ul>
         {(o.discount > 0 || o.shipping > 0) && (
           <p>
