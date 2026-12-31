@@ -94,3 +94,7 @@ test('satın alma alanı: teyitli teslim, stokta yok ve fiyatsız ürün kuralla
   const b = read('components/StickyBuy.js');
   for (const t of ['Fiyat teklifi al', 'Gelince haber ver', 'Sepete ekle', 'WhatsApp']) assert.ok(b.includes(t), t);
 });
+
+test('teknik tablo: hortum ağzı, gaz tüketimi ve bakım elektrik başlığına girmez', () => {
+  for (const [k, g] of [['Çıkış ağzı', 'uyum'], ['Giriş / Çıkış', 'uyum'], ['Egzoz çıkışı', 'uyum'], ['Giriş çapı', 'uyum'], ['Gaz tüketimi', 'performans'], ['Yakıt tüketimi', 'performans'], ['Bakım aralığı', 'genel'], ['Giriş voltajı', 'elektrik'], ['Güç tüketimi', 'elektrik'], ['Akım', 'elektrik']]) assert.equal(specGroupOf(k), g, k);
+});
