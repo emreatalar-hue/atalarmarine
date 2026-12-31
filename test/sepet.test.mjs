@@ -12,8 +12,8 @@ const R = await import('../lib/cart-share-rules.js');
 const { buildCartReminderMail } = await import('../lib/cart-remind-mail.js');
 const src = (p) => readFile(new URL(`../${p}`, import.meta.url), 'utf8');
 
-test('paylaşım: satırlar temizlenir, birleştirilir, en çok 50 satır ve 10 adet', () => {
-  assert.deepEqual(R.normalizeShareItems([{ sku: ' A ', qty: 2 }, { sku: 'A', qty: 9 }, { sku: '', qty: 1 }, { sku: 'B', qty: 0 }, { sku: 'C\n', qty: 1 }, { sku: 'x'.repeat(81), qty: 1 }, null, { sku: 'D', qty: '3' }]), [{ sku: 'A', qty: 10 }, { sku: 'C', qty: 1 }, { sku: 'D', qty: 3 }]);
+test('paylaşım: satırlar temizlenir, birleştirilir, en çok 50 satır ve 200 adet', () => {
+  assert.deepEqual(R.normalizeShareItems([{ sku: ' A ', qty: 2 }, { sku: 'A', qty: 9 }, { sku: '', qty: 1 }, { sku: 'B', qty: 0 }, { sku: 'C\n', qty: 1 }, { sku: 'x'.repeat(81), qty: 1 }, null, { sku: 'D', qty: '3' }]), [{ sku: 'A', qty: 11 }, { sku: 'C', qty: 1 }, { sku: 'D', qty: 3 }]);
   assert.deepEqual(R.normalizeShareItems([{ sku: 'A\u0000B', qty: 1 }]), []);
   const many = Array.from({ length: 70 }, (_, i) => ({ sku: `S${i}`, qty: 1 }));
   assert.equal(R.normalizeShareItems(many).length, 50);
@@ -37,6 +37,7 @@ test('paylaşım: sepete ekle (birleştir) ve sepeti değiştir', () => {
   assert.deepEqual(R.applyShared(cur, [{ sku: 'A', qty: 5 }, { sku: 'C', qty: 2 }], 'merge'), [{ sku: 'A', qty: 10 }, { sku: 'B', qty: 1 }, { sku: 'C', qty: 2 }]);
   assert.deepEqual(R.applyShared(cur, [{ sku: 'A', qty: 5 }, { sku: 'C', qty: 2 }], 'replace'), [{ sku: 'A', qty: 5 }, { sku: 'C', qty: 2 }]);
   assert.deepEqual(R.applyShared(cur, [{ sku: 'C', qty: 2 }, { sku: 'D', qty: 1 }], 'merge', new Set(['D'])), [{ sku: 'A', qty: 8 }, { sku: 'B', qty: 1 }, { sku: 'D', qty: 1 }]);
+  assert.equal(R.applyShared([{ sku: 'H', qty: 40 }], [{ sku: 'H', qty: 100, max: 120 }], 'merge')[0].qty, 120);
   assert.deepEqual(cur, [{ sku: 'A', qty: 8 }, { sku: 'B', qty: 1 }], 'girdi değişmez');
 });
 

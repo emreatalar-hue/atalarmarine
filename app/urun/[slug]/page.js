@@ -11,6 +11,7 @@ import StickyBuy from '@/components/StickyBuy.js';
 import ViewCount from '@/components/ViewCount.js';
 import { telHref, waAsk, waHref } from '@/lib/contact.js';
 import { AddToCart } from '@/components/Cart.js';
+import { isMetre, maxQtyOf } from '@/lib/unit.js';
 import { GaEvent } from '@/components/Analytics.js';
 import { gaItem } from '@/lib/analytics.js';
 import Gallery from '@/components/Gallery.js';
@@ -363,9 +364,9 @@ export default async function ProductPage({ params }) {
                 <>
                   {priced ? (
                     <>
-                      <p className="ur-fiyat"><strong>{priceText(price)}</strong> <span>{p.price_label ? `${p.price_label}, ` : ''}KDV dahil</span></p>
+                      <p className="ur-fiyat"><strong>{priceText(price)}</strong> <span>{isMetre(p.attrs) ? '1 metre fiyatı, ' : ''}{p.price_label ? `${p.price_label}, ` : ''}KDV dahil</span></p>
                       {excludedNote(p) && <p className="ur-haric">{excludedNote(p)}</p>}
-                      {buyable && <AddToCart sku={p.sku} inStock info={addedInfo} ga={ga} />}
+                      {buyable && <AddToCart max={maxQtyOf(p.meta)} metre={isMetre(p.attrs)} sku={p.sku} inStock info={addedInfo} ga={ga} />}
                       {ga && <GaEvent name="view_item" items={[gaItem(ga)]} />}
                     </>
                   ) : <p className="ur-fiyat is-teklif"><strong>Fiyat bilgisi için bize ulaşın</strong></p>}

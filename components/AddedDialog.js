@@ -72,7 +72,7 @@ export default function AddedDialog() {
               <p className="pk-added-name">{info.name}</p>
               {info.price > 0 && (
                 <p className="pk-added-price">
-                  {info.qty > 1 ? `${info.qty} adet × ` : ''}<strong>{priceText(info.price)}</strong>{info.note ? <small> {info.note}</small> : null}
+                  {info.qty > 1 ? `${info.qty} ${info.unit || 'adet'} × ` : ''}<strong>{priceText(info.price)}</strong>{info.note ? <small> {info.note}</small> : null}
                 </p>
               )}
               {excludedNote(info) && <p className="pk-added-price"><small>{excludedNote(info)}</small></p>}

@@ -111,7 +111,8 @@ test('IP: istemcinin uydurduğu X-Forwarded-For değeri kullanılmaz', () => {
 
 test('sepet: birleştirme, sınırlar ve geçersiz satırlar', () => {
   assert.deepEqual(normalizeCart([{ sku: 'A', qty: 2 }, { sku: 'A', qty: 3 }, { sku: '', qty: 1 }, { sku: 'B', qty: 0 }, { sku: 'C', qty: 'x' }, null]), [{ sku: 'A', qty: 5 }]);
-  assert.deepEqual(normalizeCart([{ sku: 'A', qty: 99 }]), [{ sku: 'A', qty: MAX_QTY }]);
+  assert.deepEqual(normalizeCart([{ sku: 'A', qty: 99 }]), [{ sku: 'A', qty: 99 }]);
+  assert.equal(normalizeCart([{ sku: 'A', qty: 999 }])[0].qty, 200); // ürün başına 10 sınırını quote uygular
   assert.deepEqual(normalizeCart('x'), []);
   assert.equal(normalizeCart(Array.from({ length: 50 }, (_, i) => ({ sku: 'S' + i, qty: 1 }))).length, 20);
 });

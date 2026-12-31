@@ -13,11 +13,11 @@ import { AUTO_SHIP_LABEL } from '@/lib/shipping.js';
 import ShareCart from './ShareCart.js';
 import CartRemind from './CartRemind.js';
 import { renameCart } from '@/lib/rename-rules.js';
+import { BULK_MAX, PIECE_MAX, clampQty } from '@/lib/unit.js';
 
 // Sepet tarayıcıda (localStorage) yalnızca ürün kodu ve adet olarak tutulur; fiyat ve stok her seferinde sunucudan alınır.
 const KEY = 'pk_cart_v1';
 const EVT = 'pk-cart';
-const MAX_QTY = 10;
 
 function read() {
   try {
@@ -53,21 +53,21 @@ export function useCart() {
       window.removeEventListener('storage', sync);
     };
   }, []);
-  const setQty = useCallback((sku, qty) => {
+  const setQty = useCallback((sku, qty, max = PIECE_MAX) => {
     const cur = read();
-    const n = Math.max(0, Math.min(MAX_QTY, Math.floor(qty)));
+    const n = Math.max(0, Math.min(max, Math.floor(qty)));
     const next = n ? (cur.some((x) => x.sku === sku) ? cur.map((x) => (x.sku === sku ? { sku, qty: n } : x)) : [...cur, { sku, qty: n }]) : cur.filter((x) => x.sku !== sku);
     write(next);
   }, []);
-  const add = useCallback((sku, qty = 1) => {
+  const add = useCallback((sku, qty = 1, max = PIECE_MAX) => {
     const cur = read();
     const have = cur.find((x) => x.sku === sku)?.qty || 0;
-    setQty(sku, have + qty);
+    setQty(sku, have + qty, Math.max(have, max)); // sınırı bilmeyen bir düğme sepetteki uzunluğu düşürmez
   }, [setQty]);
   // Kodu değişen ürün (sunucu "renamed" döner): sepetteki eski kod yeni koda taşınır, adet korunur (aynı ürün iki satır olmaz).
   const rename = useCallback((pairs) => {
     // Yerinde: satır sırası korunur, aynı ürüne düşen satırlar ilk satırda toplanır (lib/rename-rules.js).
-    const r = renameCart(read(), pairs, MAX_QTY);
+    const r = renameCart(read(), pairs, BULK_MAX);
     if (r.changed) write(r.items);
   }, []);
   return { items, ready, add, setQty, rename, count: items.reduce((s, x) => s + x.qty, 0) };
@@ -156,26 +156,33 @@ export function CartLink() {
  * info verilirse (ad, fotoğraf, fiyat, öneriler) eklemeden sonra "Ürün sepetinizde" penceresi açılır (components/AddedDialog.js).
  * ga verilirse ({ sku, name, price, brand, category }) onay varsa add_to_cart ölçüm olayı gönderilir (components/Analytics.js).
  */
-export function AddToCart({ sku, inStock, info = null, ga = null }) {
+export function AddToCart({ sku, inStock, info = null, ga = null, max = PIECE_MAX, metre = false }) {
   const { add } = useCart();
-  const [qty, setQty] = useState(1);
+  const [raw, setRaw] = useState('1');
+  const qty = clampQty(raw, max);
   const [done, setDone] = useState(false);
   if (!inStock) return <button className="pk-btn" disabled>Stokta yok</button>;
   return (
     <div className="pk-addcart">
-      <label className="pk-qty">
-        <span className="pk-sr">Adet</span>
-        <select value={qty} onChange={(e) => setQty(Number(e.target.value))}>
-          {Array.from({ length: MAX_QTY }, (_, i) => <option key={i + 1} value={i + 1}>{i + 1}</option>)}
-        </select>
+      <label className={`pk-qty${metre ? ' is-metre' : ''}`}>
+        <span className="pk-sr">{metre ? 'Metre' : 'Adet'}</span>
+        {max > PIECE_MAX || metre ? (
+          <input type="number" inputMode="numeric" min="1" max={max} step="1" value={raw} onChange={(e) => setRaw(e.target.value)} onBlur={() => setRaw(String(qty))} />
+        ) : (
+          <select value={qty} onChange={(e) => setRaw(e.target.value)}>
+            {Array.from({ length: max }, (_, i) => <option key={i + 1} value={i + 1}>{i + 1}</option>)}
+          </select>
+        )}
+        {metre && <span className="pk-qty-unit" aria-hidden="true">metre</span>}
       </label>
       <button
         type="button"
         className="pk-btn"
         onClick={() => {
-          add(sku, qty);
+          setRaw(String(qty));
+          add(sku, qty, max);
           setDone(true);
-          if (info) showAdded({ ...info, qty });
+          if (info) showAdded({ ...info, qty, unit: metre ? 'metre' : 'adet' });
           if (ga) trackItems('add_to_cart', [gaItem({ ...ga, qty })]);
         }}
       >
@@ -188,6 +195,18 @@ export function AddToCart({ sku, inStock, info = null, ga = null }) {
       )}
     </div>
   );
+}
+
+/** Metreyle satılan / çok adetli üründe yazılabilir kutu: değer kutudan çıkınca ya da Enter'a basınca sepete yazılır. */
+function QtyInput({ value, max, onSet }) {
+  const [raw, setRaw] = useState(String(value));
+  useEffect(() => setRaw(String(value)), [value]);
+  const commit = () => {
+    const n = clampQty(raw, max);
+    setRaw(String(n));
+    if (n !== value) onSet(n);
+  };
+  return <input type="number" inputMode="numeric" min="1" max={max} step="1" value={raw} onChange={(e) => setRaw(e.target.value)} onBlur={commit} onKeyDown={(e) => e.key === 'Enter' && commit()} />;
 }
 
 function Lines({ q, setQty, editable }) {
@@ -205,15 +224,18 @@ function Lines({ q, setQty, editable }) {
           {editable ? (
             <div className="pk-line-qty">
               <label>
-                <span className="pk-sr">{l.name} adedi</span>
-                <select value={l.qty} onChange={(e) => setQty(l.sku, Number(e.target.value))}>
-                  {Array.from({ length: MAX_QTY }, (_, i) => <option key={i + 1} value={i + 1}>{i + 1}</option>)}
-                </select>
+                <span className="pk-sr">{l.name} {l.metre ? 'uzunluğu (metre)' : 'adedi'}</span>
+                {(l.max || PIECE_MAX) > PIECE_MAX || l.metre ? <QtyInput value={l.qty} max={l.max || PIECE_MAX} onSet={(n) => setQty(l.sku, n, l.max)} /> : (
+                  <select value={l.qty} onChange={(e) => setQty(l.sku, Number(e.target.value))}>
+                    {Array.from({ length: l.max || PIECE_MAX }, (_, i) => <option key={i + 1} value={i + 1}>{i + 1}</option>)}
+                  </select>
+                )}
+                {l.metre && <span className="pk-qty-unit" aria-hidden="true">metre</span>}
               </label>
               <button type="button" className="pk-link" onClick={() => setQty(l.sku, 0)}>Kaldır</button>
             </div>
           ) : (
-            <span className="pk-line-qty">{l.qty} adet</span>
+            <span className="pk-line-qty">{l.qty} {l.metre ? 'metre' : 'adet'}</span>
           )}
           {l.unpriced ? <span className="pk-line-sum">Fiyat teklifi</span> : <strong className="pk-line-sum">{priceText(l.price * l.qty)}</strong>}
         </li>
@@ -230,6 +252,14 @@ export function CartView({ updated = false, logos = {} }) {
     if (q?.missing?.length) q.missing.forEach((sku) => setQty(sku, 0));
     if (q?.renamed?.length) rename(q.renamed);
   }, [q, setQty, rename]);
+  // Ürünün sınırını (stok azaldıysa daha düşük) aşan satır, sunucunun hesapladığı adede iner.
+  useEffect(() => {
+    for (const l of q?.lines || []) {
+      const have = items.find((x) => x.sku === l.sku);
+      if (have && have.qty > l.max) setQty(l.sku, l.max, l.max);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [q]);
   if (!ready || !q) return <p className="pk-meta">Sepetiniz yükleniyor…</p>;
   if (!q.ok) return <p className="pk-error" role="alert">{q.error}</p>;
   if (!q.lines.length) return <div className="pk-empty"><p>Sepetiniz boş.</p><a className="pk-btn" href="/">Ürünlere göz atın</a><p className="pk-meta">Aradığınızı bulamadıysanız sayfanın üstündeki arama kutusuna ürün adını ya da kodunu yazın.</p></div>;

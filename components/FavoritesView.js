@@ -64,7 +64,7 @@ export default function FavoritesView({ member }) {
               <a className="pk-btn" href={`/urun/${p.slug}#teklif`}>Fiyat teklifi al</a>
             ) : (
               <>
-                <AddToCart sku={p.sku} inStock={p.inStock} info={{ name: p.name, thumb: p.thumb || '', price: p.price, note: priceNote(p.price, { auto: p.auto === true }) }} />
+                <AddToCart max={p.max} metre={p.metre} sku={p.sku} inStock={p.inStock} info={{ name: p.name, thumb: p.thumb || '', price: p.price, note: priceNote(p.price, { auto: p.auto === true }) }} />
                 <AlertForm slug={p.slug} inStock={p.inStock} />
               </>
             )}

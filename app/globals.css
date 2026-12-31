@@ -154,7 +154,7 @@ body:has(.am-help) .pk-footer{margin-top:0}
 .pk-link{border:0;padding:0;background:none;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}.pk-link:hover{color:var(--pk-accent-text)}
 .pk-form,.pk-form form{display:flex;flex-direction:column;gap:16px}
 .pk-form label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600}
-.pk-form input:not([type=checkbox]):not([type=radio]),.pk-form textarea,.pk-form select,.pk-qty select,.pk-line-qty select,.pk-search input,.pk-sort select,.pk-coupon-row input,.pk-inline input,.pk-share-box input,.pk-cayma-fields input,.pk-cayma-fields textarea{width:100%;min-height:48px;padding:8px 12px;border:1px solid var(--pk-field);border-radius:0;background-color:#fff;font:inherit;font-weight:400;color:var(--pk-ink)}
+.pk-form input:not([type=checkbox]):not([type=radio]),.pk-form textarea,.pk-form select,.pk-qty select,.pk-qty input,.pk-line-qty select,.pk-line-qty input,.pk-search input,.pk-sort select,.pk-coupon-row input,.pk-inline input,.pk-share-box input,.pk-cayma-fields input,.pk-cayma-fields textarea{width:100%;min-height:48px;padding:8px 12px;border:1px solid var(--pk-field);border-radius:0;background-color:#fff;font:inherit;font-weight:400;color:var(--pk-ink)}
 .pk-form textarea,.pk-cayma-fields textarea{resize:vertical}
 input[type=checkbox],input[type=radio]{width:20px;height:20px;margin:0;flex:none;accent-color:var(--pk-ink)}
 .pk-form .pk-check,.pk-check{display:flex;flex-direction:row;align-items:center;gap:10px;min-height:44px;font-size:16px;font-weight:400}
@@ -485,7 +485,7 @@ section .pk-subnav{padding:0}
 .pk-addcart{display:flex;flex-wrap:wrap;gap:10px}.pk-qty{flex:0 0 82px}
 .pk-addcart .pk-btn{flex:1 1 160px}
 .pk-pricebox .pk-addcart .pk-btn,.pk-quote-btns .pk-quote-main,.pk-sticky .pk-btn{min-height:54px;border-color:var(--pk-accent);background:var(--pk-accent);color:var(--pk-ink);font-size:18px;font-weight:700}
-.pk-pricebox .pk-qty select{min-height:54px;font-size:18px}
+.pk-pricebox .pk-qty select,.pk-pricebox .pk-qty input{min-height:54px;font-size:18px}
 .pk-pricebox .pk-addcart .pk-btn:hover,.pk-quote-btns .pk-quote-main:hover,.pk-sticky .pk-btn:hover{background:var(--pk-ink);border-color:var(--pk-ink);color:#fff}
 .pk-added{flex-basis:100%;margin:0;font-size:15px}
 
@@ -541,7 +541,7 @@ li,dt,dd,button,th,td,label,summary,strong,.pk-cmp-count,.pk-total>span{text-wra
 @media (max-width:600px){.pk-lb-arrow{width:44px;height:44px;top:auto;bottom:16px;transform:none}}
 @media (prefers-reduced-motion:reduce),(pointer:coarse){.pk-lb-frame img{transition:none}}
 /* Sepet ve havale ile sipariş */
-.pk-line-qty select{height:48px;border:1.5px solid var(--pk-field);padding:0 10px;font:inherit;background:#fff}
+.pk-line-qty select,.pk-line-qty input{height:48px;border:1.5px solid var(--pk-field);padding:0 10px;font:inherit;background:#fff}
 .pk-lines{list-style:none;margin:0 0 16px;padding:0;border-top:1px solid var(--pk-line)}
 .pk-lines li{display:grid;grid-template-columns:72px 1fr auto auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--pk-line)}
 .pk-lines li:not(:has(img,.pk-thumb)){grid-template-columns:1fr auto auto}
@@ -1146,3 +1146,5 @@ body:has(.pk-asistan-fab) .pk-footer{padding-bottom:72px}
 @media (min-width:761px){body:has(.pk-cc) .pk-asistan-fab{bottom:64px}body:has(.pk-cc-prefs) .pk-asistan-fab{bottom:112px}}
 @media (max-width:760px){body:has(.pk-cc) .pk-asistan-fab{display:none}}
 @media print{.pk-asistan,.pk-asistan-fab{display:none!important}}
+/* Metreyle satılan / çok adetli ürün: yazılabilir adet kutusu */
+.pk-qty.is-metre{flex:0 0 150px;display:flex;align-items:center;gap:8px}.pk-qty.is-metre input{width:84px;flex:0 0 84px}.pk-qty-unit{font-size:16px}.pk-line-qty label{display:flex;align-items:center;gap:8px}.pk-line-qty input{width:84px}
