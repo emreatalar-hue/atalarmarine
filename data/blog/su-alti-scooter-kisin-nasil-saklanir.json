@@ -1,0 +1,210 @@
+{
+ "slug": "su-alti-scooter-kisin-nasil-saklanir",
+ "baslik": "Su altı scooter kışın nasıl saklanır? Batarya yüzde kaçta?",
+ "aciklama": "Su altı scooterı yaza sağlam çıkarmak için batarya doluluğu, sıcaklık, tatlı su banyosu ve aylık 10 saniyelik deneme. Kılavuz değerleriyle kış planı.",
+ "tarih": "2027-01-04T17:00:00+03:00",
+ "kategori": "su-alti-scooter",
+ "ozet": "Scooterı kışa tam dolu kaldırmak iyi niyetli ama yanlış bir alışkanlıktır. Batarya raftayken en rahat yarı dolu durur, gövde ise ayda bir 10 saniye çalışmak ister.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "SASNavbow02"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Son dalıştan sonra scooter duşta şöyle bir ıslatılır, çantaya konur, haziranda açılır. Çoğu zaman çalışır. Çalışmadığında ise sebep genelde ikisinden biridir: aylarca boş ya da tam dolu bekleyen batarya, yahut pervane yuvasında kristalleşen tuz. İkisi de bir akşamlık işle önlenir. Yazın aceleyle kaldırdıysanız ocak ayı geç değildir."
+  },
+  {
+   "t": "h2",
+   "x": "Batarya yüzde kaçta beklemeli?"
+  },
+  {
+   "t": "p",
+   "x": "Lityum iyon batarya raftayken de yaşlanır. Hızını iki şey belirler: doluluk ve sıcaklık. Battery University'nin lityum kobalt hücreler için verdiği tabloyu, [Sublue Navbow](/urun/sublue-navbow-su-alti-scooter-sasnavbow02) bataryasının 158 Wh kapasitesine ve Free kademesindeki 45 dakikalık kesintisiz süresine uyguladık. Navbow'un hücre türü farklı olabilir, bu yüzden sayıları kesin sonuç değil, yol gösterici sayın."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Bir yıl rafta bekleyen 158 Wh bataryada örnek hesap",
+   "sutunlar": [
+    "Saklama",
+    "Kalan kapasite",
+    "Karşılığı",
+    "Free kademesinde süre"
+   ],
+   "satirlar": [
+    [
+     "25 °C, %40 dolu",
+     "%96",
+     "152 Wh",
+     "43 dakika"
+    ],
+    [
+     "25 °C, tam dolu",
+     "%80",
+     "126 Wh",
+     "36 dakika"
+    ],
+    [
+     "40 °C, %40 dolu",
+     "%85",
+     "134 Wh",
+     "38 dakika"
+    ],
+    [
+     "40 °C, tam dolu",
+     "%65",
+     "103 Wh",
+     "29 dakika"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "25 °C'de yarıya yakın dolu saklamakla tam dolu saklamak arasındaki fark, hiç suya girmeden kaybedilen 7 dakikadır. 40 °C'de tam dolu saklama ise yazın araba bagajında ya da çatı katında unutulan bataryanın hikâyesidir."
+  },
+  {
+   "t": "p",
+   "x": "Üreticinin istediği aralık da buna yakındır. Kılavuzlarda yazan değerleri yan yana koyduk:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "Sublue kılavuzlarında batarya saklama",
+   "sutunlar": [
+    "",
+    "Navbow",
+    "WhiteShark MixPro"
+   ],
+   "satirlar": [
+    [
+     "Doluluk",
+     "%30-60",
+     "%30-50"
+    ],
+    [
+     "En uygun sıcaklık",
+     "20-30 °C",
+     "0-25 °C"
+    ],
+    [
+     "Uzun saklamada kontrol",
+     "6 ayda bir",
+     "En az 3 ayda bir"
+    ],
+    [
+     "Kontrolde şarj",
+     "%60'a kadar",
+     "%60'a kadar"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Bu değerler iki model içindir. [Asiwo Manta](/urun/asiwo-manta-su-alti-scooter-tek-batarya-126-wh-turuncu-manta-turuncu), [Sublue Vapor](/urun/sublue-vapor-su-alti-deniz-scooter-vapor) ya da dalış tipi bir cihaz kullanıyorsanız kendi kılavuzunuzdaki sayıyı esas alın."
+  },
+  {
+   "t": "h2",
+   "x": "Yarıya nasıl getirilir?"
+  },
+  {
+   "t": "p",
+   "x": "Batarya boşsa hesap kolaydır. Navbow bataryası yaklaşık 3,5 saatte dolar. Yüzde 20'den yüzde 50'ye çıkmak bu sürenin yüzde 30'u, yani kabaca bir saattir. Telefona alarm kurun, çünkü şarj aletine takılıp unutulan batarya sabaha tam dolu olur."
+  },
+  {
+   "t": "p",
+   "x": "Batarya doluysa boşaltmak için scooterı havada çalıştırmayın. Kılavuzlar su dışında 30 saniyeden uzun çalıştırmaya izin vermez. Free kademesinde 45 dakika süren bir batarya yarıya yaklaşık 22 dakikada iner. Bunu kapalı havuzda ya da son dalışta yapın. Fırsatınız yoksa bataryayı serin yerde tutun ve ilk uygun günde kullanın. Şarj aletiyle boşaltma ya da ampul bağlama gibi ev yöntemlerini denemeyin."
+  },
+  {
+   "t": "h2",
+   "x": "Kaldırmadan önce tatlı su banyosu"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Bataryayı takılı bırakın. Yuva, batarya ve kapak yerindeyken sızdırmazdır. Boş yuvaya su girerse kontaklar paslanır.",
+    "Cihazı tatlı suya tamamen batırın. Navbow kılavuzu en az 20 dakika, MixPro kılavuzu 20 dakikadan uzun ister. Gövdeden çıkan kabarcıklar normaldir.",
+    "Deterjan, sirke ya da kireç çözücü eklemeyin. Kılavuz her türlü kimyasalı yasaklar.",
+    "Pervane yuvasını temizleyin. Navbow'da uygulamadaki kendini temizleme işlevi, pervane tatlı suya daldırılarak kullanılır. MixPro'da pervane yarı suda yarı havada 3 saniye çalıştırılır, 5-10 kez yinelenir. Parmağınızı, saçınızı ve sarkan ipi uzak tutun.",
+    "Silkeleyin, yumuşak bezle silin. Gövdede su damlası kalmadığında bataryayı çıkarın.",
+    "Gölgede ve hava alan yerde kurutun. Saç kurutma makinesi kullanmayın, sıcak hava contaya zarar verebilir."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Kururken iki yere bakın. Contada kum, ezik ya da kabarma var mı? Batarya kontaklarında yeşil ya da kahverengi iz var mı? Hafif leke kuru bezle silinir. Silinmiyorsa ya da conta bozulmuşsa cihazı servise verin, çünkü yazın 5 metrede öğrenmek daha pahalıdır. Gövdesi şişmiş, çatlamış ya da ezilmiş bataryayı şarj etmeyin, evde bekletmeyin, yetkili servise danışın."
+  },
+  {
+   "t": "h2",
+   "x": "Nerede dursun?"
+  },
+  {
+   "t": "p",
+   "x": "Gövde ile batarya ayrı durur. Kılavuzlar gövde için 0-45 °C, kuru, gölge ve havadar bir yer ister. Evdeki bir dolap bu tarife uyar. Tekne ise pek uymaz: kışın kabin nemi yüksektir ve gece sıcaklığı sıfırın altına inebilir. Kazan dairesi, kalorifer yanı ve güneş alan cam önü de listede yoktur."
+  },
+  {
+   "t": "p",
+   "x": "Soğuktan getirilen bataryayı hemen şarja takmayın. Sıfırın altında şarj hücreye kalıcı zarar verebilir, kılavuz bunu yasaklar. Navbow için verilen şarj aralığı 5-40 °C'dir. Batarya oda sıcaklığına gelsin, üzerindeki buğu kurusun, sonra takın."
+  },
+  {
+   "t": "p",
+   "x": "[Yedek Navbow aküsü](/urun/sublue-navbow-yedek-aku-sacnavydk25) ya da [MixPro bataryası](/urun/sublue-whiteshark-mixpro-batarya-sacmps05) olanlar ikisini de aynı doluluğa getirsin ve üstlerine tarih yazsın. Hangisini daha çok kullandığınızı yazın bilmek, sezonda sırayla kullanmanızı kolaylaştırır. Öteki parçalar [batarya ve aksesuar](/kategori/su-alti-scooter/batarya-aksesuar) sayfasındadır."
+  },
+  {
+   "t": "h2",
+   "x": "Ayda bir 10 saniye"
+  },
+  {
+   "t": "p",
+   "x": "Sublue kılavuzları, uzun süre bekleyen cihazın ayda en az bir kez yaklaşık 10 saniye çalıştırılmasını ister. Amaç, saklama ortamının yol açtığı paslanmayı önlemektir. 10 saniye, su dışında çalıştırma için verilen 30 saniyelik sınırın içindedir. Pervaneden elinizi, saçınızı ve ipleri uzak tutun, deneme bitince bataryayı yeniden çıkarın. Takviminize şöyle küçük bir düzen koyun:"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Ocak: banyo, kurutma, batarya yarıya, 10 saniyelik deneme.",
+    "Şubat ve mart: deneme, conta ve kontaklara göz atma.",
+    "Nisan: batarya göstergesi düşmüşse yüzde 60'a tamamlama.",
+    "Sezon açılışı: tam şarj, sonra sığ suda 5 dakikalık prova."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "İlk gerçek geziden önce bataryanın kışı nasıl geçirdiğini ölçün. Tam dolu cihazı aynı kademede, sığ ve güvenli suda kullanıp süreyi not edin. Geçen yılkinden belirgin kısaysa rotanızı da kısaltın. Yeni süreyi mesafeye çevirmek için [rota planı yazımızdaki](/blog/su-alti-scooter-rota-plani) üçte bir kuralını kullanabilirsiniz."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "SASNavbow02",
+    "SACnavydk25",
+    "SACMps05",
+    "manta-turuncu"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Kışı tamamen boş bataryayla geçirdim, ne yapmalıyım?",
+   "c": "Önce gövdesine bakın. Şişme, çatlak ya da koku varsa şarj etmeyin, servise danışın. Görünüşü sağlamsa kendi şarj aletiyle, oda sıcaklığında ve başında durarak şarj edin. Şarj başlamıyorsa zorlamayın."
+  },
+  {
+   "s": "Yalnız havuzda kullandım, yine de yıkamalı mıyım?",
+   "c": "Evet. Havuz suyundaki klor da metal parçaları ve contayı yıpratır. Aynı tatlı su banyosunu uygulayın."
+  },
+  {
+   "s": "Contaya gres sürmeli miyim?",
+   "c": "Yalnız kılavuzunuz istiyorsa ve orada yazan ürünle. Yanlış yağ contayı şişirebilir, fazlası kum tutar."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Sublue Navbow User Manual",
+   "url": "https://cdn.shopify.com/s/files/1/0036/9203/6214/files/Sublue_Navbow_User_Manual.pdf"
+  },
+  {
+   "ad": "Sublue MixPro User Manual",
+   "url": "https://cdn.shopify.com/s/files/1/0719/2975/7882/files/Sublue_MixPro_Underwater_Scooter_User_Manual.pdf"
+  },
+  {
+   "ad": "Battery University: How to Store Batteries",
+   "url": "https://batteryuniversity.com/article/how-to-store-batteries"
+  }
+ ]
+}

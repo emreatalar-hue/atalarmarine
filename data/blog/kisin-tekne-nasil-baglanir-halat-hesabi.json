@@ -1,0 +1,232 @@
+{
+ "slug": "kisin-tekne-nasil-baglanir-halat-hesabi",
+ "baslik": "Kışın tekne nasıl bağlanır? Halat çapı, boyu ve esneme hesabı",
+ "aciklama": "Kışlayan teknede bağlama halatı kaç mm olmalı, ne kadar esnemeli? Rüzgâr yükü, halat açısı ve sarsıntı hesabıyla kış bağlama planı yapın.",
+ "tarih": "2027-01-04T09:00:00+03:00",
+ "kategori": "tekne-demirleme-rihtim",
+ "ozet": "Kışın halatı koparan çoğu zaman rüzgârın sabit itişi değil, boşalıp yeniden gerilen halatın sarsıntısıdır. Halatın esneme payını üç katına çıkarmak o yükü yaklaşık üçte birine indirir.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "0743012"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Yazın iki saatliğine yanaşırken halat yalnızca tekneyi yerinde tutar. Kışın ise aynı halat haftalarca, siz yokken, gece esen lodosla tek başına uğraşır. Bu yüzden \"yazın yetiyordu\" cümlesi kış bağlaması için ölçü değildir. Aşağıda çapı, boyu ve esnemeyi 9 metrelik, 5 tonluk örnek bir tekne üzerinden hesaplıyoruz."
+  },
+  {
+   "t": "h2",
+   "x": "Önce çap: başlangıç tablosu"
+  },
+  {
+   "t": "p",
+   "x": "İngiliz halat satıcısı Jimmy Green'in polyester halat rehberi, birden çok halatla bağlanan tekneler için aşağıdaki çapları verir. Ağırlığı satırdakinden fazla olan tekne ve çift gövdeli tekne bir alt satıra geçer."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Polyester bağlama halatı için başlangıç çapı",
+   "sutunlar": [
+    "Tekne boyu",
+    "Yaklaşık ağırlık",
+    "Halat çapı"
+   ],
+   "satirlar": [
+    [
+     "6-8 m",
+     "2,5 ton",
+     "10 mm"
+    ],
+    [
+     "8-10 m",
+     "5 ton",
+     "12 mm"
+    ],
+    [
+     "10-12 m",
+     "9 ton",
+     "14 mm"
+    ],
+    [
+     "12-14 m",
+     "13 ton",
+     "16 mm"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Aynı rehber, kıçtankara bağlanan teknede kıç halatlarını bir boy kalınlaştırmayı, tekne başında kimse kalmayacaksa bu halatları çiftlemeyi de önerir. Kıçtankara kışlayan ve başında kimse olmayan tekne tam olarak bu durumdadır."
+  },
+  {
+   "t": "h2",
+   "x": "Halata gerçekte ne kadar yük biner?"
+  },
+  {
+   "t": "p",
+   "x": "Yan yüzeyi 15 m² olan bir tekneyi yandan esen 40 knot rüzgâr kabaca 400 kg ile iter. Bu kuvvetin halata nasıl geçtiğini ise açı belirler. Halat, rüzgârın itiş doğrultusuna ne kadar çapraz duruyorsa aynı işi yapmak için o kadar fazla gerilir."
+  },
+  {
+   "t": "tablo",
+   "baslik": "400 kg itişi tek halat karşılarsa",
+   "sutunlar": [
+    "Halatın itiş doğrultusuyla açısı",
+    "Halattaki yük"
+   ],
+   "satirlar": [
+    [
+     "0° (tam karşıdan)",
+     "400 kg"
+    ],
+    [
+     "30°",
+     "yaklaşık 460 kg"
+    ],
+    [
+     "45°",
+     "yaklaşık 565 kg"
+    ],
+    [
+     "60°",
+     "800 kg"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Demek ki yandan esen rüzgâra karşı, dümdüz geriye uzanan kıç halatı pek işe yaramaz. Kıç halatlarını çapraz almak, yani iskele kıçtan sancak tarafa, sancak kıçtan iskele tarafa vermek açıyı iyileştirir. Çapraz halatlar birbirine ya da pasarellaya sürtüyorsa düzeni marina görevlisiyle birlikte kurun."
+  },
+  {
+   "t": "p",
+   "x": "Şimdi halatın gücüne bakalım. [12 mm Trem bağlama halatının](/urun/trem-baglama-halati-siyah-12-mm-x-10-m-0743012) kopma yükü 2.600 kg, [14 mm olanınki](/urun/trem-baglama-halati-siyah-14-mm-x-10-m-0743014) 3.400 kg'dır. Amerikan seyir rehberi Waterway Guide, halatın beklenen en büyük yükün en az 8 katı dayanımda olmasını ister. Bu payla 12 mm halattan 325 kg, 14 mm halattan 425 kg'a kadar iş beklenir. Örnek teknemizde tablo 12 mm dese de kışa 14 mm ile girmek ve yükü iki halata bölmek bu yüzden mantıklıdır."
+  },
+  {
+   "t": "h2",
+   "x": "Asıl düşman sarsıntı"
+  },
+  {
+   "t": "p",
+   "x": "Yukarıdaki hesap duran bir tekne içindir. Oysa ölü dalga tekneyi yürütür, halat bir anda gerilir ve tekneyi durdurmak zorunda kalır. 5 tonluk teknenin saniyede 0,3 metre gibi yavaş bir yürüyüşle halata yüklendiğini düşünelim. Durdurulacak enerji 225 joule eder. Halatın bunu kaç santimetrede karşıladığı ise tepe yükü değiştirir."
+  },
+  {
+   "t": "tablo",
+   "baslik": "5 ton, 0,3 m/s: halattaki tepe yük",
+   "sutunlar": [
+    "Toplam esneme",
+    "Tepe yük"
+   ],
+   "satirlar": [
+    [
+     "5 cm",
+     "yaklaşık 920 kg"
+    ],
+    [
+     "10 cm",
+     "yaklaşık 460 kg"
+    ],
+    [
+     "30 cm",
+     "yaklaşık 150 kg"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Hesap halatı düzgün bir yay sayar, gerçek sayılar farklı çıkar. Ama sonuç değişmez: esneme üç katına çıkınca tepe yük üçte bire iner. Kısa ve gergin bağlanmış teknede koç boynuzunun sökülmesi bundandır."
+  },
+  {
+   "t": "h2",
+   "x": "Esneme nereden gelir?"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Boydan. Yüzde 8 uzayan bir halat 3 metrede 24 cm, 8 metrede 64 cm esner. Waterway Guide, fırtına kuvvetindeki rüzgârlar için yaklaşık 9 metreden, daha sert hava için 12 metreden kısa halat kullanmamayı önerir.",
+    "Malzemeden. Naylon polyesterden daha çok esner, polyester sürtünmeye iyi dayanır. Polyester kullanıyorsanız boyu uzun tutun ya da araya esnetici koyun. [Yüzen polipropilen halat](/urun/kord-iplik-pp8-8-kollu-yuzen-halat-14-mm-beyaz-0773355) suda toplaması kolay bir yardımcı halattır, ama sürtünmeye dayanımı bu ikisinin gerisindedir. Kışın ana bağlama işini ona bırakmayın.",
+    "Esneticiden. Halat kısa kalmak zorundaysa araya [iskele halatı esnetici](/kategori/tekne-demirleme-rihtim/iskele-halati-esnetici) girer."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Esnetici seçerken halat çapına bakın. [600 mm'lik Trem kauçuk esnetici](/urun/trem-iskele-halati-esneticisi-600-mm-0243600) 18-20 mm halat içindir, örneğimizdeki 14 mm halata uymaz. Çelik yaylı modellerde tel kalınlığı ve boy yazar. Teknenizin ağırlığına hangisinin uyduğunu satın almadan önce sorun. Yay sonuna kadar açılıyorsa artık esnetmiyor, yalnızca bir halka gibi yük taşıyordur."
+  },
+  {
+   "t": "h2",
+   "x": "Halat nereden kopar?"
+  },
+  {
+   "t": "p",
+   "x": "Halat nadiren ortasından kopar. Kurtağzından geçtiği, rıhtım kenarına değdiği ya da halkaya bağlandığı yerde yavaş yavaş aşınır. Üç basit önlem işin çoğunu çözer:"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Değdiği yere kılıf geçirin. Eski yangın hortumu ya da kalın bez kılıf iş görür, yeter ki halatla birlikte kaymasın. İki ucundan ince iple bağlayın.",
+    "Halkaya doğrudan düğüm atmayın. Kasa dikişinin içine halat çapına uygun [radansa](/urun/paslanmaz-celik-radansa-14-mm-0913117) koyup kilitle bağlayın.",
+    "Kılıfın altına ayda bir bakın. İpliği tüylenmiş, sertleşmiş ya da incelmiş halatı ters çevirip kullanmak yerine değiştirin."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Güvertedeki [koç boynuzu ve kurtağzı](/kategori/tekne-guverte/koc-boynuzu-ve-kurtagzi) da zincirin bir halkasıdır. Altındaki somun ve karşılık plakasına erişebiliyorsanız elle oynatarak gevşeklik arayın. Kopma yükü 3.400 kg olan halat bile iki paslı vidaya bağlıysa ancak o iki vida kadar sağlamdır."
+  },
+  {
+   "t": "h2",
+   "x": "Tekneden ayrılırken 10 dakikalık tur"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Her köşede en az iki bağımsız halat olsun. İkisini aynı halkaya ve aynı koç boynuzuna bağlamayın.",
+    "Tekneyi ileri geri ve yana elle itin. Yanaşma yerine ya da komşuya değmeden önce halat gerilmelidir.",
+    "Tonoz halatını ve rıhtım bağlantısını marinanın kontrol edip etmediğini sorun, son bakım tarihini öğrenin.",
+    "Usturmaçaları son halat ayarından sonra yeniden yerleştirin. Sayı ve ölçü için [usturmaça hesabı](/blog/usturmaca-olcusu-ve-sayisi-hesabi) yazımıza bakabilirsiniz.",
+    "Halatların fotoğrafını çekin. Fırtınadan sonra marina görevlisi yeni bir fotoğraf gönderdiğinde farkı hemen görürsünüz."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Kışlayan teknenin bir de dört ayaklı konuğu olur. Halata takılan [180 mm'lik fare engelleyici disk](/urun/halat-icin-fare-engelleyici-plastik-180-mm-0243180) 10-20 mm halatlara uyar. Bütün halatlara takılmazsa bir anlamı kalmaz, çünkü fare boş kalan halatı bulur."
+  },
+  {
+   "t": "p",
+   "x": "Fırtına başladıktan sonra yüklü halata elle müdahale etmeyin, kopan halat geri savrulur. Hazırlığı hava durumu bozulmadan bitirin, uzaktaysanız marina ofisini arayın."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "0743012",
+    "0743014",
+    "0913117",
+    "0243180"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Halatlar kışın gergin mi, bol mu olmalı?",
+   "c": "Tekne iskeleye ve komşuya değmeyecek kadar kısa, dalgayla rahatça hareket edecek kadar bol olmalı. Keman teli gibi gergin halat her dalgada koç boynuzunu söker gibi çeker."
+  },
+  {
+   "s": "Eski iskota ya da mandarı bağlama halatı yapabilir miyim?",
+   "c": "Az esneyen yelken halatları sarsıntıyı yumuşatmadan güverteye iletir. Kısa süreli yedek olarak kullanılabilir, kış bağlaması için uygun değildir."
+  },
+  {
+   "s": "Kalın halat her zaman daha mı iyidir?",
+   "c": "Hayır. Kalın halat daha sağlamdır ama aynı yük altında daha az esner ve koç boynuzuna sığmayabilir. Çok kalın tek halat yerine uygun çapta iki halat daha iyi sonuç verir."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Jimmy Green Marine: Mooring Warps Size Guide",
+   "url": "https://jimmygreen.com/content/44-mooring-warps-size-guide"
+  },
+  {
+   "ad": "Waterway Guide: Minimizing Dock Line Damage",
+   "url": "https://waterwayguide.com/knowledge-center/news-post/8297/minimizing-dock-line-damage"
+  },
+  {
+   "ad": "Noonsite: Mooring Lines, Horses for Courses",
+   "url": "https://www.noonsite.com/report/mooring-lines-horses-for-courses/"
+  }
+ ]
+}

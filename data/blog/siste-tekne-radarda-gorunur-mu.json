@@ -1,0 +1,204 @@
+{
+ "slug": "siste-tekne-radarda-gorunur-mu",
+ "baslik": "Siste teknem radarda görünür mü? Radar reflektörü seçimi",
+ "aciklama": "Fiber tekne gemi radarında neden zayıf görünür? Laboratuvar ölçümleriyle reflektör tiplerini, yatma açısını, montajı ve siste kalan süreyi inceleyin.",
+ "tarih": "2027-01-04T13:00:00+03:00",
+ "kategori": "tekne-guvenlik",
+ "ozet": "Direkte bir reflektör asılı olması görünür olduğunuz anlamına gelmez. Aynı rafta duran iki model, 5 derecelik yatmada birbirinden yirmi kat farklı yankı verebilir.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "3209234"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Kış sabahı boğaz ağzında sis var, görüş yarım mil. Siz geminin düdüğünü duyuyorsunuz, peki o sizi ekranında görüyor mu? Fiber ve ahşap gövde radar dalgasını zayıf yansıtır. Dalga ve yağmurun oluşturduğu parazitin içinde küçük tekne kolayca kaybolur. Radar reflektörü bu yankıyı büyütmek için takılır, ama ne kadar büyüttüğü modelden modele çok değişir."
+  },
+  {
+   "t": "h2",
+   "x": "Siste elinizde kaç dakika var?"
+  },
+  {
+   "t": "p",
+   "x": "Karşıdan 18 knot ile gelen bir gemi ve 5 knot ile ilerleyen siz birbirinize 23 knot ile yaklaşırsınız. Fark edilme uzaklığını süreye çevirelim:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "23 knot yaklaşma hızında kalan süre",
+   "sutunlar": [
+    "Fark edilme uzaklığı",
+    "Karşılaşmaya kalan süre"
+   ],
+   "satirlar": [
+    [
+     "5 mil",
+     "yaklaşık 13 dakika"
+    ],
+    [
+     "3 mil",
+     "yaklaşık 8 dakika"
+    ],
+    [
+     "1 mil",
+     "yaklaşık 2,5 dakika"
+    ],
+    [
+     "Yarım mil (gözle)",
+     "yaklaşık 80 saniye"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Büyük bir geminin rota değiştirmesi zaman ister. Gözle görüldüğünüz anda iş işten geçmiş olabilir. İngiltere denizcilik idaresi MCA, kurallara uygun ve en az 4 metre yükseğe takılmış bir reflektörün, gemilerde yaygın olan X bandı radarda yaklaşık 5 milden seçilme olanağı verdiğini belirtir. Reflektörün size kazandırabileceği şey işte bu dakikalardır."
+  },
+  {
+   "t": "h2",
+   "x": "Yankı nasıl ölçülür?"
+  },
+  {
+   "t": "p",
+   "x": "Radarın gördüğü büyüklük metrekareyle anlatılır ve radar kesit alanı adını taşır. Bu, reflektörün gerçek yüzeyi değildir. Uluslararası denizcilik örgütü IMO'nun standardı X bandında en az 7,5 m² ister. MCA, bunu sağlayan reflektörün 15 metreden kısa teknelere büyük gelebileceğini, bu teknelerde eski ISO 8729:1998 standardına uygun bir modelin düşünülebileceğini yazar. İngiliz araştırma kuruluşu QinetiQ, 2007'de piyasadaki reflektörleri yankısız odada ölçtü. Aşağıdaki ortalamalar o rapordan alınmıştır:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "QinetiQ ölçümü: ortalama radar kesit alanı",
+   "sutunlar": [
+    "Yatma açısı",
+    "10 cm çaplı boru",
+    "Küçük sekizyüzlü",
+    "Echomax 230"
+   ],
+   "satirlar": [
+    [
+     "0°",
+     "2,62 m²",
+     "1,60 m²",
+     "9,29 m²"
+    ],
+    [
+     "5°",
+     "0,15 m²",
+     "1,57 m²",
+     "3,34 m²"
+    ],
+    [
+     "10°",
+     "0,10 m²",
+     "1,81 m²",
+     "2,24 m²"
+    ],
+    [
+     "15°",
+     "0,50 m²",
+     "2,08 m²",
+     "1,11 m²"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Tablodan iki sonuç çıkar. Boru tipi dik dururken fena değildir, ama tekne 5 derece yattığında yankısının neredeyse tamamını yitirir. Bu kadar yatma, dalgalı denizde motoryatın bile sürekli yaptığı bir harekettir. İkinci sonuç daha şaşırtıcıdır: ilk satırda en zayıf görünen küçük sekizyüzlü, 15 derecede en güçlü olandır."
+  },
+  {
+   "t": "p",
+   "x": "Radar menzili yankının dördüncü köküyle değişir. Yani yankı yirmide birine indiğinde menzil yirmide bire değil, yaklaşık yarıya düşer. Yarı menzil kulağa az gelebilir. Oysa 3 milden seçilecekken 1,5 milden seçilen teknenin 8 dakikası 4 dakikaya iner."
+  },
+  {
+   "t": "h2",
+   "x": "Hangi tekneye hangi tip?"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Yeriniz ve montaj noktanız varsa: [Echomax 230 Midi](/urun/echomax-230-midi-taban-montajli-radar-reflektoru-3209234) gibi içi köşe yansıtıcı dolu gövdeler. Tabandan bağlanır, 2,5 kg gelir. Tablodaki Echomax 2007'de ölçülen modeldir, Midi'nin kendi değerleri için üreticinin belgesini isteyin.",
+    "Küçük tekne ve yedek için: [Davis Emergency](/urun/davis-emergency-radar-reflektoru-3218151) gibi katlanan sekizyüzlüler. Düz saklanır, sis bastığında kurulur.",
+    "Yalnız boru tipi sığıyorsa: [50 mm çaplı kompakt modeller](/urun/osculati-radar-reflektoru-kompakt-model-ebat-50x600-mm-3236235) az yer kaplar. QinetiQ, 10 cm'lik boruyu yetersiz bulmuş, 5 cm'lik olanın daha da zayıf kalacağını yazmıştır. Böyle bir reflektörü tek önlem saymayın."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Raporun belki en önemli cümlesi de budur: zayıf bir reflektör, sahibine görülüyormuş hissi verdiği için tehlikelidir. Bir model alırken \"standarda uygun\" yazısıyla yetinmeyin, 0 ve 10 derecedeki, yelkenlide ayrıca 20 derecedeki ortalama değeri sorun. Bütün seçenekler [radar reflektörü](/kategori/tekne-guvenlik/radar-reflektoru) sayfasındadır."
+  },
+  {
+   "t": "h2",
+   "x": "Montajda dört kural"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Yükseğe takın. MCA'nın önerisi su hattından en az 4 metredir. Alçaktaki reflektör dalga çukurunda gizlenir.",
+    "Sekizyüzlüyü sivri ucundan değil, \"yağmur toplayan\" konumda asın. Üstte kalan üçgen cep yukarı baksın, içine su konulabilecekmiş gibi dursun. Ölçümde bu konum her yöne daha dengeli yankı verdi.",
+    "Önünü kapatmayın. Metal direğin arkasında kalan reflektör o yönde kör noktada kalır.",
+    "Sabit bağlayın. Sallanan reflektör hem yankısını hem bağını yitirir. [Trem reflektör](/urun/trem-radar-reflektoru-3238141) için ayrı bir [yelkenli montaj kiti](/urun/trem-3238141-reflektor-icin-yelkenli-tekneye-montaj-kiti-3238143) vardır."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Sabit monte edilen reflektörü ambarda taşınan reflektöre tercih edin. Sis çoğu zaman haber vermeden gelir ve o an elinizde yapılacak başka işler vardır."
+  },
+  {
+   "t": "h2",
+   "x": "Reflektörün yapamadıkları"
+  },
+  {
+   "t": "p",
+   "x": "Reflektör sizi görünür kılmaya yardım eder, görüldüğünüzü garanti etmez. Gemide ekrana bakan biri olmayabilir, yağmur ve dalga yankınızı örtebilir. Gemi şiddetli yağmurda S bandı radara geçtiğinde küçük reflektörün yankısı daha da zayıflar. Bu yüzden siste şu sırayı izleyin:"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Hızı, durabileceğiniz mesafe görüş alanınızın içinde kalacak kadar düşürün.",
+    "Seyir fenerlerini yakın, herkes [can yeleğini](/kategori/tekne-guvenlik/can-yelegi) giysin, başa bir gözcü koyun.",
+    "Uluslararası kurala göre motorla ilerleyen tekne en çok 2 dakikada bir tek uzun, yelkenle ilerleyen bir uzun iki kısa düdük çalar. 12 metreden kısa tekne bu işaretleri vermek zorunda değildir, ama aynı aralıkla etkili başka bir ses çıkarmalıdır.",
+    "Gemi yolundan çıkın. Sığlığın kenarı izin veriyorsa büyük geminin giremeyeceği suda bekleyin.",
+    "VHF'te trafik kanalını dinleyin, bölgenizde gemi trafik hizmeti varsa konumunuzu bildirin."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Ses için elektriğe bağlı kalmayın. [Osculati sprey korna](/urun/osculati-sprey-havali-korna-2136459) aküsüz çalışır, sabit seçenekler [korna](/kategori/tekne-elektrik/korna) sayfasındadır. Tüpün dolu olduğunu sezon başında değil, her sisli çıkıştan önce deneyin."
+  },
+  {
+   "t": "p",
+   "x": "Kendi [radarınız](/kategori/tekne-elektronik/radar) ya da AIS'iniz varsa bunlar reflektörün yerini almaz, onu tamamlar. AIS elektrik ve anten ister. Reflektör ise akü bittiğinde de çalışır. En iyi karar yine de basittir: sis varsa ve çıkmak zorunda değilseniz limanda bekleyin."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "3209234",
+    "3218151",
+    "3236235",
+    "2136459"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Alüminyum folyo ya da tencere reflektör yerine geçer mi?",
+   "c": "Güvenilecek bir çözüm değildir. Yankıyı geri çeviren şey metalin kendisi değil, birbirine tam dik duran düzgün yüzeylerdir. Buruşuk folyo dalgayı dağıtır."
+  },
+  {
+   "s": "Metal gövdeli tekneye reflektör gerekir mi?",
+   "c": "Metal gövde daha güçlü yansıtır ama eğimli yüzeyi dalgayı başka yöne gönderebilir. Yüksekte sabit bir reflektör yine de yararlıdır."
+  },
+  {
+   "s": "İki reflektör takmak yankıyı ikiye katlar mı?",
+   "c": "Her yönde değil. İki yankı bazı açılarda birbirini güçlendirir, bazılarında zayıflatır. Bütçeyi iki zayıf model yerine tek ve daha iyi bir modele ayırın."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "QinetiQ / MAIB: Performance investigation of marine radar reflectors",
+   "url": "https://assets.publishing.service.gov.uk/media/547c705540f0b6024400008d/Radar_reflectors_report.pdf"
+  },
+  {
+   "ad": "MCA: MGN 349 (M+F) Amendment 1, radar reflectors on small vessels",
+   "url": "https://www.gov.uk/government/publications/mgn-349-mf-amendment-1-carriage-and-use-of-radar-reflectors-on-small-vessels/mgn-349-mf-amendment-1-navigation-safety-carriage-and-use-of-radar-reflectors-on-small-vessels"
+  },
+  {
+   "ad": "Cult of Sea: COLREG Rule 35",
+   "url": "https://cultofsea.com/colregs/part-d-sound-and-light-signals-rules-32-37/rule-35-sound-signals-in-restricted-visibility"
+  }
+ ]
+}
