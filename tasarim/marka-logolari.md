@@ -95,5 +95,6 @@ Küçük kaynak en çok 1,6 kat büyütüldü. Yalnız koyu zemin için beyaz ol
 - Sportsstuff, MagicEzy, Condor, K2r, Coast, Silpar: yalnız ürün üstünde küçük / eğri logo var, temiz çıkmadı
 - Absorber: yalnız siyah zeminde sarı logo var, beyaz zeminde okunmaz
 - DrSails: drsails.com ele geçirilmiş görünüyor (kumar sayfası), kullanılmadı; BAĞLANTI VERİLMEMELİ
-- Aquacote, Rylard, Cool Concept, Bada, Hoosen, Kord İplik, Teak Wonder, ResQ-Tape, E&W Products, Blue Airco, Seamaxx, Wiworld, Techimpex, Dynawatt, King & King, Ocean Systems: resmî logo dosyasına ulaşılamadı
+- Aquacote, Rylard, Cool Concept, Bada, Hoosen, Kord İplik, ResQ-Tape, E&W Products, Blue Airco, Seamaxx, Wiworld, Techimpex, Dynawatt, King & King, Ocean Systems: resmî logo dosyasına ulaşılamadı
 - Sumar: bulunan logo (sumarmarine.com, Nantong Sumar Marine) aynı firma mı kanıtlanmadı, konmadı.
+- Teak Wonder: marintek.store marka sayfasında "Barka" altında duran logo aslında Teak Wonder'ındır; doğru markaya alındı, Barka logosuz.
