@@ -66,3 +66,8 @@ test('deka: ürün dosyalarında yer, marka, fotoğraf ve metin geçerli; Seçer
   }
   assert.deepEqual(bad.slice(0, 20), []);
 });
+
+test('dekamarine: milimetre değerli satır elektrik başlığına düşen yalın "Giriş" / "Çıkış" adıyla yazılmaz', async () => {
+  const { urun } = await loadDekaCatalog();
+  for (const [k, p] of Object.entries(urun)) for (const [q, v] of Object.entries(p.ozellik || {})) if (/^(Giriş|Çıkış)$/.test(q)) assert.doesNotMatch(String(v), /^\s*(\d+ x )?[\d,./ ]+ ?mm$/, k);
+});
