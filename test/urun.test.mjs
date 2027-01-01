@@ -104,6 +104,7 @@ test('kategori içeriği, açıklama blokları ve özellik rozetleri: eksik / bo
   const { cardNote } = await import('../lib/spec-badges.js');
   assert.equal(cardNote({ Boy: ['2,90 m'], 'Kişi': ['4'], 'Ağırlık': ['39 kg'] }).replace(/\u00a0/g, ' '), '2,90 m, 39 kg, 4 kişi');
   assert.equal(cardNote({ 'Sonar Coverage': ['20° & 60° @ -10 db'], 'Çekilen Akım': ['850 mA'], 'En B cm': ['160'], 'Açık ebat': ['60cmx48cmx79cm h'] }), '', 'ölçü dizisi, açı ve akım yazılmaz');
+  assert.equal(cardNote({ 'Güç': ['60 Hp'], 'Şaft boyu': ['L (527 mm)'] }).replace(/\u00a0/g, ' '), '60 Hp, uzun şaft', 'harfle yazılan şaft boyu sözcükle yazılır');
 });
 
 test('karşılaştırma adayı: aynı alt kategori, aynı tür, yakın fiyat', async () => {
