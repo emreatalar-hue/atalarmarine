@@ -103,7 +103,7 @@ function Row({ p, priority, shipBy, logos, label }) {
   const many = p.opts > 1;
   const buy = () => {
     add(p.sku, 1);
-    showAdded({ name: p.name, thumb: p.thumb || '', price: p.price, note: priceNote(p.price, { auto: p.auto === true }), qty: 1 });
+    showAdded({ name: p.name, thumb: p.thumb || '', price: p.price, label: p.label || '', note: priceNote(p.price, { auto: p.auto === true }), qty: 1 });
     trackItems('add_to_cart', [gaItem({ sku: p.sku, name: p.name, price: p.price, brand: p.brand, category: label, qty: 1 })]);
   };
   return (

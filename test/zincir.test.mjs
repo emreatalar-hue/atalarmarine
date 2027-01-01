@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { zincirKg, agirZincir, ZINCIR_KG_SINIR } from '../lib/zincir.js';
+import { zincirKg, agirZincir, farkYazilir, ZINCIR_KG_SINIR } from '../lib/zincir.js';
 import { orderDocs } from '../lib/legal-docs.js';
 
 const m = { 'Satış birimi': ['1 metre'] };
@@ -50,4 +50,12 @@ test('marintek birimleri: yalnız metre, kg ya da boş; tek parça ve rulo ürü
   assert.equal(d['0136722'], '1 kg');
   const apply = await readFile(new URL('../lib/sync/marintek-apply.js', import.meta.url), 'utf8');
   assert.match(apply, /Object\.hasOwn\(BIRIM, x\.sku\) \? BIRIM\[x\.sku\] : v\.birim/);
+});
+
+test('fiyat farkı yalnız aynı birimle satılan ürünler arasında yazılır', () => {
+  const kg = { name: 'Zincir, kalibre, galvanizli', attrs: { 'Satış birimi': ['1 kg'] } };
+  const metre = { name: 'Paslanmaz Çelik Zincir, 3 mm', attrs: m };
+  const bos = { name: 'Force Kalibreli Baklalı Galvaniz Zincir, DIN 766, Ø8 mm', attrs: {} };
+  const kilit = { name: 'Zincir Kilidi, 8 mm', attrs: {} };
+  assert.deepEqual([farkYazilir(kg, metre), farkYazilir(kg, kg), farkYazilir(metre, metre), farkYazilir(bos, kilit), farkYazilir(bos, bos), farkYazilir(kilit, kilit)], [false, true, true, false, false, true]);
 });

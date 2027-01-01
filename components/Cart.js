@@ -195,7 +195,7 @@ export function AddToCart({ sku, inStock, info = null, ga = null, max = PIECE_MA
           setRaw(String(qty));
           add(sku, qty, max);
           setDone(true);
-          if (info) showAdded({ ...info, qty, unit: birim || 'adet' });
+          if (info) showAdded({ ...info, label: birimLabel(birim), qty, unit: birim || 'adet' });
           if (ga) trackItems('add_to_cart', [gaItem({ ...ga, qty })]);
         }}
       >

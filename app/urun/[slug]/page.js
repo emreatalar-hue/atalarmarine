@@ -12,7 +12,7 @@ import ViewCount from '@/components/ViewCount.js';
 import { telHref, waAsk, waHref } from '@/lib/contact.js';
 import { AddToCart } from '@/components/Cart.js';
 import { birimLabel, birimOf, maxQtyOf } from '@/lib/unit.js';
-import { AGIR_ZINCIR_NOTU, zincirKg } from '@/lib/zincir.js';
+import { AGIR_ZINCIR_NOTU, farkYazilir, zincirKg } from '@/lib/zincir.js';
 import { GaEvent } from '@/components/Analytics.js';
 import { gaItem } from '@/lib/analytics.js';
 import Gallery from '@/components/Gallery.js';
@@ -191,7 +191,8 @@ export default async function ProductPage({ params }) {
     name: p.name,
     thumb: p.thumb || p.images?.[0]?.url || '',
     price,
-    note: `${birim ? `${birimLabel(birim)}, ` : ''}${priceNote(price)}`,
+    label: birimLabel(birim),
+    note: priceNote(price),
     related: related.filter((r) => r.inStock && Number(r.price) > 0).slice(0, 4).map((r) => ({ slug: r.slug, name: r.name, thumb: r.thumb || '', price: Number(r.price), ...(r.label ? { label: r.label } : {}) })),
   };
   // Birim fiyatı eşiğin altındaysa kargo ayrıca alınır (her ürün için bir kez); üzerindeyse ücretsizdir (lib/shipping.js).
@@ -243,7 +244,7 @@ export default async function ProductPage({ params }) {
     return a === b || ((bare.test(a) || bare.test(b)) && a.replace(/[a-z]+$/, '') === b.replace(/[a-z]+$/, ''));
   };
   const cmpRows = [
-    ...(cmpPrice ? [{ key: 'Fiyat', cells: cmp.map((x, i) => (x.quote ? QUOTE_LABEL : isPriced(x.price) ? <><strong>{priceText(x.price)}</strong>{birimOf(x.attrs) && <small> {birimLabel(birimOf(x.attrs))}</small>}{i > 0 && priced && !quote && Math.abs(x.price - price) >= 1 && <small className="am-gap">{priceText(Math.abs(x.price - price))} {x.price < price ? 'daha uygun' : 'daha yüksek'}</small>}</> : 'Bize sorun')) }] : []),
+    ...(cmpPrice ? [{ key: 'Fiyat', cells: cmp.map((x, i) => (x.quote ? QUOTE_LABEL : isPriced(x.price) ? <><strong>{priceText(x.price)}</strong>{birimOf(x.attrs) && <small> {birimLabel(birimOf(x.attrs))}</small>}{i > 0 && priced && !quote && farkYazilir(x, p) && Math.abs(x.price - price) >= 1 && <small className="am-gap">{priceText(Math.abs(x.price - price))} {x.price < price ? 'daha uygun' : 'daha yüksek'}</small>}</> : 'Bize sorun')) }] : []),
     { key: 'Stok', cells: cmp.map((x) => (x.inStock ? (x.quote ? QUOTE_BADGE : 'Stokta') : 'Stokta yok')) },
     ...(cmpBrand ? [{ key: 'Marka', cells: cmp.map((x) => brandOf(x, p) || NO_VALUE) }] : []),
     ...cmpAttrs.map((r) => ({

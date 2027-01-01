@@ -72,7 +72,7 @@ export default function AddedDialog() {
               <p className="pk-added-name">{info.name}</p>
               {info.price > 0 && (
                 <p className="pk-added-price">
-                  {info.qty > 1 ? `${info.qty} ${info.unit || 'adet'} × ` : ''}<strong>{priceText(info.price)}</strong>{info.note ? <small> {info.note}</small> : null}
+                  {info.qty > 1 ? `${info.qty} ${info.unit || 'adet'} × ` : ''}<strong>{priceText(info.price)}</strong>{info.label || info.note ? <small> {[info.label, info.note].filter(Boolean).join(', ')}</small> : null}
                 </p>
               )}
               {excludedNote(info) && <p className="pk-added-price"><small>{excludedNote(info)}</small></p>}
@@ -91,7 +91,7 @@ export default function AddedDialog() {
                     <a href={`/urun/${r.slug}`}>
                       <SafeImg src={r.thumb} alt="" width="160" height="120" widths={[240]} sizes="160px" loading="lazy" decoding="async" />
                       <span className="pk-added-rel-name">{r.name}</span>
-                      {r.price > 0 && <strong>{priceText(r.price)}{r.label && <small> {r.label}</small>}</strong>}
+                      {r.price > 0 && <strong>{priceText(r.price)}{r.label && <small className="am-nowrap"> {r.label}</small>}</strong>}
                     </a>
                   </li>
                 ))}
