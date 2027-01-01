@@ -49,6 +49,11 @@ Site adı **Atalar Marine**. "peşin kaça", "pesinkaca", "Zentra", tarım/bilgi
 
 - **WhatsApp mesajı (Emre'nin kararı, 2026-12-31):** bütün WhatsApp düğmeleri "Merhaba Atalar Marine ekibi! … hakkında bilgi alabilir miyim?" metniyle açılır (`lib/contact.js` `waAsk`); ürün sayfasında ürünün adı ve kodu gelir. Havale bildirimi ve asistandan aktarma aynı selamla başlar.
 
+## Yönetim "Genel bakış" (Emre'nin isteği, 2027-01-01: "Her sitenin içinde ayrı olsun")
+- `/admin/genel-bakis` (`lib/genel-bakis.js`, `components/GenelBakis.js`, `test/genel-bakis.test.mjs`): yalnız bu sitenin veritabanı; başka siteye istek, ortak panel ya da belirteç yok (Peşinkaça'nın kendi sayfası ayrıdır). Yönetici oturumu şart (`requireAdminPage`, veriden önce); menüde "Genel bakış", `/admin` özetinin başında "Bugün" kutusu + bağlantı.
+- Ciro ve sipariş sayısı (bugün / bu hafta pazartesiden / bu ay, İstanbul): `orders.total` (KDV ve kargo dahil, kupon düşülmüş); İptal edildi ve kartla ödemesi tamamlanmamış siparişler sayılmaz, ödemesi gelmemiş havale siparişleri sayılır; "tahsil edilen" `payment_status` odendi / fazla-odeme. Yapılacak işler: havale bekleyen (`odeme-bekleniyor` + havale, dekontlu sayısı), kargoya verilecek (`odeme-alindi`), son 30 günde iptal (ödenmeden kendiliğinden iptal olan kart siparişleri hariç). Son 30 günün en çok satan 10 ürünü ve satılıp stokta olmayanlar, eşitleme (son tur, son başarılı, `UYARI`/`HATA` satırı, okunamayan kaynak, marintek / dekamarine taramaları), asistan (bugün başlayan konuşma, harcama), 30 günlük ciro çubuğu (satır içi SVG).
+- Kişisel veri yok: müşteri bilgisi, sipariş numarası, görüşme no gösterilmez; yalnız sayılar ve ürün adları.
+
 ## Blog
 - Her gün 3 yazı, 3 farklı kategoriden (`tasarim/BLOG-BICIMI.md`, `data/blog/`). Tarihi gelen yazı kendiliğinden görünür. Ürün / kategori adı geçince bağlantı verilir. Özgün içerik; kontrol ajanı onayı olmadan eklenmez.
 
