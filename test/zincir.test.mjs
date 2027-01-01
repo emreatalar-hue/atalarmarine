@@ -1,0 +1,43 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { zincirKg, agirZincir, ZINCIR_KG_SINIR } from '../lib/zincir.js';
+import { orderDocs } from '../lib/legal-docs.js';
+
+const m = { 'Satış birimi': ['1 metre'] };
+
+test('zincir ağırlığı: metre ağırlığı, çap, bakla adımı ya da kg birimi; zincir olmayan ürün sayılmaz', () => {
+  assert.equal(zincirKg({ sku: 'a', name: 'Osculati Zincir - Ø (mm) 12', attrs: { ...m, 'Kg/m': ['3,35'] } }), 3.35);
+  assert.equal(zincirKg({ sku: 'a', name: 'Paslanmaz Çelik Zincir, 10 mm', attrs: { ...m, 'Çap': ['10 mm'] } }), 2.35);
+  assert.equal(zincirKg({ sku: '0136708', name: 'Osculati Zincir, kalibre', attrs: { ...m, 'P (mm)': ['24'] } }), 1.4);
+  assert.equal(zincirKg({ sku: '0136713', name: 'Osculati Zincir, kalibre', attrs: m }), 3.8);
+  assert.equal(zincirKg({ sku: 'a', name: 'Zincir, kalibre, galvanizli', attrs: { 'Satış birimi': ['1 kg'] } }), 1);
+  assert.equal(zincirKg({ sku: 'a', name: 'Zincir Kilidi, 10 mm', attrs: { 'Çap': ['10 mm'] } }), 0);
+  assert.equal(zincirKg({ sku: 'a', name: 'Polyester Halat, 10 mm', attrs: { ...m, 'Çap': ['10 mm'] } }), 0);
+});
+
+test(`ağır zincir: toplam ${ZINCIR_KG_SINIR} kg'ı aşınca kargo teklifle; stokta olmayan satır sayılmaz`, () => {
+  assert.deepEqual(agirZincir([{ kg: 1, qty: 30, inStock: true }]), { kg: 30, teklif: false });
+  assert.deepEqual(agirZincir([{ kg: 1, qty: 20, inStock: true }, { kg: 2.35, qty: 5, inStock: true }]), { kg: 32, teklif: true });
+  assert.deepEqual(agirZincir([{ kg: 3.35, qty: 100, inStock: false }, { qty: 3, inStock: true }]), { kg: 0, teklif: false });
+});
+
+test('katalogdaki metreyle satılan her zincirin ağırlığı bulunur', async () => {
+  const urun = JSON.parse(await readFile(new URL('../data/deka-urun.json', import.meta.url), 'utf8'));
+  const list = Object.entries(urun).filter(([, p]) => p.ozellik?.['Satış birimi'] && /zincir/i.test(p.ad));
+  assert.ok(list.length >= 7);
+  for (const [sku, p] of list) assert.ok(zincirKg({ sku, name: p.ad, attrs: p.ozellik }) > 0, sku);
+});
+
+test('sözleşme: miktar birimiyle yazar', () => {
+  const line = { sku: 'K', price: 10, shippingFee: 300 };
+  const d = orderDocs({ seller: {}, payDays: 3, order: { method: 'havale', customer: {}, lines: [{ ...line, name: 'Halat', qty: 45, birim: 'metre' }, { ...line, name: 'Zincir', qty: 20, birim: 'kg' }, { ...line, name: 'Kilit', qty: 2 }], subtotal: 1, discount: 0, shipping: 900, total: 901 } });
+  for (const h of [d.preInfo, d.contract]) for (const t of ['>Miktar<', '>45 metre<', '>20 kg<', '>2 adet<']) assert.ok(h.includes(t), t);
+});
+
+test('sunucu: ağır zincirde sipariş açılmaz; sepet ve ödeme sayfası da durdurur', async () => {
+  const shop = await readFile(new URL('../lib/shop.js', import.meta.url), 'utf8');
+  assert.match(shop, /if \(q\.zincir\.teklif\) return \{ error: AGIR_ZINCIR_HATA/);
+  const cart = await readFile(new URL('../components/Cart.js', import.meta.url), 'utf8');
+  assert.equal(cart.match(/: teklif \? <ZincirTeklif|if \(q\.zincir\?\.teklif\)/g).length, 3);
+});

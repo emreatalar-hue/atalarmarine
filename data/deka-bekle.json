@@ -159,5 +159,10 @@
 "7531034C":"Voltaj çelişkisi: adda 12/24 V, bilgide 12 V",
 "7531039C":"Ad 24-3500, bilgi 26-104 aküyü söylüyor; model çelişkisi",
 "7531067C":"Adda hem çinko (Zinc) hem alüminyum (Al) yazıyor; tutyanın malzemesi belirsiz",
-"T0908001":"fotoğraf ekran görüntüsü, satış birimi (metre/makara) belirsiz"
+"T0908001":"fotoğraf ekran görüntüsü, satış birimi (metre/makara) belirsiz",
+"0271016":"Satış birimi (metre mi, kg mı) ana kaynakta yazmıyor; Emre 2027-01-01: yazana kadar satışı durdur",
+"0271510":"Satış birimi (metre mi, kg mı) ana kaynakta yazmıyor; Emre 2027-01-01: yazana kadar satışı durdur",
+"0272008":"Satış birimi (metre mi, kg mı) ana kaynakta yazmıyor; Emre 2027-01-01: yazana kadar satışı durdur",
+"0272012":"Satış birimi (metre mi, kg mı) ana kaynakta yazmıyor; Emre 2027-01-01: yazana kadar satışı durdur",
+"0272014":"Satış birimi (metre mi, kg mı) ana kaynakta yazmıyor; Emre 2027-01-01: yazana kadar satışı durdur"
 }

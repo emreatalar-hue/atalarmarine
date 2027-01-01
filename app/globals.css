@@ -1148,3 +1148,4 @@ body:has(.pk-asistan-fab) .pk-footer{padding-bottom:72px}
 @media print{.pk-asistan,.pk-asistan-fab{display:none!important}}
 /* Metreyle satılan / çok adetli ürün: yazılabilir adet kutusu */
 .pk-qty.is-metre{flex:0 0 150px;display:flex;align-items:center;gap:8px}.pk-qty.is-metre input{width:84px;flex:0 0 84px}.pk-qty-unit{font-size:16px}.pk-line-qty label{display:flex;align-items:center;gap:8px}.pk-line-qty input{width:84px}
+.pk-zincir{display:grid;gap:12px}.pk-zincir p{margin:0}.pk-zincir-btn{display:flex;flex-wrap:wrap;gap:10px}

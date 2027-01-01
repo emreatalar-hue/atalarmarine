@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useState, useCallback, useRef } from 'react';
-import { feeText, nbspTL, priceNote, priceText, thresholdText } from '@/lib/ui-money.js';
+import { feeText, nbspTL, nf, priceNote, priceText, thresholdText } from '@/lib/ui-money.js';
 import SafeImg from './SafeImg.js';
 import { shownCode } from '@/lib/quote-only.js';
 import { excludedNote } from '@/lib/marka-bilgi.js';
@@ -13,7 +13,9 @@ import { AUTO_SHIP_LABEL } from '@/lib/shipping.js';
 import ShareCart from './ShareCart.js';
 import CartRemind from './CartRemind.js';
 import { renameCart } from '@/lib/rename-rules.js';
-import { BULK_MAX, PIECE_MAX, clampQty } from '@/lib/unit.js';
+import { BULK_MAX, PIECE_MAX, birimLabel, clampQty, qtyText } from '@/lib/unit.js';
+import { AGIR_ZINCIR_HATA, AGIR_ZINCIR_NOTU } from '@/lib/zincir.js';
+import { telHref, waAsk, waHref } from '@/lib/contact.js';
 
 // Sepet tarayıcıda (localStorage) yalnızca ürün kodu ve adet olarak tutulur; fiyat ve stok her seferinde sunucudan alınır.
 const KEY = 'pk_cart_v1';
@@ -108,6 +110,17 @@ export function useQuote(items, ready, coupon = '') {
  * Kargo iki parçadır: satır başı kargo (otomotiv dışı, 1.500 TL altı her ürün) ve otomotiv parçalarının sepete tek kargosu.
  */
 function Totals({ q }) {
+  // Ağır zincir (lib/zincir.js): kargo teklifle verilir; toplam kargosuz yazılır, sipariş açılmaz.
+  if (q.zincir?.teklif) {
+    return (
+      <>
+        <div className="pk-subtotal"><span>Ara toplam (ürünler, KDV dahil)</span><span>{priceText(q.subtotal)}</span></div>
+        {q.discount > 0 && <div className="pk-subtotal pk-discount"><span>Kupon indirimi ({q.coupon})</span><span>-{priceText(q.discount)}</span></div>}
+        <div className="pk-subtotal pk-shipline"><span>Kargo</span><span>Teklif alın</span></div>
+        <div className="pk-total"><span>Toplam (KDV dahil, kargo&nbsp;hariç)</span><strong>{priceText(Number(q.subtotal) - Number(q.discount || 0))}</strong></div>
+      </>
+    );
+  }
   const shipping = Number(q.shipping || 0);
   const inStock = (q.lines || []).filter((l) => l.inStock);
   const shipLines = inStock.filter((l) => l.shippingFee > 0);
@@ -156,7 +169,7 @@ export function CartLink() {
  * info verilirse (ad, fotoğraf, fiyat, öneriler) eklemeden sonra "Ürün sepetinizde" penceresi açılır (components/AddedDialog.js).
  * ga verilirse ({ sku, name, price, brand, category }) onay varsa add_to_cart ölçüm olayı gönderilir (components/Analytics.js).
  */
-export function AddToCart({ sku, inStock, info = null, ga = null, max = PIECE_MAX, metre = false }) {
+export function AddToCart({ sku, inStock, info = null, ga = null, max = PIECE_MAX, birim = '' }) {
   const { add } = useCart();
   const [raw, setRaw] = useState('1');
   const qty = clampQty(raw, max);
@@ -164,16 +177,16 @@ export function AddToCart({ sku, inStock, info = null, ga = null, max = PIECE_MA
   if (!inStock) return <button className="pk-btn" disabled>Stokta yok</button>;
   return (
     <div className="pk-addcart">
-      <label className={`pk-qty${metre ? ' is-metre' : ''}`}>
-        <span className="pk-sr">{metre ? 'Metre' : 'Adet'}</span>
-        {max > PIECE_MAX || metre ? (
+      <label className={`pk-qty${birim ? ' is-metre' : ''}`}>
+        <span className="pk-sr">{birim === 'kg' ? 'Kilogram' : birim ? 'Metre' : 'Adet'}</span>
+        {max > PIECE_MAX || birim ? (
           <input type="number" inputMode="numeric" min="1" max={max} step="1" value={raw} onChange={(e) => setRaw(e.target.value)} onBlur={() => setRaw(String(qty))} />
         ) : (
           <select value={qty} onChange={(e) => setRaw(e.target.value)}>
             {Array.from({ length: max }, (_, i) => <option key={i + 1} value={i + 1}>{i + 1}</option>)}
           </select>
         )}
-        {metre && <span className="pk-qty-unit" aria-hidden="true">metre</span>}
+        {birim && <span className="pk-qty-unit" aria-hidden="true">{birim}</span>}
       </label>
       <button
         type="button"
@@ -182,7 +195,7 @@ export function AddToCart({ sku, inStock, info = null, ga = null, max = PIECE_MA
           setRaw(String(qty));
           add(sku, qty, max);
           setDone(true);
-          if (info) showAdded({ ...info, qty, unit: metre ? 'metre' : 'adet' });
+          if (info) showAdded({ ...info, qty, unit: birim || 'adet' });
           if (ga) trackItems('add_to_cart', [gaItem({ ...ga, qty })]);
         }}
       >
@@ -217,25 +230,25 @@ function Lines({ q, setQty, editable }) {
           <SafeImg src={l.thumb} alt="" width="72" height="54" widths={[240]} sizes="72px" decoding="async" />
           <div className="pk-line-main">
             <a href={`/urun/${l.slug}`}>{l.name}</a>
-            <small>Kod: {shownCode(l)} · {l.unpriced ? (l.quote ? <>Fiyatı teklifle verilir; sepetten çıkarıp <a href={`/urun/${l.slug}#teklif`}>fiyat teklifi alın</a></> : 'Fiyat bilgisi için bize ulaşın') : <>{priceText(l.price)} · {l.shippingFee > 0 ? `KDV dahil, +${priceText(l.shippingFee)} kargo` : l.auto ? (Number(q.shippingAuto?.fee) > 0 ? 'KDV dahil · otomotiv parçası (sepete tek kargo)' : 'KDV dahil · otomotiv parçası, kargo ücretsiz') : priceNote(l.price)}</>}</small>
+            <small>Kod: {shownCode(l)} · {l.unpriced ? (l.quote ? <>Fiyatı teklifle verilir; sepetten çıkarıp <a href={`/urun/${l.slug}#teklif`}>fiyat teklifi alın</a></> : 'Fiyat bilgisi için bize ulaşın') : <>{priceText(l.price)} · {l.birim ? `${birimLabel(l.birim)}, ` : ''}{q.zincir?.teklif && l.kg ? 'KDV dahil' : l.shippingFee > 0 ? `KDV dahil, +${priceText(l.shippingFee)} kargo` : l.auto ? (Number(q.shippingAuto?.fee) > 0 ? 'KDV dahil · otomotiv parçası (sepete tek kargo)' : 'KDV dahil · otomotiv parçası, kargo ücretsiz') : priceNote(l.price)}</>}</small>
             {excludedNote(l) && <small>{excludedNote(l)}</small>}
             {!l.inStock && !l.quote && <strong className="pk-warn">Bu ürün şu an stokta yok; siparişe eklenemez.</strong>}
           </div>
           {editable ? (
             <div className="pk-line-qty">
               <label>
-                <span className="pk-sr">{l.name} {l.metre ? 'uzunluğu (metre)' : 'adedi'}</span>
-                {(l.max || PIECE_MAX) > PIECE_MAX || l.metre ? <QtyInput value={l.qty} max={l.max || PIECE_MAX} onSet={(n) => setQty(l.sku, n, l.max)} /> : (
+                <span className="pk-sr">{l.name} {l.birim === 'kg' ? 'ağırlığı (kg)' : l.birim ? 'uzunluğu (metre)' : 'adedi'}</span>
+                {(l.max || PIECE_MAX) > PIECE_MAX || l.birim ? <QtyInput value={l.qty} max={l.max || PIECE_MAX} onSet={(n) => setQty(l.sku, n, l.max)} /> : (
                   <select value={l.qty} onChange={(e) => setQty(l.sku, Number(e.target.value))}>
                     {Array.from({ length: l.max || PIECE_MAX }, (_, i) => <option key={i + 1} value={i + 1}>{i + 1}</option>)}
                   </select>
                 )}
-                {l.metre && <span className="pk-qty-unit" aria-hidden="true">metre</span>}
+                {l.birim && <span className="pk-qty-unit" aria-hidden="true">{l.birim}</span>}
               </label>
               <button type="button" className="pk-link" onClick={() => setQty(l.sku, 0)}>Kaldır</button>
             </div>
           ) : (
-            <span className="pk-line-qty">{l.qty} {l.metre ? 'metre' : 'adet'}</span>
+            <span className="pk-line-qty">{l.qty} {l.birim || 'adet'}</span>
           )}
           {l.unpriced ? <span className="pk-line-sum">Fiyat teklifi</span> : <strong className="pk-line-sum">{priceText(l.price * l.qty)}</strong>}
         </li>
@@ -244,7 +257,22 @@ function Lines({ q, setQty, editable }) {
   );
 }
 
-export function CartView({ updated = false, logos = {} }) {
+/** Ağır zincir: kargo teklifi için WhatsApp ve telefon. Mesajda yalnız ürün, miktar ve kod vardır. */
+function ZincirTeklif({ q, iletisim }) {
+  const list = q.lines.filter((l) => l.inStock && l.kg).map((l) => `${qtyText(l.qty, l.birim)} ${l.name} (Kod: ${shownCode(l)})`).join(', ');
+  const wa = iletisim.mobile ? waHref(iletisim.mobile, waAsk(`${list} siparişinin kargo ücreti`)) : '';
+  return (
+    <div className="pk-note pk-zincir" role="status">
+      <p><strong>Kargo için teklif alın.</strong> Sepetinizdeki zincirler yaklaşık {nf(q.zincir.kg)} kg. {AGIR_ZINCIR_NOTU} Bize yazın, kargo ücretini bildirip siparişinizi birlikte tamamlayalım.</p>
+      <p className="pk-zincir-btn">
+        {wa && <a className="pk-btn" href={wa} target="_blank" rel="noopener noreferrer">WhatsApp'tan teklif alın</a>}
+        {iletisim.phone && <a className="pk-btn is-ghost" href={telHref(iletisim.phone)}>{iletisim.phone}</a>}
+      </p>
+    </div>
+  );
+}
+
+export function CartView({ updated = false, logos = {}, iletisim = {} }) {
   const { items, ready, setQty, rename } = useCart();
   const q = useQuote(items, ready);
   // Artık bulunmayan ürünleri sepetten sessizce çıkar; kodu değişen ürünleri yeni koduna taşı.
@@ -264,26 +292,27 @@ export function CartView({ updated = false, logos = {} }) {
   if (!q.ok) return <p className="pk-error" role="alert">{q.error}</p>;
   if (!q.lines.length) return <div className="pk-empty"><p>Sepetiniz boş.</p><a className="pk-btn" href="/">Ürünlere göz atın</a><p className="pk-meta">Aradığınızı bulamadıysanız sayfanın üstündeki arama kutusuna ürün adını ya da kodunu yazın.</p></div>;
   const blocked = q.lines.some((l) => !l.inStock);
+  const teklif = Boolean(q.zincir?.teklif);
   return (
     <>
       {updated && <p className="pk-error" role="alert">Sepetinizdeki fiyat ya da stok bilgisi güncellendi. Lütfen yeni tutarı kontrol edip siparişi yeniden tamamlayın.</p>}
       <Lines q={q} setQty={setQty} editable />
       {q.lines.some((l) => l.inStock) && <Totals q={q} />}
-      <p className="pk-meta">Fiyatlara KDV dahildir. {thresholdText()} ve üzeri ürünlerde kargo ücretsizdir. Ödeme yöntemini sonraki adımda görürsünüz.</p>
-      <Carriers logos={logos} />
+      {!teklif && <p className="pk-meta">Fiyatlara KDV dahildir. {thresholdText()} ve üzeri ürünlerde kargo ücretsizdir. Ödeme yöntemini sonraki adımda görürsünüz.</p>}
+      {!teklif && <Carriers logos={logos} />}
       {blocked ? (
         <>
           {/* Teklif ürünü (fiyatsız) ve stokta olmayan ürün ayrı uyarılır; ikisi de varsa iki satır. */}
           {q.lines.some((l) => l.quote) && <p className="pk-error">Fiyatı teklifle verilen ürünleri sepetten çıkarın; fiyat teklifini ürün sayfasından alabilirsiniz.</p>}
           {q.lines.some((l) => !l.inStock && !l.quote) && <p className="pk-error">Stokta olmayan ürünleri sepetten çıkarın.</p>}
         </>
-      ) : <a className="pk-btn" href="/odeme">Siparişi tamamla</a>}
+      ) : teklif ? <ZincirTeklif q={q} iletisim={iletisim} /> : <a className="pk-btn" href="/odeme">Siparişi tamamla</a>}
       <ShareCart items={items} />
-      <ol className="pk-steps" aria-label="Sipariş nasıl tamamlanır">
+      {!teklif && <ol className="pk-steps" aria-label="Sipariş nasıl tamamlanır">
         <li><strong>Siparişi oluşturun.</strong> Teslimat bilgilerinizi yazın, ödeme yöntemini seçin. Üye olmanız gerekmez.</li>
         <li><strong>Ödeyin.</strong> Ödeme adımında seçtiğiniz yöntemle.</li>
         <li><strong>Kargoya verilir.</strong> Ödemeniz onaylanınca siparişiniz hazırlanır; durumunu sipariş sayfanızdan izlersiniz.</li>
-      </ol>
+      </ol>}
     </>
   );
 }
@@ -399,6 +428,8 @@ export function CheckoutForm({ card = false, bank = true, coupons = true, me, op
   if (!q.ok) return <p className="pk-error" role="alert">{q.error}</p>;
   if (!q.lines.length) return <div className="pk-empty"><p>Sepetiniz boş.</p><a className="pk-btn" href="/">Ürünlere göz atın</a></div>;
   if (q.lines.some((l) => !l.inStock)) return <p className="pk-error">{q.lines.some((l) => l.quote) ? 'Sepetinizde fiyatı teklifle verilen ürün var.' : 'Sepetinizde stokta olmayan ürün var.'} <a href="/sepet">Sepete dönün</a>.</p>;
+
+  if (q.zincir?.teklif) return <p className="pk-error">{AGIR_ZINCIR_HATA} <a href="/sepet">Sepete dönün</a>.</p>;
 
   async function submit(e) {
     e.preventDefault();

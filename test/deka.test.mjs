@@ -73,14 +73,15 @@ test('dekamarine: milimetre değerli satır elektrik başlığına düşen yalı
 });
 
 test('sepet sınırı: metreli ve çok adetli üründe 200, stok daha azsa stok kadar; diğerinde 10; tedarikçi açıklaması birebir', async () => {
-  const { maxQtyOf, isMetre, clampQty } = await import('../lib/unit.js');
+  const { maxQtyOf, birimOf, clampQty } = await import('../lib/unit.js');
   const u = { marka: '', grup: 'tekne-guverte', alt: 'halat', aile: 'a', foto: [] };
   const catalog = { metin: { a: { ozet: 'Ö.', baslik: 'B', yer: 'Y.', soru: [] } }, urun: { K1: { ...u, ad: 'Halat 10 mm', ozellik: { 'Satış birimi': '1 metre' } }, K2: { ...u, ad: 'Zincir', cokAdet: true, birebir: { short: '<p>Z</p>', html: '<p>Z</p>' }, aile: 'yok' }, K3: { ...u, ad: 'Kilit' } } };
   const r = dekaItems({ listing: [toListItem(kayit(1, { totalStockAmount: 900 })), toListItem(kayit(2, { totalStockAmount: 23 })), toListItem(kayit(3))], catalog });
   assert.deepEqual(r.items.map((x) => maxQtyOf(x.meta)), [200, 23, 10]);
   assert.equal(r.items[1].desc, '<p>Z</p>');
-  assert.equal(isMetre(r.items[0].attrs), true);
-  assert.equal(isMetre(r.items[1].attrs), false);
+  assert.equal(birimOf(r.items[0].attrs), "metre");
+  assert.equal(r.items[0].label, "1 metre fiyatı");
+  assert.equal(birimOf(r.items[1].attrs), "");
   assert.deepEqual([clampQty('250', 200), clampQty('', 200), clampQty('2,5', 200), clampQty(12)], [200, 1, 1, 10]);
 });
 

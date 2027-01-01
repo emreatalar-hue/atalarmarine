@@ -11,7 +11,8 @@ import StickyBuy from '@/components/StickyBuy.js';
 import ViewCount from '@/components/ViewCount.js';
 import { telHref, waAsk, waHref } from '@/lib/contact.js';
 import { AddToCart } from '@/components/Cart.js';
-import { isMetre, maxQtyOf } from '@/lib/unit.js';
+import { birimLabel, birimOf, maxQtyOf } from '@/lib/unit.js';
+import { AGIR_ZINCIR_NOTU, zincirKg } from '@/lib/zincir.js';
 import { GaEvent } from '@/components/Analytics.js';
 import { gaItem } from '@/lib/analytics.js';
 import Gallery from '@/components/Gallery.js';
@@ -194,6 +195,8 @@ export default async function ProductPage({ params }) {
   };
   // Birim fiyatı eşiğin altındaysa kargo ayrıca alınır (her ürün için bir kez); üzerindeyse ücretsizdir (lib/shipping.js).
   const shipExtra = isShippingExtra(price);
+  const zincir = zincirKg({ sku: p.sku, name: p.name, attrs: p.attrs }) > 0;
+  const fiyatNotu = birimLabel(birimOf(p.attrs)) || p.price_label || '';
   // Fiyatı 0 / geçersiz ürün satılmaz: JSON-LD'de fiyat yazılmaz, sayfada fiyat yerine iletişim notu gösterilir.
   const priced = isPriced(p.price);
   // Garanti satırı: marintek ve teklif ürünlerinde "Türkiye distribütörü", diğerlerinde "Resmi dağıtıcı" (lib/warranty.js).
@@ -349,7 +352,7 @@ export default async function ProductPage({ params }) {
                 ) : (
                   <>
                     <Check ok={buyable} title={buyable ? 'Stokta' : 'Stokta yok'}>{buyable ? shipText : 'E-postanızı bırakın, gelince haber verelim.'}</Check>
-                    {priced && <Check ok title={shipExtra ? `Kargo ${feeText()}` : 'Kargo ücretsiz'}>{shipExtra ? `${thresholdText()} ve üzeri ürünlerde ücretsizdir.` : 'Kargo ücreti fiyata dahildir.'}</Check>}
+                    {priced && <Check ok title={shipExtra ? `Kargo ${feeText()}` : 'Kargo ücretsiz'}>{shipExtra ? `${thresholdText()} ve üzeri ürünlerde ücretsizdir.` : 'Kargo ücreti fiyata dahildir.'}{zincir ? ` ${AGIR_ZINCIR_NOTU}` : ''}</Check>}
                     <Check ok title={`${WITHDRAWAL_DAYS} gün cayma hakkı`}><a href="/iade-ve-cayma">İade ve cayma koşulları</a></Check>
                   </>
                 )}
@@ -364,9 +367,9 @@ export default async function ProductPage({ params }) {
                 <>
                   {priced ? (
                     <>
-                      <p className="ur-fiyat"><strong>{priceText(price)}</strong> <span>{isMetre(p.attrs) ? '1 metre fiyatı, ' : ''}{p.price_label ? `${p.price_label}, ` : ''}KDV dahil</span></p>
+                      <p className="ur-fiyat"><strong>{priceText(price)}</strong> <span>{fiyatNotu ? `${fiyatNotu}, ` : ''}KDV dahil</span></p>
                       {excludedNote(p) && <p className="ur-haric">{excludedNote(p)}</p>}
-                      {buyable && <AddToCart max={maxQtyOf(p.meta)} metre={isMetre(p.attrs)} sku={p.sku} inStock info={addedInfo} ga={ga} />}
+                      {buyable && <AddToCart max={maxQtyOf(p.meta)} birim={birimOf(p.attrs)} sku={p.sku} inStock info={addedInfo} ga={ga} />}
                       {ga && <GaEvent name="view_item" items={[gaItem(ga)]} />}
                     </>
                   ) : <p className="ur-fiyat is-teklif"><strong>Fiyat bilgisi için bize ulaşın</strong></p>}
@@ -397,7 +400,7 @@ export default async function ProductPage({ params }) {
             <section className="ur-kutu ur-hizmet" aria-labelledby="hizmet-baslik">
               <h2 id="hizmet-baslik">Hizmetlerimiz</h2>
               <ul>
-                {!quote && <li><Icon d={ICONS.truck} /><p><strong>Kargo</strong>{`${confirm ? 'Teslim tarihini siparişte teyit ediyoruz.' : `${handlingText()} içinde kargoya verilir.`} ${thresholdText()} ve üzeri ürünlerde ücretsizdir.`}</p></li>}
+                {!quote && <li><Icon d={ICONS.truck} /><p><strong>Kargo</strong>{`${confirm ? 'Teslim tarihini siparişte teyit ediyoruz.' : `${handlingText()} içinde kargoya verilir.`} ${thresholdText()} ve üzeri ürünlerde ücretsizdir.${zincir ? ` ${AGIR_ZINCIR_NOTU}` : ''}`}</p></li>}
                 <li><Icon d={ICONS.back} /><p><strong>İade</strong><a href="/iade-ve-cayma">{WITHDRAWAL_DAYS} gün içinde cayma hakkı</a></p></li>
                 {warranty && <li><Icon d={ICONS.shield} /><p><strong>Garanti</strong>{warranty.strong} garantili ürün.</p></li>}
                 <li><Icon d={ICONS.chat} /><p><strong>Destek</strong><a href="/iletisim">Satış öncesi ve sonrası bize yazın</a></p></li>

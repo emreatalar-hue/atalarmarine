@@ -5,6 +5,7 @@ import { feeText, thresholdText } from '@/lib/ui-money.js';
 import { toDepartments } from '@/lib/departments.js';
 import { sellerInfo } from '@/lib/shop.js';
 import { SHIP_WITHIN, WITHDRAWAL_DAYS } from '@/lib/policy.js';
+import { AGIR_ZINCIR_NOTU } from '@/lib/zincir.js';
 import { SITE_NAME } from '@/lib/brand.js';
 import { pageOg } from '@/lib/seo.js';
 import PageCrumbs from '@/components/PageCrumbs.js';
@@ -33,7 +34,7 @@ export default async function AboutPage() {
       <ul>
         <li><strong>Fiyat:</strong> Fiyatlar TL&apos;dir ve KDV dahildir. Honda, Yamaha, Tohatsu, Parsun ve Suzuki dıştan takma motorlarda fiyatı teklifle bildiririz.</li>
         <li><strong>Ödeme:</strong> {paySentence()}{cardProvider() && ' Kart bilgilerinizi ödeme kuruluşunun güvenli ekranına yazarsınız; sitemizde saklanmaz.'}</li>
-        <li><strong>Kargo:</strong> Birim fiyatı {thresholdText()} ve üzeri olan ürünlerde ücretsizdir. {thresholdText()} altındaki her ürün için, adetten bağımsız {feeText()} eklenir ve sepette ayrı satırda gösterilir.</li>
+        <li><strong>Kargo:</strong> Birim fiyatı {thresholdText()} ve üzeri olan ürünlerde ücretsizdir. {thresholdText()} altındaki her ürün için, adetten bağımsız {feeText()} eklenir ve sepette ayrı satırda gösterilir. {AGIR_ZINCIR_NOTU}</li>
         <li><strong>Gönderim:</strong> Siparişler, ödemeniz onaylandıktan sonra <span className="am-nowrap">{SHIP_WITHIN}</span> içinde kargoya verilir.</li>
         <li><strong>İade:</strong> Teslimden itibaren {WITHDRAWAL_DAYS} gün içinde cayma hakkınızı kullanabilirsiniz. Ayrıntılar: <a href="/iade-ve-cayma">İade ve cayma hakkı</a>.</li>
       </ul>

@@ -231,7 +231,7 @@ test('metreli ürün: paylaşılan sepet ürünün sınırını taşır, sipari�
   assert.deepEqual(R.applyShared([{ sku: 'H', qty: 120 }], [{ sku: 'H', qty: 50, max: 200 }], 'merge'), [{ sku: 'H', qty: 170 }]);
   assert.deepEqual(R.applyShared([], [{ sku: 'H', qty: 50, max: 200 }], 'replace'), [{ sku: 'H', qty: 50 }]);
   const { orderMailText } = await import('../lib/order-format.js');
-  const t = orderMailText({ o: { order_no: 'AM-1', created_at: new Date(), status: 'odeme-bekleniyor', total: 1 }, items: [{ name: 'Halat', sku: 'H', quantity: 45, unit_price: 150, metre: true }, { name: 'Kilit', sku: 'K', quantity: 2, unit_price: 10 }] }, 'https://atalarmarine.com', { accounts: [] });
+  const t = orderMailText({ o: { order_no: 'AM-1', created_at: new Date(), status: 'odeme-bekleniyor', total: 1 }, items: [{ name: 'Halat', sku: 'H', quantity: 45, unit_price: 150, birim: 'metre' }, { name: 'Kilit', sku: 'K', quantity: 2, unit_price: 10 }] }, 'https://atalarmarine.com', { accounts: [] });
   assert.match(t, /45 metre ×/);
   assert.match(t, /2 adet ×/);
 });

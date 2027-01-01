@@ -136,7 +136,7 @@ function Row({ p, priority, shipBy, logos, label }) {
         {!p.quote && p.inStock && (p.confirm ? <small>Teslim tarihini siparişte teyit ediyoruz</small> : shipBy && <small>Bugün öderseniz en geç <b>{shipBy}</b> kargoda</small>)}
       </div>
       <div className="kt-row-price">
-        {p.quote ? <strong className="is-quote">{QUOTE_LABEL}</strong> : <><strong>{priceText(p.price)}</strong><span>{p.from ? 'en düşük fiyat, KDV dahil' : 'KDV dahil'}</span></>}
+        {p.quote ? <strong className="is-quote">{QUOTE_LABEL}</strong> : <><strong>{priceText(p.price)}</strong><span>{p.from ? 'en düşük fiyat, ' : ''}{p.label ? `${p.label}, ` : ''}KDV dahil</span></>}
       </div>
       <div className="kt-row-acts">
         {p.quote ? <a className="kt-btn is-buy" href={`${url}#teklif`} aria-label={`Fiyat teklifi al: ${p.name}`}>Fiyat teklifi al</a>
