@@ -3,8 +3,10 @@
  "baslik": "Şişme bot hava kaçırıyor mu? Kaçağı bulma ve yama yapma",
  "aciklama": "Akşam yumuşayan bot her zaman delik değildir. Sıcaklık hesabı, sabunlu su testi, valf kontrolü ve kalıcı yama adımlarını sırayla uygulayın.",
  "tarih": "2026-12-27T09:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "sisme-bot",
  "ozet": "Öğlen taş gibi olan bot akşam yumuşadıysa önce havanın sıcaklığına, sonra valfe, en son kumaşa bakın. Yama son adımdır.",
+ "kisaCevap": "Yumuşayan bot her zaman delik değildir. 20 derecede 0,25 bar olan hortum, hiç hava kaçırmadan 10 derecede 0,21 bara iner. Önce basıncı iki sabah aynı saatte ölçün, sonra valfi, en son kumaşı sabunlu suyla denetleyin. Küçük deliği, kumaşla aynı malzemeden ve her yönden en az 5 cm taşan yamayla kapatıp 24 saat bekleyin.",
  "gorsel": {
   "tip": "urun",
   "sku": "6636400"

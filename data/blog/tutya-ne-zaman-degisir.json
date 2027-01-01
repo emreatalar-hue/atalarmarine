@@ -3,8 +3,10 @@
  "baslik": "Tutya ne zaman değişir? Teraziyle ölçüm ve montaj sırası",
  "aciklama": "Tutyanın yarısı eridi mi, gözle değil teraziyle karar verin. Ölçü aletiyle temas testi, su tipine göre alaşım ve değişim adımları yazıda.",
  "tarih": "2026-12-28T13:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "tekne-motor-aksami",
  "ozet": "Hiç erimeyen tutya iyi haber değildir, büyük olasılıkla çalışmıyordur. Bir mutfak terazisi ve ölçü aletiyle gerçeği öğrenebilirsiniz.",
+ "kisaCevap": "Tutyayı yaklaşık yarısı eridiğinde değiştirin; en doğru ölçü göz değil terazidir. 550 gramlık tutya 275 grama indiyse değişir, kalan miktar bir sonraki karaya çıkışa yetmeyecekse daha erken yenilenir. Hiç erimeyen tutya çoğu zaman metalle temas etmiyordur: tekne karadayken ölçü aletiyle 1 ohm dolayı ya da altı okumalısınız. Tutyanın üstünü boyamayın.",
  "gorsel": {
   "tip": "urun",
   "sku": "5236702"

@@ -858,3 +858,12 @@ CREATE TABLE IF NOT EXISTS product_views (
   views       int NOT NULL DEFAULT 0,
   PRIMARY KEY (day, product_id)
 );
+-- Arama ve yapay zekâ tarayıcılarının istek sayısı (İstanbul günü + tarayıcı + sayfa türü toplamı; adres, IP ya da başka kişisel veri yok;
+-- lib/tarayici.js, yönetimde /admin/tarayicilar). 90 günden eskisi silinir.
+CREATE TABLE IF NOT EXISTS crawler_hits (
+  day   date NOT NULL,
+  bot   text NOT NULL,
+  kind  text NOT NULL,
+  hits  int NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, bot, kind)
+);

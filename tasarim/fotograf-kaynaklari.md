@@ -105,6 +105,8 @@ Sitenin kendi ürün fotoğraflarından üretilir: ürün zemininden kesilir, ay
 
 ## Kapak afişleri (2880 × 1800; 1920 ve 960 px kopyalarıyla)
 
+Deniz günü (kapak, kapak-bot) için telefonda hızlı açılsın diye 1280 px kopya da vardır (2880 px dosyadan küçültülür).
+
 25.12.2026'da en yüksek çözünürlüklü kaynaklarla yeniden üretildi. Arka planlar Unsplash'tan (Unsplash lisansı: ticari kullanım serbest), ürünler üretici ya da satıcı fotoğrafından kesildi.
 
 Dosya aynı adla değişince `app/page.js` içindeki `ANA_V` artırılır (tarayıcı önbelleği 7 gün).

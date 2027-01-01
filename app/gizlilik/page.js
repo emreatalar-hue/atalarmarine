@@ -1,9 +1,12 @@
 import { sellerInfo } from '@/lib/shop.js';
+import { pageOg } from '@/lib/seo.js';
+import PageCrumbs from '@/components/PageCrumbs.js';
 
 export const metadata = {
   title: 'Gizlilik ve ödeme güvenliği',
   description: 'Atalar Marine’de kişisel bilgilerin korunması, kartla ödemenin nasıl yapıldığı, kart bilgilerinin neden bizde bulunmadığı ve güvenli alışveriş.',
   alternates: { canonical: '/gizlilik' },
+  openGraph: pageOg('/gizlilik'),
 };
 export const dynamic = 'force-dynamic';
 
@@ -11,6 +14,7 @@ export default function Privacy() {
   const s = sellerInfo();
   return (
     <div className="pk-wrap pk-mid pk-legal">
+      <PageCrumbs name="Gizlilik ve ödeme güvenliği" path="/gizlilik" />
       <h1>Gizlilik ve ödeme güvenliği</h1>
       <p>Bu sayfa, {s.title} tarafından işletilen atalarmarine.com’da bilgilerinizin nasıl korunduğunu özetler. Hangi verinin hangi amaçla işlendiği ve haklarınız <a href="/kvkk">KVKK aydınlatma metninde</a>, çerezler <a href="/cerez-politikasi">çerez politikasında</a> ayrıntılı olarak yer alır.</p>
 

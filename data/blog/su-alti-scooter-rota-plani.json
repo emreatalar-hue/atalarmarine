@@ -3,8 +3,10 @@
  "baslik": "Su altı scooter ile rota planı: gidiş kolay, dönüş zor",
  "aciklama": "Hız kademesine göre kaç metre gidersiniz, akıntı dönüşü nasıl uzatır, batarya biterse ne olur? Su altı scooter için sayılarla rota planı.",
  "tarih": "2026-12-25T09:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "su-alti-scooter",
  "ozet": "En yüksek kademe sizi en uzağa götürmez. Kademe, akıntı ve yüzme hızınızla on dakikada yapılan basit bir plan dönüşü güvenceye alır.",
+ "kisaCevap": "Bataryayı üçe bölün: biri gidiş, biri dönüş, biri beklenmedik durum için. Navbow'un Free kademesinde gidiş payı durgun suda yaklaşık 900 metredir. Geziye akıntıya karşı başlayın ve kıyıya paralel gidin. En uzak nokta, cihaz dursa bile paletle yüzerek dönebileceğiniz yer olmalıdır. En hızlı kademe en uzağa götürmez, menzili kısaltır.",
  "gorsel": {
   "tip": "urun",
   "sku": "SASNavbow02"

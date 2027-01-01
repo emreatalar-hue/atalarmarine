@@ -3,8 +3,10 @@
   "baslik": "Usturmaça ölçüsü ve sayısı: lodosa göre örnek hesap",
   "aciklama": "Teknenize kaç santim çapında, kaç usturmaça gerekir? Boya göre tablo, 40 knot rüzgârda bordaya binen yük ve doğru asma yüksekliği yazıda.",
   "tarih": "2026-12-30T09:00:00+03:00",
+  "guncelleme": "2027-01-01T11:00:00+03:00",
   "kategori": "tekne-guverte",
   "ozet": "Yazın iki usturmaçayla idare eden tekne, kış lodosunda aynı donanımla bordasını iskeleye bırakır. Çapı, sayıyı ve asma yerini rakamla bulalım.",
+  "kisaCevap": "Rüzgâra açık yerde kışlayan teknede boyu metre olarak 2,3 ile çarpın, çıkan santimetreyi bir üst standart çapa yuvarlayın. 9 metrelik tekne için bu 21 × 62 cm usturmaça ve yanaşılan bordada en az 4 adettir. Kıçtankara bağlıysanız iki borda için sayıyı ikiye katlayın. Ağır ya da yüksek bordalı teknede bir ölçü büyüğünü seçin.",
   "gorsel": {
     "tip": "urun",
     "sku": "3329168"

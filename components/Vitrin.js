@@ -249,6 +249,8 @@ export default function Vitrin({ rows: firstRows, total = null, variants = 0, la
   );
   return (
     <section className="kt-list pk-wrap" id="urunler" aria-label="Ürünler">
+      {/* Ürün adları h3: alt kategori bölümü olmayan listede de h1 ile h3 arasında düzey atlanmaz. */}
+      <h2 className="pk-sr">Ürünler</h2>
       {!grid && <SpecSprite names={firstRows.flatMap((p) => rowSpecs(p).map((x) => x[0]))} />}
       <div className="kt-bar">
         <a href="#suzgec" role="button" aria-expanded={open === 'suz'} aria-controls="suzgec" onClick={toggle('suz')}>

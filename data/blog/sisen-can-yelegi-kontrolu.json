@@ -3,8 +3,10 @@
  "baslik": "Şişen can yeleği evde nasıl kontrol edilir? 7 adım",
  "aciklama": "Tüpü tartmaktan 24 saat şişik bekletmeye, şişen can yeleğini sezon öncesi 7 adımda kontrol edin. Aile için doğru yelek tablosu da yazıda.",
  "tarih": "2026-12-24T17:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "tekne-guvenlik",
  "ozet": "Dolapta temiz görünen bir yelek suda şişmeyebilir. Mutfak terazisi ve bir gece bekleme süresiyle çoğu sorunu evde yakalayabilirsiniz.",
+ "kisaCevap": "Yeleğin dış yüzüne bakın, tüpü söküp tartın, pası ve tetik parçasının tarihini denetleyin, sonra yeleği ağızla şişirip 24 saat bekletin. Tüp, üzerinde yazan en düşük brüt ağırlıktan 2 gramdan fazla hafifse ya da yelek ertesi gün yumuşadıysa kullanmayın. Evdeki kontrol, yılda bir yapılan yetkili servis bakımının yerini tutmaz.",
  "gorsel": {
   "tip": "urun",
   "sku": "2236402"

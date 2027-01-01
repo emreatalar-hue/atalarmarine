@@ -3,8 +3,10 @@
  "baslik": "Portatif yakıt tankı kaç litre olmalı? Hesap ve güvenli dolum",
  "aciklama": "Motorunuzun saatlik yakıtını beygirinden hesaplayın, üçte bir kuralıyla tank hacmini bulun. Güvenli dolum ve arıza sırası da yazıda.",
  "tarih": "2026-12-28T17:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "tekne-yakit-sistemi",
  "ozet": "\"Bir depo yeter\" demeden önce motorun saatte ne yaktığını bilin. İki çarpma işlemi size doğru tankı ve yanınıza alacağınız yedeği söyler.",
+ "kisaCevap": "Dört zamanlı motor tam gazda beygir başına saatte yaklaşık 0,3 litre yakar. Bunu beygir ve saatle çarpın, yedek payı için 1,5 ile çarpın, genleşme boşluğu için 0,9'a bölün. 10 beygirlik motorla iki saatlik seyirde en az 10,3 litrelik tank gerekir; 11,4 litrelik model yeter. 15 beygirde ihtiyaç 15,5 litreye çıkar.",
  "gorsel": {
   "tip": "urun",
   "sku": "1878156"

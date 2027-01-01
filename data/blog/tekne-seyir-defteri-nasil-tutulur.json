@@ -5,6 +5,7 @@
  "tarih": "2027-01-03T17:00:00+03:00",
  "kategori": "tekne-kitap",
  "ozet": "Defter tutmak kâğıt işi değil, teknenin size bir şey söylemesini sağlamaktır. Dört çıkışlık bir örnekle hangi sayının ne anlattığını gösteriyoruz.",
+ "kisaCevap": "Defteri üç bölüme ayırın: seyir, motor ve yakıt, bakım. Her çıkışta saati, yeri, kişi sayısını, rüzgârı, motor saatini ve mili yazın; tankı dönemin başında ve sonunda aynı çizgiye doldurun. Alınan litreyi mile bölünce tüketim çıkar: 66 milde 68 litre, mil başına 1,03 litredir. Bu sayının büyümesi, karinaya ve pervaneye bakma zamanının geldiğini gösterir.",
  "gorsel": {
   "tip": "urun",
   "sku": "3350001"

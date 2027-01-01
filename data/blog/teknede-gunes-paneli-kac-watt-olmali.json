@@ -3,8 +3,10 @@
  "baslik": "Teknede güneş paneli kaç watt olmalı? Kış ve yaz hesabı",
  "aciklama": "Aynı panel haziranda aralıktakinin üç katından fazla üretir. Muğla'nın aylık güneş verisiyle panel gücünü ve şarj cihazını hesaplayın.",
  "tarih": "2026-12-29T17:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "aku-gunes-enerjisi",
  "ozet": "Etiketteki watt, laboratuvarın sözüdür. Teknenizin panelden gerçekte ne alacağını ay, gölge ve şarj cihazı belirler.",
+ "kisaCevap": "Günlük Ah ihtiyacını 12 ile çarpın, o ayın günlük ışınımı ile tekne katsayısının çarpımına bölün. Muğla değerleriyle günde 45 Ah harcayan buzdolaplı teknede ağustos için gölgesiz motoryata yaklaşık 119 W, direk gölgesi alan yelkenliye 179 W gerekir. Ekim sonuna kadar kullanılacaksa aynı yelkenlide ihtiyaç 273 W olur.",
  "gorsel": {
   "tip": "urun",
   "sku": "SLRPNL0210"

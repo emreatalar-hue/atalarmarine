@@ -3,8 +3,10 @@
  "baslik": "Kışın tekne kabininde nem ve küf: çiğ noktasıyla çözüm",
  "aciklama": "Kabin camı neden terler, küf nereden başlar? Çiğ noktası tablosu, havalandırma mı nem alıcı mı kararı ve kışa bırakma listesi yazıda.",
  "tarih": "2026-12-29T09:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "tekne-havalandirma",
  "ozet": "Terleyen cam sızıntı değil, fizik dersidir. Kabindeki nemi ve en soğuk yüzeyi bilirseniz küfün nerede başlayacağını önceden söyleyebilirsiniz.",
+ "kisaCevap": "Kabindeki küfün nedeni çoğu zaman sızıntı değil, ılık havanın soğuk yüzeye bıraktığı sudur. Hava 20 °C ve nem yüzde 80 iken 16 dereceden soğuk her yüzey ıslanır; nem yüzde 60'a inince bu sınır 12 dereceye düşer. Nemi yüzde 60'ın altında tutun: ya sürekli hava akışı kurun ya da kapakları kapatıp nem alıcı kullanın.",
  "gorsel": {
   "tip": "urun",
   "sku": "6543460"

@@ -44,6 +44,16 @@ test('blog: her dosya biçime uyar', () => {
     for (const b of p.govde) assert.ok(['p', 'h2', 'h3', 'ul', 'ol', 'tablo', 'urunler'].includes(b.t), `${p.slug}: ${b.t}`);
     const words = plain(p.govde.flatMap((b) => (Array.isArray(b.x) ? b.x : b.satirlar ? b.satirlar.flat() : [b.x || ''])).join(' ')).split(/\s+/).length;
     assert.ok(words >= 600, `${p.slug}: ${words} sözcük`);
+    // Kısa cevap ve kaynak 6 Ocak 2027'den sonraki yazılarda zorunludur (tasarim/BLOG-BICIMI.md); varsa her yazıda biçimi denetlenir.
+    if (p.tarih >= '2027-01-06') assert.ok(p.kisaCevap && p.kaynaklar?.length, `${p.slug}: kisaCevap ve kaynaklar gerekli`);
+    if (p.kisaCevap) {
+      const n = p.kisaCevap.trim().split(/\s+/).length;
+      assert.ok(n >= 40 && n <= 60, `${p.slug}: kısa cevap ${n} sözcük`);
+      assert.doesNotMatch(p.kisaCevap, /[[\]<>]|https?:/, `${p.slug}: kısa cevap düz metindir`);
+    }
+    for (const k of p.kaynaklar || []) assert.ok(k.ad && /^https:\/\//.test(k.url), `${p.slug}: kaynak ${k.url}`);
+    if (p.guncelleme) assert.ok(Date.parse(p.guncelleme) >= Date.parse(p.tarih), `${p.slug}: güncelleme yayından önce`);
+    if (p.seoTitle) assert.ok(p.seoTitle.length <= 65, `${p.slug}: seoTitle ${p.seoTitle.length}`);
     (days[p.tarih.slice(0, 10)] ||= []).push(p.kategori);
   }
   for (const [d, c] of Object.entries(days)) assert.equal(new Set(c).size, c.length, `${d}: aynı kategori iki kez`);

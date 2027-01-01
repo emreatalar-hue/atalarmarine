@@ -3,8 +3,10 @@
  "baslik": "Palanga hesabı: makaraya binen gerçek yük nasıl bulunur?",
  "aciklama": "4:1 palanga gerçekten yükü dörtte bire indirir mi? Sürtünme, dönüş açısı ve çalışma yüküyle doğru makarayı seçmek için iki kısa tablo.",
  "tarih": "2026-12-27T17:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "tekne-yelken",
  "ozet": "Halatta 150 kg varken makarada 300 kg olabilir. Dönüş açısını ve sürtünmeyi hesaba katınca doğru makara kendiliğinden belirir.",
+ "kisaCevap": "Makaraya binen yük, halattaki çekiş ile dönüş açısının çarpanından bulunur. Halat 90 derece dönüyorsa yük 1,41, 180 derece dönüyorsa 2 katına çıkar: halatta 150 kg varken geri dönüş makarası 300 kg taşır. Sağanak payı için 1,5 ile çarpın ve çalışma yükü 450 kilonun üstünde olan makarayı seçin; kırılma yüküne göre seçmeyin.",
  "gorsel": {
   "tip": "urun",
   "sku": "6970148"

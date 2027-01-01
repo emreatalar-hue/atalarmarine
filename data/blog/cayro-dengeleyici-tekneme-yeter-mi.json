@@ -5,6 +5,7 @@
  "tarih": "2027-01-02T17:00:00+03:00",
  "kategori": "tekne-cayro-dengeleyici",
  "ozet": "Katalogdaki tork ve açısal moment değerleri tek başına bir şey anlatmaz. İkisini teknenizin ağırlığına, gecenizin enerjisine ve makine dairesine çeviriyoruz.",
+ "kisaCevap": "Kaba bir ilk bakışta cihazın torkunu teknenizi yatıran momentle karşılaştırın. 16.350 Nm'lik model, 16 tonluk örnek teknede yaklaşık 5 derecelik dalga eğimini karşılar; 10 tonda bol pay bırakır, 25 tonda 3 dereceye bile tam yetmez. Kesin seçim için üreticiye yüklü ağırlığı, tekne enini ve ölçtüğünüz yalpa periyodunu gönderin.",
  "gorsel": {
   "tip": "urun",
   "sku": "0339016D"

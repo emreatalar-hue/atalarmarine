@@ -3,8 +3,10 @@
  "baslik": "Üç günlük tekne turu için kaç litre su? Tank ve hidrofor",
  "aciklama": "Dört kişi üç gün için gereken tatlı suyu kişi başı hesaplayın. Tank hacmini, hidrofor debisini ve sızıntı testini örneklerle planlayın.",
  "tarih": "2026-12-26T17:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "tekne-tatli-su",
  "ozet": "Dört kişilik bir aile aynı tankla üç gün de geçirebilir, bir günde de bitirebilir. Farkı yaratan tankın hacmi değil, duşun süresidir.",
+ "kisaCevap": "Kişi başına günde 12 litre tutumlu, 25 litre rahat bir düzen için gerçekçidir. Dört kişilik ekip üç günde 144 ile 300 litre harcar; beşte bir payla 173 ile 360 litre alın. İçme suyunu, kişi başına günde 3 litreden, ayrıca kapalı şişede taşıyın. Farkı en çok duşun süresi yaratır.",
  "gorsel": {
   "tip": "urun",
   "sku": "1735826"

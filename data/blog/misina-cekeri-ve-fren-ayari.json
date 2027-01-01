@@ -3,8 +3,10 @@
  "baslik": "Misina çekeri, fren ayarı ve makara kapasitesi hesabı",
  "aciklama": "Etiketteki lb değerini kiloya çevirin, freni teraziyle ayarlayın, makaranızın farklı kalınlıkta kaç metre misina alacağını hesaplayın.",
  "tarih": "2026-12-26T13:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "tekne-balikcilik",
  "ozet": "Misinayı koparan çoğu zaman düşük çeker değil, yanlış ayarlanmış frendir. Üç kısa hesap takımınızı dengeler.",
+ "kisaCevap": "Libre değerini 0,45 ile çarpınca çeker kilo olarak bulunur. Freni, misina cinsine göre çekerin yüzde 20-25'inde boşalacak biçimde teraziyle ayarlayın: 12,3 kilo çeken 0,40 mm misinada bu 2,5-3 kilodur. Makaraya sığacak boy, kalınlık oranının karesiyle değişir; 0,40 mm'den 160 metre alan makara 0,30 mm'den yaklaşık 285 metre alır.",
  "gorsel": {
   "tip": "urun",
   "sku": "60090060"

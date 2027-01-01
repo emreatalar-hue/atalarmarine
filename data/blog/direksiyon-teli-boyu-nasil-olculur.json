@@ -3,8 +3,10 @@
  "baslik": "Tekne direksiyon teli boyu nasıl ölçülür? Sertleşen dümen",
  "aciklama": "Direksiyon telinin boyunu eski telden ya da konsoldan ölçün, feet karşılığını tablodan bulun. Sertleşen dümende gres mi, yeni tel mi?",
  "tarih": "2026-12-29T13:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "tekne-dumen-kumanda",
  "ozet": "Tel sipariş ederken hata çoğunlukla ucun kılıfla birlikte ölçülmesinden doğar. İki yöntem, bir çevrim tablosu ve gresin yetmediği anı anlatan işaretler.",
+ "kisaCevap": "Eski telin yalnız plastik kılıfını ölçün, uçlardaki metali katmayın. Dönerli kutuda sonuca 46 cm, kremayerli kutuda 76 cm ekleyip bir üst tam feet değerine yuvarlayın. Örneğin 4,90 metrelik kılıf dönerli kutuda 5,36 metre eder, 18 ft tel alınır. Eski tel yoksa konsoldan motora giden yol ölçülür. Kısa tel motoru tam döndüremez, aşağı yuvarlamayın.",
  "gorsel": {
   "tip": "urun",
   "sku": "4549618"

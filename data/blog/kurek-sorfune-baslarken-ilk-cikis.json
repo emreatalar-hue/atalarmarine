@@ -3,8 +3,10 @@
  "baslik": "Kürek sörfüne başlarken: doğru tahta, kürek boyu, ilk çıkış",
  "aciklama": "Kürek sörfünde taşıma payını hesaplayın, kürek boyunu ayarlayın ve rüzgârı okuyun. İlk çıkış için adımlar ve güvenlik listesi yazıda.",
  "tarih": "2026-12-28T09:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "tekne-su-sporu",
  "ozet": "Tahtanın taşıma sınırı kilonuza değil, tahtanın üstündeki her şeye göredir. Doğru boy, doğru kürek ve kıyıya bakan bir rota ilk günü kurtarır.",
+ "kisaCevap": "Tahtanın taşıma sınırının yüzde 80'ini aşmayın: kürekçi ve eşyası 84 kg ise en az 105 kg taşıyan tahta gerekir. Kürek dik dururken tutamağı, yukarı uzattığınız kolun bileğine denk gelmelidir. İlk çıkışı sabah, sakin bir koyda, kıyıya paralel ve önce rüzgâra karşı yapın. Rüzgâr karadan denize esiyorsa suya çıkmayın.",
  "gorsel": {
   "tip": "urun",
   "sku": "7450029"

@@ -5,6 +5,7 @@
  "tarih": "2027-01-01T13:00:00+03:00",
  "kategori": "tekne-jenerator",
  "ozet": "Jeneratörü en kalabalık ana göre seçerseniz günün geri kalanında boşta döner. Doğru güç, iki sınırın arasındadır.",
+ "kisaCevap": "Cihazların toplamına değil, aynı anda çalışan yüke bakın: yük, sürekli gücün yüzde 30'unun altına inmemeli, normalde yüzde 70 dolayında olmalıdır. 16.000 BTU klima, şarj cihazı, su ısıtıcı ve kahve makinesi olan örnek teknede, cihazlar sırayla açılırsa 3,5 kW yeter. 5,5 kW rahatlık verir, 10 kW ise geceyi yüzde 12 yükle geçirir.",
  "gorsel": {
   "tip": "urun",
   "sku": "1555005B"
@@ -191,7 +192,7 @@
   },
   {
    "ad": "Coastal Climate Control: Marine air conditioning start-up",
-   "url": "https://coastalclimatecontrol.com/blog/start-em-up-marine-air-conditioning"
+   "url": "https://www.coastalclimatecontrol.com/post/start-em-up"
   },
   {
    "ad": "CDC: CO Poisoning on Your Boat",

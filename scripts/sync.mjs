@@ -11,6 +11,7 @@ import { processOrderTasks } from '../lib/order-tasks.js';
 import { processEngageTasks } from '../lib/engage-tasks.js';
 import { processAsistanTasks } from '../lib/asistan-tasks.js';
 import { purgeViews } from '../lib/sayac.js';
+import { purgeHits } from '../lib/tarayici.js';
 import { processGuestOrderTasks } from '../lib/guest-orders.js';
 import { runDekaScan, dekaDue, closeStaleDeka } from '../lib/sync/deka.js';
 import { runMarintekScan, scanDue, cleanupStaleScans } from '../lib/sync/marintek-store.js';
@@ -231,10 +232,11 @@ if (once) {
   const asistanTick = async () => {
     if (asistanBusy) return;
     asistanBusy = true;
-    // Görüntülenme sayacının eski günleri (günde bir).
+    // Görüntülenme ve tarayıcı sayaçlarının eski günleri (günde bir).
     if (stamp().slice(0, 10) !== viewsDay) {
       viewsDay = stamp().slice(0, 10);
       await purgeViews().catch((err) => console.error(`[sayac ${stamp()}] ${err.message}`));
+      await purgeHits().catch((err) => console.error(`[tarayici ${stamp()}] ${err.message}`));
     }
     try {
       await processAsistanTasks((m) => console.log(`[asistan ${stamp()}] ${m}`));

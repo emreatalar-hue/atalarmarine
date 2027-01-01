@@ -5,6 +5,7 @@
  "tarih": "2027-01-04T17:00:00+03:00",
  "kategori": "su-alti-scooter",
  "ozet": "Scooterı kışa tam dolu kaldırmak iyi niyetli ama yanlış bir alışkanlıktır. Batarya raftayken en rahat yarı dolu durur, gövde ise ayda bir 10 saniye çalışmak ister.",
+ "kisaCevap": "Bataryayı tam dolu ya da boş değil, yarıya yakın dolu saklayın: Sublue kılavuzları Navbow için yüzde 30-60, WhiteShark MixPro için yüzde 30-50 ister. Kaldırmadan önce cihazı en az 20 dakika tatlı suda bekletip kurutun, bataryayı ayırıp kuru yerde, oda sıcaklığında saklayın. Ayda bir yaklaşık 10 saniye çalıştırın, doluluğu ara ara denetleyin.",
  "gorsel": {
   "tip": "urun",
   "sku": "SASNavbow02"

@@ -1,6 +1,7 @@
+import { pageOg } from '@/lib/seo.js';
 import { CompareView } from '@/components/Compare.js';
 
-export const metadata = { title: 'Ürün karşılaştırma', robots: { index: false, follow: true }, alternates: { canonical: '/karsilastir' } };
+export const metadata = { title: 'Ürün karşılaştırma', robots: { index: false, follow: true }, alternates: { canonical: '/karsilastir' }, openGraph: pageOg('/karsilastir') };
 
 export default function ComparePage() {
   return (

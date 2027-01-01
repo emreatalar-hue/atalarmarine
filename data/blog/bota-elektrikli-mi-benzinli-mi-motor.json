@@ -3,8 +3,10 @@
  "baslik": "Bota elektrikli mi, benzinli mi motor? Örnek hesapla karar",
  "aciklama": "Kıyıya gidip gelen bir bot için elektrikli ve benzinli motoru menzil, ağırlık, şarj ve yakıt hesabıyla karşılaştırdık. Kendi rakamınızı da çıkarın.",
  "tarih": "2026-12-24T09:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "deniz-motoru",
  "ozet": "Aynı koy, aynı bot, iki farklı motor. Günlük yolunuzu kilometreye çevirince hangisinin size uyduğu birkaç satırlık hesapla ortaya çıkar.",
+ "kisaCevap": "Günlük yolunuz 10 kilometrenin altındaysa ve akşamları prize erişiyorsanız elektrikli motor daha mantıklıdır. Örnekteki 9 kilometrelik gün, 1 kW'lık Spirit 1.0 Plus bataryasının yarım gazda yaklaşık yüzde 42'sini harcar. Priz günlerce yoksa, akıntıya karşı uzun yol yapıyorsanız ya da botu yükle kaymaya kaldırmak istiyorsanız benzinli motor seçin.",
  "gorsel": {
   "tip": "urun",
   "sku": "SACSpiritK08"

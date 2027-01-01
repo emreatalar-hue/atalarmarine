@@ -4,6 +4,8 @@ import BlogCard from '@/components/BlogCard.js';
 import { BLOG_PAGE, livePosts } from '@/lib/blog.js';
 import { postImage, postProducts } from '@/lib/blog-data.js';
 import { menuGroups } from '@/lib/catalog.js';
+import { pageOg } from '@/lib/seo.js';
+import PageCrumbs from '@/components/PageCrumbs.js';
 
 export const dynamic = 'force-dynamic';
 
@@ -20,6 +22,7 @@ export async function generateMetadata({ searchParams }) {
     title: page > 1 ? `Blog, sayfa ${page}` : 'Blog: Tekne, Motor ve Deniz Rehberi',
     description: `Motor seçimi, şişme bot bakımı, akü hesabı, demirleme ve deniz güvenliği üzerine pratik yazılar. Her gün yeni rehberler${page > 1 ? ` (sayfa ${page})` : ''}.`,
     alternates: { canonical: page > 1 ? `/blog?sayfa=${page}` : '/blog' },
+    openGraph: pageOg(page > 1 ? `/blog?sayfa=${page}` : '/blog'),
     ...(kategori ? { robots: { index: false, follow: true } } : {}),
   };
 }
@@ -38,6 +41,7 @@ export default async function BlogPage({ searchParams }) {
   return (
     <div className="bl">
       <header className="bl-head"><div className="pk-wrap">
+        <PageCrumbs name="Blog" path="/blog" />
         <h1>Blog</h1>
         <p>Motor seçiminden akü hesabına, bottan demirlemeye: denizde işe yarayan kısa rehberler. Her gün yeni yazılar ekleniyor.</p>
         {cats.length > 1 && (

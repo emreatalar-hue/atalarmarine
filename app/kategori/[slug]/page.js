@@ -5,7 +5,7 @@ import { headers } from 'next/headers';
 import { categoryPage, categoryMeta, groupThumbs, departmentOf, guidePicks, hasStock, menuGroups } from '@/lib/catalog.js';
 import { DEPARTMENTS } from '@/lib/departments.js';
 import { categoryContent, categoryPhoto, faqLd } from '@/lib/category-content.js';
-import { categoryFallback, categoryDescription, categoryCrumbLd } from '@/lib/seo.js';
+import { categoryFallback, categoryDescription, categoryCrumbLd, pageOg } from '@/lib/seo.js';
 import groups from '@/lib/sync/groups.js';
 import { parsePage, pageHref, parseCatFilters, isFiltered } from '@/lib/rows.js';
 
@@ -19,7 +19,7 @@ export async function generateMetadata({ params, searchParams }) {
   const name = Object.hasOwn(allLabels, slug) ? allLabels[slug] : null;
   if (!name) return {};
   // Süzülmüş adresler dizine alınmaz; canonical yalın kategori sayfasıdır.
-  if (isFiltered(parseCatFilters(sp))) return { title: `${name} fiyatları`, robots: { index: false, follow: true }, alternates: { canonical: `/kategori/${slug}` } };
+  if (isFiltered(parseCatFilters(sp))) return { title: `${name} fiyatları`, robots: { index: false, follow: true }, alternates: { canonical: `/kategori/${slug}` }, openGraph: pageOg(`/kategori/${slug}`) };
   const content = categoryContent(slug);
   // Her sayfa kendi adresini canonical gösterir (1. sayfa yalın adres); başlıkta sayfa numarası yer alır.
   const suffix = page > 1 ? `, sayfa ${page}` : '';
@@ -30,6 +30,7 @@ export async function generateMetadata({ params, searchParams }) {
     title: `${content.title || `${name} fiyatları`}${suffix}`,
     description: page === 1 && content.description ? content.description : categoryDescription(cat?.description_html, fallback),
     alternates: { canonical: pageHref(`/kategori/${slug}`, page) },
+    openGraph: pageOg(pageHref(`/kategori/${slug}`, page)),
     ...((await hasStock(slug).catch(() => true)) ? {} : { robots: { index: false, follow: true } }),
   };
 }

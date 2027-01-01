@@ -1,10 +1,13 @@
 import { sellerLines } from '@/lib/legal.js';
 import { sellerInfo } from '@/lib/shop.js';
+import { pageOg } from '@/lib/seo.js';
+import PageCrumbs from '@/components/PageCrumbs.js';
 
 export const metadata = {
   title: 'Üyelik sözleşmesi',
   description: 'Atalar Marine üyelik koşulları: hesabın açılması ve kapatılması, tarafların yükümlülükleri, hesap güvenliği ve uyuşmazlık hâlinde başvuru yolları.',
   alternates: { canonical: '/uyelik-sozlesmesi' },
+  openGraph: pageOg('/uyelik-sozlesmesi'),
 };
 export const dynamic = 'force-dynamic';
 
@@ -13,6 +16,7 @@ export default function MembershipTerms() {
   const s = sellerInfo();
   return (
     <div className="pk-wrap pk-mid pk-legal">
+      <PageCrumbs name="Üyelik sözleşmesi" path="/uyelik-sozlesmesi" />
       <h1>Üyelik sözleşmesi</h1>
       <h2>1. Taraflar</h2>
       <p><strong>Satıcı:</strong></p>

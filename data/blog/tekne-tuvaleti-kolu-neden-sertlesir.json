@@ -3,8 +3,10 @@
  "baslik": "Tekne tuvaletinin kolu neden sertleşir? Teşhis ve kış bakımı",
  "aciklama": "Pompa kolu ağırlaştıysa sebep kireç, conta ya da kapalı bir vana olabilir. Belirtiden arızaya tablo, hortum hesabı ve kışa hazırlık adımları.",
  "tarih": "2026-12-31T13:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "tekne-pis-su",
  "ozet": "Kolu zorlayarak basmak arızayı büyütür. Belirtiyi okuyun, doğru parçaya bakın ve soğuklar bastırmadan pompadaki suyu boşaltın.",
+ "kisaCevap": "Kol yavaş yavaş ağırlaştıysa ilk şüpheli çıkış hortumunda biriken kireçtir. Aşağı basmak zorsa önce çıkış vanasına ve çek valfe, yukarı çekmek zorsa pompanın içine bakın. Uzun süre kullanılmayan tuvalette neden kuru silindir de olabilir. Kolu zorlamayın; pompayı ya da hortumu sökmeden önce giriş ve çıkış vanalarının ikisini de kapatın.",
  "gorsel": {
   "tip": "urun",
   "sku": "5020121"

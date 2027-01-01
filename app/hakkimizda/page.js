@@ -6,11 +6,14 @@ import { toDepartments } from '@/lib/departments.js';
 import { sellerInfo } from '@/lib/shop.js';
 import { SHIP_WITHIN, WITHDRAWAL_DAYS } from '@/lib/policy.js';
 import { SITE_NAME } from '@/lib/brand.js';
+import { pageOg } from '@/lib/seo.js';
+import PageCrumbs from '@/components/PageCrumbs.js';
 
 export const metadata = {
   title: 'Hakkımızda',
   description: 'Atalar Marine: İzmir Bayraklı\'da dıştan takma motor, şişme bot, su altı scooterı ve tekne malzemesi. KDV dahil fiyat ve güvenli ödeme.',
   alternates: { canonical: '/hakkimizda' },
+  openGraph: pageOg('/hakkimizda'),
 };
 export const dynamic = 'force-dynamic';
 
@@ -20,9 +23,11 @@ export default async function AboutPage() {
   const depts = toDepartments(await menuGroups().catch(() => []));
   return (
     <div className="pk-wrap pk-mid pk-legal pk-info">
+      <PageCrumbs name="Hakkımızda" path="/hakkimizda" />
       <h1>Hakkımızda</h1>
       <p className="pk-lead">{SITE_NAME} bir denizcilik mağazası: dıştan takma motordan sintine pompasına, şişme bottan su altı scooterına kadar teknede işinize yarayacak ürünleri tek yerde topluyoruz.</p>
       <p>{s.address ? <>Adresimiz: {s.address}. </> : null}Gelmeden önce ararsanız görmek istediğiniz ürünü birlikte teyit ederiz. Fiyat ve stok bilgileri her gün tedarikçi kataloglarıyla karşılaştırılıp güncellenir.</p>
+      {s.title && <p>{SITE_NAME}, {s.title} tarafından işletilir. Vergi dairesi, sicil ve çalışma saatleri <a href="/iletisim">iletişim sayfasında</a> yer alır.</p>}
 
       <h2>Alışverişte bilmeniz gerekenler</h2>
       <ul>

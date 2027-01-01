@@ -5,6 +5,7 @@
  "tarih": "2027-01-01T09:00:00+03:00",
  "kategori": "tekne-su-yapici",
  "ozet": "Su yapıcı alma kararı musluktan değil aküden başlar. Önce günlük litreyi enerjiye çevirin, sonra cihazın kışı nasıl geçireceğini planlayın.",
+ "kisaCevap": "Hafta sonu ve üç günlük turlarda çoğu zaman gerekmez; doğru boyda bir tank daha az bakım ister. İskeleye uğramadan bir haftadan uzun gezenlerde anlamlı olmaya başlar. Örnek hesapta dört kişinin 100 litrelik günlük suyu, enerji geri kazanımlı cihazda 12 V aküden yaklaşık 38 Ah, klasik cihazda 71 Ah çeker.",
  "gorsel": {
   "tip": "urun",
   "sku": "6536903"

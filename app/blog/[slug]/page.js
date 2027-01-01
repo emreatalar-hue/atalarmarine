@@ -9,6 +9,7 @@ import { anchor, blogDate, inline, plain, postBySlug, readMinutes, relatedPosts 
 import { postImage, postProducts, productLinks } from '@/lib/blog-data.js';
 import { categoryMeta } from '@/lib/catalog.js';
 import { faqLd } from '@/lib/category-content.js';
+import { postTitle } from '@/lib/seo.js';
 import { SITE_NAME } from '@/lib/brand.js';
 import { nbspTL } from '@/lib/ui-money.js';
 
@@ -21,10 +22,10 @@ export async function generateMetadata({ params }) {
   const img = postImage(post, await postProducts([post]).catch(() => new Map()));
   const images = [img?.src || '/opengraph-image.png'];
   return {
-    title: post.baslik,
+    title: postTitle(post), // uzunsa site eki atılır (lib/seo.js)
     description: post.aciklama,
     alternates: { canonical: `/blog/${post.slug}` },
-    openGraph: { type: 'article', title: post.baslik, description: post.aciklama, publishedTime: post.tarih, url: `/blog/${post.slug}`, siteName: SITE_NAME, locale: 'tr_TR', images },
+    openGraph: { type: 'article', title: post.baslik, description: post.aciklama, publishedTime: post.tarih, modifiedTime: post.guncelleme || post.tarih, url: `/blog/${post.slug}`, siteName: SITE_NAME, locale: 'tr_TR', images },
     twitter: { card: 'summary_large_image', images },
   };
 }
@@ -69,11 +70,13 @@ export default async function BlogPost({ params }) {
           <nav className="pk-crumbs" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/blog">Blog</a>{category && <> / <a href={`/kategori/${category.slug}`}>{category.name}</a></>}</nav>
           <h1>{post.baslik}</h1>
           <p>{post.ozet}</p>
-          <p className="bl-meta"><time dateTime={post.tarih}>{blogDate(post.tarih)}</time> · {readMinutes(post)} dakika okuma</p>
+          <p className="bl-meta"><time dateTime={post.tarih}>{blogDate(post.tarih)}</time>{post.guncelleme && blogDate(post.guncelleme) !== blogDate(post.tarih) && <> · Güncelleme: <time dateTime={post.guncelleme}>{blogDate(post.guncelleme)}</time></>} · {readMinutes(post)}&nbsp;dakika okuma</p>
         </div>
         {img && <div className={`bl-hero ${img.product ? 'is-product' : ''}`}>{img.product ? <SafeImg src={img.src} alt="" width="720" height="480" widths={[400, 800]} sizes="(max-width: 760px) 92vw, 460px" /> : <img src={img.src} alt="" width="720" height="480" />}</div>}
       </div></header>
-      <div className="pk-wrap bl-body">
+      <div className={`pk-wrap bl-body${post.kisaCevap ? ' has-kisa' : ''}`}>
+        {/* Yazının sorusuna doğrudan cevap (tasarim/BLOG-BICIMI.md). */}
+        {post.kisaCevap && <section className="bl-kisa" aria-labelledby="bl-kisa"><h2 id="bl-kisa">Kısa cevap</h2><p>{nbspTL(post.kisaCevap)}</p></section>}
         {toc.length > 2 && <nav className="bl-toc" aria-labelledby="bl-ic"><h2 id="bl-ic">İçindekiler</h2><ol>{toc.map((b, i) => <li key={i}><a href={`#${anchor(b.x)}`}>{plain(b.x).replace(/^\d+\.\s+/, '')}</a></li>)}</ol></nav>}
         <div className="bl-text">
           {post.govde.map((b, i) => <Block key={i} b={b} products={products} links={links} />)}

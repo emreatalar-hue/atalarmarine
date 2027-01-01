@@ -4,7 +4,7 @@ import CategoryView from '@/components/CategoryView.js';
 import { headers } from 'next/headers';
 import { categoryPage, groupThumbs, departmentOf, hasStock, subgroupName } from '@/lib/catalog.js';
 import { categoryContent } from '@/lib/category-content.js';
-import { categoryFallback, subgroupTitle, categoryDescription, categoryCrumbLd } from '@/lib/seo.js';
+import { categoryFallback, subgroupTitle, categoryDescription, categoryCrumbLd, pageOg } from '@/lib/seo.js';
 import groups from '@/lib/sync/groups.js';
 import subTexts from '@/data/subgroup-texts.json';
 import { parsePage, pageHref, parseCatFilters, isFiltered } from '@/lib/rows.js';
@@ -22,7 +22,7 @@ export async function generateMetadata({ params, searchParams }) {
   const name = SLUG.test(alt) ? subgroupName(slug, alt) : null;
   if (!group || !name) return {};
   // Süzülmüş adresler dizine alınmaz; canonical yalın alt kategori sayfasıdır.
-  if (isFiltered(parseCatFilters(sp))) return { title: subgroupTitle(slug, alt, group, name), robots: { index: false, follow: true }, alternates: { canonical: `/kategori/${slug}/${alt}` } };
+  if (isFiltered(parseCatFilters(sp))) return { title: subgroupTitle(slug, alt, group, name), robots: { index: false, follow: true }, alternates: { canonical: `/kategori/${slug}/${alt}` }, openGraph: pageOg(`/kategori/${slug}/${alt}`) };
   // Açıklama: içerik dosyasındaki kısa metin, yoksa eski alt kategori metni, yoksa şablon.
   const old = Object.hasOwn(subTexts, slug) && Object.hasOwn(subTexts[slug], alt) ? subTexts[slug][alt] : '';
   const own = page === 1 ? categoryContent(slug).altlar[alt]?.kisa || old : '';
@@ -30,6 +30,7 @@ export async function generateMetadata({ params, searchParams }) {
     title: `${subgroupTitle(slug, alt, group, name)}${suffix}`,
     description: categoryDescription(own, categoryFallback(slug, [group, name], page, alt)),
     alternates: { canonical: pageHref(`/kategori/${slug}/${alt}`, page) },
+    openGraph: pageOg(pageHref(`/kategori/${slug}/${alt}`, page)),
     ...((await hasStock(slug, alt).catch(() => true)) ? {} : { robots: { index: false, follow: true } }),
   };
 }

@@ -3,8 +3,10 @@
  "baslik": "Kaç metre zincir dökmeli? Örneklerle kaloma hesabı",
  "aciklama": "Derinlik, baş yüksekliği ve rüzgâra göre dökülecek zinciri tabloyla hesaplayın. Salınma dairesi, zincir işaretleme ve demir atma adımları bir arada.",
  "tarih": "2026-12-24T13:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "tekne-demirleme-rihtim",
  "ozet": "Ekranda 5 metre yazıyor diye 25 metre zincir dökmek çoğu teknede eksik kalır. Hesaba giren iki küçük ölçü ve gece uyutan bir salınma dairesi.",
+ "kisaCevap": "Su derinliğine baş makarasının sudan yüksekliğini ekleyin; gösterge göndericinin altını ölçüyorsa onun derinliğini de katın. Toplamı sakin ve kısa duruşta 5, gecelemede 7, sert havada 10 ile çarpın. Baş makarası sudan 1 metre yukarıda olan tekne 5 metre suda sırasıyla 30, 42 ve 60 metre zincir döker.",
  "gorsel": {
   "tip": "kategori",
   "slug": "tekne-demirleme-rihtim"

@@ -3,8 +3,10 @@
  "baslik": "Balık bulucu ekranı nasıl okunur? Koni açısı ve derinlik",
  "aciklama": "Balık bulucu teknenin altında ne kadar geniş bir alanı görür, balık neden yay çizer, dip neden yanıltır? Koni tablosu ve ayar sırası yazıda.",
  "tarih": "2026-12-27T13:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "tekne-elektronik",
  "ozet": "Ekranda gördüğünüz balık tam altınızda olmayabilir. Koni açısını derinlikle çarpınca hangi alana baktığınız ve neyi kaçırdığınız ortaya çıkar.",
+ "kisaCevap": "Ekranın sağı şu anı, solu az önce geçtiğiniz yeri gösterir; yay, koninin içinden geçen balıktır. Koni açısı dipte görülen alanı belirler: 20 metrede 20 derecelik koni yaklaşık 7 metre, 60 derecelik koni 23 metre çapında bir daireye bakar. Geniş koniyle arayın, balığı bulunca tam altınızı gösteren dar koniye geçin.",
  "gorsel": {
   "tip": "urun",
   "sku": "2624202"

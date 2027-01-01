@@ -212,3 +212,21 @@ test('ürün meta açıklaması ürüne özgüdür: tam ad + kod + özet, fiyat 
   assert.equal(productTitle('Osculati Menteşe', 0, '3835650'), 'Osculati Menteşe (3835650)');
   assert.equal(productTitle('Kilit (3835650)', 0, '3835650'), 'Kilit (3835650)');
 });
+
+test('yazı başlığı, og:url ve bilgi sayfası yolu', async () => {
+  const { postTitle, pageOg, pageCrumbLd } = await import('../lib/seo.js');
+  const { readFileSync } = await import('node:fs');
+  assert.equal(postTitle({ baslik: 'Kısa başlık' }), 'Kısa başlık');
+  const long = 'Sintine pompası kaç litre basmalı? Delik hesabıyla cevap';
+  assert.deepEqual(postTitle({ baslik: long }), { absolute: long });
+  assert.equal(postTitle({ baslik: long, seoTitle: 'Sintine pompası seçimi' }), 'Sintine pompası seçimi');
+  assert.equal(pageOg('/kvkk').url, '/kvkk');
+  assert.deepEqual(pageCrumbLd('https://a.co/', 'Blog', '/blog').itemListElement.map((x) => x.item), ['https://a.co/', 'https://a.co/blog']);
+  // Her bilgi ve yasal sayfada canonical, og:url ve görünen yol aynı adrestir.
+  for (const p of ['markalar', 'hakkimizda', 'iletisim', 'iade-ve-cayma', 'on-bilgilendirme', 'mesafeli-satis-sozlesmesi', 'uyelik-sozlesmesi', 'gizlilik', 'kvkk', 'cerez-politikasi']) {
+    const src = readFileSync(new URL(`../app/${p}/page.js`, import.meta.url), 'utf8');
+    for (const s of [`canonical: '/${p}'`, `pageOg('/${p}')`, `path="/${p}"`]) assert.ok(src.includes(s), `${p}: ${s}`);
+  }
+  // Menü çekmecesi h1'den önce gelir: başlığı h etiketi olmaz.
+  assert.doesNotMatch(readFileSync(new URL('../components/MobileMenu.js', import.meta.url), 'utf8'), /<h[1-6]/);
+});

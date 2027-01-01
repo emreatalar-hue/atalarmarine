@@ -5,6 +5,7 @@
  "tarih": "2027-01-04T13:00:00+03:00",
  "kategori": "tekne-guvenlik",
  "ozet": "Direkte bir reflektör asılı olması görünür olduğunuz anlamına gelmez. Aynı rafta duran iki model, 5 derecelik yatmada birbirinden yirmi kat farklı yankı verebilir.",
+ "kisaCevap": "Fiber ve ahşap tekne radarda zayıf yankı verir, reflektör takılmadan kolayca kaybolur. Reflektörün tipi de önemlidir: QinetiQ ölçümünde 10 cm'lik boru, tekne 5 derece yatınca yankısının neredeyse tamamını yitirmiştir. Yatma açılarındaki değeri bilinen bir modeli su hattından en az 4 metre yükseğe sabit takın. Reflektör görüldüğünüzü garanti etmez, siste gözcü ve ses işareti yine gerekir.",
  "gorsel": {
   "tip": "urun",
   "sku": "3209234"

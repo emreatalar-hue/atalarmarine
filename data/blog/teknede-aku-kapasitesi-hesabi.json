@@ -3,8 +3,10 @@
  "baslik": "Teknede kaç Ah akü gerekir? İki günlük örnek hesap",
  "aciklama": "Buzdolabı, aydınlatma ve hidroforun günlük tüketimini toplayın, akü kapasitesini ve güneş panelinin katkısını birkaç satırda hesaplayın.",
  "tarih": "2026-12-25T17:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "tekne-elektrik",
  "ozet": "Akü seçimi tahminle değil, bir günlük tüketim listesiyle başlar. Örnek tabloyu kendi cihazlarınızla doldurmanız on dakika alır.",
+ "kisaCevap": "Her cihazın watt değerini günlük çalışma saatiyle çarpıp toplamı 12'ye bölün; sonuç günlük Ah ihtiyacıdır. Bunu motorsuz kalacağınız gün sayısıyla, sonra kurşun asit, AGM ve jel aküde 2, lityum demir fosfatta 1,25 ile çarpın. Günde 61 Ah harcayan örnek tekne iki gün için yaklaşık 245 Ah AGM ya da 155 Ah lityum akü ister.",
  "gorsel": {
   "tip": "urun",
   "sku": "1465110"

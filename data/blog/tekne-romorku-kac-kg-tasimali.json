@@ -5,6 +5,7 @@
  "tarih": "2027-01-01T17:00:00+03:00",
  "kategori": "tekne-romork",
  "ozet": "Yolda savrulan römorkun nedeni çoğu zaman lastik değil, yanlış yerde duran ağırlıktır. İki tartım ve bir toplama işlemi sorunu yola çıkmadan gösterir.",
+ "kisaCevap": "Römorku boş gövdeye göre değil, yola çıkacak toplam ağırlığa göre seçin. 620 kiloluk örnek gövde; motor, yakıt, akü, çıpa ve eşyayla 883 kiloya çıkar, 1.000 kilo taşıyan römork bu yükle yüzde 88 dolar. Tekne römorkunda burun yüküne toplamın yüzde 5-7'sinden başlayın; aracınızın ve çeki demirinin sınırını aşmayın.",
  "gorsel": {
   "tip": "urun",
   "sku": "7757192C"

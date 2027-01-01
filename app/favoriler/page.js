@@ -1,8 +1,9 @@
+import { pageOg } from '@/lib/seo.js';
 import { currentCustomer } from '@/lib/auth.js';
 import FavoritesView from '@/components/FavoritesView.js';
 
 // Favoriler: misafirde liste tarayıcıda, üyede hesapta tutulur; ürün bilgisi (fiyat/stok) her açılışta güncel okunur.
-export const metadata = { title: 'Favorilerim', robots: { index: false, follow: true }, alternates: { canonical: '/favoriler' } };
+export const metadata = { title: 'Favorilerim', robots: { index: false, follow: true }, alternates: { canonical: '/favoriler' }, openGraph: pageOg('/favoriler') };
 export const dynamic = 'force-dynamic';
 
 export default async function FavoritesPage() {

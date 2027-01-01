@@ -3,11 +3,14 @@ import { PAY_DAYS } from '@/lib/shop-rules.js';
 import { telHref, waAsk, waHref } from '@/lib/contact.js';
 import { PrintButton } from '@/components/PrintButton.js';
 import { MAX_DELIVERY_DAYS, REFUND_DAYS, RETURN_SEND_DAYS, SHIP_WITHIN, WITHDRAWAL_DAYS, WITHDRAWAL_EXCEPTIONS } from '@/lib/policy.js';
+import { pageOg } from '@/lib/seo.js';
+import PageCrumbs from '@/components/PageCrumbs.js';
 
 export const metadata = {
   title: 'İade ve cayma hakkı',
   description: '14 gün içinde gerekçe göstermeden cayma hakkı, ücretsiz iade kargosu, ödenen kargo ücreti dahil 14 gün içinde geri ödeme ve yazdırılabilir cayma formu.',
   alternates: { canonical: '/iade-ve-cayma' },
+  openGraph: pageOg('/iade-ve-cayma'),
 };
 export const dynamic = 'force-dynamic';
 
@@ -30,6 +33,7 @@ export default function ReturnsPage() {
   const s = sellerInfo();
   return (
     <div className="pk-wrap pk-mid pk-legal pk-info">
+      <PageCrumbs name="İade ve cayma hakkı" path="/iade-ve-cayma" />
       <h1>İade ve cayma hakkı</h1>
       <ul className="pk-keypoints">
         <li><strong>{WITHDRAWAL_DAYS} gün</strong> içinde gerekçe göstermeden cayabilirsiniz.</li>

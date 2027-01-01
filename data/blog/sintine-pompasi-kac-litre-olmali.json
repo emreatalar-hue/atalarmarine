@@ -3,8 +3,10 @@
  "baslik": "Sintine pompası kaç litre basmalı? Delik hesabıyla cevap",
  "aciklama": "25 mm'lik bir delikten dakikada kaç litre su girer, sintine pompanız ve akünüz buna ne kadar dayanır? Tablo, örnek hesap ve kova testi yazıda.",
  "tarih": "2026-12-25T13:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "tekne-sintine",
  "ozet": "Kopan bir hortumun saldığı suyu hesaplayınca pompanın görevi netleşir: tekneyi kurtarmak değil, size deliği kapatacak zamanı kazandırmak.",
+ "kisaCevap": "Ölçü olarak her 3 metre tekne boyuna saatte 1.000 galon alınabilir; 9 metrelik teknede bu, iki adet 1.500 galonluk pompa demektir. Yine de pompa büyük deliği yenemez: 60 cm derindeki 25 mm'lik delikten dakikada yaklaşık 101 litre girer, 1.500 galonluk pompa kâğıt üzerinde 95 litre basar. Görevi, deliği kapatmanız için zaman kazandırmaktır.",
  "gorsel": {
   "tip": "urun",
   "sku": "1636514"

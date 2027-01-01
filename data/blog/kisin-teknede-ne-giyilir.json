@@ -3,8 +3,10 @@
   "baslik": "Kışın teknede ne giyilir? Hissedilen sıcaklık hesabı",
   "aciklama": "Hava 8 °C ama bot 20 knot giderken ten kaç derece hisseder? Rüzgâr tablosu, üç seyir için giyim planı ve denize düşme uyarısı yazıda.",
   "tarih": "2026-12-30T17:00:00+03:00",
+  "guncelleme": "2027-01-01T11:00:00+03:00",
   "kategori": "tekne-giyim",
   "ozet": "Güvertede üşüten şey termometredeki sayı değil, rüzgâr ve ıslaklıktır. Önce hissedilen sıcaklığı bulun, sonra dolaptan ne çıkaracağınıza karar verin.",
+  "kisaCevap": "Üç kat giyin: tende yün ya da polyester, arada polar, dışta rüzgâr ve su geçirmeyen mont ile salopet. Pamuk giymeyin, teri emer ve kurumaz. Kararı termometreye değil hissedilen sıcaklığa göre verin: hava 8 derece iken rüzgâra karşı giden botta yüze 30 knot gelirse ten yaklaşık 3 derece hisseder.",
   "gorsel": {
     "tip": "urun",
     "sku": "2415173"

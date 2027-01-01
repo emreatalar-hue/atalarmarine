@@ -5,6 +5,7 @@
  "tarih": "2027-01-03T13:00:00+03:00",
  "kategori": "tekne-hediyelik",
  "ozet": "Üstünde \"batmaz\" yazan anahtarlık, beş anahtar takınca batabilir. Sınırı evde nasıl bulacağınızı ve telefon kılıfını nasıl deneyeceğinizi anlatıyoruz.",
+ "kisaCevap": "Cevap anahtar sayısında değil, gramdadır. Metal anahtarların toplam ağırlığını 0,88 ile çarpın; çıkan sayı anahtarlığın kaldırması gereken yüktür. 56 gramlık beş anahtarlı demet suda yaklaşık 49 gram gelir, yüzde 30 payla en az 64 gram kapasite ister. Ambalajda değer yazmıyorsa kapasiteyi bir kova su ve vidalarla evde ölçebilirsiniz.",
  "gorsel": {
   "tip": "urun",
   "sku": "3336825"

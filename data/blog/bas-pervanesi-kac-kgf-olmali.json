@@ -3,8 +3,10 @@
  "baslik": "Baş pervanesi kaç kgf olmalı? Rüzgâra göre örnek hesap",
  "aciklama": "Teknenin boyu tek başına yetmez. Yan yüzey, rüzgâr ve tünelin yeriyle gereken itişi hesaplayın, sonra akü kablosundaki kaybı kontrol edin.",
  "tarih": "2026-12-31T09:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "tekne-bas-pervanesi",
  "ozet": "Baş pervanesi alırken sorulacak ilk soru teknenin boyu değil, burnunuzu kaç knot rüzgârda tutmak istediğinizdir. Cevabı kâğıt üzerinde bulalım.",
+ "kisaCevap": "Gereken itişi boydan çok yan yüzey ve karşı koymak istediğiniz rüzgâr belirler. 16 m² yan yüzeyli 10 metrelik örnek teknede burnu 20 knot rüzgârda yerinde tutmak yaklaşık 43 kgf ister. Dönüş ve gerilim kaybı için pay gerektiğinden bu teknede 45 yerine 55 kgf sınıfı seçilir. Rüzgâr 25 knota çıkınca ihtiyaç 66 kgf olur.",
  "gorsel": {
   "tip": "urun",
   "sku": "0266555B"

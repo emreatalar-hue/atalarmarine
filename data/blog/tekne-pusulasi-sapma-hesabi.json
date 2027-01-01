@@ -3,8 +3,10 @@
   "baslik": "Tekne pusulası neden yanlış gösterir? Sapma hesabı",
   "aciklama": "GPS ile pusula arasındaki 5-6 derece her zaman arıza değildir. Doğal ve yapay sapma, kıyılarımız için tablo ve örnekli rota hesabı.",
   "tarih": "2026-12-30T13:00:00+03:00",
+  "guncelleme": "2027-01-01T11:00:00+03:00",
   "kategori": "tekne-navigasyon",
   "ozet": "Haritadaki rotayla kadrandaki sayı neredeyse hiç aynı değildir. Farkın ne kadarı dünyadan, ne kadarı teknenizden geliyor, bir çizelgeyle ayıralım.",
+  "kisaCevap": "Pusula iki nedenle haritadan farklı gösterir: bulunduğunuz yere bağlı doğal sapma ve teknedeki demir, kablo ile hoparlörün yarattığı yapay sapma. Kıyılarımızda doğal sapma 2027 başında yaklaşık 5,4-6,7 derece doğudur. Haritadan pusulaya geçerken doğu sapmayı çıkarın, batıyı ekleyin. Yapay sapmayı 30 derece aralıklı 12 ölçüyle bir çizelgeye yazın.",
   "gorsel": {
     "tip": "urun",
     "sku": "2540051"

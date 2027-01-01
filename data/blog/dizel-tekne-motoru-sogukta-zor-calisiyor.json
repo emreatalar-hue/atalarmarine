@@ -5,6 +5,7 @@
  "tarih": "2027-01-02T13:00:00+03:00",
  "kategori": "tekne-vetus-motor",
  "ozet": "Marş motoru güçlü dönüyor, egzozdan duman geliyor ama dizel bir türlü tutuşmuyor. Bujileri yerinden sökmeden yapılan iki ölçüm nedeni gösterir.",
+ "kisaCevap": "Marş güçlü dönüyor, duman çıkıyor ama motor almıyorsa ilk şüphelilerden biri ısıtma bujisidir. Pens ampermetreyle buji hattındaki akımı ölçün: üç silindirli motorda sağlam takım 15-21 A çeker, 10-14 A bir bujinin çalışmadığını gösterir. Önce kızdırma süresini de denetleyin; örnekteki Vetus motorlar eksi 5 derecenin altında yaklaşık 18 saniye ister.",
  "gorsel": {
   "tip": "urun",
   "sku": "VED/STM6265"

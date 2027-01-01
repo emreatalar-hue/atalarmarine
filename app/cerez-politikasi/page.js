@@ -3,11 +3,14 @@ import { sellerInfo } from '@/lib/shop.js';
 import { CONSENT_COOKIE, CONSENT_MAX_AGE } from '@/lib/consent.js';
 import { CookieSettingsLink } from '@/components/CookieConsent.js';
 import { analyticsConfig } from '@/lib/analytics.js';
+import { pageOg } from '@/lib/seo.js';
+import PageCrumbs from '@/components/PageCrumbs.js';
 
 export const metadata = {
   title: 'Çerez politikası',
   description: 'Atalar Marine’de kullanılan çerezler ve tarayıcı kayıtları: oturum, sepet, karşılaştırma ve çerez tercihi. Analiz ve pazarlama çerezleri yalnız onayınızla.',
   alternates: { canonical: '/cerez-politikasi' },
+  openGraph: pageOg('/cerez-politikasi'),
 };
 export const dynamic = 'force-dynamic';
 
@@ -46,6 +49,7 @@ export default function CookiePolicy() {
   const gaCookies = GOOGLE_COOKIES.filter(([, kind]) => (kind.startsWith('Analiz') ? ga?.ga4 : ga?.ads));
   return (
     <div className="pk-wrap pk-mid pk-legal pk-info">
+      <PageCrumbs name="Çerez politikası" path="/cerez-politikasi" />
       <h1>Çerez politikası</h1>
       <p>Bu politika, {s.title || 'satıcı'} tarafından işletilen atalarmarine.com'da hangi çerezlerin ve tarayıcı kayıtlarının kullanıldığını açıklar. Kişisel verilerinizin işlenmesine ilişkin ayrıntılar için <a href="/kvkk">KVKK aydınlatma metnine</a> bakabilirsiniz.</p>
 

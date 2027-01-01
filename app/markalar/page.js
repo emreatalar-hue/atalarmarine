@@ -1,9 +1,12 @@
 import { allBrands } from '@/lib/markalar.js';
+import { pageOg } from '@/lib/seo.js';
+import PageCrumbs from '@/components/PageCrumbs.js';
 
 export const metadata = {
   title: 'Markalar',
   description: 'Atalar Marine’de satılan bütün denizcilik markaları: motor, bot, su altı scooterı, elektronik, güverte ve bakım. Logoya dokunun, markanın ürünlerini görün.',
   alternates: { canonical: '/markalar' },
+  openGraph: pageOg('/markalar'),
 };
 export const dynamic = 'force-dynamic';
 
@@ -13,6 +16,7 @@ export default async function BrandsPage() {
   const { withLogo, textOnly } = await allBrands();
   return (
     <div className="pk-wrap am-brands am-brands-all">
+      <PageCrumbs name="Markalar" path="/markalar" />
       <h1>Markalar</h1>
       <p className="pk-lead">Sitemizde {withLogo.length + textOnly.length} markanın ürünleri var. Bir markayı seçin, ürünleri listelensin.</p>
       <ul>

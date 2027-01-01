@@ -5,6 +5,7 @@
  "tarih": "2027-01-02T09:00:00+03:00",
  "kategori": "tekne-minn-kota-aksesuar",
  "ozet": "Motor yeni, akü dolu ama tekne ağır yürüyor. Suçlu çoğu zaman aradaki kablodur. Beş metrelik bir örnekle kesiti ve sigortayı birlikte seçiyoruz.",
+ "kisaCevap": "12 voltta 50 amper çeken 55 lb motor ile akü arasında 5 metre varsa 25 mm² kablo gerekir; 16 mm² yüzde 5 kayıp sınırını ancak kıl payı karşılar. 50-55 lb motorda kesici 60 A'dir ve akünün artı kutbuna olabildiğince yakın takılır. Aynı güçte 24 volt akımı yarıya, oran olarak kaybı dörtte bire indirir.",
  "gorsel": {
   "tip": "urun",
   "sku": "0265060"

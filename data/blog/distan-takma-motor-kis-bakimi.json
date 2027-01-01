@@ -5,6 +5,7 @@
  "tarih": "2027-01-03T09:00:00+03:00",
  "kategori": "deniz-motoru",
  "ozet": "Baharda çalışmayan motorun sorunu çoğu zaman kışın başlar. Bir öğleden sonrada biten bakımı doğru sırayla ve küçük hesaplarla yapıyoruz.",
+ "kisaCevap": "Sıra şudur: benzine katkı koyun, motoru tatlı suyla 10-15 dakika çalıştırın, koruyucu yağı verin, suyu boşaltın, kuyruk ve karter yağını değiştirin, gresleyin ve motoru dik saklayın. Yağ ılıkken kolay aktığı ve katkı ancak motor dönerken yayıldığı için önce motor çalışır. Motoru susuz çalıştırmayın; oranlar ve yağ numarası için kılavuzunuza bakın.",
  "gorsel": {
   "tip": "urun",
   "sku": "4735355"

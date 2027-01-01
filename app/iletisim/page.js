@@ -4,11 +4,14 @@ import { sellerLines } from '@/lib/legal.js';
 import { addressLines, mapsHref, telHref, waAsk, waHref } from '@/lib/contact.js';
 import { SITE_EMAIL } from '@/lib/brand.js';
 import { SHIP_WITHIN } from '@/lib/policy.js';
+import { pageOg } from '@/lib/seo.js';
+import PageCrumbs from '@/components/PageCrumbs.js';
 
 export const metadata = {
   title: 'İletişim',
   description: 'Atalar Marine müşteri hizmetleri: WhatsApp, telefon, e-posta, adres ve çalışma saatleri; şirket ve vergi bilgileri.',
   alternates: { canonical: '/iletisim' },
+  openGraph: pageOg('/iletisim'),
 };
 export const dynamic = 'force-dynamic';
 
@@ -18,6 +21,7 @@ export default function ContactPage() {
   const map = mapsHref(s.address);
   return (
     <div className="pk-wrap pk-mid pk-legal pk-info">
+      <PageCrumbs name="İletişim" path="/iletisim" />
       <h1>İletişim</h1>
       <p>Ürün, sipariş, ödeme, kargo ya da iade ile ilgili tüm sorularınız için bize aşağıdaki kanallardan ulaşabilirsiniz.{s.hours ? <> Çalışma saatlerimiz: <strong>{s.hours}</strong>.</> : ''}</p>
 

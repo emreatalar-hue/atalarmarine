@@ -3,8 +3,10 @@
  "baslik": "Teknede bir tüp kaç gün yeter? Ocak gücüyle gaz hesabı",
  "aciklama": "Ocağın saatlik tüketimini gün içindeki pişirme süresiyle çarpın, tüpün kaç gün dayanacağını bulun. Kaçak testi ve soğuk hava notları yazıda.",
  "tarih": "2026-12-31T17:00:00+03:00",
+ "guncelleme": "2027-01-01T11:00:00+03:00",
  "kategori": "tekne-kabin",
  "ozet": "Tüp hep çorba kaynarken biter. Ocağınızın gram değerini bilirseniz bitişi günler öncesinden görür, yedeği boşuna taşımazsınız.",
+ "kisaCevap": "Ocak, kilovat başına saatte yaklaşık 73 gram gaz yakar. İki gözlü örnek ocakta iki kişi günde yaklaşık 135, dört kişi 259 gram harcar. Yüzde 25 yedek payıyla 2 kilogramlık tüp iki kişiye 11, dört kişiye 5 gün; 12 kilogramlık tüp 66 ve 34 gün yeter. Kalan gazı basınç göstergesiyle değil, tüpü tartarak öğrenin.",
  "gorsel": {
   "tip": "urun",
   "sku": "5094624"
