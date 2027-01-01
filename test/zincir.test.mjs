@@ -56,6 +56,8 @@ test('fiyat farkı yalnız aynı birimle satılan ürünler arasında yazılır'
   const kg = { name: 'Zincir, kalibre, galvanizli', attrs: { 'Satış birimi': ['1 kg'] } };
   const metre = { name: 'Paslanmaz Çelik Zincir, 3 mm', attrs: m };
   const bos = { name: 'Force Kalibreli Baklalı Galvaniz Zincir, DIN 766, Ø8 mm', attrs: {} };
+  const irgat = { name: 'Bada C1512C Tamburlu Irgat, 12 V, 1.500 W, 8 mm Zincir', attrs: {} };
+  const stoper = { name: 'Lüks Tip Zincir Stoperi, 5-6 mm Zincir, 60 x 66 mm', attrs: {} };
   const kilit = { name: 'Zincir Kilidi, 8 mm', attrs: {} };
-  assert.deepEqual([farkYazilir(kg, metre), farkYazilir(kg, kg), farkYazilir(metre, metre), farkYazilir(bos, kilit), farkYazilir(bos, bos), farkYazilir(kilit, kilit)], [false, true, true, false, false, true]);
+  assert.deepEqual([farkYazilir(kg, metre), farkYazilir(kg, kg), farkYazilir(metre, metre), farkYazilir(bos, kilit), farkYazilir(bos, bos), farkYazilir(kilit, kilit), farkYazilir(irgat, irgat), farkYazilir(stoper, stoper)], [false, true, true, false, false, true, true, true]);
 });

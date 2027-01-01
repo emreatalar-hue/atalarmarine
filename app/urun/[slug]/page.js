@@ -244,7 +244,7 @@ export default async function ProductPage({ params }) {
     return a === b || ((bare.test(a) || bare.test(b)) && a.replace(/[a-z]+$/, '') === b.replace(/[a-z]+$/, ''));
   };
   const cmpRows = [
-    ...(cmpPrice ? [{ key: 'Fiyat', cells: cmp.map((x, i) => (x.quote ? QUOTE_LABEL : isPriced(x.price) ? <><strong>{priceText(x.price)}</strong>{birimOf(x.attrs) && <small> {birimLabel(birimOf(x.attrs))}</small>}{i > 0 && priced && !quote && farkYazilir(x, p) && Math.abs(x.price - price) >= 1 && <small className="am-gap">{priceText(Math.abs(x.price - price))} {x.price < price ? 'daha uygun' : 'daha yüksek'}</small>}</> : 'Bize sorun')) }] : []),
+    ...(cmpPrice ? [{ key: 'Fiyat', cells: cmp.map((x, i) => (x.quote ? QUOTE_LABEL : isPriced(x.price) ? <><strong>{priceText(x.price)}</strong>{birimOf(x.attrs) && <small className="am-nowrap"> {birimLabel(birimOf(x.attrs))}</small>}{i > 0 && priced && !quote && farkYazilir(x, p) && Math.abs(x.price - price) >= 1 && <small className="am-gap">{priceText(Math.abs(x.price - price))} {x.price < price ? 'daha uygun' : 'daha yüksek'}</small>}</> : 'Bize sorun')) }] : []),
     { key: 'Stok', cells: cmp.map((x) => (x.inStock ? (x.quote ? QUOTE_BADGE : 'Stokta') : 'Stokta yok')) },
     ...(cmpBrand ? [{ key: 'Marka', cells: cmp.map((x) => brandOf(x, p) || NO_VALUE) }] : []),
     ...cmpAttrs.map((r) => ({
