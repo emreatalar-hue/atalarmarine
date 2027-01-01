@@ -5,7 +5,7 @@
  "tarih": "2027-01-05T13:00:00+03:00",
  "kategori": "tekne-elektrik",
  "ozet": "Erimiş bir fişin arkasında çoğu zaman fazla yük değil, gevşek bir temas vardır. Üstelik sigorta bunu görmez.",
- "kisaCevap": "16 A priz 230 voltta en çok 3.680 watt verir. Uzun süren yükte yüzde 80'i, yani yaklaşık 2.900 watt'ı aşmamak iyi bir paydır. Isıtıcı, şarj cihazı ve nem alıcı birlikte bu sınıra dayanır, üstüne su ısıtıcısı eklenmez. Kabloyu tamamen açıp serin, önce tekneye sonra iskeleye takın, bir saat sonra fişin sıcaklığını kontrol edin.",
+ "kisaCevap": "16 A priz 230 voltta en çok 3.680 watt verir. Uzun süren yükte yaklaşık 2.900 wattı aşmayın. 2.000 watt ısıtıcı, şarj cihazı ve nem alıcı birlikte 3.120 wattla bu payı aşar, ısıtıcıyı 1.000 watt kademesine alın. Kabloyu tamamen açıp serin, önce tekneye sonra iskeleye takın, bir saat sonra fişin sıcaklığını kontrol edin.",
  "gorsel": {
   "tip": "urun",
   "sku": "1436590"
@@ -21,7 +21,7 @@
   },
   {
    "t": "p",
-   "x": "Akımı gerilimle çarpın: 16 x 230 = 3.680 watt. Bu, prizin tavanıdır. Isıtıcı gibi saatlerce çalışan yüklerde tavana dayanmak istemezsiniz. Biz örnekte yüzde 80'i, yani 12,8 A ve yaklaşık 2.900 watt'ı rahat sınır saydık. Cihaz güçleri örnektir, siz kendi etiketinizdeki değeri yazın: fanlı ısıtıcı 2.000 W, 12 V 50 A şarj cihazı 820 W, elektrikli nem alıcı 300 W, kahve için su ısıtıcısı 2.000 W. [30 litrelik Sigmar boiler](/urun/sigmar-compact-inox-boiler-30-l-1-200-w-5167063) ise 1.200 W çeker."
+   "x": "Akımı gerilimle çarpın: 16 x 230 = 3.680 watt. Bu, prizin tavanıdır. Isıtıcı gibi saatlerce çalışan yüklerde tavana dayanmak istemezsiniz. Biz örnekte yüzde 80'i, yani 12,8 A ve yaklaşık 2.900 wattı rahat sınır saydık. Cihaz güçleri örnektir, siz kendi etiketinizdeki değeri yazın: fanlı ısıtıcı 2.000 W, 12 V 50 A şarj cihazı 820 W, elektrikli nem alıcı 300 W, kahve için su ısıtıcısı 2.000 W. [30 litrelik Sigmar boiler](/urun/sigmar-compact-inox-boiler-30-l-1-200-w-5167063) ise 1.200 W çeker."
   },
   {
    "t": "tablo",
@@ -40,7 +40,7 @@
      "%58"
     ],
     [
-     "Isıtıcı 2.000 W, şarj, nem alıcı",
+     "Gece yükü: ısıtıcı 2.000 W, şarj, nem alıcı",
      "3.120 W",
      "13,6 A",
      "%85"
@@ -61,7 +61,7 @@
   },
   {
    "t": "p",
-   "x": "Dördüncü satırda sigorta atar ve sorun anlaşılır. Sinsi olan üçüncü satırdır. Küçük aşımda sigorta hemen atmayabilir, kablo ve fiş bu sürede sınırın üstünde çalışır. Çözüm basit bir sıradır: boileri akşam, ısıtıcıyı açmadan önce çalıştırın; kahve suyu kaynarken ısıtıcıyı kapatın. İskeledeki sigortanın değerine de bakın, her panoda 16 A olmayabilir."
+   "x": "İkinci satır prizin sınırı içindedir ama rahat sınırımızı aşar. Bütün gece için birinci satırdaki 1.000 W kademesi daha doğrudur. Son iki satırda prizin sınırı da aşılır, ama sigorta hemen atmayabilir. Kablo ve fiş bu sürede sınırın üstünde çalışır. Sigortanın atmaması yükün uygun olduğunu göstermez. Çözüm basit bir sıradır: boileri akşam, ısıtıcıyı açmadan önce çalıştırın; kahve suyu kaynarken ısıtıcıyı kapatın. İskeledeki sigortanın değerine de bakın, her panoda 16 A olmayabilir."
   },
   {
    "t": "h2",
@@ -73,7 +73,7 @@
   },
   {
    "t": "p",
-   "x": "Yere serili 15 metrede bu ısı havaya dağılır, elinizle zor fark edersiniz. Aynı 54 watt'ı kangal hâlinde dolaba tıkılmış kablonun içine koyun: ısı kaçamaz ve yalıtım yumuşar. İngiltere'deki Boat Safety Scheme bu yüzden kablonun tamamen açılmış olarak kullanılmasını ister. Fazla metre konfor değil, yüktür. Kablonuzu ihtiyacınız olan en kısa boyda seçin. 32 A pano kullanıyorsanız fiş, kablo ve tekne girişi de o sınıfta olmalı, [3x6 mm² kablo](/urun/osculati-sahil-besleme-kablosu-kablo-kesiti-mm-3x6-renk-beyaz-1436592) bunun içindir."
+   "x": "Yere serili 15 metrede bu ısı havaya dağılır, elinizle zor fark edersiniz. Aynı 54 wattı kangal hâlinde dolaba tıkılmış kablonun içine koyun: ısı kaçamaz ve yalıtım yumuşar. İngiltere'deki Boat Safety Scheme bu yüzden kablonun tamamen açılmış olarak kullanılmasını ister. Fazla metre konfor değil, yüktür. Kablonuzu ihtiyacınız olan en kısa boyda seçin. 32 A pano kullanıyorsanız fiş, kablo ve tekne girişi de o sınıfta olmalı, [3x6 mm² kablo](/urun/osculati-sahil-besleme-kablosu-kablo-kesiti-mm-3x6-renk-beyaz-1436592) bunun içindir."
   },
   {
    "t": "h2",
@@ -107,11 +107,11 @@
   },
   {
    "t": "p",
-   "x": "Son satır, bir lehim havyasını plastik fişin içinde bütün gece açık bırakmak gibidir. Cruising World'deki örnekte fiş suya düşmüş, silkelenip yeniden takılmış, birkaç gün sonra çıtırdayıp duman çıkarmıştır. Ne kısa devre ne aşırı yük vardır, bu yüzden sigorta da atmaz. Suya düşen fişin elektriğini kesin, tatlı suyla yıkayın. Sökülebilir tipteyse açıp tamamen kurutmadan kullanmayın, kalıcı iz varsa değiştirin."
+   "x": "Son satır, bir lehim havyasını plastik fişin içinde bütün gece açık bırakmak gibidir. Cruising World'deki örnekte fiş suya düşmüş, silkelenip yeniden takılmış, birkaç gün sonra çıtırdayıp duman çıkarmıştır. Ne kısa devre ne aşırı yük vardır, bu yüzden sigorta da atmaz. Fişi suya düşürdüyseniz önce panodan elektriği kesin. Fişi tatlı suyla yıkayın ve tamamen kurumadan takmayın. Sökülebilir tipteyse açıp içini de yıkayın ve kurutun. Kararma ya da yeşil oksit kaldıysa değiştirin."
   },
   {
    "t": "p",
-   "x": "Kontrolü alışkanlık yapın. Yükü açtıktan bir saat sonra fişin gövdesine dokunun. Ilık olabilir, elinizi çektirecek kadar sıcak olamaz. Kahverengi leke, yumuşamış plastik, yanık kokusu ya da çıtırtı varsa yükü kapatın, panodan kesin ve o fişi bir daha takmayın. Yerine aynı akım sınıfından bir [marin fiş](/urun/hubbell-marin-fis-220-v-16-a-1520016) ya da [kapaklı tekne girişi](/urun/victron-energy-kapakli-ac-priz-250-v-16-a-1564194) gelir. Kararmış bakır sağlam yere kadar kesilir. Bu işi yetkili bir elektrikçiye yaptırın."
+   "x": "Kontrolü alışkanlık yapın. Yükü açtıktan bir saat sonra fişe bakın. Gözle hasar yoksa kuru elle yalıtkan gövdesine dokunun. Ilık olabilir, elinizi çektirecek kadar sıcak olamaz. Kahverengi leke, yumuşamış plastik, yanık kokusu ya da çıtırtı varsa yükü kapatın, panodan kesin ve o fişi bir daha takmayın. Yerine aynı akım sınıfından bir [marin fiş](/urun/hubbell-marin-fis-220-v-16-a-1520016) ya da [kapaklı tekne girişi](/urun/victron-energy-kapakli-ac-priz-250-v-16-a-1564194) gelir. Kararmış bakır sağlam yere kadar kesilir. Bu işi yetkili bir elektrikçiye yaptırın."
   },
   {
    "t": "h2",
@@ -168,7 +168,7 @@
   },
   {
    "s": "İki uzatmayı uç uca eklesem olur mu?",
-   "c": "Önermiyoruz. Her ek yeni bir temas noktası ve suya açık bir bağlantıdır, bazı marinalar da tek parça kablo ister. Boy yetmiyorsa ofisten daha yakın bir pano isteyin."
+   "c": "Önermiyoruz. Her ek yeni bir temas noktası ve suya açık bir bağlantıdır. Boy yetmiyorsa ofisten daha yakın bir pano isteyin."
   },
   {
    "s": "Marinadan ayrılınca kabloyu iskelede bırakabilir miyim?",

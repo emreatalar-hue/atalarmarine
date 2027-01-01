@@ -5,7 +5,7 @@
  "tarih": "2027-01-05T17:00:00+03:00",
  "kategori": "tekne-boya-bakim",
  "ozet": "Kutudaki metrekare teoriktir, tek kat içindir. Kayıp payını ve su hattındaki üçüncü katı eklemeyen hesap, ikinci katın ortasında biter.",
- "kisaCevap": "Motorlu teknede boyu en ve 0,85 ile çarpın, karinanın yaklaşık metrekaresini bulursunuz. İki katla çarpıp su hattı için üçüncü kat payı ekleyin, sonucu boyanın gerçek örtme değerine bölün. 7,5 metrelik örnek teknede 5,5 litre, 12 metrelikte 13,3 litre çıkar. Uygulamayı hava ve yüzey 10 °C'nin üstündeyken yapın.",
+ "kisaCevap": "Motorlu teknede boyu en ve 0,85 ile çarpın, karinanın yaklaşık metrekaresini bulursunuz. Sonucu iki kat için ikiyle çarpıp su hattı için üçüncü kat payı ekleyin, toplamı boyanın gerçek örtme değerine bölün. 7,5 metrelik örnek teknede 5,5 litre, 12 metrelikte 13,2 litre çıkar. Uygulamayı hava ve yüzey 10 °C'nin üstündeyken yapın.",
  "gorsel": {
   "tip": "urun",
   "sku": "6601030"
@@ -47,7 +47,7 @@
   },
   {
    "t": "p",
-   "x": "Ölçülerin hepsi metre olsun. Dümen palası ve trim flabı gibi parçalar yelkenlide fark yaratır, onları ayrıca ölçüp ekleyin. Daha önce boyandıysa en güvenilir kaynak geçen yılın defteridir: kaç litre gittiğini yazdıysanız formüle gerek kalmaz."
+   "x": "Ölçülerin hepsi metre olsun. Yelkenlide dümen palasını, motorlu teknede trim flaplarını ayrıca ölçüp ekleyin. Daha önce boyandıysa en güvenilir kaynak geçen yılın defteridir: kaç litre gittiğini yazdıysanız formüle gerek kalmaz."
   },
   {
    "t": "h2",
@@ -86,14 +86,14 @@
      "Motorlu, 12 x 4 m",
      "40,8 m²",
      "90 m²",
-     "13,3 L",
+     "13,2 L",
      "4"
     ]
    ]
   },
   {
    "t": "p",
-   "x": "İlk satırı birlikte yapalım. 7,5 x 2,5 x 0,85 = 15,9 m². İki kat 31,9 m² eder. Su hattı çevresini iki boy artı bir en sayarsak 17,5 m, 30 cm'lik kuşağı 5,3 m² tutar. Toplam 37,1 m²'yi 6,8'e bölünce 5,5 litre çıkar."
+   "x": "İlk satırı birlikte yapalım. 7,5 x 2,5 x 0,85 = 15,9 m². İki kat 31,9 m² eder. Su hattı çevresini iki boy artı bir en sayarsak 17,5 m, 30 cm'lik kuşağı 5,25 m² tutar. Toplam yaklaşık 37,1 m²'yi 6,8'e bölünce 5,5 litre çıkar."
   },
   {
    "t": "p",
@@ -180,7 +180,7 @@
   },
   {
    "t": "p",
-   "x": "Eski zehirli boyayı asla kuru zımparalamayın ve alevle yakmayın. Tozu ve dumanı zehirlidir. Su zımparası kullanın; kartuşlu solunum maskesi, gözlük, eldiven ve [tek kullanımlık tulum](/urun/neta-kagit-tulum-6550212) giyin. Yere örtü serin, akan suyu ve döküntüyü toplayıp çekek yerinin atık noktasına verin. Boş kutu, rulo ve bant da oraya gider. Sürerken ürünün güvenlik bilgi formundaki korunma adımlarına uyun."
+   "x": "Eski zehirli boyayı asla kuru zımparalamayın ve alevle yakmayın. Tozu ve dumanı zehirlidir. Su zımparası kullanın; kartuşlu solunum maskesi, gözlük, eldiven ve [tek kullanımlık tulum](/urun/neta-kagit-tulum-6550212) giyin. Yere örtü serin, akan suyu ve döküntüyü toplayıp çekek yerinin atık noktasına verin. Boş kutu, rulo ve bant da oraya gider. Sürerken ürünün güvenlik bilgi formundaki korunma adımlarına uyun. Kapalı yerde havalandırma sağlayın ve organik buhar filtreli maske takın."
   },
   {
    "t": "urunler",

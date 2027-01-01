@@ -81,7 +81,7 @@
   },
   {
    "t": "p",
-   "x": "Tablodaki en şaşırtıcı sütun sonuncusudur. 100 Ah kurşun asit akünün yarısını kullanılabilir sayalım ve hiç şarj olmadığını düşünelim. Aynı pompayla üç durumu karşılaştıralım:"
+   "x": "Tablodaki en şaşırtıcı sütun sonuncusudur. 100 Ah kurşun asit akünün yarısını kullanılabilir sayalım ve hiç şarj olmadığını düşünelim. 2 A çeken ve ayrı flatörle çalışan bir pompayla üç durumu karşılaştıralım:"
   },
   {
    "t": "tablo",
@@ -100,7 +100,7 @@
     [
      "Dakikada 1 litre sızıntı",
      "3,2 Ah",
-     "Yaklaşık 15 gün"
+     "15-16 gün"
     ],
     [
      "Flatör takılı, pompa hiç durmuyor",
@@ -111,7 +111,7 @@
   },
   {
    "t": "p",
-   "x": "Dakikada 1 litre, salmastradan gelen ince bir su ipi kadardır ve günde 1.440 litre eder. Pompa bunu sessizce attığı için kimse fark etmez, ta ki akü bitene kadar. Akünün kendi kendine boşalmasını ve öteki tüketicileri hesaba katmadık, gerçek süre daha kısadır. Kablosuz iskelede duran teknede küçük bir [güneş paneli](/kategori/aku-gunes-enerjisi/gunes-paneli) günlük birkaç amper saati karşılayabilir. Sızıntıyı ise hiçbir panel onarmaz, kaynağını bulun."
+   "x": "Dakikada 1 litre, salmastradan gelen ince bir su ipi kadardır ve günde 1.440 litre eder. Pompa bunu sessizce attığı için kimse fark etmez, ta ki akü bitene kadar. Akünün kendi kendine boşalmasını ve öteki tüketicileri hesaba katmadık, gerçek süre daha kısadır. Sahil elektriği olmayan yerde duran teknede küçük bir [güneş paneli](/kategori/aku-gunes-enerjisi/gunes-paneli) günlük birkaç amper saati karşılayabilir. Sızıntıyı ise hiçbir panel onarmaz, kaynağını bulun."
   },
   {
    "t": "h2",
@@ -127,7 +127,7 @@
     "Sintineyi boşaltın; bez, talaş, kablo bağı gibi kola takılacak her şeyi alın.",
     "Anahtarı otomatik konuma getirin, kolu elle kaldırın. Pompa çalışmalı, kol inince durmalı.",
     "Şimdi kolu bırakın ve sintineye temiz su dökün. Rule mekanik flatörlerde açma seviyesi yaklaşık 5 cm, kapanma seviyesi yaklaşık 2 cm'dir.",
-    "Suyun borda çıkışından gerçekten aktığını görün. Ses gelmesi suyun gittiğini göstermez.",
+    "Sintinede yağ ya da yakıt varsa testi yapmayın, önce onu toplayıp atık noktasına verin. Temiz suyla denerken suyun borda çıkışından gerçekten aktığını görün. Ses gelmesi suyun gittiğini göstermez.",
     "Pompa durunca bir dakika bekleyin. Hortumdaki su geri döner. İç çapı 19 mm olan 3 m hortum yaklaşık 0,9 litre tutar. Bu su dar sintinede pompayı yeniden başlatıyorsa aç kapa döngüsü oluşur."
    ]
   },
@@ -159,7 +159,7 @@
   },
   {
    "t": "p",
-   "x": "Değiştirmeniz gerekiyorsa akım sınırına bakın. Üreticinin belgesinde 12 volt için sınır [Rule-A-Matic](/urun/rule-a-matic-flator-1620035) modelinde 14 A, [SuperSwitch](/urun/rule-superswitch-flator-1620037) modelinde 20 A'dır. Flatör pompa tabanıyla aynı düzeyde ya da daha yukarıda durur. Kablo ekleri suyun çıkabileceği en yüksek seviyenin üstünde kalır ve su geçirmez biçimde kapatılır. Sigorta pompanın kılavuzundaki değerdir. Kendi algılayıcısı olan tam otomatik pompada ayrı flatör gerekmez, onu da kılavuzundaki yolla deneyin."
+   "x": "Değiştirmeniz gerekiyorsa akım sınırına bakın. Üreticinin belgesinde 12 volt için sınır [Rule-A-Matic](/urun/rule-a-matic-flator-1620035) modelinde 14 A, [SuperSwitch](/urun/rule-superswitch-flator-1620037) modelinde 20 A'dir. Flatör pompa tabanıyla aynı düzeyde ya da daha yukarıda durur. Kablo ekleri suyun çıkabileceği en yüksek seviyenin üstünde kalır ve su geçirmez biçimde kapatılır. Sigorta pompanın kılavuzundaki değerdir. Kendi algılayıcısı olan tam otomatik pompada ayrı flatör gerekmez, onu da kılavuzundaki yolla deneyin."
   },
   {
    "t": "h2",
@@ -180,7 +180,7 @@
     "Kokpit giderleri dışındaki su altı vanaları kapalı, hortumlar çift kelepçeli.",
     "Tente su tutmuyor, göbeğinde cep yok.",
     "Akü dolu, pompa otomatik konumda, flatör suyla denendi.",
-    "Marina ofisinde ve yan teknede telefonunuz var."
+    "Marina ofisinde ve yan teknede telefon numaranız var."
    ]
   },
   {
