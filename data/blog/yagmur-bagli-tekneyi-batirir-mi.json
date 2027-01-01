@@ -1,0 +1,232 @@
+{
+ "slug": "yagmur-bagli-tekneyi-batirir-mi",
+ "baslik": "Yağmur bağlı tekneyi batırır mı? Sintine ve flatör testi",
+ "aciklama": "Kış yağmurunda limanda bekleyen tekneye kaç litre su girer, pompa bunu atar mı, akü kaç gün dayanır? Örnek hesap, flatör testi ve ayrılmadan önce kontrol.",
+ "tarih": "2027-01-05T09:00:00+03:00",
+ "kategori": "tekne-sintine",
+ "ozet": "Hesap şaşırtıcıdır: 50 mm yağmuru atmak aküden 1 Ah bile götürmez. Aküyü bitiren, küçük bir sızıntı ya da takılı kalmış bir flatördür.",
+ "kisaCevap": "Tekneyi yağmurun kendisi değil, sintineye inip orada kalan su batırır. 7,5 m² kokpite düşen 50 mm yağmur 375 litredir, çalışan küçük bir pompa bunu yaklaşık 25 dakikada atar. Tehlike tıkalı gider, contasız kapak, takılan flatör ve biten aküdür. Ayrılmadan önce giderleri açın, flatörü su dökerek deneyin, aküyü doldurun.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "1620035"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Gece boyu yağdı, tekne marinada, siz şehirdesiniz. Aklınıza gelen soru hep aynıdır: içeri su doldu mu? Endişe boşuna değil. Amerikan tekne sahipleri birliği BoatUS'un incelemesinde, batan teknelerin yüzde 69'u seyirde değil, iskelede ya da bağlı dururken batmıştır. Yine de suçlu çoğu zaman yağmurun kendisi değildir."
+  },
+  {
+   "t": "h2",
+   "x": "Kokpite kaç litre su düşer?"
+  },
+  {
+   "t": "p",
+   "x": "Yağmurda hesap kolaydır: 1 mm yağış, 1 m² alana 1 litre su bırakır. Örnek teknemizin kokpiti 3 x 2,5 m, yani 7,5 m² olsun. Giderlerin tıkandığını ve suyun tamamının sintineye indiğini düşünelim. Pompa olarak 12 voltta 2 A çeken, saatte 500 galonluk [Rule-Mate RM500B](/urun/rule-mate-tam-otomatik-sintine-pompasi-model-rm500b-volt-12-v-1620132) sınıfını aldık. Kutudaki değer dakikada yaklaşık 32 litredir. Yükseklik, hortum ve kablo kaybı için bunun yarısından azını, 15 litreyi saydık."
+  },
+  {
+   "t": "tablo",
+   "baslik": "7,5 m² kokpit, dakikada 15 litre basan pompa",
+   "sutunlar": [
+    "Yağış",
+    "Giren su",
+    "Pompanın çalışması",
+    "Aküden giden"
+   ],
+   "satirlar": [
+    [
+     "20 mm",
+     "150 L",
+     "10 dakika",
+     "0,3 Ah"
+    ],
+    [
+     "50 mm",
+     "375 L",
+     "25 dakika",
+     "0,8 Ah"
+    ],
+    [
+     "100 mm",
+     "750 L",
+     "50 dakika",
+     "1,7 Ah"
+    ],
+    [
+     "150 mm",
+     "1.125 L",
+     "75 dakika",
+     "2,5 Ah"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Son satır hayali değildir. BoatUS'un anlattığı 2014 New Jersey fırtınasında birkaç saatte 13-20 cm yağmur düşmüş, onlarca tekne batmıştır. Tabloya göre küçük bir pompa bile bu suyu kâğıt üzerinde atabilirdi. Peki neden atamadı?"
+  },
+  {
+   "t": "h2",
+   "x": "Asıl sorun suyun ağırlığı"
+  },
+  {
+   "t": "p",
+   "x": "375 litre su 375 kilogramdır. Kıça beş kişi oturmuş gibi düşünün. Kıç çöker, normalde su hattının biraz üstünde duran kokpit gideri suya girer ve bu kez deniz giderden içeri dolmaya başlar. Yağmur dursa da su artar. BoatUS incelemesinde en sık görülen kusur da buna bağlıdır: güvertedeki contasız, kilitlenmemiş kapaklar. Gider yetişemeyince su kapaktan sintineye iner."
+  },
+  {
+   "t": "p",
+   "x": "Demek ki ilk savunma pompa değil, suyu dışarıda tutmaktır. Giderin ağzındaki yaprağı alın, kovayla su döküp akışını izleyin. Çatlamış [güverte firarı ve tahliye parçasını](/kategori/tekne-guverte/tahliye-borusu-firar-ve-micoz) kış bitmeden değiştirin. Kapak contasına un ya da tebeşir sürüp kapatın, iz kesiliyorsa su oradan girer."
+  },
+  {
+   "t": "h2",
+   "x": "Aküyü yağmur değil, sızıntı bitirir"
+  },
+  {
+   "t": "p",
+   "x": "Tablodaki en şaşırtıcı sütun sonuncusudur. 100 Ah kurşun asit akünün yarısını kullanılabilir sayalım ve hiç şarj olmadığını düşünelim. Aynı pompayla üç durumu karşılaştıralım:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "100 Ah akü, 50 Ah kullanılabilir, pompa 2 A",
+   "sutunlar": [
+    "Durum",
+    "Günlük tüketim",
+    "Akü ne kadar dayanır?"
+   ],
+   "satirlar": [
+    [
+     "Her gün 50 mm yağmur",
+     "0,8 Ah",
+     "Yaklaşık 2 ay"
+    ],
+    [
+     "Dakikada 1 litre sızıntı",
+     "3,2 Ah",
+     "Yaklaşık 15 gün"
+    ],
+    [
+     "Flatör takılı, pompa hiç durmuyor",
+     "48 Ah",
+     "Yaklaşık 1 gün"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Dakikada 1 litre, salmastradan gelen ince bir su ipi kadardır ve günde 1.440 litre eder. Pompa bunu sessizce attığı için kimse fark etmez, ta ki akü bitene kadar. Akünün kendi kendine boşalmasını ve öteki tüketicileri hesaba katmadık, gerçek süre daha kısadır. Kablosuz iskelede duran teknede küçük bir [güneş paneli](/kategori/aku-gunes-enerjisi/gunes-paneli) günlük birkaç amper saati karşılayabilir. Sızıntıyı ise hiçbir panel onarmaz, kaynağını bulun."
+  },
+  {
+   "t": "h2",
+   "x": "Flatör testi: beş dakika"
+  },
+  {
+   "t": "p",
+   "x": "[Flatör](/kategori/tekne-sintine/sintine-flatoru), su yükselince pompayı açan anahtardır. Kolu elle kaldırmak iyi bir başlangıçtır ama yetmez. Çünkü elinizle kalkan kol, yağlı suda kalkmayabilir."
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Sintineyi boşaltın; bez, talaş, kablo bağı gibi kola takılacak her şeyi alın.",
+    "Anahtarı otomatik konuma getirin, kolu elle kaldırın. Pompa çalışmalı, kol inince durmalı.",
+    "Şimdi kolu bırakın ve sintineye temiz su dökün. Rule mekanik flatörlerde açma seviyesi yaklaşık 5 cm, kapanma seviyesi yaklaşık 2 cm'dir.",
+    "Suyun borda çıkışından gerçekten aktığını görün. Ses gelmesi suyun gittiğini göstermez.",
+    "Pompa durunca bir dakika bekleyin. Hortumdaki su geri döner. İç çapı 19 mm olan 3 m hortum yaklaşık 0,9 litre tutar. Bu su dar sintinede pompayı yeniden başlatıyorsa aç kapa döngüsü oluşur."
+   ]
+  },
+  {
+   "t": "tablo",
+   "baslik": "Testte ne gördünüz, nereye bakmalı?",
+   "sutunlar": [
+    "Belirti",
+    "İlk bakılacak yer"
+   ],
+   "satirlar": [
+    [
+     "Kol elle kalkınca çalışıyor, suyla çalışmıyor",
+     "Kola takılan çöp, yağ tabakası, eğik montaj"
+    ],
+    [
+     "Elle konumda çalışıyor, kol kalkınca çalışmıyor",
+     "Flatör ya da kablo ekleri"
+    ],
+    [
+     "Hiçbir konumda çalışmıyor",
+     "Sigorta, akü, pompanın kendisi"
+    ],
+    [
+     "Su bitti, pompa durmuyor",
+     "Takılı kol ya da pompa tabanından alçağa takılmış flatör"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Değiştirmeniz gerekiyorsa akım sınırına bakın. Üreticinin belgesinde 12 volt için sınır [Rule-A-Matic](/urun/rule-a-matic-flator-1620035) modelinde 14 A, [SuperSwitch](/urun/rule-superswitch-flator-1620037) modelinde 20 A'dır. Flatör pompa tabanıyla aynı düzeyde ya da daha yukarıda durur. Kablo ekleri suyun çıkabileceği en yüksek seviyenin üstünde kalır ve su geçirmez biçimde kapatılır. Sigorta pompanın kılavuzundaki değerdir. Kendi algılayıcısı olan tam otomatik pompada ayrı flatör gerekmez, onu da kılavuzundaki yolla deneyin."
+  },
+  {
+   "t": "h2",
+   "x": "Ana şalteri kapattınız, pompa da sustu mu?"
+  },
+  {
+   "t": "p",
+   "x": "Kışa bırakılan teknede sık yapılan hata budur. Tekneden çıkarken ana şalter kapatılır ve pompa da onunla birlikte kesilir. BoatUS, pompanın sigorta üzerinden doğrudan aküye bağlanmasını önerir. Böylece paneldeki her şey kapalıyken de çalışır. Denemesi basittir: şalteri kapatın, kolu kaldırın. [Üç konumlu anahtarınız](/urun/rule-3-konumlu-isikli-sintine-anahtari-model-41-1620041) varsa otomatik konumda bıraktığınızdan emin olun."
+  },
+  {
+   "t": "h2",
+   "x": "Ayrılmadan önce son tur"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Kokpit giderleri açık, güverte kapakları kilitli.",
+    "Kokpit giderleri dışındaki su altı vanaları kapalı, hortumlar çift kelepçeli.",
+    "Tente su tutmuyor, göbeğinde cep yok.",
+    "Akü dolu, pompa otomatik konumda, flatör suyla denendi.",
+    "Marina ofisinde ve yan teknede telefonunuz var."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Büyük yağıştan sonra uğrayın ya da birinden bakmasını isteyin. Teknede çok su varsa ve sahil kablosu takılıysa suya basmadan önce iskeledeki elektriği kestirin. Pompanın büyüklüğünü de sorguluyorsanız, su altı deliğinden giren miktarı [sintine pompası hesabında](/blog/sintine-pompasi-kac-litre-olmali) anlattık."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "1620035",
+    "1620037",
+    "1620132",
+    "1620041"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Sintinede hiç su olmaması mı gerekir?",
+   "c": "Hedef kuru sintinedir. Her hafta aynı miktarda su buluyorsanız pompa görevini yapıyor ama bir kaçak var demektir. Suyun tadına değil tuzluluk kâğıdına ya da kuruyunca bıraktığı beyaz ize bakın: iz varsa deniz suyu, yoksa büyük olasılıkla yağmur ya da tatlı su tesisatıdır."
+  },
+  {
+   "s": "Elektronik flatör mekanikten daha mı güvenilir?",
+   "c": "İkisi de bakımla çalışır. Elektronik tipte takılacak kol yoktur ama yüzeyi yağlanınca yanılabilir, silinmesi gerekir. Mekanik tipte çalışıp çalışmadığını kolu kaldırarak gözle görürsünüz."
+  },
+  {
+   "s": "Brandayla örtmek yeterli mi?",
+   "c": "Gergin ve eğimli bir branda suyun çoğunu denize akıtır. Gevşek branda ise havuz olur, yükü artırır ve yırtılınca hepsini bir anda içeri boşaltır. Brandanız olsa da gider ve pompa çalışır durumda kalmalıdır."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "BoatUS: When It Rains, Boats Sink",
+   "url": "https://www.boatus.com/expert-advice/expert-advice-archive/2016/april/when-it-rains-boats-sink"
+  },
+  {
+   "ad": "BoatUS: How to Store Your Boat in the Water for the Winter",
+   "url": "https://www.boatus.com/expert-advice/expert-advice-archive/2013/july/how-to-store-your-boat-in-the-water-for-the-winter"
+  },
+  {
+   "ad": "Rule: Float Switches 35A, 37A, 40A montaj ve akım değerleri",
+   "url": "https://defender.ca/assets/pdf/rule/500055_rule.pdf"
+  },
+  {
+   "ad": "Rule: Float Switch Instruction Manual",
+   "url": "https://images.boatid.com/rule-pumps/items/pdf/float-switch-instruction-manual.pdf"
+  }
+ ]
+}

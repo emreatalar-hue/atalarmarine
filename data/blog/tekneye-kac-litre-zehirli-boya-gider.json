@@ -1,0 +1,235 @@
+{
+ "slug": "tekneye-kac-litre-zehirli-boya-gider",
+ "baslik": "Tekneye kaç litre zehirli boya gider? Yüzey hesabı",
+ "aciklama": "Karinanın metrekaresi nasıl bulunur, iki kat için kaç kutu zehirli boya alınır? Üç tekneyle örnek hesap, yumuşak ve sert boya farkı, hava sıcaklığı sınırı.",
+ "tarih": "2027-01-05T17:00:00+03:00",
+ "kategori": "tekne-boya-bakim",
+ "ozet": "Kutudaki metrekare teoriktir, tek kat içindir. Kayıp payını ve su hattındaki üçüncü katı eklemeyen hesap, ikinci katın ortasında biter.",
+ "kisaCevap": "Motorlu teknede boyu en ve 0,85 ile çarpın, karinanın yaklaşık metrekaresini bulursunuz. İki katla çarpıp su hattı için üçüncü kat payı ekleyin, sonucu boyanın gerçek örtme değerine bölün. 7,5 metrelik örnek teknede 5,5 litre, 12 metrelikte 13,3 litre çıkar. Uygulamayı hava ve yüzey 10 °C'nin üstündeyken yapın.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "6601030"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Zehirli boya nisanda sürülür ama hesabı ocakta yapılır. Çekek yerinde ikinci katın ortasında boya biterse ya aynı rengi aramaya çıkarsınız ya da katı inceltirsiniz. İncelen kat da temmuzda yosun olarak geri döner. Bir metre, bir kalem ve on dakika bu derdi bitirir."
+  },
+  {
+   "t": "h2",
+   "x": "Karina kaç metrekare?"
+  },
+  {
+   "t": "p",
+   "x": "Boya üreticileri ve satıcıları gövde tipine göre basit formüller verir. Sonuç yaklaşıktır ama alışveriş için yeterlidir."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Su altı yüzeyi için yaklaşık formüller",
+   "sutunlar": [
+    "Gövde",
+    "Formül"
+   ],
+   "satirlar": [
+    [
+     "Motorlu tekne, kaba hesap",
+     "Tam boy x en x 0,85"
+    ],
+    [
+     "Kısa salma omurgalı yelkenli",
+     "Su hattı boyu x (en + su çekimi) x 0,50"
+    ],
+    [
+     "Orta su çekimli gövde",
+     "Su hattı boyu x (en + su çekimi) x 0,75"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Ölçülerin hepsi metre olsun. Dümen palası ve trim flabı gibi parçalar yelkenlide fark yaratır, onları ayrıca ölçüp ekleyin. Daha önce boyandıysa en güvenilir kaynak geçen yılın defteridir: kaç litre gittiğini yazdıysanız formüle gerek kalmaz."
+  },
+  {
+   "t": "h2",
+   "x": "Üç tekneyle örnek"
+  },
+  {
+   "t": "p",
+   "x": "Örnekte [Sea Hawk Cukote](/urun/sea-hawk-cukote-yumusak-zehirli-boya-3-785-l-lacivert-6601030) kullandık. 3,785 litrelik kutu tek katta teorik olarak 32 m² örter. Ruloda, tepside ve pürüzlü yüzeyde kalan boya için biz bunun yüzde 80'ini saydık, litre başına yaklaşık 6,8 m² kalır. Üretici iki tam kat, su hattı ve çok aşınan yerlerde üçüncü kat ister. Üçüncü kat için su hattı boyunca 30 cm'lik bir kuşak ekledik."
+  },
+  {
+   "t": "tablo",
+   "baslik": "İki kat ve su hattında üçüncü kat",
+   "sutunlar": [
+    "Tekne",
+    "Su altı yüzeyi",
+    "Toplam boyanan",
+    "Gereken boya",
+    "3,785 L kutu"
+   ],
+   "satirlar": [
+    [
+     "Motorlu, 7,5 x 2,5 m",
+     "15,9 m²",
+     "37,1 m²",
+     "5,5 L",
+     "2"
+    ],
+    [
+     "Yelkenli, su hattı 9 m, en 3,3 m, su çekimi 1,8 m",
+     "23 m²",
+     "52,3 m²",
+     "7,7 L",
+     "3"
+    ],
+    [
+     "Motorlu, 12 x 4 m",
+     "40,8 m²",
+     "90 m²",
+     "13,3 L",
+     "4"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "İlk satırı birlikte yapalım. 7,5 x 2,5 x 0,85 = 15,9 m². İki kat 31,9 m² eder. Su hattı çevresini iki boy artı bir en sayarsak 17,5 m, 30 cm'lik kuşağı 5,3 m² tutar. Toplam 37,1 m²'yi 6,8'e bölünce 5,5 litre çıkar."
+  },
+  {
+   "t": "p",
+   "x": "İkinci satır ise kutu hesabının tuzağıdır. İki kutu 7,57 litredir, gereken 7,7 litre. Fark bir su bardağından azdır ama son metreler boyasız kalır. Küçük kutusu olan boyalarda bu açığı ucuz atlatırsınız. Örneğin [AF-33](/urun/sea-hawk-af-33-yumusak-zehirli-boya-mavi-3-78-l-6601079) aynı renkte [0,95 litrelik kutuyla](/urun/sea-hawk-af-33-yumusak-zehirli-boya-mavi-0-95-l-6601078) da gelir. Örtme değeri farklı olduğu için hesabı yeniden yapın. Eksiği başka bir boyayla tamamlamayın."
+  },
+  {
+   "t": "h2",
+   "x": "Kat sayısı mı, litre mi?"
+  },
+  {
+   "t": "p",
+   "x": "International'ın uyarısı akılda kalıcıdır: tam kaç kat sürdüğünüzden çok, doğru hacmi sürmüş olmanız önemlidir. İki kat bitti ve kutuda hesaptan çok boya arttıysa sevinmeyin, katı ince çekmişsiniz demektir. Artanı su hattına, omurganın ön kenarına ve dümenin iki kenarına verin. Suyun en hızlı aktığı, boyanın ilk bittiği yerler buralardır."
+  },
+  {
+   "t": "p",
+   "x": "İşe başlamadan tekneyi dörde bölün ve her bölüme düşen litreyi kovaya ayırın. Bölüm bittiğinde kova da bitmeli. Bakırlı boya dibe çöker, üretici kutunun makineyle karıştırılmasını ister. Çubukla iki tur çevirmek yetmez, dipte kalan kısım boyanın asıl işini yapan kısımdır."
+  },
+  {
+   "t": "h2",
+   "x": "Yumuşak mı, sert mi?"
+  },
+  {
+   "t": "tablo",
+   "baslik": "İki Sea Hawk boyasının üretici belgesindeki farkları",
+   "sutunlar": [
+    "",
+    "Cukote",
+    "Tropikote"
+   ],
+   "satirlar": [
+    [
+     "Tip",
+     "Kendi kendini parlatan, aşınan",
+     "Sert, modifiye epoksi"
+    ],
+    [
+     "Bakır oksit",
+     "%47,5",
+     "%75,8"
+    ],
+    [
+     "Kat üst üste birikir mi?",
+     "Birikmez",
+     "Belgede böyle bir bilgi yok"
+    ],
+    [
+     "Sezonda karaya çıkma",
+     "Etkisini bozmaz",
+     "72 saati aşarsa bir kat daha önerilir"
+    ],
+    [
+     "Çıplak alüminyum",
+     "Sürülmez, bariyer sistemi ister",
+     "Önerilmez"
+    ],
+    [
+     "Suya inme, 23 °C",
+     "En az 12 saat sonra",
+     "12 saat ile 30 gün arası"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Karar çoğu zaman kullanımdan çıkar. Römorkla gidip gelen ya da sezonda karaya alınan teknede aşınan tip rahattır. [Tropikote](/urun/sea-hawk-tropikote-sert-zehirli-boya-3-785-l-koyu-mavi-6601058) gibi sert boya ise takvim ister: boyayıp iki ay karada bekletmeyin. Gövdeniz alüminyumsa iki boyayı da doğrudan sürmeyin, bakır alüminyumu yiyebilir. Uygun sistemi üreticiye sorun. Altta hangi boya olduğunu bilmiyorsanız uyum çizelgesine bakmadan kutu açmayın. Öteki seçenekler [zehirli boya](/kategori/tekne-boya-bakim/zehirli-boya) sayfasındadır."
+  },
+  {
+   "t": "h2",
+   "x": "Ocakta ne yapılır, ne yapılmaz?"
+  },
+  {
+   "t": "p",
+   "x": "Sea Hawk'ın her iki belgesi de hava ve yüzey sıcaklığının 10 °C'nin üstünde, yüzeyin de çiğ noktasından belirgin biçimde sıcak olmasını ister. Sabah güneşinde ılık görünen karina gölgede 6 °C olabilir. Kızılötesi termometreyle karinanın gölgedeki yüzünü ölçün. Ocak ayı bu yüzden boya değil, hazırlık ayıdır:"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Ölçün, hesabı yapın, geçen yılki boyanın adını bulun.",
+    "Kabaran ve dökülen yerleri işaretleyin. Kabarcık varsa boyadan önce uzmana gösterin.",
+    "Yüzeyi ıslak zımparalayın. Cukote belgesi kaplamanın temiz, kuru ve yağsız yüzeye sürülmesini ister.",
+    "Su hattını, tutyaları ve sensörü bantlayın. [50 mm maskeleme bandı](/urun/3m-scotchblue-2090-mavi-maskeleme-bandi-ebat-50-mm-x-50-m-6541820c) düz çizgi için kolaydır.",
+    "Tutyayı boyamayın. Balık bulucu sensörüne kendi [transdüser kaplamasını](/urun/propspeed-foulfree-seffaf-transduser-kaplamasi-6675030) sürün."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Eski zehirli boyayı asla kuru zımparalamayın ve alevle yakmayın. Tozu ve dumanı zehirlidir. Su zımparası kullanın; kartuşlu solunum maskesi, gözlük, eldiven ve [tek kullanımlık tulum](/urun/neta-kagit-tulum-6550212) giyin. Yere örtü serin, akan suyu ve döküntüyü toplayıp çekek yerinin atık noktasına verin. Boş kutu, rulo ve bant da oraya gider. Sürerken ürünün güvenlik bilgi formundaki korunma adımlarına uyun."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "6601030",
+    "6601079",
+    "6601058",
+    "6541820C"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Her yıl zehirli boya şart mı?",
+   "c": "Boyanın tipine, kalan kalınlığa, suyun sıcaklığına ve teknenin ne kadar hareket ettiğine bağlıdır. Karaya aldığınızda alt kat görünmeye başladıysa ya da yıkamayla çıkmayan kabuklu canlı varsa yenileme zamanıdır."
+  },
+  {
+   "s": "Alta farklı renk sürmek işe yarar mı?",
+   "c": "Aşınan boyada evet. İlk katı farklı renkte sürerseniz o renk göründüğünde üst katın bittiğini anlarsınız. İki katın da aynı ürün ailesinden olmasına dikkat edin."
+  },
+  {
+   "s": "Artan boyayı gelecek yıla saklayabilir miyim?",
+   "c": "Kapağı sıkı kapalı, serin ve kuru yerde saklanabilir. Sea Hawk açılmamış kutular için 4-38 °C aralığı verir. Açılan kutuda son kullanma bilgisine bakın, makineyle karışmayan topaklı boyayı kullanmayın."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Interlux: How much antifouling paint do I need?",
+   "url": "https://www.interlux.com/en/us/support/boat-painting-tips/how-much-antifouling-paint-do-i-need"
+  },
+  {
+   "ad": "Jimmy Green Marine: Antifoul coverage information",
+   "url": "https://jimmygreen.com/content/51-antifoul-coverage-information"
+  },
+  {
+   "ad": "Sea Hawk Cukote teknik bilgi formu",
+   "url": "https://www.westmarine.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw9b692314/images/legacy-pdf/SeaHawkCukoteDataSheet_July2015.pdf"
+  },
+  {
+   "ad": "Sea Hawk Tropikote teknik bilgi formu",
+   "url": "https://prod-api-sfcc.westmarine.com/on/demandware.static/-/Sites-wm-master-catalog/default/dw7e871707/images/legacy-pdf/SeaHawkTropikoteDataSheet.pdf"
+  },
+  {
+   "ad": "International: Applying antifouling",
+   "url": "https://international-yachtpaint.com/en/au/support/boat-paint-expert-advice/applying-antifouling"
+  },
+  {
+   "ad": "Practical Boat Owner: Applying antifouling safely",
+   "url": "https://www.pbo.co.uk/expert-advice/applying-antifouling-safely-53430"
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "slug": "marinada-16-amper-prize-ne-takilir",
+ "baslik": "Marinada 16 A prize ne takılır? Sahil kablosu neden ısınır?",
+ "aciklama": "Kışın ısıtıcı, şarj ve boiler aynı sahil kablosunda: 16 A kaç watt eder, sigorta neden atmaz, fiş neden erir? Hesaplı örnek ve güvenli bağlama sırası.",
+ "tarih": "2027-01-05T13:00:00+03:00",
+ "kategori": "tekne-elektrik",
+ "ozet": "Erimiş bir fişin arkasında çoğu zaman fazla yük değil, gevşek bir temas vardır. Üstelik sigorta bunu görmez.",
+ "kisaCevap": "16 A priz 230 voltta en çok 3.680 watt verir. Uzun süren yükte yüzde 80'i, yani yaklaşık 2.900 watt'ı aşmamak iyi bir paydır. Isıtıcı, şarj cihazı ve nem alıcı birlikte bu sınıra dayanır, üstüne su ısıtıcısı eklenmez. Kabloyu tamamen açıp serin, önce tekneye sonra iskeleye takın, bir saat sonra fişin sıcaklığını kontrol edin.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "1436590"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Ocak ayında bağlı teknede uyuyorsanız bütün konfor tek bir kablodan gelir. Isıtıcı döner, aküler dolar, sabah kahve suyu kaynar. Sonra ya iskeledeki sigorta atar ya da daha kötüsü, hiçbir şey atmaz ve fişten yanık kokusu gelir. İkisi ayrı sorundur, çözümleri de ayrıdır."
+  },
+  {
+   "t": "h2",
+   "x": "16 A kaç watt eder?"
+  },
+  {
+   "t": "p",
+   "x": "Akımı gerilimle çarpın: 16 x 230 = 3.680 watt. Bu, prizin tavanıdır. Isıtıcı gibi saatlerce çalışan yüklerde tavana dayanmak istemezsiniz. Biz örnekte yüzde 80'i, yani 12,8 A ve yaklaşık 2.900 watt'ı rahat sınır saydık. Cihaz güçleri örnektir, siz kendi etiketinizdeki değeri yazın: fanlı ısıtıcı 2.000 W, 12 V 50 A şarj cihazı 820 W, elektrikli nem alıcı 300 W, kahve için su ısıtıcısı 2.000 W. [30 litrelik Sigmar boiler](/urun/sigmar-compact-inox-boiler-30-l-1-200-w-5167063) ise 1.200 W çeker."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Tek bir 16 A prizde dört senaryo",
+   "sutunlar": [
+    "Birlikte çalışanlar",
+    "Toplam",
+    "Akım",
+    "Prizin yüzdesi"
+   ],
+   "satirlar": [
+    [
+     "Isıtıcı 1.000 W kademesinde, şarj, nem alıcı",
+     "2.120 W",
+     "9,2 A",
+     "%58"
+    ],
+    [
+     "Isıtıcı 2.000 W, şarj, nem alıcı",
+     "3.120 W",
+     "13,6 A",
+     "%85"
+    ],
+    [
+     "Isıtıcı 2.000 W, şarj, boiler",
+     "4.020 W",
+     "17,5 A",
+     "%109"
+    ],
+    [
+     "Gece yükü ve su ısıtıcısı",
+     "5.120 W",
+     "22,3 A",
+     "%139"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Dördüncü satırda sigorta atar ve sorun anlaşılır. Sinsi olan üçüncü satırdır. Küçük aşımda sigorta hemen atmayabilir, kablo ve fiş bu sürede sınırın üstünde çalışır. Çözüm basit bir sıradır: boileri akşam, ısıtıcıyı açmadan önce çalıştırın; kahve suyu kaynarken ısıtıcıyı kapatın. İskeledeki sigortanın değerine de bakın, her panoda 16 A olmayabilir."
+  },
+  {
+   "t": "h2",
+   "x": "Kablo ne kadar ısınır?"
+  },
+  {
+   "t": "p",
+   "x": "Kablonun da direnci vardır. [Osculati 15 m, 16 A sahil kablosunun](/urun/osculati-sahil-besleme-kablosu-disi-fisli-220-v-boy-m-15-max-amper-16-a-1436590) kesiti 3x2,5 mm²'dir. Akım gidip döndüğü için hesaba 30 m bakır girer, direnci yaklaşık 0,21 ohm eder. 16 A'de kayıp şöyle bulunur: 16 x 16 x 0,21 = 54 watt."
+  },
+  {
+   "t": "p",
+   "x": "Yere serili 15 metrede bu ısı havaya dağılır, elinizle zor fark edersiniz. Aynı 54 watt'ı kangal hâlinde dolaba tıkılmış kablonun içine koyun: ısı kaçamaz ve yalıtım yumuşar. İngiltere'deki Boat Safety Scheme bu yüzden kablonun tamamen açılmış olarak kullanılmasını ister. Fazla metre konfor değil, yüktür. Kablonuzu ihtiyacınız olan en kısa boyda seçin. 32 A pano kullanıyorsanız fiş, kablo ve tekne girişi de o sınıfta olmalı, [3x6 mm² kablo](/urun/osculati-sahil-besleme-kablosu-kablo-kesiti-mm-3x6-renk-beyaz-1436592) bunun içindir."
+  },
+  {
+   "t": "h2",
+   "x": "Fiş neden erir, sigorta neden susar?"
+  },
+  {
+   "t": "p",
+   "x": "Sigorta yalnız akımı ölçer. Gevşek ya da oksitli bir temas akımı artırmaz, sadece o noktada ısı üretir. Gece yükümüz olan 13,6 A ile bakalım:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "13,6 A akımda temas noktasında çıkan ısı",
+   "sutunlar": [
+    "Temas direnci",
+    "Isı"
+   ],
+   "satirlar": [
+    [
+     "0,02 ohm",
+     "Yaklaşık 4 W"
+    ],
+    [
+     "0,1 ohm",
+     "Yaklaşık 18 W"
+    ],
+    [
+     "0,3 ohm",
+     "Yaklaşık 55 W"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Son satır, bir lehim havyasını plastik fişin içinde bütün gece açık bırakmak gibidir. Cruising World'deki örnekte fiş suya düşmüş, silkelenip yeniden takılmış, birkaç gün sonra çıtırdayıp duman çıkarmıştır. Ne kısa devre ne aşırı yük vardır, bu yüzden sigorta da atmaz. Suya düşen fişin elektriğini kesin, tatlı suyla yıkayın. Sökülebilir tipteyse açıp tamamen kurutmadan kullanmayın, kalıcı iz varsa değiştirin."
+  },
+  {
+   "t": "p",
+   "x": "Kontrolü alışkanlık yapın. Yükü açtıktan bir saat sonra fişin gövdesine dokunun. Ilık olabilir, elinizi çektirecek kadar sıcak olamaz. Kahverengi leke, yumuşamış plastik, yanık kokusu ya da çıtırtı varsa yükü kapatın, panodan kesin ve o fişi bir daha takmayın. Yerine aynı akım sınıfından bir [marin fiş](/urun/hubbell-marin-fis-220-v-16-a-1520016) ya da [kapaklı tekne girişi](/urun/victron-energy-kapakli-ac-priz-250-v-16-a-1564194) gelir. Kararmış bakır sağlam yere kadar kesilir. Bu işi yetkili bir elektrikçiye yaptırın."
+  },
+  {
+   "t": "h2",
+   "x": "Bağlama ve ayırma sırası"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Teknedeki ana şalteri ve iskele panosundaki sigortayı kapatın.",
+    "Kabloyu baştan sona gözle tarayın. Ezik, kesik ya da bantla sarılmış yer varsa kullanmayın.",
+    "Önce tekneye takın, bileziğini sıkın. Sonra iskeledeki prize takın. Böylece elinizde elektrikli uç kalmaz.",
+    "Kabloyu iskeleye bağlayın ki çekme yükü fişe binmesin. Suya değmesin, usturmaça ile iskele arasında ezilmesin.",
+    "Panoyu açın, sonra teknedeki ana şalteri, en son cihazları tek tek açın."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Ayrılırken sıra tersine döner: cihazlar, ana şalter, pano, iskeledeki fiş, en son tekne ucu. Tekneye giren uç dişi olmalıdır. Elinizdeki kablonun iki ucu da erkekse o kabloyu kullanmayın, açıkta kalan pimler öldürücüdür."
+  },
+  {
+   "t": "p",
+   "x": "Kaçak akım rölesi can güvenliğinin son halkasıdır. İnsan koruması için yaygın değer 30 mA'dir. Deneme düğmesine cihazın kılavuzundaki aralıkta basın. Atan ve yeniden kurulmayan röleyi zorlamayın, elektrikçi çağırın."
+  },
+  {
+   "t": "h2",
+   "x": "Toprak hattı tutyanızı neden yer?"
+  },
+  {
+   "t": "p",
+   "x": "Kablodaki sarı yeşil damar sizi korur ama teknenizi komşu teknelerin ve iskelenin metaline de bağlar. Aradaki küçük gerilim farkı tutyaları hızla tüketebilir. Toprağı sökmek çözüm değildir, kaçak akım rölesini işlevsiz bırakabilir. Victron'un açıkladığı iki güvenli yol vardır. [Galvanik izolatör](/urun/victron-energy-vdi-32-galvanik-izolator-32-a-230-v-1564206) yaklaşık 1,4 voltun altındaki doğru akımı durdurur, gerçek bir arıza gerilimini ise geçirir. [İzolasyon trafosu](/urun/victron-energy-izolasyon-trafosu-2-000-w-115-230-v-1564174) bağı tamamen koparır. Trafoda güce dikkat edin: 2.000 watt 230 voltta 8,7 A demektir, tablodaki gece yükümüzü taşımaz."
+  },
+  {
+   "t": "h2",
+   "x": "Elektrik yetmiyorsa"
+  },
+  {
+   "t": "p",
+   "x": "Önce ısıyı azaltmayı deneyin: kapak altlarını yalıtın, yalnız uyuduğunuz kamarayı ısıtın. Uzun kışlayanlar için [dizel ısıtıcı](/urun/wallas-22-dt-dizel-isitici-2-2-kw-5044102b) yükü prizden alır. Örnekteki model 2,2 kW'a kadar ısı verirken 0,6-0,9 A çeker. Egzozlu her ısıtıcıda kılavuzdaki montaj kurallarına uyun ve karbonmonoksit alarmı bulundurun. Elektrikli ısıtıcıyı teknede kimse yokken açık bırakmayın."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "1436590",
+    "1520016",
+    "1564194",
+    "1564206"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Evdeki uzatma kablosunu marinada kullanabilir miyim?",
+   "c": "Hayır. Ev tipi kablo ve fiş neme, tuza ve güneşe göre yapılmamıştır. Tekne için üretilmiş, kesiti ve akım sınıfı yazan, tek parça kablo kullanın."
+  },
+  {
+   "s": "İki uzatmayı uç uca eklesem olur mu?",
+   "c": "Önermiyoruz. Her ek yeni bir temas noktası ve suya açık bir bağlantıdır, bazı marinalar da tek parça kablo ister. Boy yetmiyorsa ofisten daha yakın bir pano isteyin."
+  },
+  {
+   "s": "Marinadan ayrılınca kabloyu iskelede bırakabilir miyim?",
+   "c": "Bırakmayın. Önce panodan ayırın, kabloyu toplayıp kuru yerde saklayın. Panoya takılı duran kablonun açıktaki ucu elektriklidir."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Boat Safety Scheme: Shore power",
+   "url": "https://www.boatsafetyscheme.org/stay-safe-advice/electrical-safety/shore-power/"
+  },
+  {
+   "ad": "Cruising World: Monthly Maintenance, Shore Power",
+   "url": "https://www.cruisingworld.com/shore-power"
+  },
+  {
+   "ad": "Yachting Monthly: How to use shore power properly on your boat",
+   "url": "https://www.yachtingmonthly.com/gear/how-to-use-shore-power-properly-on-your-boat-102653"
+  },
+  {
+   "ad": "Victron Energy, Wiring Unlimited: Galvanic corrosion",
+   "url": "https://victronenergy.com/media/pg/The_Wiring_Unlimited_book/en/galvanic-corrosion.html"
+  }
+ ]
+}
