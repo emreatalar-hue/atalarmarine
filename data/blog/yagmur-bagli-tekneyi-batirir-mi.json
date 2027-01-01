@@ -103,7 +103,7 @@
      "15-16 gün"
     ],
     [
-     "Flatör takılı, pompa hiç durmuyor",
+     "Flatör takılı kalmış, pompa hiç durmuyor",
      "48 Ah",
      "Yaklaşık 1 gün"
     ]
@@ -124,10 +124,10 @@
   {
    "t": "ol",
    "x": [
-    "Sintineyi boşaltın; bez, talaş, kablo bağı gibi kola takılacak her şeyi alın.",
+    "Önce sintineye bakın. Yağ ya da yakıt varsa pompayı çalıştırmayın, onu toplayıp atık noktasına verin. Sonra kalan suyu boşaltın; bez, talaş, kablo bağı gibi kola takılacak her şeyi alın.",
     "Anahtarı otomatik konuma getirin, kolu elle kaldırın. Pompa çalışmalı, kol inince durmalı.",
     "Şimdi kolu bırakın ve sintineye temiz su dökün. Rule mekanik flatörlerde açma seviyesi yaklaşık 5 cm, kapanma seviyesi yaklaşık 2 cm'dir.",
-    "Sintinede yağ ya da yakıt varsa testi yapmayın, önce onu toplayıp atık noktasına verin. Temiz suyla denerken suyun borda çıkışından gerçekten aktığını görün. Ses gelmesi suyun gittiğini göstermez.",
+    "Suyun borda çıkışından gerçekten aktığını görün. Ses gelmesi suyun gittiğini göstermez.",
     "Pompa durunca bir dakika bekleyin. Hortumdaki su geri döner. İç çapı 19 mm olan 3 m hortum yaklaşık 0,9 litre tutar. Bu su dar sintinede pompayı yeniden başlatıyorsa aç kapa döngüsü oluşur."
    ]
   },
@@ -159,7 +159,7 @@
   },
   {
    "t": "p",
-   "x": "Değiştirmeniz gerekiyorsa akım sınırına bakın. Üreticinin belgesinde 12 volt için sınır [Rule-A-Matic](/urun/rule-a-matic-flator-1620035) modelinde 14 A, [SuperSwitch](/urun/rule-superswitch-flator-1620037) modelinde 20 A'dir. Flatör pompa tabanıyla aynı düzeyde ya da daha yukarıda durur. Kablo ekleri suyun çıkabileceği en yüksek seviyenin üstünde kalır ve su geçirmez biçimde kapatılır. Sigorta pompanın kılavuzundaki değerdir. Kendi algılayıcısı olan tam otomatik pompada ayrı flatör gerekmez, onu da kılavuzundaki yolla deneyin."
+   "x": "Değiştirmeniz gerekiyorsa akım sınırına bakın. Üreticinin belgesinde 12 volt için sınır [Rule-A-Matic](/urun/rule-a-matic-flator-1620035) modelinde 14 A, [SuperSwitch](/urun/rule-superswitch-flator-1620037) modelinde 20 A'dir. Rule, flatörün pompa süzgecinin tabanından yaklaşık 6 mm yukarıya takılmasını ister. Kablo ekleri suyun çıkabileceği en yüksek seviyenin üstünde kalır ve su geçirmez biçimde kapatılır. Sigorta pompanın kılavuzundaki değerdir. Kendi algılayıcısı olan tam otomatik pompada ayrı flatör gerekmez, onu da kılavuzundaki yolla deneyin."
   },
   {
    "t": "h2",
