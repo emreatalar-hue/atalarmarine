@@ -31,6 +31,30 @@ test('genel bakış: başka siteye istek yok, kişisel veri sütunu okunmaz, sab
   assert.doesNotMatch(lib + view, /\u2014/, 'uzun tire yok');
 });
 
+test('genel bakış: tutarlar sitenin biçimiyle, dönem başlığı, tarama durumu', async () => {
+  const view = read('components/GenelBakis.js');
+  assert.match(view, /import \{ priceText \} from '@\/lib\/ui-money\.js'/);
+  assert.match(view, /import \{ usdText \} from '@\/lib\/asistan-config\.js'/);
+  assert.doesNotMatch(view, /const tl =|toLocaleString\('tr-TR', \{ minimumFractionDigits/);
+  assert.match(view, /pk-gb-label">Ciro</);
+  const { priceText } = await import('../lib/ui-money.js');
+  assert.equal(priceText(5807.3), '5.807,30\u00a0TL');
+  assert.equal(priceText(1000), '1.000\u00a0TL');
+  const M = await import('../lib/genel-bakis-metin.js');
+  assert.equal(M.periodTitle('today', { from: '2027-01-02', to: '2027-01-02' }), 'Bugün (2 Ocak)');
+  assert.equal(M.periodTitle('week', { from: '2026-12-28', to: '2027-01-02' }), 'Bu hafta (28 Aralık - 2 Ocak)');
+  assert.equal(M.periodTitle('week', { from: '2027-01-04', to: '2027-01-04' }), 'Bu hafta (4 Ocak)');
+  assert.equal(M.periodTitle('month', { from: '2027-01-01', to: '2027-01-02' }), "Bu ay (1 Ocak'tan)");
+  assert.equal(M.periodTitle('month', { from: '2027-04-01', to: '2027-04-09' }), "Bu ay (1 Nisan'dan)");
+  assert.equal(M.periodTitle('month', { from: '2027-09-01', to: '2027-09-09' }), "Bu ay (1 Eylül'den)");
+  assert.deepEqual(M.scanStatus('paused'), { text: 'yarıda, sürdürülecek', bad: false });
+  assert.deepEqual(M.scanStatus('invalid'), { text: 'geçersiz', bad: true });
+  assert.deepEqual(M.scanStatus('failed'), { text: 'geçersiz', bad: true });
+  assert.deepEqual(M.scanStatus('done'), { text: 'geçerli', bad: false });
+  assert.deepEqual(M.scanStatus('running'), { text: 'sürüyor', bad: false });
+  assert.doesNotMatch(read('lib/genel-bakis-metin.js') + read('components/GenelBakis.js'), /[\u2014\u2013]/, 'uzun/orta tire yok');
+});
+
 // --- Gerçek veritabanı --------------------------------------------------------------------------------------------------------
 const dbUrl = process.env.TEST_DATABASE_URL;
 const FORBIDDEN_KEYS = ['email', 'phone', 'telefon', 'address', 'adres', 'customer', 'customer_enc', 'fullName', 'ad_soyad', 'tracking', 'order_no', 'orderNo', 'user_id', 'userId', 'ip', 'access_hash', 'note'];
@@ -86,12 +110,14 @@ test('genel bakış: toplama sorguları (gerçek PostgreSQL)', { skip: !dbUrl &&
     await query("INSERT INTO order_receipts (id, order_id, content_type, size, key_id, data_enc, digest) VALUES (gen_random_uuid(), $1, 'image/png', 10, 'k1', '\\x00', 'd')", [b]);
 
     const per = await G.periods(now);
-    assert.deepEqual(per.today, { orders: 2, revenue: 1400, paid: 1400, avg: 700 });
-    assert.deepEqual(per.week, { orders: 3, revenue: 1900, paid: 1400, avg: 633.33 });
-    assert.deepEqual(per.month, { orders: 4, revenue: 2100, paid: 1600, avg: 525 });
+    const sum = ({ orders, revenue, paid, avg }) => ({ orders, revenue, paid, avg });
+    assert.deepEqual([per.today.from, per.week.from, per.month.from, per.month.to], ['2027-01-14', '2027-01-11', '2027-01-01', '2027-01-14']);
+    assert.deepEqual(sum(per.today), { orders: 2, revenue: 1400, paid: 1400, avg: 700 });
+    assert.deepEqual(sum(per.week), { orders: 3, revenue: 1900, paid: 1400, avg: 633.33 });
+    assert.deepEqual(sum(per.month), { orders: 4, revenue: 2100, paid: 1600, avg: 525 });
     // Gün sınırı: 14.01 00:29 İstanbul'da bugün boş (23:30'daki sipariş dünün), 13.01 23:59'da o sipariş "bugün".
     assert.equal((await G.periods(new Date('2027-01-14T00:29:00+03:00'))).today.orders, 0);
-    assert.deepEqual((await G.periods(new Date('2027-01-13T23:59:00+03:00'))).today, { orders: 1, revenue: 500, paid: 0, avg: 500 });
+    assert.deepEqual(sum((await G.periods(new Date('2027-01-13T23:59:00+03:00'))).today), { orders: 1, revenue: 500, paid: 0, avg: 500 });
     // Hafta sınırı: pazar 23:59'daki sipariş pazartesi 00:00'dan sonra "bu hafta" değildir, pazar günü bakınca öyledir.
     assert.equal((await G.periods(new Date('2027-01-11T00:00:00+03:00'))).week.orders, 0);
     assert.equal((await G.periods(new Date('2027-01-11T00:00:00+03:00'))).month.orders, 1);
@@ -107,6 +133,9 @@ test('genel bakış: toplama sorguları (gerçek PostgreSQL)', { skip: !dbUrl &&
     const act = await G.actions(now);
     assert.equal(act.payWait.n, 1);
     assert.equal(act.payWait.receipt, 1);
+    assert.equal(act.payWait.label, 'havale ödemesi bekleyen');
+    assert.ok(act.payWait.hint, 'liste kart siparişlerini de gösterir notu');
+    assert.equal(act.toShip.href, '/admin/siparisler?durum=odeme-alindi');
     assert.equal(act.toShip.n, 2, '"Ödeme alındı, hazırlanıyor" (şimdiden sonraki de)');
     assert.deepEqual(act.cancelled.map((c) => [c.key, c.n]), [['iptal', 1]]);
 
@@ -125,6 +154,11 @@ test('genel bakış: toplama sorguları (gerçek PostgreSQL)', { skip: !dbUrl &&
     assert.equal(new Date(sync.lastOk).toISOString(), '2027-01-14T03:10:00.000Z');
     assert.deepEqual(sync.failed.map((f) => [f.source, new Date(f.lastOk).toISOString()]), [['kadmec', '2027-01-14T03:10:00.000Z']]);
     assert.deepEqual(sync.scans.map((s) => s.key), ['marintek', 'deka']);
+    assert.equal(sync.window, 500);
+    await query(`INSERT INTO sync_runs (started_at, finished_at, ok, stats, log) VALUES ('2027-01-14T09:30:00+03:00', '2027-01-14T09:35:00+03:00', false, '{"failed":["kadmec","yeni-kaynak"]}', '')`);
+    const sync2 = await G.syncHealth();
+    assert.deepEqual(sync2.failed.map((f) => [f.source, f.lastOk && new Date(f.lastOk).toISOString()]), [['kadmec', '2027-01-14T03:10:00.000Z'], ['yeni-kaynak', '2027-01-14T06:05:00.000Z']]);
+    await query("DELETE FROM sync_runs WHERE started_at = '2027-01-14T09:30:00+03:00'");
     const mt = sync.scans.find((s) => s.key === 'marintek');
     assert.equal(mt.lastStatus, 'invalid');
     assert.equal(new Date(mt.lastDone).toISOString(), '2027-01-13T14:00:00.000Z');

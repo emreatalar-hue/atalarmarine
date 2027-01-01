@@ -9,7 +9,7 @@ import { mailConfigured, plainAddr } from '@/lib/mailer.js';
 import { pendingWithReceipt } from '@/lib/receipts.js';
 import { PART_GROUPS } from '@/lib/catalog.js';
 import { periods } from '@/lib/genel-bakis.js';
-import { priceText } from '@/lib/format.js';
+import { priceText } from '@/lib/ui-money.js';
 
 export const metadata = { title: 'Yönetim paneli', ...ADMIN_META };
 
@@ -49,7 +49,7 @@ export default async function AdminPage({ searchParams }) {
 
       <section className="pk-gb-home" aria-labelledby="gb-home">
         <h2 id="gb-home">Bugün</h2>
-        {today ? <p><strong>{today.orders}</strong> sipariş · <strong>{priceText(today.revenue)}</strong> ciro (iptal edilenler hariç, KDV dahil)</p> : <p>Bugünün sayıları okunamadı.</p>}
+        {today ? <p><strong>{today.orders}</strong> sipariş · <strong>{priceText(today.revenue)}</strong> ciro (iptal ve ödenmemiş kart siparişleri hariç; KDV ve kargo dahil)</p> : <p>Bugünün sayıları okunamadı.</p>}
         <p><a className="pk-btn" href="/admin/genel-bakis">Genel bakış: satış, yapılacak işler, çok satanlar, eşitleme</a></p>
       </section>
 
