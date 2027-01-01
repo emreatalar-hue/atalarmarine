@@ -1149,3 +1149,5 @@ body:has(.pk-asistan-fab) .pk-footer{padding-bottom:72px}
 /* Metreyle satılan / çok adetli ürün: yazılabilir adet kutusu */
 .pk-qty.is-metre{flex:0 0 150px;display:flex;align-items:center;gap:8px}.pk-qty.is-metre input{width:84px;flex:0 0 84px}.pk-qty-unit{font-size:16px}.pk-line-qty label{display:flex;align-items:center;gap:8px}.pk-line-qty input{width:84px}
 .pk-zincir{display:grid;gap:12px}.pk-zincir p{margin:0}.pk-zincir-btn{display:flex;flex-wrap:wrap;gap:10px}
+.pk-legal-panel,.pk-legal-docs>*{min-width:0}.pk-legal-panel{overflow:hidden}
+@media (max-width:480px){.pk-legal-panel .pk-doc-items{font-size:14px}.pk-legal-panel .pk-doc-items th,.pk-legal-panel .pk-doc-items td{padding:8px 0 8px 6px}.pk-legal-panel .pk-doc-items tr>:first-child:not([colspan]){padding-left:0}}

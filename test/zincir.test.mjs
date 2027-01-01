@@ -19,6 +19,7 @@ test('zincir ağırlığı: metre ağırlığı, çap, bakla adımı ya da kg bi
 test(`ağır zincir: toplam ${ZINCIR_KG_SINIR} kg'ı aşınca kargo teklifle; stokta olmayan satır sayılmaz`, () => {
   assert.deepEqual(agirZincir([{ kg: 1, qty: 30, inStock: true }]), { kg: 30, teklif: false });
   assert.deepEqual(agirZincir([{ kg: 1, qty: 20, inStock: true }, { kg: 2.35, qty: 5, inStock: true }]), { kg: 32, teklif: true });
+  assert.deepEqual(agirZincir([{ kg: 3.35, qty: 9, inStock: true }]), { kg: 31, teklif: true });
   assert.deepEqual(agirZincir([{ kg: 3.35, qty: 100, inStock: false }, { qty: 3, inStock: true }]), { kg: 0, teklif: false });
 });
 
@@ -40,4 +41,13 @@ test('sunucu: ağır zincirde sipariş açılmaz; sepet ve ödeme sayfası da du
   assert.match(shop, /if \(q\.zincir\.teklif\) return \{ error: AGIR_ZINCIR_HATA/);
   const cart = await readFile(new URL('../components/Cart.js', import.meta.url), 'utf8');
   assert.equal(cart.match(/: teklif \? <ZincirTeklif|if \(q\.zincir\?\.teklif\)/g).length, 3);
+});
+
+test('marintek birimleri: yalnız metre, kg ya da boş; tek parça ve rulo ürünlerde boş (kaynaktaki "/ Metre" kullanılmaz)', async () => {
+  const d = JSON.parse(await readFile(new URL('../data/marintek-birim.json', import.meta.url), 'utf8'));
+  for (const [k, v] of Object.entries(d)) assert.ok(['', '1 metre', '1 kg'].includes(v), k);
+  for (const k of ['4592866', '4436564', '4436514', '4466302', '4466304', '4466306']) assert.equal(d[k], '', k);
+  assert.equal(d['0136722'], '1 kg');
+  const apply = await readFile(new URL('../lib/sync/marintek-apply.js', import.meta.url), 'utf8');
+  assert.match(apply, /Object\.hasOwn\(BIRIM, x\.sku\) \? BIRIM\[x\.sku\] : v\.birim/);
 });

@@ -91,7 +91,7 @@ export default function AddedDialog() {
                     <a href={`/urun/${r.slug}`}>
                       <SafeImg src={r.thumb} alt="" width="160" height="120" widths={[240]} sizes="160px" loading="lazy" decoding="async" />
                       <span className="pk-added-rel-name">{r.name}</span>
-                      {r.price > 0 && <strong>{priceText(r.price)}</strong>}
+                      {r.price > 0 && <strong>{priceText(r.price)}{r.label && <small> {r.label}</small>}</strong>}
                     </a>
                   </li>
                 ))}

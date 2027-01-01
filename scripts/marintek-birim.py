@@ -3,11 +3,11 @@
 
 Çeşitli ürünlerin liste sayfasında birim yazmaz, bu yüzden çeşidin kendi sayfası okunur (istekler arası 1,2 sn).
 Kullanım: python3 scripts/marintek-birim.py <liste.txt>   (satır: "<ürün adresi> <KOD,KOD,...>")
-Yalnız metre ve kg yazılır; "Adet" olan kod dosyada varsa çıkarılır. Okunamayan kodun eski değeri kalır.
+Boş değer: adetle satılır (eşitleme sayfadaki birimi de kullanmaz). Okunamayan kodun eski değeri kalır.
 """
 import json, re, subprocess, sys, time
 DOSYA = 'data/marintek-birim.json'
-# Kaynakta "/ Metre" yazsa da metreyle satıldığı kesin olmayan ürünler (tek parça ya da 20 metrelik rulo): birim yazılmaz.
+# Kaynakta "/ Metre" yazsa da metreyle satıldığı kesin olmayan ürünler (tek parça ya da 20 metrelik rulo): boş yazılır.
 ATLA = {'4592866', '4436564', '4436514', '4466302', '4466304', '4466306'}
 BIRIM = {'Metre': '1 metre', 'Kg': '1 kg'}
 try:
@@ -26,11 +26,11 @@ for satir in open(sys.argv[1], encoding='utf-8'):
         if not m:
             continue
         if kod in ATLA:
-            d.pop(kod, None)
+            d[kod] = ''
         elif m[1] in BIRIM:
             d[kod] = BIRIM[m[1]]
         else:
-            d.pop(kod, None)
+            d[kod] = ''
             if m[1] != 'Adet':
                 print('diğer birim', slug, kod, m[1], flush=True)
             else:

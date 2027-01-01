@@ -132,7 +132,7 @@ function Mini({ p, on = false }) {
         <li>{p.quote ? QUOTE_BADGE : p.inStock ? 'Stokta' : 'Stokta yok'}</li>
         {!p.quote && p.inStock && isPriced(p.price) && (isShippingExtra(p.price) ? <li className="is-ucret">Kargo {feeText()}</li> : <li>Kargo ücretsiz</li>)}
       </ul>
-      <p className="ur-mini-f">{p.quote ? QUOTE_LABEL : isPriced(p.price) ? <><strong>{priceText(p.price)}</strong> KDV dahil</> : 'Bize sorun'}</p>
+      <p className="ur-mini-f">{p.quote ? QUOTE_LABEL : isPriced(p.price) ? <><strong>{priceText(p.price)}</strong> {p.label ? `${p.label}, ` : ''}KDV dahil</> : 'Bize sorun'}</p>
     </div>
   );
 }
@@ -186,12 +186,13 @@ export default async function ProductPage({ params }) {
   };
   const price = Number(p.price);
   // Sepete ekleme penceresi: ürünün kısa bilgisi ve aynı kategoriden stokta, fiyatlı en çok 4 öneri.
+  const birim = birimOf(p.attrs);
   const addedInfo = {
     name: p.name,
     thumb: p.thumb || p.images?.[0]?.url || '',
     price,
-    note: priceNote(price),
-    related: related.filter((r) => r.inStock && Number(r.price) > 0).slice(0, 4).map((r) => ({ slug: r.slug, name: r.name, thumb: r.thumb || '', price: Number(r.price) })),
+    note: `${birim ? `${birimLabel(birim)}, ` : ''}${priceNote(price)}`,
+    related: related.filter((r) => r.inStock && Number(r.price) > 0).slice(0, 4).map((r) => ({ slug: r.slug, name: r.name, thumb: r.thumb || '', price: Number(r.price), ...(r.label ? { label: r.label } : {}) })),
   };
   // Birim fiyatı eşiğin altındaysa kargo ayrıca alınır (her ürün için bir kez); üzerindeyse ücretsizdir (lib/shipping.js).
   const shipExtra = isShippingExtra(price);
@@ -242,7 +243,7 @@ export default async function ProductPage({ params }) {
     return a === b || ((bare.test(a) || bare.test(b)) && a.replace(/[a-z]+$/, '') === b.replace(/[a-z]+$/, ''));
   };
   const cmpRows = [
-    ...(cmpPrice ? [{ key: 'Fiyat', cells: cmp.map((x, i) => (x.quote ? QUOTE_LABEL : isPriced(x.price) ? <><strong>{priceText(x.price)}</strong>{i > 0 && priced && !quote && Math.abs(x.price - price) >= 1 && <small className="am-gap">{priceText(Math.abs(x.price - price))} {x.price < price ? 'daha uygun' : 'daha yüksek'}</small>}</> : 'Bize sorun')) }] : []),
+    ...(cmpPrice ? [{ key: 'Fiyat', cells: cmp.map((x, i) => (x.quote ? QUOTE_LABEL : isPriced(x.price) ? <><strong>{priceText(x.price)}</strong>{birimOf(x.attrs) && <small> {birimLabel(birimOf(x.attrs))}</small>}{i > 0 && priced && !quote && Math.abs(x.price - price) >= 1 && <small className="am-gap">{priceText(Math.abs(x.price - price))} {x.price < price ? 'daha uygun' : 'daha yüksek'}</small>}</> : 'Bize sorun')) }] : []),
     { key: 'Stok', cells: cmp.map((x) => (x.inStock ? (x.quote ? QUOTE_BADGE : 'Stokta') : 'Stokta yok')) },
     ...(cmpBrand ? [{ key: 'Marka', cells: cmp.map((x) => brandOf(x, p) || NO_VALUE) }] : []),
     ...cmpAttrs.map((r) => ({
@@ -478,7 +479,7 @@ export default async function ProductPage({ params }) {
             <div className="ur-raf">
               <div className="ur-raf-bu">
                 <h2>Şu an baktığınız</h2>
-                <Mini p={{ name: p.name, thumb: hero, price, quote, inStock: p.in_stock, rc: reviewStats.count, ra: p.review_avg, brand: p.brand }} on />
+                <Mini p={{ name: p.name, thumb: hero, price, quote, inStock: p.in_stock, rc: reviewStats.count, ra: p.review_avg, brand: p.brand, label: fiyatNotu }} on />
               </div>
               <div className="ur-raf-diger">
                 <h2 id="benzer-baslik">Benzer ürünler</h2>
@@ -559,7 +560,7 @@ export default async function ProductPage({ params }) {
         </div>
       </div>
       <ViewCount slug={p.slug} />
-      <StickyBuy mode={quote ? 'teklif' : buyable ? 'sepet' : 'haber'} wa={quoteWa} sku={p.sku} price={priced ? priceText(price) : ''} note={buyable ? priceNote(price) : 'Stokta yok'} info={addedInfo} ga={ga} />
+      <StickyBuy mode={quote ? 'teklif' : buyable ? 'sepet' : 'haber'} wa={quoteWa} sku={p.sku} price={priced ? priceText(price) : ''} note={buyable ? `${fiyatNotu ? `${fiyatNotu}, ` : ''}${priceNote(price)}` : 'Stokta yok'} info={addedInfo} ga={ga} />
     </div>
   );
 }

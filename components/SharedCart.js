@@ -21,7 +21,7 @@ export default function SharedCart({ items }) {
     <div className="pk-shared-actions">
       <button type="button" className="pk-btn" disabled={!ready || Boolean(done)} onClick={() => apply('merge')}>Sepetime ekle</button>
       {hasCart && <button type="button" className="pk-btn is-ghost" disabled={Boolean(done)} onClick={() => apply('replace')}>Sepetimi bununla değiştir</button>}
-      {hasCart && <p className="pk-meta">Sepetinizde şu an {current.length} farklı ürün var. “Sepetime ekle” adetleri mevcut sepetinizle birleştirir (ürün başına en çok 10 adet, metreyle satılanlarda en çok 200 metre); “Sepetimi bununla değiştir” mevcut sepetinizi siler.</p>}
+      {hasCart && <p className="pk-meta">Sepetinizde şu an {current.length} farklı ürün var. “Sepetime ekle” adetleri mevcut sepetinizle birleştirir (ürün başına en çok 10 adet, metre ya da kg ile satılanlarda en çok 200); “Sepetimi bununla değiştir” mevcut sepetinizi siler.</p>}
       {done && <p className="pk-meta" role="status">Sepetiniz güncellendi, sepete yönlendiriliyorsunuz…</p>}
     </div>
   );
