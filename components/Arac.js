@@ -1,12 +1,27 @@
 'use client';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { GOVDE, ISINIM, aku, gunesPaneli, kablo, sayi, usturmaca, uygunlar, zehirliBoya, zincirBoyu } from '@/lib/arac-hesap.js';
 import { priceText } from '@/lib/ui-money.js';
 import { birimLabel } from '@/lib/unit.js';
 import { AGIR_ZINCIR_NOTU } from '@/lib/zincir.js';
 import SafeImg from './SafeImg.js';
+import { useTeknem } from './Teknem.js';
 
 const y = (n, d = 0) => n.toLocaleString('tr-TR', { maximumFractionDigits: d });
+
+/** Kayıtlı tekne (components/Teknem.js) varsa kutuları bir kez doldurur; üstte hangi bilgilerin kullanıldığı yazar. doldur(tekne) → kullanılan alan sayısı. */
+function Kayitli({ doldur }) {
+  const { tekne, ready } = useTeknem();
+  const [n, setN] = useState(0);
+  useEffect(() => {
+    if (ready && tekne) setN(doldur(tekne));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ready]);
+  if (!ready) return null;
+  return <p className="ar-kayitli">{tekne && n > 0 ? <>{tekne.ad || 'Teknenizin'} {tekne.ad ? 'için kayıtlı' : 'kayıtlı'} ölçüleriyle dolduruldu. <a href="/teknem">Değiştirin</a></> : !tekne ? <>Ölçüleri her seferinde yazmayın: <a href="/teknem">teknenizi kaydedin</a></> : <><a href="/teknem">Teknem sayfasından</a> eksik ölçüleri ekleyebilirsiniz.</>}</p>;
+}
+/** [değer, kutuyu dolduran işlev] çiftlerinden dolu olanları yazar. */
+const yaz = (...c) => c.filter(([v, set]) => v && (set(String(v).replace('.', ',')), true)).length;
 
 /** Sayı kutusu: değer metin olarak tutulur; hata altında yazar. */
 function Sayi({ ad, birim, v, set, min, max, yardim }) {
@@ -34,10 +49,10 @@ function Sonuc({ ana, satirlar = [], not }) {
   );
 }
 
-function Urunler({ liste, hepsi, etiket }) {
+export function Urunler({ liste, hepsi, etiket, h: H = 'h2' }) {
   return (
     <section className="ar-urunler" aria-label="Uygun ürünler">
-      <h2>{liste.length ? 'Sonuca uygun ürünler' : 'Ürünlere bakın'}</h2>
+      <H>{liste.length ? 'Sonuca uygun ürünler' : 'Ürünlere bakın'}</H>
       {liste.length > 0 && (
         <ul>
           {liste.map((p) => (
@@ -70,6 +85,7 @@ function Zincir({ urunler, hepsi }) {
   const r = ok ? zincirBoyu({ ...v, kat: Number(kat), cap: Number(cap) }) : null;
   return (
     <>
+      <Kayitli doldur={(t) => yaz([t.boy, setT], [t.zincir, setCap])} />
       <Duzen form={<>
         <Sayi ad="Göstergedeki derinlik" birim="m" v={d} set={setD} min={0.5} max={60} />
         <Sayi ad="Baş makarasının sudan yüksekliği" birim="m" v={b} set={setB} min={0} max={5} />
@@ -91,6 +107,7 @@ function Usturmaca({ urunler, hepsi }) {
   const r = b ? usturmaca({ boy: b, acik, iki }) : null;
   return (
     <>
+      <Kayitli doldur={(t) => yaz([t.boy, setBoy])} />
       <Duzen form={<>
         <Sayi ad="Tekne boyu" birim="m" v={boy} set={setBoy} min={2} max={30} />
         <Onay ad="Rüzgâra açık yerde kışlıyor" v={acik} set={setAcik} />
@@ -116,6 +133,7 @@ function Boya({ urunler, hepsi }) {
   for (const u of kutular) { const k = u.name.split(/ (?:Yumuşak|Sert|Zehirli)/)[0]; if (!marka.has(k)) marka.set(k, u); }
   return (
     <>
+      <Kayitli doldur={(t) => { setTip(t.tip); if (t.tip !== 'motorlu' && !t.suhatti) setBoy(''); return yaz([t.tip === 'motorlu' ? t.boy : t.suhatti, setBoy], [t.en, setEn], [t.cekim, setCekim]); }} />
       <Duzen form={<>
         <Secim ad="Gövde" v={tip} set={setTip} liste={Object.entries(GOVDE).map(([k, [t]]) => [k, t])} />
         <Sayi ad={yelken ? 'Su hattı boyu' : 'Tam boy'} birim="m" v={boy} set={setBoy} min={2} max={40} />
@@ -193,6 +211,7 @@ function Kablo({ urunler, hepsi }) {
   const r = akim && mesafe ? kablo({ akim, mesafe, volt: Number(volt), kayip: Number(kayip), makine: mak }) : null;
   return (
     <>
+      <Kayitli doldur={(t) => yaz([t.volt, setVolt])} />
       <Duzen form={<>
         <Sayi ad="Cihazın çektiği akım" birim="A" v={a} set={setA} min={0.1} max={250} yardim="Watt yazıyorsa volta bölün: 240 W ÷ 12 V = 20 A." />
         <Sayi ad="Akü ile cihaz arası kablo yolu" birim="m" v={m} set={setM} min={0.2} max={50} yardim="Tek yön. Dönüş kablosunu araç ekler." />

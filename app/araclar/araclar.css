@@ -1,4 +1,5 @@
 .ar{padding-bottom:56px}.ar h2{margin:36px 0 14px}.ar .ar-liste h2{margin:0}
+.ar-kayitli{margin:16px 0 0;font-size:16px}.ar-kayitli a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 .ar-hesap{display:grid;gap:24px;margin-top:20px}
 .ar-form{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-content:start}
 .ar-alan{display:grid;gap:6px;font-weight:600;align-content:start;min-width:0}.ar-alan small,.ar-cihaz small{font-size:14px;font-weight:400;color:#4A5A70}.ar small.is-bad{color:#8A3412}
@@ -20,3 +21,7 @@
 .ar-nasil p{max-width:72ch}.ar-baglar{display:flex;flex-wrap:wrap;gap:10px 28px}
 @media (min-width:640px){.ar-form{grid-template-columns:repeat(2,minmax(0,1fr))}.ar-cihaz{grid-column:1/-1}.ar-cihaz-bas,.ar-cihaz-s{grid-template-columns:minmax(0,1fr) 110px 110px 48px;gap:10px}}
 @media (min-width:900px){.ar-hesap{grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr);gap:40px}.ar-urunler ul{grid-template-columns:repeat(4,minmax(0,1fr))}.ar-sonuc{position:sticky;top:16px}}
+/* Teknem (app/teknem) */
+.tk-form{margin-top:24px}.tk-dugme{display:flex;flex-wrap:wrap;gap:12px;align-items:center;grid-column:1/-1}.tk-dugme p{margin:0}.tk-dugme [role=status]:empty{display:none}.tk-dugme .tk-not{flex-basis:100%;font-size:15px;color:#4A5A70}.tk-dugme .pk-btn,.tk-dugme .ar-ekle{min-height:48px}
+.tk-sonuc{margin-top:40px;border-top:4px solid #E07A3F}.tk-sonuc>section{padding-top:8px}.tk-sonuc h3{margin:20px 0 6px;font-size:22px}.tk-sonuc h4{margin:14px 0 10px;font-size:17px}.tk-sonuc p a{display:inline-flex;align-items:center;min-height:44px}
+@media (min-width:900px){.tk-form{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 24px}}

@@ -15,7 +15,7 @@ export const metadata = {
 export const dynamic = 'force-dynamic';
 
 // Liste koddan çıkarılmıştır: lib/security.js (oturum çerezleri), lib/consent.js (izin çerezi),
-// components/Cart.js, components/Compare.js, components/Favorites.js (localStorage). Yeni bir çerez/kayıt eklenirse burası da güncellenir.
+// components/Cart.js, components/Compare.js, components/Favorites.js, components/Teknem.js (localStorage). Yeni bir çerez/kayıt eklenirse burası da güncellenir.
 const COOKIES = [
   ['__Host-pk_s', 'Zorunlu', 'Müşteri oturumu: giriş yaptığınızda hesabınızın açık kalmasını sağlar. Yalnız giriş yapan ziyaretçilere yazılır; içeriği rastgele bir oturum anahtarıdır.', 'En çok 30 gün (doğrulama adımında 10 dakika) ya da çıkış yapana kadar'],
   ['__Host-pk_a', 'Zorunlu', 'Yönetici oturumu: yalnız site yöneticilerinin paneline giriş için kullanılır; müşterilere yazılmaz.', 'En çok 12 saat; 30 dakika hareketsizlikte sona erer'],
@@ -31,6 +31,7 @@ const STORAGE = [
   ['pk_cart_v1', 'Sepetinizdeki ürünlerin kodları ve adetleri. Fiyat ve stok her seferinde sunucudan alınır.'],
   ['pk_compare_v1', 'Karşılaştırma listenize eklediğiniz ürünlerin adresleri.'],
   ['pk_fav_v1', 'Üye girişi yapmadan favorilere eklediğiniz ürünlerin kimlikleri. Giriş yaptığınızda hesabınıza taşınır.'],
+  ['am_teknem_v1', 'Yalnız Teknem sayfasında kaydettiyseniz: teknenizin adı, tipi, ölçüleri, motor markası, tesisat gerilimi ve zincir çapı. Hesaplama araçlarını doldurmak için kullanılır, sunucuya gönderilmez; aynı sayfadaki "Kaydı sil" düğmesiyle silinir.'],
   ['pk_chips_open', 'Ürün listesinde filtre düğmelerinin açık ya da kapalı bırakıldığı bilgisi.'],
   ['pk_fav_rn (yalnız bu oturum)', 'Favorilerinizdeki yenilenmiş ürün kayıtlarının bu oturumda denetlendiği bilgisi; sekme kapanınca silinir.'],
   ['pk_remind_v1', 'Yalnız ödeme sayfasında sepet hatırlatması kutusunu işaretlediyseniz: rastgele bir belirteç ve kaydın tarihi (hatırlatma kaydınızı güncellemek ya da kutuyu kaldırınca silmek için). E-posta adresiniz burada tutulmaz.'],

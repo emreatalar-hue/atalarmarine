@@ -16,6 +16,7 @@ export default function AraclarPage() {
       <PageCrumbs name="Hesaplama araçları" path="/araclar" />
       <h1>Tekne hesaplama araçları</h1>
       <p className="pk-lead">Teknenizin ölçüsünü ya da cihazınızın değerini yazın. Araç hesabı yapar, sonuca uyan stoktaki ürünleri altında listeler.</p>
+      <p className="ar-bag"><a href="/teknem">Teknenizi kaydedin, araçlar ölçülerinizle açılsın</a></p>
       <AracListe h="h2" />
     </div>
   );

@@ -1,0 +1,17 @@
+.st{padding-bottom:56px}.st>section>h2{margin:44px 0 14px}
+.st-govde{display:grid;gap:28px;margin-top:24px}
+.st-liste{list-style:none;margin:0;padding:0}
+.st-liste>li{display:grid;grid-template-columns:44px 84px minmax(0,1fr);gap:8px 12px;align-items:start;padding:18px 0;border-top:1px solid var(--pk-line)}
+.st-liste>li.is-off .st-foto,.st-liste>li.is-off .st-bilgi p{opacity:.45}
+.st-sec{display:grid;place-items:center;width:44px;height:44px}.st-sec input{width:22px;height:22px}
+.st-foto img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#fff;border:1px solid var(--pk-line)}
+.st-bilgi h3{margin:0;font-size:19px}.st-bilgi a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}.st-bilgi p{margin:0;color:#4A5A70}
+.st-tutar{grid-column:3;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}.st-tutar label{display:inline-flex;align-items:center;gap:8px}
+.st-tutar input{width:76px;min-height:44px;padding:6px 10px;border:1px solid var(--pk-field);background:#fff;font:inherit;font-size:16px;color:var(--pk-ink);border-radius:0}
+.st-tutar strong{font-size:19px}.st-tutar small{font-size:14px;color:#4A5A70;flex-basis:100%}
+.st-ozet{padding:22px;background:#E6F1FA;border-top:4px solid #E07A3F;align-self:start}.st-ozet h2{margin:0 0 10px;font-size:20px}.st-ozet p{margin:10px 0 0}
+.st-ozet dl{margin:0 0 16px}.st-ozet dl>div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid #BBD0E2}.st-ozet dd{margin:0;font-weight:600;text-align:right}.st-ozet .is-top{font-size:20px;font-weight:700}
+.st-ozet .pk-btn{width:100%;min-height:52px}.st-oldu:empty{display:none}.st-oldu a{display:inline-flex;align-items:center;min-height:44px}.st-ozet .st-not{font-size:15px;color:#3C4C62}
+.st-dikkat p{max-width:72ch}.st-baglar{display:flex;flex-wrap:wrap;gap:10px 28px}
+@media (min-width:640px){.st-liste>li{grid-template-columns:44px 110px minmax(0,1fr) 190px;gap:16px}.st-tutar{grid-column:auto;flex-direction:column;align-items:flex-end;text-align:right}.st-tutar small{flex-basis:auto}}
+@media (min-width:1000px){.st-govde{grid-template-columns:minmax(0,1fr) 340px;gap:48px}.st-ozet{position:sticky;top:16px}}

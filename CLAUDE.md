@@ -59,6 +59,11 @@ Site adı **Atalar Marine**. "peşin kaça", "pesinkaca", "Zentra", tarım/bilgi
 ## Hesaplama araçları
 - `/araclar` (Emre'nin isteği, 2027-01-02): zincir boyu, usturmaça, zehirli boya, akü, güneş paneli, kablo kesiti. Formüller `lib/arac-hesap.js`, metinler `lib/araclar.js`, önerilen stoktaki ürünler `lib/arac-urun.js` (ölçü ürün adından okunur). Formül ilgili blog yazısıyla aynı kalır; `test/araclar.test.mjs` yazıdaki örnekleri denetler. Kablo akım sınırları temkinlidir, kaynaksız yükseltilmez.
 
+## Hazır setler, yeni gelenler, Teknem (Emre'nin kararı, 2027-01-02)
+- `/setler`: `lib/setler.js`. Set indirimi yok; fiyat güncel ürün fiyatlarının toplamı, kargo kuralı ürün başına. Parça kodu değişirken uyum (gerilim, çap, akım) ürün sayfasından doğrulanır; zorunlu parçası stokta olmayan set listeden kalkar.
+- `/yeni-ve-firsatlar`: `lib/firsat.js`. "Fiyatı düşenler" yalnız gerçek geçmişe dayanır (`price_log`, tetikleyici yazar): düşüşten önceki 30 günün en düşük fiyatından en az %5 ucuz. Geçmiş 30 günü doldurmadan liste görünmez; üstü çizili fiyat ve uydurma indirim yazılmaz.
+- `/teknem`: `components/Teknem.js`, `lib/teknem.js`. Kayıt yalnız tarayıcıdadır (`am_teknem_v1`), sunucuya gitmez; hesaba taşımak KVKK metni ister, Emre'ye sorulur.
+
 ## Blog
 - Her gün 3 yazı, 3 farklı kategoriden (`tasarim/BLOG-BICIMI.md`, `data/blog/`). Tarihi gelen yazı kendiliğinden görünür. Ürün / kategori adı geçince bağlantı verilir. Özgün içerik; kontrol ajanı onayı olmadan eklenmez.
 

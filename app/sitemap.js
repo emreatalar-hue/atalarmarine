@@ -1,3 +1,4 @@
+import { SETLER } from '@/lib/setler.js';
 import { ARACLAR } from '@/lib/araclar.js';
 import { many } from '@/lib/db.js';
 import { SUBGROUPS } from '@/lib/sync/subgroups.js';
@@ -36,7 +37,8 @@ export default async function sitemap() {
   return [
     { url: `${base}/`, lastModified: newest, changeFrequency: 'hourly', priority: 1 },
     ...INFO_PAGES.map((path) => ({ url: `${base}${path}`, changeFrequency: 'monthly', priority: 0.3 })),
-    ...['/araclar', ...ARACLAR.map((a) => `/araclar/${a.slug}`)].map((path) => ({ url: `${base}${path}`, changeFrequency: 'monthly', priority: 0.7 })),
+    ...['/araclar', '/setler', ...SETLER.map((s) => `/setler/${s.slug}`), '/teknem', ...ARACLAR.map((a) => `/araclar/${a.slug}`)].map((path) => ({ url: `${base}${path}`, changeFrequency: 'monthly', priority: 0.7 })),
+    { url: `${base}/yeni-ve-firsatlar`, changeFrequency: 'daily', priority: 0.7 },
     ...(posts.length ? [{ url: `${base}/blog`, lastModified: new Date(posts[0].tarih), changeFrequency: 'daily', priority: 0.7 }] : []),
     ...posts.map((p) => ({ url: `${base}/blog/${p.slug}`, lastModified: new Date(p.guncelleme || p.tarih), changeFrequency: 'monthly', priority: 0.6 })),
     ...cats.map((c) => ({ url: `${base}/kategori/${c.slug}`, lastModified: lastMod(c.mod), changeFrequency: 'daily', priority: 0.8 })),

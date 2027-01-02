@@ -161,6 +161,9 @@ export default function MobileMenu({ depts }) {
           })}
           <ul className="pk-mnav-extra" aria-label="Hesap ve sipariş">
             <li><a href="/#sabah">Deniz günü</a></li>
+            <li><a href="/yeni-ve-firsatlar">Yeni gelenler ve fırsatlar</a></li>
+            <li><a href="/setler">Hazır setler</a></li>
+            <li><a href="/teknem">Teknem</a></li>
             <li><a href="/siparis-takip">Sipariş takibi</a></li>
             <li><a href="/favoriler"><span>Favoriler</span><FavCount /></a></li>
             <li><a href="/blog">Blog</a></li>

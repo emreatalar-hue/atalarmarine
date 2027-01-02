@@ -14,8 +14,8 @@ const ICONS = {
 const Icon = ({ d }) => <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={d} /></svg>;
 
 const MENUS = [
-  ['Alışveriş', [['Mağaza', '/#magaza'], ['Kategoriler', '/#kategoriler'], ['Sipariş takibi', '/siparis-takip'], ['Favoriler', '/favoriler'], ['Toplu alım teklifi', '/teklif']]],
-  [SITE_NAME, [['Hakkımızda', '/hakkimizda'], ['Markalar', '/markalar'], ['Blog', '/blog'], ['Hesaplama araçları', '/araclar'], ['İletişim', '/iletisim'], ['İade ve cayma', '/iade-ve-cayma']]],
+  ['Alışveriş', [['Mağaza', '/#magaza'], ['Kategoriler', '/#kategoriler'], ['Yeni gelenler ve fırsatlar', '/yeni-ve-firsatlar'], ['Hazır setler', '/setler'], ['Sipariş takibi', '/siparis-takip'], ['Favoriler', '/favoriler'], ['Toplu alım teklifi', '/teklif']]],
+  [SITE_NAME, [['Hakkımızda', '/hakkimizda'], ['Markalar', '/markalar'], ['Blog', '/blog'], ['Hesaplama araçları', '/araclar'], ['Teknem', '/teknem'], ['İletişim', '/iletisim'], ['İade ve cayma', '/iade-ve-cayma']]],
   ['Bilgilendirme', [['Ön bilgilendirme formu', '/on-bilgilendirme'], ['Mesafeli satış sözleşmesi', '/mesafeli-satis-sozlesmesi'], ['Üyelik sözleşmesi', '/uyelik-sozlesmesi'], ['Gizlilik ve ödeme güvenliği', '/gizlilik'], ['KVKK aydınlatma metni', '/kvkk'], ['Çerez politikası', '/cerez-politikasi']]],
 ];
 

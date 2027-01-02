@@ -1,3 +1,5 @@
+import SetListe from '@/components/SetListe.js';
+import { setler } from '@/lib/set-urun.js';
 import AracListe from '@/components/AracListe.js';
 import './blog/blog.css';
 import BlogCard from '@/components/BlogCard.js';
@@ -76,6 +78,7 @@ export default async function HomePage() {
   const names = Object.fromEntries(menu.map((c) => [c.slug, c.name]));
   const seller = sellerInfo();
   const posts = livePosts().slice(0, 4);
+  const setList = await setler().catch(() => []);
   const blogProducts = await postProducts(posts).catch(() => new Map());
   const nonce = (await headers()).get('x-nonce') || undefined;
   const siteLd = websiteJsonLd(process.env.APP_URL || 'https://atalarmarine.com');
@@ -211,7 +214,7 @@ export default async function HomePage() {
 
       {data.tabs.length > 0 && (
         <section className="pk-wrap am-sec" id="magaza">
-          <h2>Mağaza</h2>
+          <div className="am-blog-h"><h2>Mağaza</h2><a className="am-more" href="/yeni-ve-firsatlar">Yeni gelenler ve fırsatlar</a></div>
           <Tabs tabs={data.tabs.map(({ key, title }) => ({ key, title }))} label="Ürün grupları">
             {data.tabs.map((t) => (
               <div key={t.key}>
@@ -255,8 +258,15 @@ export default async function HomePage() {
         </section>
       )}
 
+      {setList.length > 0 && (
+        <section className="pk-wrap am-blog" id="setler" aria-labelledby="am-set-b">
+          <div className="am-blog-h"><h2 id="am-set-b">Hazır setler</h2><a className="am-more" href="/setler">Bütün setler</a></div>
+          <SetListe setler={setList.slice(0, 4)} />
+        </section>
+      )}
+
       <section className="pk-wrap am-blog" id="araclar" aria-labelledby="am-arac-b">
-        <div className="am-blog-h"><h2 id="am-arac-b">Teknenize göre hesaplayın</h2><a className="am-more" href="/araclar">Bütün araçlar</a></div>
+        <div className="am-blog-h"><h2 id="am-arac-b">Teknenize göre hesaplayın</h2><a className="am-more" href="/teknem">Teknenizi kaydedin</a></div>
         <AracListe />
       </section>
 
