@@ -411,7 +411,7 @@ ALTER TABLE products ADD COLUMN IF NOT EXISTS source_price numeric(12,2);
 ALTER TABLE products ADD COLUMN IF NOT EXISTS source_in_stock boolean;
 ALTER TABLE products ADD COLUMN IF NOT EXISTS hold_pending boolean;
 -- Teklif ürünü (2026-12-23, lib/quote-only.js; lib/sync/teklif.js): fiyatı gösterilmez (price = 0), "fiyat teklifi al" ile satılır; satışta
--- sayılır (in_stock), sepete eklenemez, feed / ana sayfa / vitrin dışıdır. Elle fiyat (admin_price) girilemez. Fiyat listesi gelince false olur.
+-- sayılır (in_stock), sepete eklenemez, feed / ana sayfa / vitrin dışıdır. Panelden fiyat girilince ya da fiyat listesi gelince false olur.
 ALTER TABLE products ADD COLUMN IF NOT EXISTS quote_only boolean NOT NULL DEFAULT false;
 -- Kaynağa özel ek bilgi (teklif kataloğu: representativeImage, seoTitle, images = tüm fotoğraf listesi; lib/sync/run.js releaseTeklifPhotos).
 ALTER TABLE products ADD COLUMN IF NOT EXISTS meta jsonb NOT NULL DEFAULT '{}';
@@ -433,6 +433,7 @@ ALTER TABLE products ADD COLUMN IF NOT EXISTS admin_qty integer CHECK (admin_qty
 ALTER TABLE products ADD COLUMN IF NOT EXISTS source_quote boolean;
 UPDATE products SET source_quote = quote_only WHERE source_quote IS NULL;
 ALTER TABLE order_items ADD COLUMN IF NOT EXISTS stock_taken boolean NOT NULL DEFAULT false;  -- bu satır panel stok adedinden düştü
+ALTER TABLE order_items ADD COLUMN IF NOT EXISTS taken_qty integer NOT NULL DEFAULT 0;             -- bugün bu satır için düşülü duran adet
 CREATE TABLE IF NOT EXISTS fx_rates (
   cur        text PRIMARY KEY CHECK (cur IN ('USD', 'EUR')),
   rate       numeric(12,4) NOT NULL CHECK (rate > 0),
@@ -815,11 +816,23 @@ CREATE TRIGGER orders_coupon_release AFTER UPDATE OF status ON orders FOR EACH R
 -- Panelden girilen stok adedi (products.admin_qty): iptal edilen siparişin adetleri geri eklenir; sipariş yeniden açılırsa yeniden düşer.
 -- Yalnız sipariş açılırken adetten düşen satırlar (order_items.stock_taken); adet sayımı sonradan kaldırılan ürüne dokunulmaz.
 CREATE OR REPLACE FUNCTION orders_stock_return() RETURNS trigger LANGUAGE plpgsql AS $$
+DECLARE
+  i record;
+  have integer;
+  n integer;
 BEGIN
   IF NEW.status IS DISTINCT FROM OLD.status AND 'iptal' IN (NEW.status, OLD.status) THEN
-    UPDATE products p SET admin_qty = greatest(p.admin_qty + CASE WHEN NEW.status = 'iptal' THEN i.q ELSE -i.q END, 0), updated_at = now()
-      FROM (SELECT product_id, sum(quantity)::int AS q FROM order_items WHERE order_id = NEW.id AND stock_taken GROUP BY product_id) i
-     WHERE p.id = i.product_id AND p.admin_qty IS NOT NULL;
+    FOR i IN SELECT id, product_id, quantity, taken_qty FROM order_items WHERE order_id = NEW.id AND stock_taken ORDER BY product_id LOOP
+      SELECT admin_qty INTO have FROM products WHERE id = i.product_id FOR UPDATE;
+      IF NEW.status = 'iptal' THEN
+        IF have IS NOT NULL AND i.taken_qty > 0 THEN UPDATE products SET admin_qty = admin_qty + i.taken_qty, updated_at = now() WHERE id = i.product_id; END IF;
+        n := 0;
+      ELSE
+        n := least(coalesce(have, 0), i.quantity);  -- stok yetmiyorsa yalnız eldeki düşer; sonraki iptal de yalnız onu geri ekler
+        IF n > 0 THEN UPDATE products SET admin_qty = admin_qty - n, updated_at = now() WHERE id = i.product_id; END IF;
+      END IF;
+      UPDATE order_items SET taken_qty = n WHERE id = i.id;
+    END LOOP;
   END IF;
   RETURN NEW;
 END $$;

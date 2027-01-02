@@ -192,7 +192,7 @@ test('teklif: fiyatsız ürün kuralları (WhatsApp, JSON-LD, feed, vitrin, sepe
   const R0 = await import('../lib/rows.js');
   assert.equal(R0.unpackRows(R0.packRows([{ id: '1', sku: 'YAMAHA-F20GMHS', codeShown: 'Yamaha F20GMHS' }]))[0].codeShown, 'Yamaha F20GMHS');
   assert.ok(!('codeShown' in R0.unpackRows(R0.packRows([{ id: '1', sku: 'A' }]))[0]));
-  assert.match(read('lib/shop.js'), /INSERT INTO order_items \(order_id, product_id, sku, name, unit_price, quantity, shown_code, stock_taken\)/);
+  assert.match(read('lib/shop.js'), /INSERT INTO order_items \(order_id, product_id, sku, name, unit_price, quantity, shown_code, stock_taken, taken_qty\)/);
   // Garanti satırı: teklif ürününde "Türkiye distribütörü garantili ürünler" (Emre'nin kararı; marintek ile aynı).
   const W = await import('../lib/warranty.js');
   assert.deepEqual(W.warrantyLine({ source: 'teklif', brand: 'Yamaha' }), { strong: 'Türkiye distribütörü', rest: 'garantili ürünler.' });

@@ -73,6 +73,14 @@ test('veritabanı: kur yenilemesi, adet düşmesi, iptalde geri gelmesi', { skip
     assert.deepEqual([(await p()).admin_qty, (await p()).in_stock], [2, true]);
     await query("UPDATE orders SET status = 'odeme-bekleniyor' WHERE order_no = $1", [o1.orderNo]);
     assert.equal((await p()).admin_qty, 0);
+    // Stok yetmeden yeniden açılan sipariş iptal edilince olmayan adet üretilmez.
+    await query("UPDATE orders SET status = 'iptal' WHERE order_no = $1", [o1.orderNo]);
+    await updateProductAdmin(id, { ...base, qty: 1, qtyPrev: 2 });
+    await query("UPDATE orders SET status = 'odeme-bekleniyor' WHERE order_no = $1", [o1.orderNo]);
+    assert.equal((await p()).admin_qty, 0);
+    await query("UPDATE orders SET status = 'iptal' WHERE order_no = $1", [o1.orderNo]);
+    assert.equal((await p()).admin_qty, 1);
+    await updateProductAdmin(id, { ...base, qty: 0, qtyPrev: 1 });
     // Panel kararı kaldırılınca kaynağa döner.
     await updateProductAdmin(id, { ...base, amount: null, price: null, qty: null, qtyPrev: 0 });
     assert.deepEqual(await p(), { id, price: 1500, in_stock: false, admin_qty: null });

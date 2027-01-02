@@ -22,7 +22,8 @@ function Row({ p, rates, kaynak }) {
   const amount = parseTl(price);
   const site = amount > 0 ? panelFiyat({ amount, cur, vat }, rates) : null;
   const src = Number(state.source_price);
-  const dirty = price !== yaz(state.admin_amount ?? state.admin_price) || (amount !== null && (cur !== (state.admin_cur || 'TRY') || vat !== Boolean(state.admin_vat)))
+  const kayitli = state.admin_amount ?? state.admin_price;
+  const dirty = (price.trim() === '' ? kayitli != null : amount !== Number(kayitli ?? NaN)) || (amount !== null && (cur !== (state.admin_cur || 'TRY') || vat !== Boolean(state.admin_vat)))
     || stock !== stokSecimi(state) || (stock === 'adet' && qty !== yaz(state.admin_qty)) || hidden !== Boolean(state.admin_hidden);
 
   async function save(e) {
@@ -31,6 +32,7 @@ function Row({ p, rates, kaynak }) {
     const n = stock === 'adet' ? Number(qty.trim() === '' ? NaN : qty) : null;
     if (stock === 'adet' && !(Number.isInteger(n) && n >= 0 && n <= MAX_ADET)) return setMsg({ bad: true, text: 'Stok adedini tam sayı yazın (ör. 5).' });
     if (site && src > 0 && (site < src * 0.5 || site > src * 2) && !window.confirm(`Sitede ${priceText(site)} yazacak. Kaynak fiyatı ${priceText(src)}; fark çok büyük. Kaydedilsin mi?`)) return;
+    if (site && !(src > 0) && site < 1000 && !window.confirm(`Sitede ${priceText(site)} yazacak. Bu kadar düşük fiyat doğru mu?`)) return;
     setBusy(true);
     setMsg(null);
     try {
@@ -39,6 +41,9 @@ function Row({ p, rates, kaynak }) {
       if (r.ok) {
         const s = { ...state, ...r.product };
         setState(s);
+        setPrice(yaz(s.admin_amount ?? s.admin_price));
+        setCur(s.admin_cur || 'TRY');
+        setVat(Boolean(s.admin_vat));
         setStock(stokSecimi(s));
         setQty(yaz(s.admin_qty));
         setMsg({ text: 'Kaydedildi.' });
@@ -59,11 +64,11 @@ function Row({ p, rates, kaynak }) {
         <p className="pk-urun-st">
           <strong>{now}</strong>
           <span className={`pk-st ${state.in_stock ? 'pk-st-odeme-alindi' : 'pk-st-iptal'}`}>{state.in_stock ? 'Stokta' : 'Tükendi'}</span>
-          {state.admin_hidden ? <span className="pk-st pk-st-iptal">Gizli</span> : !visible ? <span className="pk-st">Sitede görünmüyor</span> : null}
+          {state.admin_hidden ? <span className="pk-st pk-st-iptal">Gizli</span> : !visible ? <span className="pk-st">Sitede görünmüyor{state.source === 'teklif' ? ' (fotoğraf bekliyor)' : ''}</span> : null}
           <span className="pk-meta">Kaynak: {src > 0 ? priceText(src) : 'fiyat yok'}, {state.source_in_stock ? 'stokta' : 'stok dışı'}</span>
         </p>
       </div>
-      <form className="pk-urun-form" onSubmit={save} aria-label={`${state.name} fiyat ve stok`}>
+      <form className="pk-urun-form" onSubmit={save} onChange={() => setMsg(null)} aria-label={`${state.name} fiyat ve stok`}>
         <label className="is-fiyat">Fiyat<input inputMode="decimal" value={price} onChange={(e) => setPrice(e.target.value)} placeholder="Kaynaktan" maxLength={14} /></label>
         <label>Para birimi<select value={cur} onChange={(e) => setCur(e.target.value)}>{PARA.map((c) => <option key={c} value={c}>{PARA_ADI[c]}</option>)}</select></label>
         <label>KDV<select value={vat ? '1' : ''} onChange={(e) => setVat(e.target.value === '1')}><option value="">Dahil</option><option value="1">Hariç</option></select></label>
@@ -71,7 +76,7 @@ function Row({ p, rates, kaynak }) {
         {stock === 'adet' && <label className="is-adet">Adet<input inputMode="numeric" value={qty} onChange={(e) => setQty(e.target.value.replace(/\D/g, ''))} maxLength={5} /></label>}
         <label className="pk-check"><input type="checkbox" checked={hidden} onChange={(e) => setHidden(e.target.checked)} /> Sitede gizle</label>
         <button disabled={busy || !dirty}>{busy ? 'Kaydediliyor' : 'Kaydet'}</button>
-        {amount > 0 && (cur !== 'TRY' || vat) && <p className="pk-meta pk-urun-site">{site ? <>Sitede <strong>{priceText(site)}</strong> yazar (KDV dahil)</> : 'Kur okunamadı; kaydederken yeniden denenir.'}</p>}
+        {amount > 0 && dirty && <p className="pk-meta pk-urun-site">{site ? <>Sitede <strong>{priceText(site)}</strong> yazar (KDV dahil)</> : 'Kur okunamadı; kaydederken yeniden denenir.'}</p>}
         {msg && <p className={`pk-urun-site ${msg.bad ? 'pk-error' : 'pk-note'}`} role="status">{msg.text}</p>}
       </form>
     </li>

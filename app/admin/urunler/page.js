@@ -7,19 +7,18 @@ import { adminProducts, productSources, categoryCounts, PRODUCT_FILTERS } from '
 
 export const metadata = { title: 'Ürünler · Yönetim', ...ADMIN_META };
 
-const KAYNAK_LABEL = { bati: 'Akü ve güneş (Batı Teknoloji)', su: 'Sublue, ePropulsion, Suex, Asiwo, Highfield', teklif: 'Dıştan takma motorlar', marintek: 'Marintek', deka: 'Dekamarine' };
+const KAYNAK_LABEL = { bati: 'Akü ve güneş (Batı Teknoloji)', su: 'Su altı, e-motor, bot', teklif: 'Dıştan takma motorlar', marintek: 'Marintek', deka: 'Dekamarine' };
 const STOK_LABEL = { stokta: 'Stokta', tukendi: 'Tükendi' };
-const DURUM_LABEL = { yayinda: 'Sitede görünen', bekleyen: 'Açıklama bekleyen', gizli: 'Gizlenen', elle: 'Elle düzenlenen' };
+const DURUM_LABEL = { yayinda: 'Sitede görünen', bekleyen: 'Yayına hazırlanan', gizli: 'Gizlenen', elle: 'Elle düzenlenen' };
 const str = (v, n = 80) => (typeof v === 'string' ? v.trim().slice(0, n) : '');
 
 export default async function AdminProductsPage({ searchParams }) {
   const st = await requireAdminPage();
   const sp = await searchParams;
   // Süzgeçsiz açılışta yalnız panelden yönetilen ürünler (Marintek ve Dekamarine otomatik takip edilir).
-  const bos = !Object.values(sp).some(Boolean);
-  const f = { q: str(sp.q), kaynak: bos ? 'panel' : str(sp.kaynak, 30), kategori: str(sp.kategori), stok: PRODUCT_FILTERS.stok[sp.stok] ? sp.stok : '', durum: PRODUCT_FILTERS.durum[sp.durum] ? sp.durum : '' };
+  const f = { q: str(sp.q), kaynak: Object.keys(sp).length ? str(sp.kaynak, 30) || 'tumu' : 'panel', kategori: str(sp.kategori), stok: PRODUCT_FILTERS.stok[sp.stok] ? sp.stok : '', durum: PRODUCT_FILTERS.durum[sp.durum] ? sp.durum : '' };
   const [list, sources, cats, rates] = await Promise.all([
-    adminProducts({ q: f.q, source: f.kaynak, group: f.kategori, stok: f.stok, durum: f.durum, page: sp.sayfa }),
+    adminProducts({ q: f.q, source: f.kaynak === 'tumu' ? '' : f.kaynak, group: f.kategori, stok: f.stok, durum: f.durum, page: sp.sayfa }),
     productSources(),
     categoryCounts(),
     savedRates().catch(() => ({})),
@@ -31,7 +30,7 @@ export default async function AdminProductsPage({ searchParams }) {
       <AdminNav active="urunler" admin={st.admin} />
       <form className="pk-form pk-inline" method="get" action="/admin/urunler" role="search">
         <label>Ad ya da ürün kodu<input name="q" defaultValue={f.q} maxLength={80} /></label>
-        <label>Kaynak<select name="kaynak" defaultValue={f.kaynak}><option value="panel">Panelden yönetilenler</option><option value="">Tümü</option>{sources.map((s) => <option key={s.source} value={s.source}>{KAYNAK_LABEL[s.source] || s.source} ({s.n})</option>)}</select></label>
+        <label>Kaynak<select name="kaynak" defaultValue={f.kaynak}><option value="panel">Panelden yönetilenler</option><option value="tumu">Tümü</option>{sources.map((s) => <option key={s.source} value={s.source}>{KAYNAK_LABEL[s.source] || s.source} ({s.n})</option>)}</select></label>
         <label>Kategori<select name="kategori" defaultValue={f.kategori}><option value="">Tümü</option>{cats.map((c) => <option key={c.slug} value={c.slug}>{c.name} ({c.total})</option>)}</select></label>
         <label>Stok<select name="stok" defaultValue={f.stok}><option value="">Tümü</option>{Object.entries(STOK_LABEL).map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select></label>
         <label>Durum<select name="durum" defaultValue={f.durum}><option value="">Tümü</option>{Object.entries(DURUM_LABEL).map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select></label>
