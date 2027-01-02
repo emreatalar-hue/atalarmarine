@@ -8,6 +8,7 @@ import ProductTile from '@/components/ProductTile.js';
 import RouteMap from '@/components/RouteMap.js';
 import Tabs from '@/components/Tabs.js';
 import { menuGroups } from '@/lib/catalog.js';
+import { kisayollar } from '@/lib/kisayol.js';
 import { catThumb } from '@/lib/kategori-gorsel.js';
 import { waHref, waAsk, telHref } from '@/lib/contact.js';
 import { toDepartments } from '@/lib/departments.js';
@@ -34,15 +35,6 @@ const DAY = [
   ['sualti', 'Suyun altına'],
   ['yankoy', 'Yan koya, sessizce'],
   ['aksam', 'Akşam güverteye'],
-];
-// Yuvarlak kısayollar: [görsel, ad, adres, gereken kategori]. Kategoride stokta ürün yoksa kısayol gösterilmez.
-const BALLOONS = [
-  ['benzinli', 'Benzinli motor', '/kategori/deniz-motoru/benzinli', 'deniz-motoru'],
-  ['elektrikli', 'Elektrikli motor', '/kategori/deniz-motoru/elektrikli', 'deniz-motoru'],
-  ['bot', 'Şişme bot', '/kategori/sisme-bot', 'sisme-bot'],
-  ['ringo', 'Ringo', '/kategori/tekne-su-sporu/ringo', 'tekne-su-sporu'],
-  ['sup', 'Kürek sörfü', '/kategori/tekne-su-sporu/kurek-sorfu', 'tekne-su-sporu'],
-  ['scooter', 'Su altı scooterı', '/kategori/su-alti-scooter', 'su-alti-scooter'],
 ];
 const LOGOS = ['mercury', 'tohatsu', 'tomking', 'epropulsion', 'torqeedo', 'highfield', 'joker', 'x-cape', 'humminbird', 'vitrifrigo', 'connelly', 'sublue'];
 
@@ -91,7 +83,7 @@ export default async function HomePage() {
     const o = opts.find(([slug]) => names[slug]);
     return o ? <a className="am-more" href={`/kategori/${o[0]}${o[2] || ''}`}>{o[1]}</a> : null;
   };
-  const balloons = BALLOONS.filter(([, , , need]) => names[need]);
+  const balloons = kisayollar((slug) => Boolean(names[slug]));
   const brandKeys = new Set(data.brands.map((b) => b.key));
   // Marka vitrini: yalnız logolar (Emre'nin isteği, 2026-12-28). Önce öne çıkan markalar, ardından ürünü en çok olanlar; logosu olmayan marka yazılmaz.
   const withLogo = new Set(brandLogos());
@@ -146,7 +138,7 @@ export default async function HomePage() {
         <nav className="am-balloons pk-wrap" aria-label="Ürün türleri">
           <ul>
             {balloons.map(([img, t, href]) => (
-              <li key={img}><a href={href}><img src={`/ana/tur-${img}-320.webp`} width="320" height="320" alt="" loading="lazy" decoding="async" /><span>{t}</span></a></li>
+              <li key={img}><a href={`/kategori/${href}`}><img src={`/ana/${img}-320.webp`} width="320" height="320" alt="" loading="lazy" decoding="async" /><span>{t}</span></a></li>
             ))}
           </ul>
         </nav>
