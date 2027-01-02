@@ -1,0 +1,199 @@
+{
+ "slug": "tekne-su-tesisati-donar-mi",
+ "baslik": "Tekne su tesisatı donar mı? Boşaltma ve antifriz hesabı",
+ "aciklama": "Ayazda boiler, hidrofor ve musluk neden çatlar, hangi sırayla boşaltılır, kaç litre antifriz gerekir? Boru hacmi hesabı ve baharda yıkama adımları.",
+ "tarih": "2027-01-06T13:00:00+03:00",
+ "kategori": "tekne-tatli-su",
+ "ozet": "Boruyu çatlatan buzun kendisi değil, kapalı muslukla buz arasında sıkışan sudur. Boşaltıp muslukları açık bırakmak işin yarısıdır.",
+ "kisaCevap": "Evet, ayazda donar. Teknede ısıtma yoksa depoyu, boileri ve hidroforu boşaltın, muslukları açık bırakın. Su kalan alçak noktalar için propilen glikol esaslı, içme suyu tesisatına uygun antifriz geçirin. 20 metre boru ve emiş hattı yaklaşık 3 litre tutar. Boileri devreden çıkarırsanız 8-10 litre ürün çoğu küçük teknede yeter.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "5039230"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Kış boyunca uğramadığınız tekneye martta gelir, hidroforu açarsınız. Pompa durmaz, sintineden su sesi gelir. Ocak ayındaki iki ayaz gecenin faturası baharda kesilir. Boşaltma bir öğleden sonranızı alır, çatlak boiler ise bütün dolabı söktürür."
+  },
+  {
+   "t": "h2",
+   "x": "İstanbul'da gerçekten donar mı?"
+  },
+  {
+   "t": "p",
+   "x": "Meteoroloji'nin 1950-2025 kayıtlarında İstanbul'un ocak ve şubat ortalama en düşük sıcaklığı 4,2 °C'dir. Yani sıradan bir kış gecesi tesisatı dondurmaz. Ama aynı kayıtlarda en düşük değer ocakta -6,8, şubatta -9 °C'dir. Tesisatı ortalama değil, o tek gece bozar. Göl teknesinde, iç bölgede ya da karaya alınmış teknede risk daha yüksektir, çünkü gövdenin altını ılıtan deniz yoktur."
+  },
+  {
+   "t": "p",
+   "x": "En açıktaki parçalar önce donar: kıç duşu, güverte yıkama musluğu, kabuğa yapışık giden hortum, kıç dolabındaki pompa."
+  },
+  {
+   "t": "h2",
+   "x": "Boru neden patlar?"
+  },
+  {
+   "t": "p",
+   "x": "Su donunca hacmi yaklaşık yüzde 9 artar. Ama çoğu zaman borunun duvarını iten buz değildir. Buz büyürken önündeki sıvı suyu sıkıştırır. Yolun ucunda kapalı bir musluk ya da çekvalf varsa o suyun gidecek yeri yoktur, basınç hızla yükselir ve en zayıf ekten çıkar. Musluğu açık bırakma öğüdünün nedeni budur: suya kaçacak bir yol verirsiniz."
+  },
+  {
+   "t": "p",
+   "x": "Bir de büyük hacimler var. [30 litrelik boiler](/urun/quick-nautic-boiler-hacim-l-30-5039230) dolu kalıp donarsa içindeki su yaklaşık 2,7 litre yer daha ister. Kapalı bir kazanın bunu verecek boşluğu yoktur. Bu yüzden boşaltırken asla atlanmaması gereken parça boilerdir."
+  },
+  {
+   "t": "h2",
+   "x": "Boşaltma sırası"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Boilerin elektriğini sigortadan kesin. Su ısıtan rezistans susuz çalışırsa yanar. Sıcak suyun soğumasını bekleyin.",
+    "Muslukları açıp hidroforla depoyu bitirin. Hava gelmeye başlayınca hidroforun sigortasını kapatın.",
+    "Sıcak ve soğuk bütün çıkışları açın. Kıç duşunu, güverte musluğunu ve duş başlığını unutmayın. Başlıkları söküp hortumu aşağı sarkıtın.",
+    "[Boileri](/kategori/tekne-tatli-su/boiler) kendi boşaltma ağzından akıtın. Girişinde çoğunlukla çekvalf bulunur, musluk açmak kazanı boşaltmaz.",
+    "[Hidroforun](/kategori/tekne-tatli-su/hidrofor) giriş ve çıkış hortumunu ayırın, pompayı birkaç saniye çalıştırıp içindeki suyu attırın. [Filtre kabını](/urun/jabsco-pompa-filtresi-model-46400-0000-1620753) ve varsa [basınç tankını](/urun/osculati-basinc-tanki-hacim-litre-1-1636601) da boşaltın.",
+    "Hattın en alçak ekini açın. Hortum sarkıyorsa su orada bekler, kaldırıp iki uca doğru akıtın.",
+    "Mikser kollarını ortada ve açık bırakın. Boiler sigortasının üstüne \"boş, açma\" yazın."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Motor suyuyla ısınan boilerde iki ayrı hat vardır. Motora giden hortumlar soğutma devresidir, onları sökmeyin. O devrenin antifrizi motorun kılavuzuna göre seçilir ve aşağıda anlattığımız üründen farklıdır."
+  },
+  {
+   "t": "h2",
+   "x": "Antifriz kaç litre gerekir?"
+  },
+  {
+   "t": "p",
+   "x": "Hat iyi eğimliyse ve tamamen boşaldıysa İstanbul kışında boşaltmak çoğu teknede yeterli olur. Su kalan çukurlar varsa ya da tekne uzun donların olduğu yerdeyse hatta antifriz geçirilir. Miktarı borunun iç hacmi belirler:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "Hortumun bir metresinde kalan su",
+   "sutunlar": [
+    "İç çap",
+    "1 metrede",
+    "Örnek hat",
+    "Hacim"
+   ],
+   "satirlar": [
+    [
+     "12 mm",
+     "0,11 L",
+     "20 m soğuk ve sıcak hat",
+     "2,3 L"
+    ],
+    [
+     "16 mm",
+     "0,20 L",
+     "10 m ana hat",
+     "2,0 L"
+    ],
+    [
+     "19 mm",
+     "0,28 L",
+     "3 m emiş hattı",
+     "0,9 L"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "12 mm iç çaplı 20 metre hat ve 3 metre emiş hortumu birlikte yaklaşık 3,1 litre tutar. Demek ki 4 litre yeter mi? Yetmez. Hatta kalan su ürünü seyreltir. Örneğin yüzde 30 glikollü 3 litre ürün, boruda kalmış 1,5 litre suyla karışırsa oran yüzde 20'ye iner. Her musluktan şişedeki renk gelene kadar akıtmak gerekir. Defender, küçük teknelerin çoğu için 2-3 galon, yani yaklaşık 8-11 litre verir. Bizim hattın üç katına yakındır ve makul bir paydır."
+  },
+  {
+   "t": "p",
+   "x": "Boileri devreden çıkarmazsanız hesap değişir: antifriz önce 30 litrelik kazanı doldurur, sonra sıcak musluğa ulaşır. Toplam 33 litreyi geçer. Aynı işi kısa bir baypas hortumuyla 8-10 litreye indirirsiniz."
+  },
+  {
+   "t": "h2",
+   "x": "Hatta nasıl geçirilir?"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Boşalan boilerin temiz su giriş ve çıkışını ayırıp iki hortumu birbirine ekleyin. Her yıl yapacaksanız [vanalı](/kategori/tekne-tatli-su/vana) kalıcı bir baypas kurdurabilirsiniz, yerleşimi tesisata göre değişir.",
+    "Hidroforun emiş hortumunu depodan ayırıp antifriz kovasına daldırın. Ürünü depoya dökmeyin. Dipte kalan suyla karışır, baharda yıkaması da uzun sürer.",
+    "Pompayı açın, pompaya en yakın musluktan başlayın. Renk şişedekiyle aynı olunca kapatıp sıradakine geçin. Her mikserde sıcak ve soğuğu ayrı ayrı akıtın.",
+    "Duşu, güverte musluğunu ve tatlı suyla çalışan tuvaletin besleme hattını da listeye koyun. Tuvaletin kendisi için kılavuzuna bakın, her üretici antifriz önermez.",
+    "Pompayı kapatın, sonra muslukları açık bırakın. Akanı kaba toplayın, denize dökmeyin."
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "Hangi antifriz?"
+  },
+  {
+   "t": "p",
+   "x": "Etikette iki ifade arayın: propilen glikol ve içme suyu tesisatına uygunluk. Otomobil radyatörüne konan etilen glikol zehirlidir, bu hatta asla girmez. Alkol karışımlı ucuz ürünler de bazı plastiklere ve contalara zarar verebilir."
+  },
+  {
+   "t": "p",
+   "x": "Şişedeki büyük rakamı da doğru okuyun. Amerikan ürünlerindeki \"-50 °F\" yaklaşık -46 °C eder ama bu donma noktası değil, borunun patlamasına karşı verilen değerdir. Practical Sailor böyle bir üründe katılaşmanın yaklaşık -13 °C'de başladığını, ürünün sulu kar kıvamında kalması gerektiğini, ama tamamen donan bir örneğin de görüldüğünü yazar. Üzerine su eklerseniz koruma iyice azalır. Hazır ürün seyreltilmez."
+  },
+  {
+   "t": "h2",
+   "x": "Baharda geri dönüş"
+  },
+  {
+   "t": "p",
+   "x": "Önce boileri baypasta bırakıp hattı temiz suyla yıkayın. Renk, köpük ve tat kalmayana kadar her musluğu akıtın. Sonra boileri bağlayıp doldurun. Sıcak musluktan kesintisiz su gelmeden elektriğini açmayın. İlk basınçta [hortum eklerine](/kategori/tekne-tatli-su/hortum-ve-hortum-baglantilari) kuru peçeteyle bakın. Gece testiyle sızıntı aramayı [su hesabı yazımızda](/blog/uc-gunluk-tur-icin-su-hesabi) anlatmıştık. Tuvaletin kışlığı ayrı bir iştir, onun için [pompa kolu yazısına](/blog/tekne-tuvaleti-kolu-neden-sertlesir) bakın."
+  },
+  {
+   "t": "h2",
+   "x": "Geç kaldınız ve su gelmiyor"
+  },
+  {
+   "t": "p",
+   "x": "Ayaz sabahı musluktan su gelmiyorsa hidroforu zorlamayın, sigortasını kapatın. Muslukları açın, dolap kapaklarını aralayın ve kabini başında durarak yavaşça ısıtın. Açık alev ve sıcak hava tabancası kullanmayın, plastik boru yumuşar, teknede yangın çıkabilir. Çözüldükten sonra pompayı birkaç saniyelik aralarla açın, ekleri tek tek gözleyin. Çatlak, buz eriyene kadar kendini göstermez."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "5039230",
+    "1620753",
+    "1636601"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Teknede yaşıyorum, yine de boşaltmalı mıyım?",
+   "c": "Isıtılan kabindeki hattı boşaltmanız gerekmez. Kıç duşu ve güverte musluğu gibi dışarıdaki kolları ayrı bir vanayla kesip boşaltın. Ayaz gecesi lavabo altı dolapların kapağını açık bırakın ki ılık hava boruya ulaşsın."
+  },
+  {
+   "s": "Depoyu tamamen boşaltmak şart mı?",
+   "c": "Boş depo en güvenlisidir ve baharda bayat suyla uğraşmazsınız. Yarım depoda genleşmeye yer vardır ama dipteki çıkış rakoru ve ona bağlı hortum yine su doludur, ilk zarar orada görülür."
+  },
+  {
+   "s": "Hattı kompresörle üflesem olur mu?",
+   "c": "Her teknede sonuç vermez. Hava en kolay yolu bulur, alçaktaki suyun üstünden geçebilir. Yüksek basınç da ekleri açar. Üfleyecekseniz tesisatınızın basınç sınırını bilen bir servise yaptırın."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Meteoroloji Genel Müdürlüğü: İstanbul iklim istatistikleri",
+   "url": "https://mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ISTANBUL"
+  },
+  {
+   "ad": "JLC: Understanding How Water Pipes Freeze",
+   "url": "https://www.jlconline.com/how-to/plumbing/understanding-how-water-pipes-freeze_o"
+  },
+  {
+   "ad": "Defender: Winterizing the potable water system",
+   "url": "https://defender.com/en_us/winterizing-guide/potable-water-system"
+  },
+  {
+   "ad": "Compass Marine: Winterizing water systems",
+   "url": "https://pbase.com/mainecruising/water_system_winterizing&page=all"
+  },
+  {
+   "ad": "Practical Sailor: Marine antifreeze problems",
+   "url": "https://www.practical-sailor.com/blog/The-Cold-Case-of-the-Frozen-Antifreeze-11331-1.html"
+  },
+  {
+   "ad": "Soundings: Winterizing the water system",
+   "url": "https://soundingsonline.com/news/winterizing-water-system/"
+  }
+ ]
+}

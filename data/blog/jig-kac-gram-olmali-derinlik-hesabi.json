@@ -1,0 +1,237 @@
+{
+ "slug": "jig-kac-gram-olmali-derinlik-hesabi",
+ "baslik": "Jig kaç gram olmalı? Derinlik ve ip açısıyla hesap",
+ "aciklama": "Metreye bir gram mı, üç gram mı? İki kuralın farkı, derinliğe göre gram tablosu, ipin açısını ölçen basit test ve ip kalınlığının jig ağırlığına etkisi.",
+ "tarih": "2027-01-06T17:00:00+03:00",
+ "kategori": "tekne-balikcilik",
+ "ozet": "Doğru jig, dibi bulan en ağır jig değil, ipi dik tutan en hafif jigdir. Bunu ölçmek için ekrandaki derinlik ve renkli ip yeter.",
+ "kisaCevap": "Sakin suda metre başına 1 gramla başlayın: 40 metrede 40 gram. Hızlı çekilen jigde Shimano ekibinden bir uzman metreye yaklaşık 3,3 gram önerir. Kararı ipin açısı verir. Salınan ip, derinliği onda birden az geçiyorsa ağırlık uygundur. Fazlası için yüzde 20-30 ağır jig takın ya da ipi inceltin.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "34338006"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Aynı teknede iki kişi, aynı 40 metre. Biri 80 gramla dibi hissediyor, öteki 80 gramla neye dokunduğunu bilmiyor. Gram aynı, ip farklı. Jig seçiminde \"kaç gram\" sorusunun yarısı kutuda, yarısı makaranın üstündedir."
+  },
+  {
+   "t": "h2",
+   "x": "Metreye bir gram mı, üç gram mı?"
+  },
+  {
+   "t": "p",
+   "x": "İnternette iki kural dolaşır ve birbirini tutmaz. Avustralya'da resif üstünde, çoğunlukla 60 metreye kadar kullanılan başlangıç, metre başına 1 gramdır. Shimano'nun ekibinden Benny Ortiz ise hızlı çekilen jigde ayak (feet) başına 1 gram, yavaş çalışan jigde bunun bir buçuk katına yakın bir değer verir. Bir metre 3,3 ayaktır, yani ikinci kural metreye çevrilince yaklaşık 3,3 ve 4,9 gram eder."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Derinliğe göre başlangıç ağırlığı",
+   "sutunlar": [
+    "Derinlik",
+    "Hafif başlangıç, 1 g/m",
+    "Hızlı jig, 3,3 g/m",
+    "Yavaş jig, 4,9 g/m"
+   ],
+   "satirlar": [
+    [
+     "20 m",
+     "20 g",
+     "65 g",
+     "100 g"
+    ],
+    [
+     "40 m",
+     "40 g",
+     "130 g",
+     "195 g"
+    ],
+    [
+     "60 m",
+     "60 g",
+     "200 g",
+     "295 g"
+    ],
+    [
+     "80 m",
+     "80 g",
+     "260 g",
+     "390 g"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "İki kural da yanlış değildir, farklı av biçimlerini anlatır. Birincisi hafif takım ve ince iple, acele etmeden çalışılan jig içindir. Ortiz akıntının zayıf olduğu suda bile daha ağırdan başlar, çünkü ipi dik tutmayı öne alır. Koyda ve sakin havada ilk sütundan başlayıp yukarı çıkmak daha ucuz ve daha zevklidir. [60 gramlık MJ068](/urun/protackle-mj068-jig-yem-boy-9-cm-renk-04-34306004) ile yetiniyorsanız 200 gramla kolunuzu yormanın anlamı yoktur."
+  },
+  {
+   "t": "h2",
+   "x": "Açı testi: ekrandaki derinlik ile ipteki metre"
+  },
+  {
+   "t": "p",
+   "x": "Salt Water Sportsman'in yavaş jig için verdiği ölçü basittir: ipi dik tutabildiğiniz en hafif jigi kullanın. Peki dik olduğunu nasıl anlarsınız? Her 10 metrede renk değiştiren bir ip ve [balık bulucu](/kategori/tekne-balikcilik/balik-bulucu) yeter. Jig dibe değdiği anda salınan metreyi sayın, ekrandaki derinliğe bölün. Ekrandaki sayının neyi gösterdiğini [koni açısı yazımızda](/blog/balik-bulucu-koni-acisi) anlattık."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Derinlik 40 metreyken ipin açısı",
+   "sutunlar": [
+    "Salınan ip",
+    "Açı",
+    "Ne yapmalı?"
+   ],
+   "satirlar": [
+    [
+     "41 m",
+     "Yaklaşık 13°",
+     "Ağırlık uygun"
+    ],
+    [
+     "43 m",
+     "Yaklaşık 22°",
+     "Kabul edilir, dibi hissediyorsanız kalın"
+    ],
+    [
+     "46 m",
+     "Yaklaşık 30°",
+     "Yüzde 20-30 ağır jig"
+    ],
+    [
+     "50 m",
+     "Yaklaşık 37°",
+     "Daha ağır jig ve daha ince ip"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Hesap dik üçgendir: derinliği salınan ipe bölün, çıkan sayının ters kosinüsü düşeyle yapılan açıdır. Gerçekte ip suda hafif bir yay çizer, o yüzden sonucu yaklaşık sayın. Denizde hesap makinesi de gerekmez. 40 metrede 4 metre fazla, 60 metrede 6 metre fazla ip, sınırın geldiğini söyler."
+  },
+  {
+   "t": "p",
+   "x": "Tablodaki yüzde 20-30 payı, metreye 1 gram kuralını da aktaran Seabreeze yazısının önerisidir. Açı neden önemli? 37 derecede kamışı bir metre kaldırdığınızda jig bir metre yükselmez, size doğru kayar. Balığın vuruşu da kola geç ve yumuşak gelir."
+  },
+  {
+   "t": "h2",
+   "x": "Açıyı akıntı değil, fark yaratır"
+  },
+  {
+   "t": "p",
+   "x": "Tekne ile su aynı hızla sürükleniyorsa ip dik kalır, akıntı 2 knot olsa bile (suyun her derinlikte aynı hızda aktığını varsayarsak). Açıyı açan, rüzgârın tekneyi sudan farklı hızda itmesidir. Jigin dibe iniş süresini sayın ve bu hız farkıyla çarpın. 1 knot saniyede yaklaşık 0,51 metredir. Jig 40 metreye 25 saniyede iniyorsa:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "25 saniyelik inişte yatay kayma",
+   "sutunlar": [
+    "Tekne ile su arasındaki fark",
+    "Kayma",
+    "Açı"
+   ],
+   "satirlar": [
+    [
+     "0,5 knot",
+     "6,4 m",
+     "Yaklaşık 9°"
+    ],
+    [
+     "1 knot",
+     "12,9 m",
+     "Yaklaşık 18°"
+    ],
+    [
+     "1,5 knot",
+     "19,3 m",
+     "Yaklaşık 26°"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Yani rüzgâr sertleşince ilk çare ağır jig değildir. Motorla ipin üstüne gelmek ya da deniz çapasıyla sürüklenmeyi yavaşlatmak aynı jigi yeniden işe yarar hâle getirir. Jigi teknenin sürüklendiği yöne doğru biraz ileri atmak da işe yarar, dibe vardığında tekne onun üstüne gelmiş olur."
+  },
+  {
+   "t": "h2",
+   "x": "İp inceldikçe jig ağırlaşır"
+  },
+  {
+   "t": "p",
+   "x": "Suyun ipe uyguladığı direnç, kabaca ipin çapıyla orantılıdır. 0,40 mm ipten 0,25 mm ipe geçmek bu direnci yaklaşık yüzde 38 azaltır. Takımda başka hiçbir şey değiştirmeden ip dikleşir."
+  },
+  {
+   "t": "p",
+   "x": "Karşılığında çekerden verirsiniz. [Steelex 8 örgülü ip 0,25 mm](/urun/protackle-steelex-8-orgulu-ip-misina-boy-0-25-mm-ambalaj-400-m-21210250) 30 lb, aynı ipin 0,40 mm'si 60 lb taşır. Salt Water Sportsman'e göre yavaş jig makaralarına genellikle 15-40 lb örgü ip sarılır. 30 lb yaklaşık 13,6 kilodur, freni buna göre ayarlamak için [misina ve fren hesabına](/blog/misina-cekeri-ve-fren-ayari) bakın. Ucuna florokarbon köstek bağlayın, jigi fırdöndüsüz doğrudan kösteğe verin."
+  },
+  {
+   "t": "h2",
+   "x": "Biçim de gramın parçasıdır"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Uzun ve ince jig suyu keser, hızlı iner. Akıntı kuvvetliyken ve hızlı çekişte bunu seçin.",
+    "Geniş ve yassı jig salınarak iner, balığa daha uzun süre görünür. Zayıf akıntı ister.",
+    "Inchiku, ağır gövdenin ardında oynayan yumuşak bir etekle gelir. Yavaş kaldırıp indirmek yeter. [80 gramlık](/urun/protackle-004-inchiku-jigging-yem-renk-06-agirlik-80-g-34338006) ve [120 gramlık](/urun/protackle-004-inchiku-jigging-yem-renk-06-agirlik-120-g-34331206) ağırlıkları aynı renkte bulabilirsiniz."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Ağırlaştırırken aynı biçimde kalın. 80 gramlık geniş jigden 100 gramlık ince jige geçerseniz iki şeyi birden değiştirmiş olursunuz, hangisinin işe yaradığını bilemezsiniz."
+  },
+  {
+   "t": "h2",
+   "x": "Örnek: 45 metrede üç deneme"
+  },
+  {
+   "t": "p",
+   "x": "Derinlik 45 metre, ip 0,25 mm, hafif rüzgâr var. Kuraldan başlıyoruz: 45 grama en yakın jig [42 gramlık Enchaner](/urun/protackle-enchaner-jig-yem-boy-14-cm-renk-12-33634212). Örneğin salınan ip 54 metre çıktı. 45'i 54'e bölünce açı yaklaşık 34 derece eder, hafif kaldı. Yüzde 30 eklenince 55 gram bulunur, 56 gramlık boy takılır. Bu kez 50 metre, yani yaklaşık 26 derece. Hâlâ sınırın üstünde. Yüzde 30 daha eklenince 73 gram eder, aynı modelin bir üst boyu 84 gramdır. Onunla 47 metre ölçülür, açı yaklaşık 17 dereceye iner. Av bu ağırlıkla yapılır. Üç deneme beş dakika sürer ve o gün bütün tekneye yeter."
+  },
+  {
+   "t": "p",
+   "x": "Bu yüzden kutuya tek ağırlıktan on tane değil, basamaklı birkaç ağırlık koyun. 30-60 metre arasında avlanan biri için 40, 60, 80, 120 ve [180 gram](/urun/protackle-snapper-jigging-yem-renk-01-agirlik-180-g-33321801) iyi bir dizidir. Tam sayılar değil, basamaklar önemlidir, elinizdeki modelin boylarına uyun. Kamışın üstündeki atar sınırını aşmayın. Ağır jig için kamış ve makara da o sınıfta olmalıdır. Öteki modeller [sert yem](/kategori/tekne-balikcilik/sert-yem) sayfasındadır."
+  },
+  {
+   "t": "h2",
+   "x": "Bordada iki küçük önlem"
+  },
+  {
+   "t": "p",
+   "x": "Jig dibe takılırsa örgü ipi elinize dolayıp çekmeyin, keser. İpi bir koç boynuzuna ya da tahta takoza sarıp tekneyle yavaşça gerin, yüzünüzü ip doğrultusundan uzak tutun. Balığı alırken sallanan boştaki iğneye dikkat edin, pense ve eldiven kullanın. Çıkmadan önce tür, boy ve adet sınırları için Tarım ve Orman Bakanlığı'nın yürürlükteki amatör avcılık kurallarına bakın."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "34338006",
+    "34331206",
+    "33634212",
+    "21210250"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Jig dibe değdiğini nasıl anlarım?",
+   "c": "İp akarken birden gevşer. Hafif jigde ve rüzgârda bu an kaçar. Kamış ucunu değil, su yüzeyindeki ipi izleyin. İp bir an durup yeniden akmaya başlıyorsa jig dibe değmiştir, tekne sürüklendikçe ip boşalıyordur. Makarayı kapatıp hemen bir metre kaldırın."
+  },
+  {
+   "s": "Ağır jig daha mı çok balık tutar?",
+   "c": "Hayır. Ağır jig dibe çabuk iner ama düşerken daha kısa süre görünür. İpi dik tuttuğunuz sürece hafif olan balığa daha çok zaman tanır."
+  },
+  {
+   "s": "Kıyıdan atarken de aynı hesap geçer mi?",
+   "c": "Geçmez. Kıyıda ağırlığı derinlik değil, kamışın atar değeri ve istediğiniz mesafe belirler. İp zaten eğik çalışır, açı testi yalnız tekneden dikey avda anlamlıdır."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Seabreeze: Slow Jigging for Snapper, Depth and Jig Weight",
+   "url": "https://www.seabreeze.com.au/Articles/Fishing/Slow-Jigging-for-Snapper-Depth-and-Jig-Weight"
+  },
+  {
+   "ad": "Shimano: Jig Selection Tips by Benny Ortiz",
+   "url": "https://fish.shimano.com/en-US/news/news-listing/jig-selection-benny-ortiz.html"
+  },
+  {
+   "ad": "Salt Water Sportsman: How to Slow-Pitch Jig",
+   "url": "https://www.saltwatersportsman.com/howto/slow-pitch-jig/"
+  }
+ ]
+}

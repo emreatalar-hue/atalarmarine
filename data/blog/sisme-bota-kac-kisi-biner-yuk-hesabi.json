@@ -1,0 +1,244 @@
+{
+ "slug": "sisme-bota-kac-kisi-biner-yuk-hesabi",
+ "baslik": "Şişme bota kaç kişi biner? Plaka ve kilo hesabı",
+ "aciklama": "Plakadaki kişi sayısı ile en yüksek yük aynı şey değildir. Motor, yakıt ve kışlık giysiyle beş bot üzerinde örnek hesap, denge ve sefer planı.",
+ "tarih": "2027-01-06T09:00:00+03:00",
+ "kategori": "sisme-bot",
+ "ozet": "Dört kişilik bot, ocak ayında dört kişiyi taşımayabilir. Motoru, yakıtı ve kışlık giysiyi düşünce geriye kalan kilo cevabı verir.",
+ "kisaCevap": "Plakadaki en yüksek yükten motoru, yakıtı ve malzemeyi çıkarın, kalanı kişi ağırlığına bölün. Sonuç ile plakadaki kişi sayısından küçük olanı sınırdır. 375 kg taşıyan dört kişilik botta 49 kg motor ve malzemeyle 326 kg kalır. Bu, 75 kiloluk dört kişiye yeter, kışlık giysi ve çantayla 85 kiloya çıkan kişilerden üçüne.",
+ "gorsel": {
+  "tip": "urun",
+  "sku": "Ultralite290"
+ },
+ "govde": [
+  {
+   "t": "p",
+   "x": "Akşam yemeği kıyıda, tekne demirde, bot kıçta bağlı. Dört kişisiniz, botun plakasında da 4 yazıyor. Binersiniz ve su tutamakların hemen altına kadar gelir. Plaka yanlış değildir. Yalnız tek bir sayı okunmuş, yanındaki kilo atlanmıştır."
+  },
+  {
+   "t": "h2",
+   "x": "Plakada iki ayrı sınır var"
+  },
+  {
+   "t": "p",
+   "x": "Avrupa Birliği mevzuatına göre yapılmış botun üzerinde sabit bir üretici plakası bulunur. Burada hem önerilen kişi sayısı hem de kilogram olarak en yüksek yük yazar. İkisi birlikte geçerlidir, hangisi önce dolarsa sınır odur."
+  },
+  {
+   "t": "p",
+   "x": "Yönetmelik bu yükü yakıt, su, kumanya, çeşitli donanım ve insanların toplamı olarak tanımlar. Botun kendi ağırlığı bunun dışındadır. Motor konusunda plakalar ve kılavuzlar her zaman aynı açıklıkta değildir. Plakada motor simgesi varsa dahildir, belirsizse siz dahil sayın. Hesabı 30 kilo güvenli tarafa kaydırmanın zararı yoktur."
+  },
+  {
+   "t": "h2",
+   "x": "Önce insan dışındaki kiloları toplayın"
+  },
+  {
+   "t": "p",
+   "x": "Örnekte [Parsun F6A](/urun/parsun-f6a-6-hp-distan-takma-deniz-motoru-4-zamanli-kisa-uzun-saft-secenekli-ipli-yekeli) motoru kullandık, sürüme göre 27-28 kg gelir. Benzinin litresini yaklaşık 0,75 kg saydık. Malzeme satırı bizim tahminimizdir, kendi çantanızı ev terazisinde tartın."
+  },
+  {
+   "t": "tablo",
+   "baslik": "Kimse binmeden önce botta olan yük",
+   "sutunlar": [
+    "Kalem",
+    "Ağırlık"
+   ],
+   "satirlar": [
+    [
+     "Motor",
+     "28 kg"
+    ],
+    [
+     "12 litre benzin ve bidonu",
+     "11 kg"
+    ],
+    [
+     "Çapa, halat, kürek, pompa, el feneri",
+     "10 kg"
+    ],
+    [
+     "Toplam",
+     "49 kg"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Elektrikli motorda bidon yoktur ama batarya vardır. [ePropulsion Spirit 2](/urun/epropulsion-spirit-2-uzun-saft-elektrikli-distan-takma-motor-2-kw-sasspirit2uzun) motoru bağlantı ayağıyla 13,2, bataryası 10,4 kg gelir, ikisi yaklaşık 24 kg eder. Ağırlığı iki parça hâlinde bota vermek de tek parça motoru eğilip uzatmaktan kolaydır."
+  },
+  {
+   "t": "h2",
+   "x": "Beş botta kalan kilo kaç kişi eder?"
+  },
+  {
+   "t": "p",
+   "x": "Highfield kılavuzu yetişkini yaklaşık 75 kg sayar. Ağustosta şortla bu makuldür. Ocakta mont, bot, can yeleği ve sırt çantası eklenince kişi başı 85 kg daha gerçekçi bir örnektir. 49 kiloyu düştükten sonra tablo şöyle çıkar:"
+  },
+  {
+   "t": "tablo",
+   "baslik": "49 kg motor ve malzeme düşülünce binebilecek kişi",
+   "sutunlar": [
+    "Bot",
+    "En yüksek yük",
+    "Plaka kişi sınırı",
+    "Kalan",
+    "75 kg ile",
+    "85 kg ile"
+   ],
+   "satirlar": [
+    [
+     "Highfield Ultralite 240",
+     "296 kg",
+     "3",
+     "247 kg",
+     "3",
+     "2"
+    ],
+    [
+     "Highfield Ultralite 260",
+     "340 kg",
+     "3",
+     "291 kg",
+     "3",
+     "3"
+    ],
+    [
+     "Highfield Ultralite 290",
+     "375 kg",
+     "4",
+     "326 kg",
+     "4",
+     "3"
+    ],
+    [
+     "X-Cape 250, ahşap taban",
+     "450 kg",
+     "3",
+     "401 kg",
+     "3",
+     "3"
+    ],
+    [
+     "Highfield Ultralite 310",
+     "585 kg",
+     "5",
+     "536 kg",
+     "5",
+     "5"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "İki satıra dikkat edin. [Ultralite 290](/urun/highfield-ultralite-290-cm-aluminyum-taban-sisme-bot-ultralite290) yazın dört, kışın üç kişiliktir. Değişen bot değil, üzerinizdeki giysidir. [X-Cape 250](/urun/x-cape-ahsap-tabanli-sisme-bot-250-cm-koyu-gri-acik-gri-2250513b) satırında ise kilo dört kişiye yeter görünür, ama üretici üç kişi demiştir. Kalan kiloyu dördüncü kişiyle değil, erzakla kullanabilirsiniz. Tablodaki yük değerleri ürün sayfalarındandır, sizin botunuzda plakada ne yazıyorsa o geçerlidir."
+  },
+  {
+   "t": "p",
+   "x": "Bazı botlarda \"3+1\" ya da \"5+1\" yazar. Highfield kılavuzunda artı bir yetişkin değildir: çocukların toplam ağırlığı 37,5 kiloyu geçmezse ve toplam yük sınırın altında kalırsa kişi sayısı artabilir. Ultralite 260 kılavuzda 3+1 olarak da geçer, tabloda ürün sayfasındaki 3 değerini aldık. Başka markada bu işaretin anlamını kendi kılavuzundan okuyun."
+  },
+  {
+   "t": "h2",
+   "x": "Hesapta görünmeyen yük: içerideki su"
+  },
+  {
+   "t": "p",
+   "x": "Yağmurdan ya da serpintiden sonra tabanda biriken su da yüktür. 2 metreye 0,8 metrelik bir tabanda 5 cm su 80 litre, yani 80 kilo eder. Bir kişi daha binmiş gibi olur, üstelik bu kişi her dalgada yer değiştirir. Highfield kılavuzu da denge bölümünde, sintinedeki suyun en azda tutulmasını ister. Binmeden önce boşaltın."
+  },
+  {
+   "t": "p",
+   "x": "Basınç da hesabın parçasıdır. Yumuşak hortum aynı yükte daha çok çöker. Serin havada bot kendiliğinden yumuşar, nedenini ve ölçümünü [şişme botun hava kaçırması](/blog/sisme-bot-hava-kaciriyor) yazısında anlattık. Kılavuzdaki değeri aşmadan tamamlayın."
+  },
+  {
+   "t": "h2",
+   "x": "Ağırlığı nereye koymalı?"
+  },
+  {
+   "t": "p",
+   "x": "Motor zaten kıçtadır. Dümendeki kişi de oraya oturunca iki yük üst üste biner. Kalabalık binişte sıra şöyle işler:"
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Motoru ve bidonu önceden yerleştirin, tek kişiyle dengeye bakın.",
+    "İlk binen ortaya otursun. Botun kenarına basmayın, alçak durup ağırlığınızı orta çizgiye verin.",
+    "Sonraki kişileri sağa ve sola eşit dağıtın. En ağır yolcu en kıça değil, ortaya yakın otursun.",
+    "Çantaları yere, ortaya koyun. Sırtta çanta taşımayın, suya düşen kişiyi aşağı çeker.",
+    "Herkes oturmadan motoru çalıştırmayın. Hareket hâlinde kimse ayağa kalkmasın, pruvaya oturmasın."
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "Bir sefer mi, iki sefer mi?"
+  },
+  {
+   "t": "p",
+   "x": "Altı kişi kıyıya gidecek, kıyı 400 metre uzakta, bot 3 knot ile yani dakikada yaklaşık 93 metre yol alıyor. Kışın üç kişilik sınırla sürücü her seferde iki yolcu taşır. Beş yolcu için üç sefer gerekir. Üç gidiş ve iki dönüş toplam 2.000 metre, yani yaklaşık 22 dakikadır."
+  },
+  {
+   "t": "p",
+   "x": "Yazın dört kişilik sınırla iki gidiş, bir dönüş yeter: 1.200 metre, yaklaşık 13 dakika. Aradaki fark 9 dakikadır. Yachting Monthly dergisinin öğüdü de aynıdır: fazla yüklemek yerine iki sefer yapın."
+  },
+  {
+   "t": "p",
+   "x": "Plakadaki yükü her havada hedef sayı gibi görmeyin. Avustralya denizcilik kurumu AMSA, kendi ülkesindeki plakada yazan kapasitenin sakin su varsayımına dayandığını, rüzgâr ve dalga arttıkça azaltılması gerektiğini hatırlatır. Dönüşte hava sertleşecekse hesabı ona göre yapın. Gerekirse kıyıda bekleyin."
+  },
+  {
+   "t": "h2",
+   "x": "Hareketten önce bir dakikalık kontrol"
+  },
+  {
+   "t": "ul",
+   "x": [
+    "Yol ne kadar kısa olursa olsun herkesin üzerinde [can yeleği](/kategori/tekne-guvenlik/can-yelegi) var.",
+    "Motorun güvenlik kordonu sürücüye bağlı. Çekince motorun durduğunu denediniz.",
+    "Kürekler içeride. Motor susarsa o küreklerle dönebileceğiniz bir mesafedesiniz.",
+    "Gece ise çalışan bir el feneri, su geçirmez kılıfta bir telefon var.",
+    "Karaya çıkınca botu yüklü çekmeyin. Önce indirin, sonra kaldırın ya da tekerlek kullanın."
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Botu mataforaya alırken de boş olmalıdır. Kılavuz, kaldırmadan önce donanımın çıkarılmasını, suyun boşaltılmasını ve içinde kimsenin bulunmamasını ister. Yeni bot seçiyorsanız önce kışlık kilonuzu hesaplayın, sonra [şişme bot](/kategori/sisme-bot) sayfasındaki yük sütununa bakın. Pompa ve tekerlek gibi parçalar [bot ekipmanı](/kategori/sisme-bot/ekipman) bölümündedir."
+  },
+  {
+   "t": "urunler",
+   "sku": [
+    "Ultralite290",
+    "Ultralite260",
+    "2250513B",
+    "2313001"
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Kısa mesafede bir kişi fazla binse ne olur?",
+   "c": "Mesafe kısalınca yük azalmaz. Alçalan bot yandan geçen teknenin dalgasını içeri alır, motor kıça çöker ve dönüşte denge bozulur. İkinci sefer birkaç dakika sürer."
+  },
+  {
+   "s": "Daha güçlü motor takarsam daha çok yük taşır mıyım?",
+   "c": "Hayır. Taşıma sınırı botundur, motorla büyümez. Güçlü motor genellikle daha ağırdır ve yolculara kalan kiloyu azaltır. Plakadaki en yüksek motor gücünü ve kılavuzdaki motor ağırlığını da aşmayın."
+  },
+  {
+   "s": "Köpeğim kişi sayılır mı?",
+   "c": "Kişi sayısına girmez ama kilosu yüke eklenir. Botta yer değiştirdiği için yere, ortaya oturtun. 30 kiloluk bir köpek, tablodaki motordan biraz ağırdır."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "2013/53/AB sayılı direktif, Ek I: üretici plakası ve en yüksek yük",
+   "url": "https://www.legislation.gov.uk/eudr/2013/53/annexes/2020-01-31"
+  },
+  {
+   "ad": "Highfield Ultralite kullanım kılavuzu",
+   "url": "https://www.highfieldboats.com/wp-content/uploads/2023/11/Owners-Manual-UL-4in1-2023-V1.pdf"
+  },
+  {
+   "ad": "AMSA: Overloading of tenders",
+   "url": "https://www.amsa.gov.au/tenders/overloading"
+  },
+  {
+   "ad": "Yachting Monthly: How to use your tender safely",
+   "url": "https://www.yachtingmonthly.com/sailing-skills/use-tender-safely-60768"
+  }
+ ]
+}
