@@ -20,14 +20,14 @@ function Sayi({ ad, birim, v, set, min, max, yardim }) {
     </label>
   );
 }
-const Secim = ({ ad, v, set, liste }) => <label className="ar-alan"><span>{ad}</span><select value={v} onChange={(e) => set(e.target.value)}>{liste.map(([k, t]) => <option key={k} value={k}>{t}</option>)}</select></label>;
+const Secim = ({ ad, v, set, liste, yardim }) => <label className="ar-alan"><span>{ad}</span><select value={v} onChange={(e) => set(e.target.value)}>{liste.map(([k, t]) => <option key={k} value={k}>{t}</option>)}</select>{yardim && <small>{yardim}</small>}</label>;
 const Onay = ({ ad, v, set }) => <label className="ar-onay"><input type="checkbox" checked={v} onChange={(e) => set(e.target.checked)} /> <span>{ad}</span></label>;
 
 function Sonuc({ ana, satirlar = [], not }) {
   return (
     <div className="ar-sonuc" role="status">
       <h2>Sonuç</h2>
-      {ana ? <p className="ar-ana">{ana}</p> : <p>Sonucu görmek için bütün kutuları doldurun.</p>}
+      {ana ? <p className="ar-ana">{ana}</p> : <p>Sonucu görmek için kutuları doldurun, işaretli değerleri düzeltin.</p>}
       {ana && satirlar.length > 0 && <dl>{satirlar.filter(Boolean).map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
       {ana && not && <p className="ar-not">{not}</p>}
     </div>
@@ -111,7 +111,7 @@ function Boya({ urunler, hepsi }) {
   const yelken = tip !== 'motorlu';
   const v = { boy: sayi(boy, 2, 40), en: sayi(en, 0.8, 12), cekim: yelken ? sayi(cekim, 0.3, 5) : 0, verim: sayi(verim, 2, 15) };
   const r = Object.values(v).every((x) => x !== null) ? zehirliBoya({ tip, ...v, kat: Number(kat) }) : null;
-  const kutular = r ? urunler.map((u) => ({ ...u, adet: Math.ceil(r.litre / u.deger - 0.005) })).filter((u) => u.adet <= 12 && (u.deger > 2 || r.litre <= 2.5)) : [];
+  const kutular = r ? urunler.map((u) => ({ ...u, adet: Math.ceil(r.litre / u.deger - 1e-9) })).filter((u) => u.adet <= 12 && (u.deger > 2 || r.litre <= 2.5)) : [];
   const marka = new Map();
   for (const u of kutular) { const k = u.name.split(/ (?:Yumuşak|Sert|Zehirli)/)[0]; if (!marka.has(k)) marka.set(k, u); }
   return (
@@ -122,14 +122,14 @@ function Boya({ urunler, hepsi }) {
         <Sayi ad="En" birim="m" v={en} set={setEn} min={0.8} max={12} />
         {yelken && <Sayi ad="Su çekimi" birim="m" v={cekim} set={setCekim} min={0.3} max={5} />}
         <Secim ad="Kat sayısı" v={kat} set={setKat} liste={[['1', '1 kat'], ['2', '2 kat'], ['3', '3 kat']]} />
-        <Sayi ad="Bir litrenin örttüğü alan" birim="m²" v={verim} set={setVerim} min={2} max={15} yardim="Kutuda yazan değerin 0,8 katı." />
-      </>} sonuc={<Sonuc ana={r && `${y(Math.ceil(r.litre * 10 - 1e-9) / 10, 1)} litre zehirli boya`} satirlar={r ? [['Su altı yüzeyi', `${y(r.yuzey, 1)} m²`], ['Boyanacak toplam', `${y(r.toplam, 1)} m²`]] : []} not="Su hattındaki ek kat toplamın içindedir. Hesap yaklaşıktır, kutuya göre yukarı yuvarlayın." />} />
-      <Urunler liste={[...marka.values()].slice(0, 4)} hepsi={hepsi} etiket={(p) => `${y(p.deger, 2)} L kutudan yaklaşık ${p.adet} adet`} />
+        <Sayi ad="Bir litrenin örttüğü alan" birim="m²" v={verim} set={setVerim} min={2} max={15} yardim="Kutudaki m² ÷ kutunun litresi x 0,8." />
+      </>} sonuc={<Sonuc ana={r && `Yaklaşık ${y(r.litre, 1)} litre zehirli boya`} satirlar={r ? [['Su altı yüzeyi', `${y(r.yuzey, 1)} m²`], ['Boyanacak toplam', `${y(r.toplam, 1)} m²`]] : []} not="Su hattındaki ek kat toplamın içindedir. Hesap yaklaşıktır, kutuya göre yukarı yuvarlayın." />} />
+      <Urunler liste={[...marka.values()].slice(0, 4)} hepsi={hepsi} etiket={(p) => `${y(p.deger, 3)} L kutudan yaklaşık ${p.adet} adet`} />
     </>
   );
 }
 
-const ORNEK = [['Buzdolabı', '45', '12'], ['LED ışıklar', '10', '5'], ['Hidrofor', '60', '0,5'], ['Demir feneri', '3', '10'], ['Telefon, tablet', '20', '4']];
+const ORNEK = [['Buzdolabı', '45', '12'], ['LED ışıklar', '10', '5'], ['Hidrofor', '60', '0,5'], ['Demir feneri', '3', '10'], ['Telefon', '20', '4']];
 function Aku({ urunler, hepsi }) {
   const [l, setL] = useState(ORNEK.map(([ad, w, saat], id) => ({ id, ad, w, saat })));
   const [gun, setGun] = useState('2');
@@ -174,9 +174,9 @@ function Panel({ urunler, hepsi }) {
     <>
       <Duzen form={<>
         <Sayi ad="Günlük tüketim, 12 V" birim="Ah" v={ah} set={setAh} min={1} max={1000} yardim={<>Bilmiyorsanız <a href="/araclar/aku-kapasitesi">akü hesabından</a> bulun.</>} />
-        <Secim ad="Tekneyi kullandığınız en az güneşli ay" v={ay} set={setAy} liste={Object.keys(ISINIM).map((k) => [k, k])} />
+        <Secim ad="Tekneyi kullandığınız en az güneşli ay" v={ay} set={setAy} liste={Object.keys(ISINIM).map((k) => [k, k])} yardim="Ayınız listede yoksa ondan daha az güneşli olanı seçin." />
         <Onay ad="Direk ya da bumba gölgesi düşüyor" v={golge} set={setGolge} />
-      </>} sonuc={<Sonuc ana={r && `En az ${y(r.watt)} W güneş paneli`} satirlar={r ? [[`${ay} ayı günlük ışınımı`, `${y(ISINIM[ay], 2)} kWh/m²`]] : []} not="Bulutlu günler için bir üst gücü seçin." />} />
+      </>} sonuc={<Sonuc ana={r && `En az ${y(r.watt)} W güneş paneli`} satirlar={r ? [[`${ay} ayı günlük ışınımı`, `${y(ISINIM[ay], 2)} kWh/m²`]] : []} not="Çıkan gücün bir üstündeki paneli seçin." />} />
       <Urunler liste={r ? uygunlar(urunler, r.watt, { coklu: 2, tavan: 1.8 }) : []} hepsi={hepsi} etiket={(p) => `${y(p.deger)} W${p.adet > 1 ? `, ${adetli(p)}` : ''}`} />
     </>
   );
@@ -200,8 +200,9 @@ function Kablo({ urunler, hepsi }) {
         <Secim ad="İzin verilen kayıp" v={kayip} set={setKayip} liste={[['3', 'Yüzde 3: motor, pompa, elektronik'], ['10', 'Yüzde 10: aydınlatma']]} />
         <Onay ad="Kablo makine dairesinden geçiyor" v={mak} set={setMak} />
       </>} sonuc={r && !r.kesit
-        ? <Sonuc ana="95 mm² yetmiyor" satirlar={[['Kayıp için gereken kesit', `${y(r.gerek, 1)} mm²`]]} not="Mesafeyi kısaltın, 24 V düşünün ya da deniz elektrikçisine danışın." />
-        : <Sonuc ana={r && `En az ${y(r.kesit, 1)} mm² kablo`} satirlar={r ? [['Gerilim kaybı', `${y(r.dusum, 2)} V (yüzde ${y(r.yuzde, 1)})`], ['Bu kablonun akım sınırı', `${y(r.sinir)} A`], ['Sigorta en çok', `${y(r.sigorta, 1)} A`]] : []} not="Sigorta değeri cihazın kılavuzundan alınır, yukarıdaki sınırı aşmaz." />} />
+        ? <Sonuc ana="95 mm² tek kablo yetmiyor" satirlar={[r.neden === 'akim' ? ['95 mm² ile en çok', `${y(r.enCok)} A`] : ['Kayıp için gereken kesit', `${y(r.gerek, 1)} mm²`]]}
+          not={r.neden === 'akim' ? 'Bu akım için hattı deniz elektrikçisi tasarlamalıdır.' : `Mesafeyi kısaltın${volt === '12' ? ', 24 V sistem düşünün' : ''} ya da deniz elektrikçisine danışın.`} />
+        : <Sonuc ana={r && `En az ${y(r.kesit, 1)} mm² kablo`} satirlar={r ? [['Gerilim kaybı', `${y(r.dusum, 2)} V (${r.yuzde < 0.1 ? "yüzde 0,1'den az" : `yüzde ${y(r.yuzde, 1)}`})`], ['Bu kablonun akım sınırı', `${y(r.sinir)} A`], ['Sigorta en çok', `${y(r.sigorta, 1)} A`]] : []} not="Sigorta değeri cihazın kılavuzundan alınır, yukarıdaki sınırı aşmaz." />} />
       <Urunler liste={r?.kesit ? uygunlar(urunler, r.kesit, { tavan: 2.6 }) : []} hepsi={hepsi} etiket={(p) => `${y(p.deger, 1)} mm²`} />
     </>
   );

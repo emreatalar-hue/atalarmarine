@@ -44,7 +44,8 @@ test('kablo: kayıp blogdakiyle aynı, akım sınırı ve sigorta güvenli', () 
   yakin(r.dusum, 0.55, 0.01);
   assert.equal(kablo({ akim: 50, mesafe: 0.5, kayip: 10 }).kesit, 10); // ısınma belirler
   assert.equal(kablo({ akim: 50, mesafe: 0.5, kayip: 10, makine: true }).kesit, 16);
-  assert.equal(kablo({ akim: 200, mesafe: 50 }).kesit, null);
+  assert.equal(kablo({ akim: 200, mesafe: 50 }).neden, 'kayip');
+  assert.equal(kablo({ akim: 190, mesafe: 1, makine: true }).neden, 'akim');
   for (let akim = 0.5; akim <= 250; akim += 0.5) for (const makine of [false, true]) for (const mesafe of [0.2, 5, 20]) {
     const k = kablo({ akim, mesafe, makine });
     if (!k.kesit) continue;
@@ -54,11 +55,17 @@ test('kablo: kayıp blogdakiyle aynı, akım sınırı ve sigorta güvenli', () 
 });
 test('sayı okuma ve ürün seçimi', () => {
   assert.equal(sayi('7,5', 1, 10), 7.5);
+  assert.equal(sayi('7.5', 1, 10), 7.5);
+  assert.equal(sayi('1.500', 0, 5000), 1500);
+  assert.equal(sayi('1.500,5', 0, 5000), 1500.5);
+  assert.equal(sayi('1.500', 1, 10), null);
+  assert.equal(sayi('0.125', 0, 5000), 0.125);
   for (const x of ['', 'abc', '-1', '11', '1,2,3', '1e5']) assert.equal(sayi(x, 1, 10), null);
   const u = [100, 200, 300].map((deger) => ({ deger, brand: 'A', price: deger }));
   assert.deepEqual(uygunlar(u, 150, { coklu: 4 }).map((x) => [x.deger, x.adet]), [[200, 1], [100, 2]]);
   assert.deepEqual(uygunlar(u, 150).map((x) => x.deger), [200, 300]);
   assert.deepEqual(uygunlar(u, 5000), []);
+  assert.equal(uygunlar(u, 203)[0].deger, 300);
 });
 test('araç metinleri: yazı ve görsel var, açıklama sınırda, uzun tire yok', () => {
   for (const a of ARACLAR) {

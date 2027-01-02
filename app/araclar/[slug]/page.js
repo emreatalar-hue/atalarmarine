@@ -5,6 +5,7 @@ import AracListe from '@/components/AracListe.js';
 import { aracBul } from '@/lib/araclar.js';
 import { aracUrunleri } from '@/lib/arac-urun.js';
 import { livePosts } from '@/lib/blog.js';
+import PageCrumbs from '@/components/PageCrumbs.js';
 import { pageOg } from '@/lib/seo.js';
 import { waAsk, waHref } from '@/lib/contact.js';
 import { sellerInfo } from '@/lib/shop.js';
@@ -25,7 +26,7 @@ export default async function AracPage({ params }) {
   const { mobile } = sellerInfo();
   return (
     <div className="pk-wrap ar">
-      <nav className="pk-crumbs" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/araclar">Hesaplama araçları</a></nav>
+      <PageCrumbs name={a.ad} path={`/araclar/${a.slug}`} ust={[['Hesaplama araçları', '/araclar']]} />
       <h1>{a.baslik}</h1>
       <p className="pk-lead">{a.kisa}</p>
       <Arac slug={a.slug} urunler={urunler} hepsi={a.hepsi} />
