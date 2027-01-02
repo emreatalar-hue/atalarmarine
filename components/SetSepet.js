@@ -43,10 +43,10 @@ export default function SetSepet({ set }) {
         <h2>Setin tutarı</h2>
         <dl>
           <div><dt>{secili.length} ürün, KDV dahil</dt><dd>{priceText(t.ara)}</dd></div>
-          <div><dt>Kargo</dt><dd>{agir ? 'Teklif alın' : t.kargo > 0 ? priceText(t.kargo) : 'Ücretsiz'}</dd></div>
+          <div><dt>Kargo</dt><dd>{!secili.length ? '-' : agir ? 'Teklif alın' : t.kargo > 0 ? priceText(t.kargo) : 'Ücretsiz'}</dd></div>
           <div className="is-top"><dt>{agir ? 'Toplam, kargo hariç' : 'Toplam'}</dt><dd>{priceText(t.ara + (agir ? 0 : t.kargo))}</dd></div>
         </dl>
-        {agir && <p>{AGIR_ZINCIR_NOTU}</p>}
+        {agir && <p className="st-agir">{AGIR_ZINCIR_NOTU}</p>}
         <button type="button" className="pk-btn" disabled={!secili.length} onClick={() => {
           for (const s of secili) add(s.urun.sku, s.adet, s.urun.max);
           trackItems('add_to_cart', secili.map((s) => gaItem({ sku: s.urun.sku, name: s.urun.name, price: s.urun.price, qty: s.adet })));

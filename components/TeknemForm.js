@@ -15,7 +15,8 @@ export default function TeknemForm({ usturmacalar, boyalar }) {
   const [f, setF] = useState(BOS);
   const [mesaj, setMesaj] = useState('');
   useEffect(() => { if (ready && tekne) setF(metin(tekne)); }, [ready]); // eslint-disable-line react-hooks/exhaustive-deps
-  const bad = hatalar(f);
+  const [bos, setBos] = useState(false);
+  const bad = [...hatalar(f), ...(bos && !f.boy.trim() ? ['boy'] : [])];
   const put = (k) => (e) => { setMesaj(''); setF((x) => ({ ...x, [k]: e.target.value })); };
   const sayiKutu = (k, ad, yardim, zorunlu = false) => (
     <label className="ar-alan"><span>{ad}</span>
@@ -26,7 +27,8 @@ export default function TeknemForm({ usturmacalar, boyalar }) {
   const kaydet = (e) => {
     e.preventDefault();
     const t = temizle(f);
-    if (!t || bad.length) return setMesaj('Tekne boyunu yazın, işaretli değerleri düzeltin.');
+    if (!f.boy.trim()) { setBos(true); return setMesaj('Tam boyu yazın.'); }
+    if (!t || bad.length) return setMesaj('İşaretli değerleri düzeltin.');
     return setMesaj(teknemYaz(t) ? 'Tekneniz bu cihazda kaydedildi.' : 'Tarayıcınız kayda izin vermiyor (gizli sekme olabilir).');
   };
   const yelken = f.tip !== 'motorlu';
@@ -69,8 +71,8 @@ export default function TeknemForm({ usturmacalar, boyalar }) {
             </> : <p>Litreyi hesaplamak için {tekne.tip === 'motorlu' ? 'en ölçüsünü' : 'en, su hattı boyu ve su çekimini'} de yazın.</p>}
           </section>
           <section>
-            <h3>Hazır gelen hesaplar</h3>
-            <p>Bu araçlar tekne bilgilerinizle açılır.</p>
+            <h3>Hesaplar ve motorunuz</h3>
+            <p>Zincir ve kablo araçları tekne bilgilerinizle açılır.</p>
             <p className="ar-bag"><a href="/araclar/zincir-boyu">Zincir boyu</a><a href="/araclar/kablo-kesiti">Kablo kesiti, {tekne.volt} V</a>{tekne.motor && <a href={`/ara?q=${encodeURIComponent(tekne.motor)}`}>{tekne.motor} ürünleri</a>}<a href="/kategori/tekne-motor-aksami">Motor aksamı</a></p>
           </section>
         </div>

@@ -10,7 +10,7 @@ import { useTeknem } from './Teknem.js';
 const y = (n, d = 0) => n.toLocaleString('tr-TR', { maximumFractionDigits: d });
 
 /** Kayıtlı tekne (components/Teknem.js) varsa kutuları bir kez doldurur; üstte hangi bilgilerin kullanıldığı yazar. doldur(tekne) → kullanılan alan sayısı. */
-function Kayitli({ doldur }) {
+function Kayitli({ doldur, eksik }) {
   const { tekne, ready } = useTeknem();
   const [n, setN] = useState(0);
   useEffect(() => {
@@ -18,7 +18,7 @@ function Kayitli({ doldur }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ready]);
   if (!ready) return null;
-  return <p className="ar-kayitli">{tekne && n > 0 ? <>{tekne.ad || 'Teknenizin'} {tekne.ad ? 'için kayıtlı' : 'kayıtlı'} ölçüleriyle dolduruldu. <a href="/teknem">Değiştirin</a></> : !tekne ? <>Ölçüleri her seferinde yazmayın: <a href="/teknem">teknenizi kaydedin</a></> : <><a href="/teknem">Teknem sayfasından</a> eksik ölçüleri ekleyebilirsiniz.</>}</p>;
+  return <p className="ar-kayitli">{tekne && n > 0 ? <>{eksik?.(tekne) || ''}{tekne.ad || 'Teknenizin'} {tekne.ad ? 'için kayıtlı' : 'kayıtlı'} ölçüleriyle dolduruldu. <a href="/teknem">Değiştirin</a></> : !tekne ? <>Ölçüleri her seferinde yazmayın: <a href="/teknem">teknenizi kaydedin</a></> : <><a href="/teknem">Teknem sayfasından</a> eksik ölçüleri ekleyebilirsiniz.</>}</p>;
 }
 /** [değer, kutuyu dolduran işlev] çiftlerinden dolu olanları yazar. */
 const yaz = (...c) => c.filter(([v, set]) => v && (set(String(v).replace('.', ',')), true)).length;
@@ -133,7 +133,7 @@ function Boya({ urunler, hepsi }) {
   for (const u of kutular) { const k = u.name.split(/ (?:Yumuşak|Sert|Zehirli)/)[0]; if (!marka.has(k)) marka.set(k, u); }
   return (
     <>
-      <Kayitli doldur={(t) => { setTip(t.tip); if (t.tip !== 'motorlu' && !t.suhatti) setBoy(''); return yaz([t.tip === 'motorlu' ? t.boy : t.suhatti, setBoy], [t.en, setEn], [t.cekim, setCekim]); }} />
+      <Kayitli eksik={(t) => t.tip !== 'motorlu' && !t.suhatti && 'Su hattı boyu kayıtlı değil, aşağıya yazın. Diğer kutular: '} doldur={(t) => { setTip(t.tip); if (t.tip !== 'motorlu' && !t.suhatti) setBoy(''); return yaz([t.tip === 'motorlu' ? t.boy : t.suhatti, setBoy], [t.en, setEn], [t.cekim, setCekim]); }} />
       <Duzen form={<>
         <Secim ad="Gövde" v={tip} set={setTip} liste={Object.entries(GOVDE).map(([k, [t]]) => [k, t])} />
         <Sayi ad={yelken ? 'Su hattı boyu' : 'Tam boy'} birim="m" v={boy} set={setBoy} min={2} max={40} />
