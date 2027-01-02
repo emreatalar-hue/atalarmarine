@@ -41,6 +41,8 @@ export default async function AccountPage() {
       <h2 id="fatura">Fatura bilgilerim</h2>
       <InvoiceForm initial={invoice} />
       <p className="pk-meta">Adres ve fatura bilgileriniz şifreli saklanır; ödeme sayfasında tek tıkla seçebilirsiniz.</p>
+      <h2>Teknem</h2>
+      <p><a className="am-more" href="/teknem">Teknenizin ölçülerini kaydedin ya da değiştirin</a></p>
       <h2>Hesap güvenliği</h2>
       <TwoFactorSettings enabled={me.totpEnabled} />
     </div>

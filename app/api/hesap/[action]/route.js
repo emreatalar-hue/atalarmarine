@@ -6,7 +6,7 @@ import { currentCustomer } from '@/lib/auth.js';
 import { clientIp } from '@/lib/ip.js';
 import { sameOrigin, readJson, rateLimit, audit } from '@/lib/security.js';
 import { listFavorites, addFavorites, removeFavorite, favoriteProductsResolved } from '@/lib/favorites.js';
-import { listAddresses, saveAddress, deleteAddress, makeDefaultAddress, getInvoice, saveInvoice, deleteInvoice } from '@/lib/saved-info.js';
+import { listAddresses, saveAddress, deleteAddress, makeDefaultAddress, getInvoice, saveInvoice, deleteInvoice, getBoat, saveBoat, deleteBoat } from '@/lib/saved-info.js';
 import { requestOrderLink, confirmOrderLink, linkFeatureReady, LINK_SENT_TEXT } from '@/lib/guest-orders.js';
 
 export const runtime = 'nodejs';
@@ -18,16 +18,24 @@ const okJson = (data = {}) => NextResponse.json({ ok: true, ...data }, { headers
 const SLOW = 'Çok fazla istek. Lütfen biraz sonra tekrar deneyin.';
 const LOGIN = 'Önce giriş yapın.';
 
-// Favori listesi (üye): okumadır, Origin gerekmez; yanıt yalnız oturum sahibinin listesidir.
+// Favori listesi ve kayıtlı tekne (üye): okumadır, Origin gerekmez; yanıt yalnız oturum sahibinindir.
 export async function GET(request, { params }) {
   const { action } = await params;
-  if (action !== 'favori') return fail(404, 'Bulunamadı.');
+  if (action !== 'favori' && action !== 'tekne') return fail(404, 'Bulunamadı.');
   const me = await currentCustomer();
+  if (action === 'tekne') {
+    try {
+      return okJson(me ? { member: true, tekne: await getBoat(me.id) } : { member: false, tekne: null });
+    } catch (err) {
+      console.error('[hesap tekne]', err.message);
+      return fail(500, 'Tekne kaydı okunamadı.');
+    }
+  }
   if (!me) return okJson({ member: false, ids: null });
   return okJson({ member: true, ids: await listFavorites(me.id) });
 }
 
-const MEMBER_ACTIONS = new Set(['favori-ekle', 'favori-cikar', 'adres-kaydet', 'adres-sil', 'adres-varsayilan', 'fatura-kaydet', 'fatura-sil', 'siparis-bagla-iste', 'siparis-bagla-onay']);
+const MEMBER_ACTIONS = new Set(['favori-ekle', 'favori-cikar', 'adres-kaydet', 'adres-sil', 'adres-varsayilan', 'fatura-kaydet', 'fatura-sil', 'tekne-kaydet', 'tekne-sil', 'siparis-bagla-iste', 'siparis-bagla-onay']);
 
 export async function POST(request, { params }) {
   const { action } = await params;
@@ -79,6 +87,15 @@ export async function POST(request, { params }) {
       case 'fatura-sil':
         await deleteInvoice(me.id);
         return okJson({ invoice: null });
+
+      case 'tekne-kaydet': {
+        const r = await saveBoat(me.id, body.tekne);
+        if (r.error) return fail(400, r.error);
+        return okJson({ tekne: r.tekne });
+      }
+      case 'tekne-sil':
+        await deleteBoat(me.id);
+        return okJson({ tekne: null });
 
       case 'siparis-bagla-iste': {
         if (!linkFeatureReady()) return fail(404, 'Bulunamadı.');

@@ -12,7 +12,7 @@ export default function SetListe({ setler, h: H = 'h3', genis = false }) {
           <H>{s.ad}</H>
           <span>{s.kisa}</span>
           <strong>{priceText(setToplam(s.parcalar).ara)}</strong>
-          <small>KDV dahil, kargo hariç</small>
+          <small>kargo ve KDV dahil</small>
         </a></li>
       ))}
     </ul>

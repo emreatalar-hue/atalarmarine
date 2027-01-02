@@ -69,7 +69,7 @@ export default async function RootLayout({ children }) {
         <link rel="preload" href="/yazi/righteous-latin-400-normal.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <link rel="preload" href="/yazi/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
       </head>
-      <body>
+      <body data-uye={customer ? '1' : undefined}>
         <a className="am-skip" href="#icerik">İçeriğe geç</a>
         <div className="pk-strip">
           <div className="pk-wrap">

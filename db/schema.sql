@@ -942,3 +942,9 @@ CREATE OR REPLACE TRIGGER products_price_log AFTER INSERT ON products FOR EACH R
 CREATE OR REPLACE TRIGGER products_price_log_upd AFTER UPDATE ON products FOR EACH ROW WHEN (NEW.price IS DISTINCT FROM OLD.price) EXECUTE FUNCTION products_price_log();
 -- İlk kurulum: geçmişi olmayan ürünün bugünkü fiyatı başlangıç satırıdır.
 INSERT INTO price_log (product_id, price) SELECT id, price FROM products p WHERE price > 0 AND NOT EXISTS (SELECT 1 FROM price_log l WHERE l.product_id = p.id) ON CONFLICT DO NOTHING;
+-- Üyenin kayıtlı teknesi (/teknem; Emre'nin onayı, 2027-01-02, lib/saved-info.js). Tek şifreli JSON, bağlam kullanıcı kimliğine bağlı; üye başına bir tekne.
+CREATE TABLE IF NOT EXISTS customer_boats (
+  user_id    uuid PRIMARY KEY REFERENCES users (id) ON DELETE CASCADE,
+  data_enc   text NOT NULL,
+  updated_at timestamptz NOT NULL DEFAULT now()
+);

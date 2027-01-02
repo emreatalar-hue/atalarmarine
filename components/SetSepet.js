@@ -19,7 +19,7 @@ export default function SetSepet({ set }) {
   const secili = satir.filter((s) => s.on);
   const tam = satir.every((s) => s.on || !s.ana);
   const t = setToplam(secili, tam);
-  const tekFark = setToplam(secili).kargo - setToplam(secili, true).kargo;
+  const ayri = setToplam(secili).kargo;
   const agir = t.kg > ZINCIR_KG_SINIR;
   return (
     <div className="st-govde">
@@ -54,7 +54,7 @@ export default function SetSepet({ set }) {
           trackItems('add_to_cart', secili.map((s) => gaItem({ sku: s.urun.sku, name: s.urun.name, price: s.urun.price, qty: s.adet })));
           setDone(secili.length);
         }}>Seti sepete ekle</button>
-        {!agir && secili.length > 0 && tekFark > 0 && <p className="st-not">{tam ? `Sete tek kargo ücreti: ürünleri ayrı almaya göre ${priceText(tekFark)} daha az kargo ödersiniz.` : `Ana parçaların hepsini seçerseniz sete tek kargo ücreti uygulanır, ${priceText(tekFark)} daha az ödersiniz.`}</p>}
+        {!agir && secili.length > 0 && <p className="st-not">{tam ? `Set olarak aldığınız için kargo ücretsiz.${ayri > 0 ? ` Parçaları ayrı alsaydınız ${priceText(ayri)} kargo eklenirdi.` : ''}` : '“Ana parça” yazanların hepsini seçerseniz setin kargosu ücretsiz olur.'}</p>}
         <p role="status" className="st-oldu">{done > 0 && <>{done} ürün sepetinize eklendi. <a href="/sepet">Sepete git</a></>}</p>
         <p className="st-not">İstemediğiniz parçanın işaretini kaldırın. Sepette tek tek değiştirebilirsiniz.</p>
       </div>

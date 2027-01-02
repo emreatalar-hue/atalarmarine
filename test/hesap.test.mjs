@@ -60,7 +60,7 @@ test('kayıtlı bilgiler şifreli ve kullanıcıya bağlı bağlamla saklanır; 
   assert.doesNotMatch(enc, /Gizli/);
   assert.throws(() => decryptJson(enc, `customer_addresses.data:${B}`), 'başka kullanıcının bağlamıyla çözülmez');
   const schema = await src('db/schema.sql');
-  for (const t of ['favorites', 'customer_addresses', 'customer_invoices', 'order_link_tokens']) assert.match(schema, new RegExp(`CREATE TABLE IF NOT EXISTS ${t} `));
+  for (const t of ['favorites', 'customer_addresses', 'customer_invoices', 'customer_boats', 'order_link_tokens']) assert.match(schema, new RegExp(`CREATE TABLE IF NOT EXISTS ${t} `));
   assert.match(schema, /ALTER TABLE orders ADD COLUMN IF NOT EXISTS email_bidx text;/);
   const fav = await src('lib/favorites.js');
   for (const m of fav.matchAll(/FROM favorites[^`']*/g)) assert.match(m[0], /user_id = \$1/);

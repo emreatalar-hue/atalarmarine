@@ -9,9 +9,9 @@ const BOS = { ad: '', tip: 'motorlu', boy: '', en: '', suhatti: '', cekim: '', m
 const y = (n, d = 1) => n.toLocaleString('tr-TR', { maximumFractionDigits: d });
 const metin = (t) => Object.fromEntries(Object.entries(BOS).map(([k, b]) => [k, t[k] === null || t[k] === undefined ? b : typeof t[k] === 'number' ? y(t[k], 2) : t[k]]));
 
-/** Teknem sayfası: tekne bilgisi formu (yalnız tarayıcıda saklanır) ve ölçülere göre hazır sonuçlar. */
+/** Teknem sayfası: tekne bilgisi formu (misafirde tarayıcıda, üyede hesapta saklanır) ve ölçülere göre hazır sonuçlar. */
 export default function TeknemForm({ usturmacalar, boyalar }) {
-  const { tekne, ready } = useTeknem();
+  const { tekne, ready, uye, hesapta } = useTeknem();
   const [f, setF] = useState(BOS);
   const [mesaj, setMesaj] = useState('');
   useEffect(() => { if (ready && tekne) setF(metin(tekne)); }, [ready]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -24,12 +24,20 @@ export default function TeknemForm({ usturmacalar, boyalar }) {
       <small id={`tk-${k}`} className={bad.includes(k) ? 'is-bad' : ''}>{bad.includes(k) ? `${y(SINIR[k][0])} ile ${y(SINIR[k][1])} arasında yazın.` : yardim}</small>
     </label>
   );
+  const [bekle, setBekle] = useState(false);
+  const yaz = async (t, mesajlar) => {
+    setBekle(true);
+    const r = await teknemYaz(t);
+    setBekle(false);
+    setMesaj(r.error || (r.hesap ? mesajlar[1] : mesajlar[0]));
+    return !r.error;
+  };
   const kaydet = (e) => {
     e.preventDefault();
     const t = temizle(f);
     if (!f.boy.trim()) { setBos(true); return setMesaj('Tam boyu yazın.'); }
     if (!t || bad.length) return setMesaj('İşaretli değerleri düzeltin.');
-    return setMesaj(teknemYaz(t) ? 'Tekneniz bu cihaza kaydedildi.' : 'Tarayıcınız kayda izin vermiyor (gizli sekme olabilir).');
+    return yaz(t, ['Tekneniz bu cihaza kaydedildi.', 'Tekneniz hesabınıza kaydedildi.']);
   };
   const yelken = f.tip !== 'motorlu';
   const u = tekne ? usturmaca({ boy: tekne.boy }) : null;
@@ -49,10 +57,12 @@ export default function TeknemForm({ usturmacalar, boyalar }) {
         <label className="ar-alan"><span>Tesisat gerilimi</span><select value={f.volt} onChange={put('volt')}><option value="12">12 V</option><option value="24">24 V</option></select></label>
         <label className="ar-alan"><span>Zincir çapı</span><select value={f.zincir} onChange={put('zincir')}><option value="">Bilmiyorum</option>{ZINCIR.map((n) => <option key={n} value={n}>{n} mm</option>)}</select></label>
         <div className="tk-dugme">
-          <button type="submit" className="pk-btn">{tekne ? 'Değişikliği kaydet' : 'Teknemi kaydet'}</button>
-          {tekne && <button type="button" className="ar-ekle" onClick={() => { teknemYaz(null); setF(BOS); setMesaj('Tekne kaydı silindi.'); }}>Kaydı sil</button>}
+          <button type="submit" className="pk-btn" disabled={bekle || !ready}>{uye && !hesapta ? 'Hesabıma kaydet' : tekne ? 'Değişikliği kaydet' : 'Teknemi kaydet'}</button>
+          {tekne && <button type="button" className="ar-ekle" disabled={bekle} onClick={async () => { if (await yaz(null, ['Tekne kaydı silindi.', 'Tekne kaydı silindi.'])) setF(BOS); }}>Kaydı sil</button>}
           <p role="status">{mesaj}</p>
-          <p className="tk-not">Bilgiler yalnız bu cihazdaki tarayıcıda durur, bize gönderilmez.</p>
+          <p className="tk-not">{uye
+            ? hesapta || !tekne ? 'Bilgiler üyelik hesabınızda şifreli saklanır, giriş yaptığınız her cihazda görünür.' : 'Bu tekne yalnız bu cihazda kayıtlı. “Hesabıma kaydet”e basarsanız giriş yaptığınız her cihazda görünür.'
+            : <>Bilgiler yalnız bu cihazdaki tarayıcıda durur, bize gönderilmez. Her cihazda görmek için <a href="/giris">giriş yapın</a> ve hesabınıza kaydedin.</>} <a href="/kvkk">KVKK aydınlatma metni</a></p>
         </div>
       </form>
       {tekne && (

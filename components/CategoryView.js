@@ -178,7 +178,7 @@ export default function CategoryView({ data, content, image = null, thumbs = {},
           logos={logos} shipBy={ship ? ship.date : ''}
           labels={{ ...groupLabels, ...allLabels }} showLabel={false} stockWord={word} />
       )}
-      {!empty && !onlyQuote && <p className="pk-wrap am-small kt-note">Fiyatlara KDV dahildir. {thresholdText()} ve üzeri ürünlerde kargo ücretsizdir; {thresholdText()} altındaki ürünlerde ürün başına {feeText()} kargo ücreti eklenir.</p>}
+      {!empty && !onlyQuote && <p className="pk-wrap am-small kt-note">Fiyatlara KDV dahildir. {thresholdText()} ve üzeri ürünlerde kargo ücretsizdir; {thresholdText()} altındaki ürünlerde ürün başına {feeText()} kargo ücreti eklenir, ana parçaları birlikte alınan hazır setlerde eklenmez.</p>}
 
       {toc.length > 0 && (
         <div className="pk-wrap">

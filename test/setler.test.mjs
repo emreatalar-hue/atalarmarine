@@ -15,18 +15,18 @@ test('set: stoktaki ilk aday, zorunlu parça yoksa set yok, seçmeli parça dü�
   const t = setToplam([{ urun: urun('a', { price: 99.95, kg: 1.5 })[1], adet: 3 }, { urun: urun('b', { kargo: 0 })[1], adet: 1 }]);
   assert.deepEqual(t, { ara: 399.85, kargo: 300, kg: 4.5 }); // kargo satır başına bir kez
 });
-test('set kargosu: ana parçalar birlikteyse set parçalarına tek ücret; eksikse, sete ait olmayan üründe ve stok dışında olağan kural', async () => {
+test('set kargosu: ana parçalar birlikteyse set parçalarına kargo yok; eksikse, sete ait olmayan üründe ve stok dışında olağan kural', async () => {
   const { shippingFor, shippingSplit } = await import('../lib/shipping.js');
   const { sepetSetleri } = await import('../lib/setler.js');
   const L = (...x) => x.map(([sku, price, inStock]) => ({ sku, price, qty: 1, inStock }));
   const bag = L(['3329168', 1495], ['0636443', 1495], ['0213149', 895]);
   const s = shippingFor([...bag, ...L(['BASKA', 200])]);
-  assert.deepEqual(s.lines.map((l) => l.fee), [300, 0, 0, 300]);
-  assert.deepEqual([s.total, s.count, s.sets], [600, 2, 1]);
+  assert.deepEqual(s.lines.map((l) => l.fee), [0, 0, 0, 300]);
+  assert.deepEqual([s.total, s.count, s.sets], [300, 1, 1]);
   assert.equal(shippingFor(bag.slice(1)).total, 600); // ana parça (usturmaça) yok
   assert.equal(shippingFor([{ ...bag[0], inStock: false }, ...bag.slice(1)]).total, 600);
-  assert.equal(shippingFor(L(['3329168', 1495], ['0743014', 2795])).total, 300); // yedek aday; halat zaten ücretsiz
-  assert.deepEqual(shippingSplit(bag, 300), { lineFees: 300, autoFee: 0, autoLines: 0, set: true });
+  assert.equal(shippingFor(L(['3329168', 1495], ['0743014', 2795])).total, 0); // yedek aday; halat zaten ücretsiz
+  assert.deepEqual(shippingSplit(bag, 0), { lineFees: 0, autoFee: 0, autoLines: 0, set: true });
   assert.equal(shippingSplit(bag, 900), null); // kuraldan önceki sipariş: tek "Kargo" satırı
   // Her sette, her aday birleşimi: set sayfasındaki toplam sepetle aynı; ürün tek sete ait.
   const hepsi = SETLER.flatMap((x) => x.parcalar.flatMap((p) => p.adaylar));
