@@ -15,6 +15,33 @@ test('set: stoktaki ilk aday, zorunlu parça yoksa set yok, seçmeli parça dü�
   const t = setToplam([{ urun: urun('a', { price: 99.95, kg: 1.5 })[1], adet: 3 }, { urun: urun('b', { kargo: 0 })[1], adet: 1 }]);
   assert.deepEqual(t, { ara: 399.85, kargo: 300, kg: 4.5 }); // kargo satır başına bir kez
 });
+test('set kargosu: ana parçalar birlikteyse set parçalarına tek ücret; eksikse, sete ait olmayan üründe ve stok dışında olağan kural', async () => {
+  const { shippingFor, shippingSplit } = await import('../lib/shipping.js');
+  const { sepetSetleri } = await import('../lib/setler.js');
+  const L = (...x) => x.map(([sku, price, inStock]) => ({ sku, price, qty: 1, inStock }));
+  const bag = L(['3329168', 1495], ['0636443', 1495], ['0213149', 895]);
+  const s = shippingFor([...bag, ...L(['BASKA', 200])]);
+  assert.deepEqual(s.lines.map((l) => l.fee), [300, 0, 0, 300]);
+  assert.deepEqual([s.total, s.count, s.sets], [600, 2, 1]);
+  assert.equal(shippingFor(bag.slice(1)).total, 600); // ana parça (usturmaça) yok
+  assert.equal(shippingFor([{ ...bag[0], inStock: false }, ...bag.slice(1)]).total, 600);
+  assert.equal(shippingFor(L(['3329168', 1495], ['0743014', 2795])).total, 300); // yedek aday; halat zaten ücretsiz
+  assert.deepEqual(shippingSplit(bag, 300), { lineFees: 300, autoFee: 0, autoLines: 0, set: true });
+  assert.equal(shippingSplit(bag, 900), null); // kuraldan önceki sipariş: tek "Kargo" satırı
+  // Her sette, her aday birleşimi: set sayfasındaki toplam sepetle aynı; ürün tek sete ait.
+  const hepsi = SETLER.flatMap((x) => x.parcalar.flatMap((p) => p.adaylar));
+  assert.equal(new Set(hepsi).size, hepsi.length);
+  for (const x of SETLER) {
+    const fiyat = (k, i) => (i % 2 ? 900 : 2000);
+    const parca = x.parcalar.map((p, i) => ({ adet: p.adet, ana: p.zorunlu, urun: { sku: p.adaylar.at(-1), price: fiyat(p, i), kargo: i % 2 ? 300 : 0 } }));
+    for (let m = 1; m < 2 ** parca.length; m++) {
+      const sec = parca.filter((_, i) => m & (1 << i));
+      const tam = parca.every((p, i) => !p.ana || m & (1 << i));
+      assert.equal(setToplam(sec, tam).kargo, shippingFor(sec.map((p) => ({ sku: p.urun.sku, price: p.urun.price }))).total, `${x.slug} ${m}`);
+    }
+  }
+  assert.equal(sepetSetleri([]).size, 0);
+});
 test('set metinleri: açıklama sınırda, uzun tire yok, araç var', () => {
   for (const s of SETLER) {
     assert.ok(s.aciklama.length <= META_MAX, `${s.slug} ${s.aciklama.length}`);

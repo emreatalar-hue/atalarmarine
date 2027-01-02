@@ -17,7 +17,9 @@ export default function SetSepet({ set }) {
   const put = (i, v) => { setDone(0); setSec((s) => s.map((x, k) => (k === i ? { ...x, ...v } : x))); };
   const satir = set.parcalar.map((p, i) => ({ ...p, on: sec[i].on, adet: clampQty(sec[i].raw, p.urun.max) }));
   const secili = satir.filter((s) => s.on);
-  const t = setToplam(secili);
+  const tam = satir.every((s) => s.on || !s.ana);
+  const t = setToplam(secili, tam);
+  const tekFark = setToplam(secili).kargo - setToplam(secili, true).kargo;
   const agir = t.kg > ZINCIR_KG_SINIR;
   return (
     <div className="st-govde">
@@ -27,7 +29,7 @@ export default function SetSepet({ set }) {
             <label className="st-sec"><input type="checkbox" checked={p.on} onChange={(e) => put(i, { on: e.target.checked })} /><span className="pk-sr">{p.ad} sete dahil</span></label>
             <a className="st-foto" href={`/urun/${p.urun.slug}`} tabIndex={-1} aria-hidden="true"><SafeImg src={p.urun.thumb} alt="" width="160" height="160" widths={[240]} sizes="110px" /></a>
             <div className="st-bilgi">
-              <h3>{p.ad}</h3>
+              <h3>{p.ad}{p.ana && <small>Ana parça</small>}</h3>
               <a href={`/urun/${p.urun.slug}`}>{p.urun.name}</a>
               <p>{p.neden}</p>
             </div>
@@ -52,6 +54,7 @@ export default function SetSepet({ set }) {
           trackItems('add_to_cart', secili.map((s) => gaItem({ sku: s.urun.sku, name: s.urun.name, price: s.urun.price, qty: s.adet })));
           setDone(secili.length);
         }}>Seti sepete ekle</button>
+        {!agir && secili.length > 0 && tekFark > 0 && <p className="st-not">{tam ? `Sete tek kargo ücreti: ürünleri ayrı almaya göre ${priceText(tekFark)} daha az kargo ödersiniz.` : `Ana parçaların hepsini seçerseniz sete tek kargo ücreti uygulanır, ${priceText(tekFark)} daha az ödersiniz.`}</p>}
         <p role="status" className="st-oldu">{done > 0 && <>{done} ürün sepetinize eklendi. <a href="/sepet">Sepete git</a></>}</p>
         <p className="st-not">İstemediğiniz parçanın işaretini kaldırın. Sepette tek tek değiştirebilirsiniz.</p>
       </div>

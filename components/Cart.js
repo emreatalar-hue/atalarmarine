@@ -9,7 +9,7 @@ import SafePay from './SafePay.js';
 import { showAdded } from './AddedDialog.js';
 import { trackItems } from './Analytics.js';
 import { gaItem } from '@/lib/analytics.js';
-import { AUTO_SHIP_LABEL } from '@/lib/shipping.js';
+import { AUTO_SHIP_LABEL, setKargoText } from '@/lib/shipping.js';
 import ShareCart from './ShareCart.js';
 import CartRemind from './CartRemind.js';
 import { renameCart } from '@/lib/rename-rules.js';
@@ -128,7 +128,8 @@ function Totals({ q }) {
   const auto = q.shippingAuto || { fee: 0, remaining: 0 };
   const autoFee = Number(auto.fee || 0);
   const lineFees = Math.round((shipping - autoFee) * 100) / 100;
-  const otherFree = shipLines.length + autoLines.length < inStock.length;
+  const setli = inStock.some((l) => l.setKargo);
+  const otherFree = shipLines.length + autoLines.length + inStock.filter((l) => l.setKargo).length < inStock.length;
   return (
     <>
       <div className="pk-subtotal"><span>Ara toplam (ürünler, KDV dahil)</span><span>{priceText(q.subtotal)}</span></div>
@@ -143,6 +144,7 @@ function Totals({ q }) {
       )}
       <p className="pk-shipnote">
         {shipLines.length > 0 && <>{thresholdText()} altındaki her ürün için {feeText()} kargo ücreti eklenir (aynı üründen birden fazla adet tek kargo sayılır): {shipLines.map((l) => l.name).join(', ')}. </>}
+        {setli && <>{nbspTL(setKargoText())} </>}
         {autoLines.length > 0 && (autoFee > 0
           ? <>Otomotiv parçalarına sepete tek kargo: {autoLines.length > 1 ? `${autoLines.length} otomotiv parçası için` : 'otomotiv parçası için'} yalnız bir kez {priceText(autoFee)} kargo eklenir; {priceText(auto.remaining)} daha otomotiv parçası eklerseniz ({thresholdText()} ve üzeri) otomotiv kargosu ücretsiz olur. </>
           : <>Otomotiv parçalarınızın toplamı {thresholdText()} ve üzerinde olduğu için kargo ücretsizdir. </>)}
@@ -230,7 +232,7 @@ function Lines({ q, setQty, editable }) {
           <SafeImg src={l.thumb} alt="" width="72" height="54" widths={[240]} sizes="72px" decoding="async" />
           <div className="pk-line-main">
             <a href={`/urun/${l.slug}`}>{l.name}</a>
-            <small>Kod: {shownCode(l)} · {l.unpriced ? (l.quote ? <>Fiyatı teklifle verilir; sepetten çıkarıp <a href={`/urun/${l.slug}#teklif`}>fiyat teklifi alın</a></> : 'Fiyat bilgisi için bize ulaşın') : <>{priceText(l.price)} · {l.birim ? `${birimLabel(l.birim)}, ` : ''}{q.zincir?.teklif ? 'KDV dahil' : l.shippingFee > 0 ? `KDV dahil, +${priceText(l.shippingFee)} kargo` : l.auto ? (Number(q.shippingAuto?.fee) > 0 ? 'KDV dahil · otomotiv parçası (sepete tek kargo)' : 'KDV dahil · otomotiv parçası, kargo ücretsiz') : priceNote(l.price)}</>}</small>
+            <small>Kod: {shownCode(l)} · {l.unpriced ? (l.quote ? <>Fiyatı teklifle verilir; sepetten çıkarıp <a href={`/urun/${l.slug}#teklif`}>fiyat teklifi alın</a></> : 'Fiyat bilgisi için bize ulaşın') : <>{priceText(l.price)} · {l.birim ? `${birimLabel(l.birim)}, ` : ''}{q.zincir?.teklif ? 'KDV dahil' : l.setKargo ? 'KDV dahil, kargosu setle birlikte' : l.shippingFee > 0 ? `KDV dahil, +${priceText(l.shippingFee)} kargo` : l.auto ? (Number(q.shippingAuto?.fee) > 0 ? 'KDV dahil · otomotiv parçası (sepete tek kargo)' : 'KDV dahil · otomotiv parçası, kargo ücretsiz') : priceNote(l.price)}</>}</small>
             {excludedNote(l) && <small>{excludedNote(l)}</small>}
             {!l.inStock && !l.quote && <strong className="pk-warn">Bu ürün şu an stokta yok; siparişe eklenemez.</strong>}
           </div>

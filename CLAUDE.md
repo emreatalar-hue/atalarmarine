@@ -26,7 +26,7 @@ Site adı **Atalar Marine**. "peşin kaça", "pesinkaca", "Zentra", tarım/bilgi
 - **Ağır zincir kargosu (Emre'nin kararı, 2027-01-01):** sepetteki zincirlerin toplamı 30 kg'ı aşarsa kargo teklifle verilir: sepet WhatsApp / telefona yönlendirir, sunucu sipariş açmaz (`lib/zincir.js`). 30 kg'a kadar normal kargo kuralı geçerlidir. Sözleşme ve e-postalarda miktar birimiyle yazar ("45 metre", "2 adet").
 - Dıştan takma motorlar (Honda, Yamaha, Tohatsu, Parsun, Suzuki) panelden fiyat girilmedikçe fiyatsızdır: "Fiyat teklifi al" + WhatsApp + telefon.
 - Fiyat ve stok her gün 15.30'da (İstanbul) denetlenir.
-- Kargo kuralı: birim fiyatı 1.500 TL ve üzeri ürünlerde ücretsiz; altında ürün başına 300 TL (lib/shipping.js; metinde sayılar oradan okunur).
+- Kargo kuralı: birim fiyatı 1.500 TL ve üzeri ürünlerde ücretsiz; altında ürün başına 300 TL; hazır sette ana parçalar sepette birlikteyse set parçalarına tek 300 TL (Emre'nin kararı, 2027-01-02; `sepetSetleri`) (lib/shipping.js; metinde sayılar oradan okunur).
 
 - Dekamarine'in 5 MB'tan büyük fotoğrafı (en çok 30 MB) sırayla indirilip 1600 px WebP olarak saklanır (`lib/image-cache.js` `oneBig`).
 - **Fotoğraf düzeltmesi** (`data/foto-duzelt.json`, `public/urun-foto/`): yanlış renkli, açılmayan ya da filigranlı ürün fotoğrafı burada değiştirilir, çıkarılır ya da sıralanır; eşitleme uygular. ePropulsion çantasındaki ERKE marine logosu doğrudur, kalır.
@@ -61,7 +61,7 @@ Site adı **Atalar Marine**. "peşin kaça", "pesinkaca", "Zentra", tarım/bilgi
 - `/araclar` (Emre'nin isteği, 2027-01-02): zincir boyu, usturmaça, zehirli boya, akü, güneş paneli, kablo kesiti. Formüller `lib/arac-hesap.js`, metinler `lib/araclar.js`, önerilen stoktaki ürünler `lib/arac-urun.js` (ölçü ürün adından okunur). Formül ilgili blog yazısıyla aynı kalır; `test/araclar.test.mjs` yazıdaki örnekleri denetler. Kablo akım sınırları temkinlidir, kaynaksız yükseltilmez.
 
 ## Hazır setler, yeni gelenler, Teknem (Emre'nin kararı, 2027-01-02)
-- `/setler`: `lib/setler.js`. Set indirimi yok; fiyat güncel ürün fiyatlarının toplamı, kargo kuralı ürün başına. Parça kodu değişirken uyum (gerilim, çap, akım) ürün sayfasından doğrulanır; zorunlu parçası stokta olmayan set listeden kalkar.
+- `/setler`: `lib/setler.js`. Set indirimi yok; fiyat güncel ürün fiyatlarının toplamı, kargo set parçalarına tek ücret. Parça kodu değişirken uyum (gerilim, çap, akım) ürün sayfasından doğrulanır; zorunlu parçası stokta olmayan set listeden kalkar.
 - `/yeni-ve-firsatlar`: `lib/firsat.js`. "Fiyatı düşenler" yalnız gerçek geçmişe dayanır (`price_log`, tetikleyici yazar): düşüşten önceki 30 günün en düşük fiyatından en az %5 ucuz. Geçmiş 30 günü doldurmadan liste görünmez; üstü çizili fiyat ve uydurma indirim yazılmaz.
 - `/teknem`: `components/Teknem.js`, `lib/teknem.js`. Kayıt yalnız tarayıcıdadır (`am_teknem_v1`), sunucuya gitmez; hesaba taşımak KVKK metni ister, Emre'ye sorulur.
 

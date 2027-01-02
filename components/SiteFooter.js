@@ -51,7 +51,7 @@ export default function SiteFooter({ seller, updated }) {
         </div>
         <div className="am-foot-end">
           <p><strong>Ödeme:</strong> {payText()}</p>
-          <p>Fiyatlara KDV dahildir. {thresholdText()} ve üzeri ürünlerde kargo ücretsizdir; altındaki her ürün için {feeText()} kargo ücreti eklenir.{updated && <> Fiyat ve stok bilgisi {shortStamp(updated)} itibarıyla günceldir.</>}</p>
+          <p>Fiyatlara KDV dahildir. {thresholdText()} ve üzeri ürünlerde kargo ücretsizdir; altındaki her ürün için {feeText()} kargo ücreti eklenir, hazır setlerde tek kargo ücreti alınır.{updated && <> Fiyat ve stok bilgisi {shortStamp(updated)} itibarıyla günceldir.</>}</p>
           <p>© {new Date().getFullYear()} {SITE_NAME}{seller.title && <>. Satıcı: {seller.title}. <a href="/iletisim">Şirket bilgileri</a></>}</p>
         </div>
       </div>

@@ -5,7 +5,7 @@
 .st-liste>li.is-off .st-foto,.st-liste>li.is-off .st-bilgi p{opacity:.45}
 .st-sec{display:grid;place-items:center;width:44px;height:44px}.st-sec input{width:22px;height:22px}
 .st-foto img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#fff;border:1px solid var(--pk-line)}
-.st-bilgi h3{margin:0;font-size:19px}.st-bilgi a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}.st-bilgi p{margin:0;color:#4A5A70}
+.st-bilgi h3{margin:0;font-size:19px}.st-bilgi h3 small{display:inline-block;margin-left:8px;font:600 14px/1.4 var(--govde);color:#8A3412}.st-bilgi a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}.st-bilgi p{margin:0;color:#4A5A70}
 .st-tutar{grid-column:3;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}.st-tutar label{display:inline-flex;align-items:center;gap:8px}
 .st-tutar input{width:76px;min-height:44px;padding:6px 10px;border:1px solid var(--pk-field);background:#fff;font:inherit;font-size:16px;color:var(--pk-ink);border-radius:0}
 .st-tutar strong{font-size:19px}.st-tutar small{font-size:14px;color:#4A5A70;flex-basis:100%}
