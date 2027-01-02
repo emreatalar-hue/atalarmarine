@@ -28,6 +28,16 @@ test('fiyatı düşenler: 30 günlük geçmiş şartı, en düşük önceki fiya
   await ekle('ESKI', [[90, 100], [40, 80]]); // düşüş 30 günden eski
   const r = (await many(DUSEN_SQL)).filter((x) => x.sku.startsWith('FRS-'));
   assert.deepEqual(r.map((x) => [x.sku, x.onceki]), [['FRS-DUSTU', 100]]);
+  // Panel fiyatı (yalnız admin_price yazılır) ve kaldırılması da geçmişe girer; eşitlemenin yazdığı örtülü fiyat girmez.
+  const pn = await ekle('PANEL', [[60, 100]]);
+  const log = async () => (await many('SELECT price::float8 AS p FROM price_log WHERE product_id = $1 ORDER BY at', [pn])).map((x) => x.p);
+  await query('UPDATE products SET admin_price = 70 WHERE id = $1', [pn]);
+  await query('UPDATE products SET price = 95 WHERE id = $1', [pn]);
+  assert.deepEqual(await log(), [100, 70]);
+  await query('UPDATE products SET admin_price = NULL WHERE id = $1', [pn]);
+  await query('UPDATE products SET price = 90 WHERE id = $1', [pn]);
+  assert.deepEqual(await log(), [100, 70, 95, 90]);
+  assert.ok(!(await many(DUSEN_SQL)).some((x) => x.sku === 'FRS-PANEL')); // 70'e satılmıştı: 90 fırsat değildir
   const u = await ekle('SIL', [[300, 100], [200, 90], [100, 80]]);
   await priceLogCleanup();
   assert.deepEqual((await many('SELECT price::float8 AS p FROM price_log WHERE product_id = $1 ORDER BY at', [u])).map((x) => x.p), [80]);

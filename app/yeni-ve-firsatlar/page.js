@@ -29,7 +29,7 @@ export default async function YeniPage({ searchParams }) {
       {!kat && <nav className="ar-bag" aria-label="Bu sayfada"><a href="#yeni">Yeni gelenler</a>{dusen.length > 0 && <a href="#dusen">Fiyatı düşenler</a>}{uygun.length > 0 && <a href="#uygun">Kargosu ücretsiz, uygun fiyatlı</a>}</nav>}
       <section id="yeni">
         <h2>{kat ? `Yeni gelenler: ${kat.name}` : 'Yeni gelenler'}</h2>
-        {toplam > 0 && <p>Son {YENI_GUN} günde {nf(kat ? kat.n : toplam)} yeni ürün ekledik. {kat ? <a href={`/kategori/${kat.slug}`}>Bütün {kat.name} ürünleri</a> : 'Kategori seçin ya da bugünün karışımına bakın.'}</p>}
+        {toplam > 0 && <p>Son {YENI_GUN} günde {nf(kat ? kat.n : toplam)} yeni ürün ekledik. {kat ? <>{kat.n > yeni.length && `En yeni ${nf(yeni.length)} tanesi aşağıda. `}<a href={`/kategori/${kat.slug}`}>Bütün {kat.name} ürünleri</a></> : 'Kategori seçin ya da bugünün karışımına bakın.'}</p>}
         {kats.length > 1 && (
           <details className="yf-kat" open={Boolean(kat)}>
             <summary className="am-btn is-line">Kategori seçin</summary>

@@ -922,7 +922,8 @@ CREATE TABLE IF NOT EXISTS crawler_hits (
   PRIMARY KEY (day, bot, kind)
 );
 -- Fiyat geçmişi (Emre'nin kararı, 2027-01-02; /yeni-ve-firsatlar "Fiyatı düşenler", lib/firsat.js). Satıştaki ürünün fiyatı değişince tetikleyici
--- yazar; kaynak eşitlemesi ve panel aynı yoldan geçer. Ürünün son satırı dışında 120 günden eskiler silinir (priceLogCleanup).
+-- yazar. Panel ve kur yenilemesi yalnız admin_price yazar, price'ı BEFORE tetikleyicisi değiştirir; bu yüzden güncelleme tetikleyicisi sütun
+-- listesi taşımaz, fiyatın gerçekten değişmesine bakar. Ürünün son satırı dışında 120 günden eskiler silinir (priceLogCleanup).
 CREATE TABLE IF NOT EXISTS price_log (
   product_id uuid NOT NULL REFERENCES products (id) ON DELETE CASCADE,
   at         timestamptz NOT NULL DEFAULT now(),
@@ -932,11 +933,12 @@ CREATE TABLE IF NOT EXISTS price_log (
 CREATE INDEX IF NOT EXISTS price_log_at ON price_log (at);
 CREATE OR REPLACE FUNCTION products_price_log() RETURNS trigger LANGUAGE plpgsql AS $$
 BEGIN
-  IF NEW.price > 0 AND (TG_OP = 'INSERT' OR NEW.price IS DISTINCT FROM OLD.price) THEN
+  IF NEW.price > 0 THEN
     INSERT INTO price_log (product_id, price, at) VALUES (NEW.id, NEW.price, clock_timestamp()) ON CONFLICT DO NOTHING;
   END IF;
   RETURN NULL;
 END $$;
-CREATE OR REPLACE TRIGGER products_price_log AFTER INSERT OR UPDATE OF price ON products FOR EACH ROW EXECUTE FUNCTION products_price_log();
+CREATE OR REPLACE TRIGGER products_price_log AFTER INSERT ON products FOR EACH ROW EXECUTE FUNCTION products_price_log();
+CREATE OR REPLACE TRIGGER products_price_log_upd AFTER UPDATE ON products FOR EACH ROW WHEN (NEW.price IS DISTINCT FROM OLD.price) EXECUTE FUNCTION products_price_log();
 -- İlk kurulum: geçmişi olmayan ürünün bugünkü fiyatı başlangıç satırıdır.
 INSERT INTO price_log (product_id, price) SELECT id, price FROM products p WHERE price > 0 AND NOT EXISTS (SELECT 1 FROM price_log l WHERE l.product_id = p.id) ON CONFLICT DO NOTHING;
