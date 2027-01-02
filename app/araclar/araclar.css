@@ -1,4 +1,4 @@
-.ar{padding-bottom:56px}.ar h2{margin:36px 0 14px}
+.ar{padding-bottom:56px}.ar h2{margin:36px 0 14px}.ar .ar-liste h2{margin:0}
 .ar-hesap{display:grid;gap:24px;margin-top:20px}
 .ar-form{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-content:start}
 .ar-alan{display:grid;gap:6px;font-weight:600;align-content:start;min-width:0}.ar-alan small,.ar-cihaz small{font-size:14px;font-weight:400;color:#4A5A70}.ar small.is-bad{color:#8A3412}
