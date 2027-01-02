@@ -22,18 +22,20 @@ test('yönetim: TL yazımları', () => {
 });
 
 test('yönetim: ürün düzenleme isteği', () => {
-  assert.deepEqual(validateProductInput({ id: ID, price: 150, stock: true, hidden: false }).value, { id: ID, price: 150, stock: true, hidden: false });
-  assert.deepEqual(validateProductInput({ id: ID, price: null, hidden: true }).value, { id: ID, price: null, stock: null, hidden: true });
-  assert.equal(validateProductInput({ id: ID, price: 10.25, stock: null, hidden: false }).value.price, 10.25);
+  assert.deepEqual(validateProductInput({ id: ID, amount: 150, stock: true, hidden: false }).value, { id: ID, amount: 150, cur: 'TRY', vat: false, stock: true, qty: null, qtyPrev: null, hidden: false });
+  assert.deepEqual(validateProductInput({ id: ID, amount: 99.5, cur: 'USD', vat: true, stock: true, qty: 4, qtyPrev: 5, hidden: false }).value, { id: ID, amount: 99.5, cur: 'USD', vat: true, stock: null, qty: 4, qtyPrev: 5, hidden: false });
+  for (const bad of [{ cur: 'GBP' }, { qty: -1 }, { qty: 1.5 }, { qty: '3' }, { vat: 'x' }]) assert.ok(validateProductInput({ id: ID, amount: 1, hidden: false, ...bad }).error, JSON.stringify(bad));
+  assert.deepEqual(validateProductInput({ id: ID, amount: null, hidden: true }).value, { id: ID, amount: null, cur: 'TRY', vat: false, stock: null, qty: null, qtyPrev: null, hidden: true });
+  assert.equal(validateProductInput({ id: ID, amount: 10.25, stock: null, hidden: false }).value.amount, 10.25);
   for (const bad of [
-    { id: 'x', price: 1, hidden: false },
-    { id: ID, price: 0, hidden: false },
-    { id: ID, price: -1, hidden: false },
-    { id: ID, price: 1.234, hidden: false },
-    { id: ID, price: '100', hidden: false },
-    { id: ID, price: MAX_ADMIN_PRICE + 1, hidden: false },
-    { id: ID, price: 1, stock: 'evet', hidden: false },
-    { id: ID, price: 1 },
+    { id: 'x', amount: 1, hidden: false },
+    { id: ID, amount: 0, hidden: false },
+    { id: ID, amount: -1, hidden: false },
+    { id: ID, amount: 1.234, hidden: false },
+    { id: ID, amount: '100', hidden: false },
+    { id: ID, amount: MAX_ADMIN_PRICE + 1, hidden: false },
+    { id: ID, amount: 1, stock: 'evet', hidden: false },
+    { id: ID, amount: 1 },
     null,
   ]) assert.ok(validateProductInput(bad).error, JSON.stringify(bad));
 });

@@ -371,7 +371,7 @@ export default async function ProductPage({ params }) {
                     <>
                       <p className="ur-fiyat"><strong>{priceText(price)}</strong> <span>{fiyatNotu ? `${fiyatNotu}, ` : ''}KDV dahil</span></p>
                       {excludedNote(p) && <p className="ur-haric">{excludedNote(p)}</p>}
-                      {buyable && <AddToCart max={maxQtyOf(p.meta)} birim={birimOf(p.attrs)} sku={p.sku} inStock info={addedInfo} ga={ga} />}
+                      {buyable && <AddToCart max={maxQtyOf(p.meta, p.admin_qty)} birim={birimOf(p.attrs)} sku={p.sku} inStock info={addedInfo} ga={ga} />}
                       {ga && <GaEvent name="view_item" items={[gaItem(ga)]} />}
                     </>
                   ) : <p className="ur-fiyat is-teklif"><strong>Fiyat bilgisi için bize ulaşın</strong></p>}

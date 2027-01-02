@@ -192,7 +192,7 @@ test('teklif: fiyatsız ürün kuralları (WhatsApp, JSON-LD, feed, vitrin, sepe
   const R0 = await import('../lib/rows.js');
   assert.equal(R0.unpackRows(R0.packRows([{ id: '1', sku: 'YAMAHA-F20GMHS', codeShown: 'Yamaha F20GMHS' }]))[0].codeShown, 'Yamaha F20GMHS');
   assert.ok(!('codeShown' in R0.unpackRows(R0.packRows([{ id: '1', sku: 'A' }]))[0]));
-  assert.match(read('lib/shop.js'), /INSERT INTO order_items \(order_id, product_id, sku, name, unit_price, quantity, shown_code\)/);
+  assert.match(read('lib/shop.js'), /INSERT INTO order_items \(order_id, product_id, sku, name, unit_price, quantity, shown_code, stock_taken\)/);
   // Garanti satırı: teklif ürününde "Türkiye distribütörü garantili ürünler" (Emre'nin kararı; marintek ile aynı).
   const W = await import('../lib/warranty.js');
   assert.deepEqual(W.warrantyLine({ source: 'teklif', brand: 'Yamaha' }), { strong: 'Türkiye distribütörü', rest: 'garantili ürünler.' });
@@ -269,7 +269,6 @@ test('teklif: yönetici sayfası ve durum ucu korumalı', () => {
   const guard = api.indexOf("if (st.state !== 'ok') return fail(401");
   assert.ok(guard > 0 && guard < api.indexOf("action === 'quote-status'"), 'durum ucu oturum denetiminden sonra');
   assert.ok(api.indexOf('sameOrigin(request)') < api.indexOf("action === 'quote-status'"));
-  assert.match(api, /AND quote_only', \[v\.value\.id\]/, 'teklif ürününe elle fiyat girilmez');
   assert.match(read('middleware.js'), /pathname\.startsWith\('\/admin'\)/, 'IP izin listesi /admin altını kapsar');
 });
 
@@ -372,10 +371,14 @@ test('teklif: eşitleme + form + fiyat listesi (gerçek PostgreSQL)', { skip: !d
     const q = await SHOP.quote([{ sku: 'YAMAHA-F20GMHS', qty: 1 }]);
     assert.deepEqual([q.lines[0].unpriced, q.lines[0].quote, q.lines[0].inStock, q.total, q.shipping], [true, true, false, 0, 0]);
     assert.match((await SHOP.createOrder({ items: [{ sku: 'YAMAHA-F20GMHS', qty: 1 }], customer: {}, expectedTotal: 0 })).error, /fiyatı belirlenmemiş/);
-    // Elle fiyat girilemez (tetikleyici siler), elle gizle/göster stok bozmaz.
-    await query('UPDATE products SET admin_price = 5000, admin_hidden = false WHERE id = $1', [y.id]);
-    const ya = await one('SELECT admin_price, price::float AS price, in_stock FROM products WHERE id = $1', [y.id]);
-    assert.deepEqual([ya.admin_price, ya.price, ya.in_stock], [null, 0, true]);
+    // Panelden fiyat girilen teklif ürünü fiyatlı ürüne döner (Emre, 2027-01-02) ve eşitlemede öyle kalır; fiyat silinince teklife döner.
+    const ya = () => one('SELECT price::float AS price, in_stock, quote_only, source_quote FROM products WHERE id = $1', [y.id]);
+    await query('UPDATE products SET admin_price = 5000 WHERE id = $1', [y.id]);
+    assert.deepEqual(Object.values(await ya()), [5000, true, false, true]);
+    await syncAll(() => {});
+    assert.deepEqual(Object.values(await ya()), [5000, true, false, true]);
+    await query('UPDATE products SET admin_price = NULL WHERE id = $1', [y.id]);
+    assert.deepEqual(Object.values(await ya()), [0, true, true, true]);
 
     // Teklif formu: şifreli kayıt, panelde çözülür, durum güncellenir.
     const E = await import('../lib/engage.js');

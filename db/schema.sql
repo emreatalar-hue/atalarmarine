@@ -423,19 +423,40 @@ UPDATE products SET source_in_stock = in_stock WHERE source_in_stock IS NULL;
 UPDATE products SET hold_pending = pending WHERE hold_pending IS NULL;
 CREATE INDEX IF NOT EXISTS products_admin_changed ON products (admin_changed_at) WHERE admin_price IS NOT NULL OR admin_stock IS NOT NULL OR admin_hidden;
 
+-- Panelden fiyat ve stok (Emre'nin isteği, 2027-01-02; lib/panel-fiyat.js, lib/kur.js): girilen tutar + para birimi (TRY / USD / EUR) + KDV
+-- hariç mi; admin_price bundan hesaplanan TL. admin_qty: stok adedi (NULL: sayılmaz); siparişte düşer, iptalde geri gelir, 0 olunca tükenir.
+-- source_quote: kaynağın "teklifle satılır" kararı; panelden fiyat girilen teklif ürünü fiyatlı ürüne döner (quote_only = false).
+ALTER TABLE products ADD COLUMN IF NOT EXISTS admin_amount numeric(12,2) CHECK (admin_amount IS NULL OR admin_amount > 0);
+ALTER TABLE products ADD COLUMN IF NOT EXISTS admin_cur text CHECK (admin_cur IN ('TRY', 'USD', 'EUR'));
+ALTER TABLE products ADD COLUMN IF NOT EXISTS admin_vat boolean NOT NULL DEFAULT false;
+ALTER TABLE products ADD COLUMN IF NOT EXISTS admin_qty integer CHECK (admin_qty IS NULL OR admin_qty >= 0);
+ALTER TABLE products ADD COLUMN IF NOT EXISTS source_quote boolean;
+UPDATE products SET source_quote = quote_only WHERE source_quote IS NULL;
+ALTER TABLE order_items ADD COLUMN IF NOT EXISTS stock_taken boolean NOT NULL DEFAULT false;  -- bu satır panel stok adedinden düştü
+CREATE TABLE IF NOT EXISTS fx_rates (
+  cur        text PRIMARY KEY CHECK (cur IN ('USD', 'EUR')),
+  rate       numeric(12,4) NOT NULL CHECK (rate > 0),
+  rate_date  text,
+  updated_at timestamptz NOT NULL DEFAULT now()
+);
+
 CREATE OR REPLACE FUNCTION products_ov_insert() RETURNS trigger LANGUAGE plpgsql AS $$
 BEGIN
   NEW.source_price := NEW.price;
   NEW.source_in_stock := NEW.in_stock;
   NEW.hold_pending := NEW.pending;
+  NEW.source_quote := NEW.quote_only;
   NEW.admin_price := NULL;
+  NEW.admin_amount := NULL;
+  NEW.admin_cur := NULL;
+  NEW.admin_qty := NULL;
   NEW.admin_stock := NULL;
   NEW.admin_hidden := false;
   RETURN NEW;
 END $$;
 CREATE OR REPLACE FUNCTION products_ov_admin() RETURNS trigger LANGUAGE plpgsql AS $$
 BEGIN
-  IF NEW.quote_only THEN NEW.admin_price := NULL; END IF;  -- teklif ürününe elle fiyat yazılmaz (fiyat yalnız fiyat listesinden)
+  NEW.quote_only := COALESCE(NEW.source_quote, NEW.quote_only) AND NEW.admin_price IS NULL;  -- panelden fiyat girilen teklif ürünü fiyatlıdır
   NEW.price := COALESCE(NEW.admin_price, NEW.source_price, NEW.price);
   NEW.in_stock := COALESCE(NEW.admin_stock, NEW.source_in_stock, NEW.in_stock) AND (NEW.price > 0 OR NEW.quote_only);  -- elle karar varsa ov_9 yeniden hesaplar
   NEW.pending := NEW.admin_hidden OR COALESCE(NEW.hold_pending, NEW.pending);
@@ -459,18 +480,24 @@ BEGIN
   RETURN NEW;
 END $$;
 -- Son adım (her güncellemede, ad sırasıyla en sonda): elle fiyat ya da stok kararı olan üründe stok yeniden hesaplanır.
--- Kaynak fiyatı ya da geçerli fiyatı 0 olan ürün, elle "stokta" yapılsa ve elle fiyat girilse de satışa açılmaz (lib/price-guard.js).
+-- Geçerli fiyatı 0 olan ürün elle "stokta" yapılsa da satışa açılmaz (lib/price-guard.js); panelden fiyat girilirse o fiyat geçerlidir.
 -- Kaynak sütunlarına dokunmaz. Elle karar yoksa eşitlemenin yazdığı değer olduğu gibi kalır.
 CREATE OR REPLACE FUNCTION products_ov_final() RETURNS trigger LANGUAGE plpgsql AS $$
 BEGIN
-  IF NEW.admin_stock IS NOT NULL OR NEW.admin_price IS NOT NULL THEN
-    NEW.in_stock := COALESCE(NEW.admin_stock, NEW.source_in_stock, NEW.in_stock)
-      AND ((NEW.price > 0 AND COALESCE(NEW.source_price, NEW.price) > 0) OR NEW.quote_only);
+  NEW.quote_only := COALESCE(NEW.source_quote, NEW.quote_only) AND NEW.admin_price IS NULL;
+  IF NEW.admin_stock IS NOT NULL OR NEW.admin_price IS NOT NULL OR NEW.admin_qty IS NOT NULL THEN
+    NEW.in_stock := COALESCE(NEW.admin_qty > 0, NEW.admin_stock, NEW.source_in_stock, NEW.in_stock) AND (NEW.price > 0 OR NEW.quote_only);
   END IF;
   RETURN NEW;
 END $$;
+CREATE OR REPLACE FUNCTION products_ov_quote() RETURNS trigger LANGUAGE plpgsql AS $$
+BEGIN
+  NEW.source_quote := NEW.quote_only;
+  RETURN NEW;
+END $$;
 CREATE OR REPLACE TRIGGER products_ov_0_insert BEFORE INSERT ON products FOR EACH ROW EXECUTE FUNCTION products_ov_insert();
-CREATE OR REPLACE TRIGGER products_ov_1_admin BEFORE UPDATE OF admin_price, admin_stock, admin_hidden ON products FOR EACH ROW EXECUTE FUNCTION products_ov_admin();
+CREATE OR REPLACE TRIGGER products_ov_1_admin BEFORE UPDATE OF admin_price, admin_stock, admin_qty, admin_hidden ON products FOR EACH ROW EXECUTE FUNCTION products_ov_admin();
+CREATE OR REPLACE TRIGGER products_ov_2_a_quote BEFORE UPDATE OF quote_only ON products FOR EACH ROW EXECUTE FUNCTION products_ov_quote();
 CREATE OR REPLACE TRIGGER products_ov_2_price BEFORE UPDATE OF price ON products FOR EACH ROW EXECUTE FUNCTION products_ov_price();
 CREATE OR REPLACE TRIGGER products_ov_3_stock BEFORE UPDATE OF in_stock ON products FOR EACH ROW EXECUTE FUNCTION products_ov_stock();
 CREATE OR REPLACE TRIGGER products_ov_4_pending BEFORE UPDATE OF pending ON products FOR EACH ROW EXECUTE FUNCTION products_ov_pending();
@@ -784,6 +811,20 @@ BEGIN
 END $$;
 DROP TRIGGER IF EXISTS orders_coupon_release ON orders;
 CREATE TRIGGER orders_coupon_release AFTER UPDATE OF status ON orders FOR EACH ROW EXECUTE FUNCTION orders_coupon_release();
+
+-- Panelden girilen stok adedi (products.admin_qty): iptal edilen siparişin adetleri geri eklenir; sipariş yeniden açılırsa yeniden düşer.
+-- Yalnız sipariş açılırken adetten düşen satırlar (order_items.stock_taken); adet sayımı sonradan kaldırılan ürüne dokunulmaz.
+CREATE OR REPLACE FUNCTION orders_stock_return() RETURNS trigger LANGUAGE plpgsql AS $$
+BEGIN
+  IF NEW.status IS DISTINCT FROM OLD.status AND 'iptal' IN (NEW.status, OLD.status) THEN
+    UPDATE products p SET admin_qty = greatest(p.admin_qty + CASE WHEN NEW.status = 'iptal' THEN i.q ELSE -i.q END, 0), updated_at = now()
+      FROM (SELECT product_id, sum(quantity)::int AS q FROM order_items WHERE order_id = NEW.id AND stock_taken GROUP BY product_id) i
+     WHERE p.id = i.product_id AND p.admin_qty IS NOT NULL;
+  END IF;
+  RETURN NEW;
+END $$;
+DROP TRIGGER IF EXISTS orders_stock_return ON orders;
+CREATE TRIGGER orders_stock_return AFTER UPDATE OF status ON orders FOR EACH ROW EXECUTE FUNCTION orders_stock_return();
 
 -- Yapay zekâ asistanı (Emre'nin isteği, 2026-12-28; lib/asistan-*.js). Yazışma metinleri müşteri kişisel bilgi yazabileceği için
 -- şifrelidir (lib/crypto.js; bağlam asistan_messages.text / asistan_conversations.first). Tarayıcıdaki konuşma belirtecinin yalnız özeti saklanır.

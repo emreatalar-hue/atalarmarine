@@ -23,10 +23,10 @@ test('ürün tetikleyicileri: elle kararlar eşitlemede korunur', { skip: !url &
     await c.query("UPDATE products SET admin_stock = null WHERE sku = 'TT1'");
     assert.equal((await row('TT1')).in_stock, false);
 
-    // Kaynak fiyatı 0: elle fiyat ve stok girilse de satışa açılmaz; kaynak düzelince açılır.
+    // Kaynak fiyatı 0: ürün kapanır; panelden fiyat girilir ve "stokta" denirse panel geçerlidir (Emre, 2027-01-02).
     await c.query("UPDATE products SET price = 0 WHERE sku = 'TT2'");
     await c.query("UPDATE products SET admin_price = 150, admin_stock = true WHERE sku = 'TT2'");
-    assert.equal((await row('TT2')).in_stock, false);
+    assert.equal((await row('TT2')).in_stock, true);
     await c.query("UPDATE products SET price = 90 WHERE sku = 'TT2'");
     assert.deepEqual(await row('TT2'), { price: 150, in_stock: true, pending: false, sp: 90, ss: true });
 

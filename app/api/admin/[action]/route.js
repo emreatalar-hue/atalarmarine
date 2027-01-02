@@ -1,3 +1,5 @@
+import { currentRates } from '@/lib/kur.js';
+import { panelFiyat } from '@/lib/panel-fiyat.js';
 import { NextResponse } from 'next/server';
 import { handleAuth } from '@/lib/authflow.js';
 import { adminState, adminMfaRequired } from '@/lib/auth.js';
@@ -9,7 +11,7 @@ import { STATUS, ORDER_NO_RE } from '@/lib/shop-rules.js';
 import { answerQuestion, hideQuestion, markQuoteHandled, setQuoteStatus } from '@/lib/engage.js';
 import { createCoupon, setCouponActive } from '@/lib/coupons.js';
 import { cleanAnswer, validateCouponInput, validQuoteStatus } from '@/lib/engage-rules.js';
-import { validateProductInput, validatePasswordChange } from '@/lib/admin-rules.js';
+import { MAX_ADMIN_PRICE, validateProductInput, validatePasswordChange } from '@/lib/admin-rules.js';
 import { updateProductAdmin, closeOtherAdminSessions } from '@/lib/admin-data.js';
 import { rateLimit } from '@/lib/security.js';
 import { verifyPassword, passwordProblem, hashPassword } from '@/lib/password.js';
@@ -171,13 +173,13 @@ export async function POST(request, { params }) {
   if (action === 'product-update') {
     const v = validateProductInput(body);
     if (v.error) return fail(400, v.error);
-    // Teklif ürününe (fiyatı gösterilmez) elle fiyat girilmez: fiyat yalnız fiyat listesinden gelir (data/marine-outboard-prices.json).
-    if (v.value.price !== null && v.value.price !== undefined && (await one('SELECT 1 FROM products WHERE id = $1 AND quote_only', [v.value.id]))) {
-      return fail(400, 'Bu ürün fiyat teklifiyle satılıyor; fiyatı fiyat listesinden gelir (data/marine-outboard-prices.json). Elle fiyat girilemez.');
-    }
-    const product = await updateProductAdmin(v.value.id, v.value);
+    // Dolar / Euro tutarı günün TCMB kuruyla TL'ye çevrilir (lib/panel-fiyat.js); TL fiyat her eşitlemede yenilenir.
+    const price = v.value.amount === null ? null : panelFiyat(v.value, v.value.cur === 'TRY' ? {} : await currentRates());
+    if (v.value.amount !== null && !price) return fail(503, 'Döviz kuru alınamadı. Birazdan yeniden deneyin ya da TL girin.');
+    if (price > MAX_ADMIN_PRICE) return fail(400, 'Fiyat çok yüksek.');
+    const product = await updateProductAdmin(v.value.id, { ...v.value, price });
     if (!product) return fail(404, 'Ürün bulunamadı.');
-    audit('product_admin_update', { kind: 'admin', id: st.admin.id, ip: st.ip, meta: { sku: product.sku, price: v.value.price, stock: v.value.stock, hidden: v.value.hidden } });
+    audit('product_admin_update', { kind: 'admin', id: st.admin.id, ip: st.ip, meta: { sku: product.sku, amount: v.value.amount, cur: v.value.cur, vat: v.value.vat, price, stock: v.value.stock, qty: v.value.qty, hidden: v.value.hidden } });
     return NextResponse.json({ ok: true, product });
   }
 

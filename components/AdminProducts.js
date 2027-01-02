@@ -2,67 +2,83 @@
 import { useState } from 'react';
 import { priceText } from '@/lib/format.js';
 import { parseTl } from '@/lib/admin-rules.js';
+import { MAX_ADET, PARA, PARA_ADI, panelFiyat, stokSecimi } from '@/lib/panel-fiyat.js';
 
-const STOCK = [['', 'Kaynağa göre'], ['true', 'Stokta (zorla)'], ['false', 'Tükendi (zorla)']];
+const STOCK = [['', 'Kaynağa göre'], ['true', 'Stokta'], ['false', 'Tükendi'], ['adet', 'Adet gir']];
+const OTOMATIK = ['marintek', 'deka'];
+const yaz = (v) => (v == null ? '' : String(Number(v)).replace('.', ','));
 
-function Row({ p }) {
+function Row({ p, rates, kaynak }) {
   const [state, setState] = useState(p);
-  const [price, setPrice] = useState(p.admin_price == null ? '' : String(Number(p.admin_price)).replace('.', ','));
-  const [stock, setStock] = useState(p.admin_stock == null ? '' : String(p.admin_stock));
+  const [price, setPrice] = useState(yaz(p.admin_amount ?? p.admin_price));
+  const [cur, setCur] = useState(p.admin_cur || 'TRY');
+  const [vat, setVat] = useState(Boolean(p.admin_vat));
+  const [stock, setStock] = useState(stokSecimi(p));
+  const [qty, setQty] = useState(yaz(p.admin_qty));
   const [hidden, setHidden] = useState(Boolean(p.admin_hidden));
   const [busy, setBusy] = useState(false);
-  const [msg, setMsg] = useState('');
+  const [msg, setMsg] = useState(null);
+
+  const amount = parseTl(price);
+  const site = amount > 0 ? panelFiyat({ amount, cur, vat }, rates) : null;
+  const src = Number(state.source_price);
+  const dirty = price !== yaz(state.admin_amount ?? state.admin_price) || (amount !== null && (cur !== (state.admin_cur || 'TRY') || vat !== Boolean(state.admin_vat)))
+    || stock !== stokSecimi(state) || (stock === 'adet' && qty !== yaz(state.admin_qty)) || hidden !== Boolean(state.admin_hidden);
 
   async function save(e) {
     e.preventDefault();
-    const value = parseTl(price);
-    if (value !== null && !(Number.isFinite(value) && value > 0 && value < 100000000)) return setMsg('Fiyatı rakamla yazın (ör. 12.500 ya da 12500,90) ya da kaynak fiyatı için boş bırakın.');
-    const src = Number(state.source_price);
-    if (value !== null && src > 0 && (value < src * 0.5 || value > src * 2) && !window.confirm(`Girdiğiniz fiyat (${priceText(value)}) kaynak fiyatından (${priceText(src)}) çok farklı. Kaydedilsin mi?`)) return;
+    if (amount !== null && !(Number.isFinite(amount) && amount > 0)) return setMsg({ bad: true, text: 'Fiyatı rakamla yazın (ör. 12.500 ya da 12500,90) ya da kaynak fiyatı için boş bırakın.' });
+    const n = stock === 'adet' ? Number(qty.trim() === '' ? NaN : qty) : null;
+    if (stock === 'adet' && !(Number.isInteger(n) && n >= 0 && n <= MAX_ADET)) return setMsg({ bad: true, text: 'Stok adedini tam sayı yazın (ör. 5).' });
+    if (site && src > 0 && (site < src * 0.5 || site > src * 2) && !window.confirm(`Sitede ${priceText(site)} yazacak. Kaynak fiyatı ${priceText(src)}; fark çok büyük. Kaydedilsin mi?`)) return;
     setBusy(true);
-    setMsg('');
+    setMsg(null);
     try {
-      const r = await (await fetch('/api/admin/product-update', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ id: state.id, price: value, stock: stock === '' ? null : stock === 'true', hidden }) })).json();
+      const body = { id: state.id, amount, cur, vat, stock: stock === 'true' ? true : stock === 'false' ? false : null, qty: n, qtyPrev: state.admin_qty ?? null, hidden };
+      const r = await (await fetch('/api/admin/product-update', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) })).json();
       if (r.ok) {
-        setState({ ...state, ...r.product });
-        setMsg('Kaydedildi.');
-      } else setMsg(r.error || 'Kaydedilemedi.');
+        const s = { ...state, ...r.product };
+        setState(s);
+        setStock(stokSecimi(s));
+        setQty(yaz(s.admin_qty));
+        setMsg({ text: 'Kaydedildi.' });
+      } else setMsg({ bad: true, text: r.error || 'Kaydedilemedi.' });
     } catch {
-      setMsg('Sunucuya ulaşılamadı.');
+      setMsg({ bad: true, text: 'Sunucuya ulaşılamadı.' });
     }
     setBusy(false);
   }
 
-  const manual = state.admin_price != null || state.admin_stock != null || state.admin_hidden;
-  const visible = !state.pending && Number(state.price) > 0;
+  const visible = !state.pending && (Number(state.price) > 0 || state.quote_only);
+  const now = state.quote_only ? 'Fiyat teklifi' : priceText(Number(state.price));
   return (
-    <details className="pk-order">
-      <summary>
-        <strong>{state.name}</strong> · {state.sku} · <strong>{priceText(Number(state.price))}</strong>
-        {' · '}<span className={`pk-st ${state.in_stock ? 'pk-st-odeme-alindi' : 'pk-st-iptal'}`}>{state.in_stock ? 'Stokta' : 'Tükendi'}</span>
-        {state.admin_hidden ? <> <span className="pk-st pk-st-iptal">Gizli</span></> : !visible ? <> <span className="pk-st">Sitede görünmüyor</span></> : null}
-        {manual && <> <span className="pk-st pk-st-dekont">Elle düzenlendi</span></>}
-      </summary>
-      <div className="pk-order-body">
-        <p className="pk-meta">
-          Kaynak: {state.source} · Kategori: {state.group_name || state.group_slug} · Kaynak fiyatı: {priceText(Number(state.source_price))} · Kaynakta {state.source_in_stock ? 'stokta' : 'stok dışı'}
-          {state.hold_pending && !state.admin_hidden ? ' · Açıklaması yazılana kadar bekliyor' : ''}
-          {visible && <> · <a href={`/urun/${encodeURIComponent(state.slug)}`} target="_blank" rel="noopener">Sitede aç<span className="pk-sr"> ({state.name}, yeni sekmede)</span></a></>}
+    <li className={`pk-urun${dirty ? ' is-dirty' : ''}`}>
+      <div className="pk-urun-ad">
+        <p><strong>{visible ? <a href={`/urun/${encodeURIComponent(state.slug)}`} target="_blank" rel="noopener">{state.name}<span className="pk-sr"> (yeni sekmede)</span></a> : state.name}</strong></p>
+        <p className="pk-meta">{state.sku} · {kaynak}{OTOMATIK.includes(state.source) ? ' (otomatik takip)' : ''}</p>
+        <p className="pk-urun-st">
+          <strong>{now}</strong>
+          <span className={`pk-st ${state.in_stock ? 'pk-st-odeme-alindi' : 'pk-st-iptal'}`}>{state.in_stock ? 'Stokta' : 'Tükendi'}</span>
+          {state.admin_hidden ? <span className="pk-st pk-st-iptal">Gizli</span> : !visible ? <span className="pk-st">Sitede görünmüyor</span> : null}
+          <span className="pk-meta">Kaynak: {src > 0 ? priceText(src) : 'fiyat yok'}, {state.source_in_stock ? 'stokta' : 'stok dışı'}</span>
         </p>
-        <form className="pk-form pk-inline" onSubmit={save}>
-          <label>Elle fiyat (TL, KDV dahil)<input inputMode="decimal" value={price} onChange={(e) => setPrice(e.target.value)} placeholder="Boş: kaynak fiyatı" maxLength={14} /></label>
-          <label>Stok<select value={stock} onChange={(e) => setStock(e.target.value)}>{STOCK.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select></label>
-          <label className="pk-check"><input type="checkbox" checked={hidden} onChange={(e) => setHidden(e.target.checked)} /> Sitede gizle</label>
-          <button disabled={busy}>Kaydet</button>
-        </form>
-        <p className="pk-meta">Elle girilen değerler eşitlemede korunur; kaynaktan gelen fiyat ve stok arka planda güncellenmeye devam eder. Alanı boşaltıp &quot;Kaynağa göre&quot; seçerseniz son kaynak değerine döner. Kaynak fiyatı 0 olan ürün, elle fiyat ve stok girilse de satışa açılmaz.</p>
-        {msg && <p className={msg === 'Kaydedildi.' ? 'pk-note' : 'pk-error'} role="status">{msg}</p>}
       </div>
-    </details>
+      <form className="pk-urun-form" onSubmit={save} aria-label={`${state.name} fiyat ve stok`}>
+        <label className="is-fiyat">Fiyat<input inputMode="decimal" value={price} onChange={(e) => setPrice(e.target.value)} placeholder="Kaynaktan" maxLength={14} /></label>
+        <label>Para birimi<select value={cur} onChange={(e) => setCur(e.target.value)}>{PARA.map((c) => <option key={c} value={c}>{PARA_ADI[c]}</option>)}</select></label>
+        <label>KDV<select value={vat ? '1' : ''} onChange={(e) => setVat(e.target.value === '1')}><option value="">Dahil</option><option value="1">Hariç</option></select></label>
+        <label>Stok<select value={stock} onChange={(e) => setStock(e.target.value)}>{STOCK.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select></label>
+        {stock === 'adet' && <label className="is-adet">Adet<input inputMode="numeric" value={qty} onChange={(e) => setQty(e.target.value.replace(/\D/g, ''))} maxLength={5} /></label>}
+        <label className="pk-check"><input type="checkbox" checked={hidden} onChange={(e) => setHidden(e.target.checked)} /> Sitede gizle</label>
+        <button disabled={busy || !dirty}>{busy ? 'Kaydediliyor' : 'Kaydet'}</button>
+        {amount > 0 && (cur !== 'TRY' || vat) && <p className="pk-meta pk-urun-site">{site ? <>Sitede <strong>{priceText(site)}</strong> yazar (KDV dahil)</> : 'Kur okunamadı; kaydederken yeniden denenir.'}</p>}
+        {msg && <p className={`pk-urun-site ${msg.bad ? 'pk-error' : 'pk-note'}`} role="status">{msg.text}</p>}
+      </form>
+    </li>
   );
 }
 
-export default function AdminProducts({ products }) {
+export default function AdminProducts({ products, rates = {}, kaynaklar = {} }) {
   if (!products.length) return <p>Bu süzgeçte ürün yok.</p>;
-  return <div className="pk-orders">{products.map((p) => <Row key={p.id} p={p} />)}</div>;
+  return <ul className="pk-urunler">{products.map((p) => <Row key={p.id} p={p} rates={rates} kaynak={kaynaklar[p.source] || p.source} />)}</ul>;
 }

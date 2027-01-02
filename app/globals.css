@@ -1181,3 +1181,13 @@ body:has(.pk-asistan-fab) .pk-footer{padding-bottom:72px}
 .pk-zincir{display:grid;gap:12px}.pk-zincir p{margin:0}.pk-zincir-btn{display:flex;flex-wrap:wrap;gap:10px}
 .pk-legal-panel,.pk-legal-docs>*{min-width:0}.pk-legal-panel{overflow:hidden}
 @media (max-width:480px){.pk-legal-panel .pk-doc-items{font-size:14px}.pk-legal-panel .pk-doc-items th,.pk-legal-panel .pk-doc-items td{padding:8px 0 8px 6px}.pk-legal-panel .pk-doc-items tr>:first-child:not([colspan]){padding-left:0}}
+/* Yönetim: ürün fiyat ve stok satırları */
+.pk-urunler{list-style:none;margin:12px 0 24px;padding:0;display:grid;gap:8px}.pk-note>p{margin:0 0 6px}.pk-note>p:last-child{margin:0}
+.pk-urun{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;padding:14px;background:#fff;border:1px solid var(--pk-line);border-left:4px solid transparent}.pk-urun.is-dirty{border-left-color:#E07A3F}
+.pk-urun p{margin:0}.pk-urun-ad{min-width:0;overflow-wrap:anywhere}.pk-urun-st{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;padding-top:6px}
+.pk-urun-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:end;font-size:15px}.pk-urun-form label{display:grid;gap:4px;font-weight:600;min-width:0}
+.pk-urun-form input:not([type=checkbox]),.pk-urun-form select{width:100%;min-width:0;min-height:44px;padding:6px 8px;border:1px solid var(--pk-field);border-radius:0;background-color:#fff;font:inherit;font-size:16px;font-weight:400;color:var(--pk-ink)}
+.pk-urun-form .pk-check{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:400}.pk-urun-form button{min-height:44px;padding:0 16px;border:0;background:var(--pk-ink);color:#fff;font:inherit;font-weight:600;cursor:pointer}.pk-urun-form button:disabled{background:#E6EBF1;color:#4A5A70;cursor:default}
+.pk-urun-site{grid-column:1/-1}
+@media (min-width:640px){.pk-urun-form{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:1100px){.pk-urun{grid-template-columns:minmax(0,1fr) 690px;align-items:start}.pk-urun-form{grid-template-columns:120px 105px 125px 135px 75px minmax(0,1fr)}.pk-urun-form .pk-check{grid-column:1/4}.pk-urun-form button{grid-column:4/6}.pk-urun-form label:nth-of-type(4){grid-column:4}}
