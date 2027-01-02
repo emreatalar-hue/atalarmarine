@@ -19,7 +19,7 @@ export default async function SetlerPage() {
       <PageCrumbs name="Hazır setler" path="/setler" />
       <h1>Hazır tekne setleri</h1>
       <p className="pk-lead">Birlikte kullanılan parçaları birbirine uyacak biçimde seçtik. İstemediğinizi çıkarın, adetleri değiştirin, kalanını tek tuşla sepete ekleyin.</p>
-      {list.length ? <SetListe setler={list} h="h2" /> : <p>Setlerdeki parçalar şu an stokta yok. <a href="/#kategoriler">Kategorilere bakın</a>.</p>}
+      {list.length ? <SetListe setler={list} h="h2" genis /> : <p>Setlerdeki parçalar şu an stokta yok. <a href="/#kategoriler">Kategorilere bakın</a>.</p>}
     </div>
   );
 }

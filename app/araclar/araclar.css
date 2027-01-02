@@ -5,7 +5,7 @@
 .ar-alan{display:grid;gap:6px;font-weight:600;align-content:start;min-width:0}.ar-alan small,.ar-cihaz small{font-size:14px;font-weight:400;color:#4A5A70}.ar small.is-bad{color:#8A3412}
 .ar-kutu{display:flex;align-items:center;border:1px solid var(--pk-field);background:#fff}.ar-kutu>input{flex:1;min-width:0;border:0;background:none}.ar-kutu>span{padding-right:12px;font-weight:400;color:#4A5A70}.ar-kutu:focus-within{outline:3px solid #0B2545;outline-offset:2px}.ar-kutu>input:focus{outline:0}
 .ar-form input:not([type=checkbox]),.ar-form select{width:100%;min-height:48px;padding:8px 12px;font:inherit;font-size:16px;font-weight:400;color:var(--pk-ink);border-radius:0}
-.ar-form select,.ar-cihaz-s input{border:1px solid var(--pk-field);background-color:#fff}
+.ar-form select,.ar-alan>input,.ar-cihaz-s input{border:1px solid var(--pk-field);background-color:#fff}
 .ar-cihaz-s [aria-invalid=true],.ar-kutu:has([aria-invalid=true]){border-color:#8A3412;box-shadow:inset 0 0 0 1px #8A3412}.ar-alan small a{display:inline-flex;align-items:center;min-height:44px}
 .ar-onay{display:flex;gap:10px;align-items:center;min-height:44px}.ar-onay input{width:20px;height:20px;flex:none}
 .ar-sonuc{padding:22px;background:#E6F1FA;border-top:4px solid #E07A3F;align-self:start}.ar-sonuc h2{margin:0 0 6px;font-size:18px}.ar-sonuc p{margin:0}
