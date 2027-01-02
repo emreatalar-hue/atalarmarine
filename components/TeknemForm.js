@@ -29,7 +29,7 @@ export default function TeknemForm({ usturmacalar, boyalar }) {
     const t = temizle(f);
     if (!f.boy.trim()) { setBos(true); return setMesaj('Tam boyu yazın.'); }
     if (!t || bad.length) return setMesaj('İşaretli değerleri düzeltin.');
-    return setMesaj(teknemYaz(t) ? 'Tekneniz bu cihazda kaydedildi.' : 'Tarayıcınız kayda izin vermiyor (gizli sekme olabilir).');
+    return setMesaj(teknemYaz(t) ? 'Tekneniz bu cihaza kaydedildi.' : 'Tarayıcınız kayda izin vermiyor (gizli sekme olabilir).');
   };
   const yelken = f.tip !== 'motorlu';
   const u = tekne ? usturmaca({ boy: tekne.boy }) : null;

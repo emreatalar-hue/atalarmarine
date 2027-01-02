@@ -18,7 +18,7 @@ function Kayitli({ doldur, eksik }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ready]);
   if (!ready) return null;
-  return <p className="ar-kayitli">{tekne && n > 0 ? <>{eksik?.(tekne) || ''}{tekne.ad || 'Teknenizin'} {tekne.ad ? 'için kayıtlı' : 'kayıtlı'} ölçüleriyle dolduruldu. <a href="/teknem">Değiştirin</a></> : !tekne ? <>Ölçüleri her seferinde yazmayın: <a href="/teknem">teknenizi kaydedin</a></> : <><a href="/teknem">Teknem sayfasından</a> eksik ölçüleri ekleyebilirsiniz.</>}</p>;
+  return <p className="ar-kayitli">{tekne && n > 0 ? <>{eksik?.(tekne) || ''}{tekne.ad ? `${tekne.ad} için kayıtlı ölçülerle` : 'Teknenizin kayıtlı ölçüleriyle'} dolduruldu. <a href="/teknem">Değiştirin</a></> : !tekne ? <>Ölçüleri her seferinde yazmayın: <a href="/teknem">teknenizi kaydedin</a></> : <><a href="/teknem">Teknem sayfasından</a> eksik ölçüleri ekleyebilirsiniz.</>}</p>;
 }
 /** [değer, kutuyu dolduran işlev] çiftlerinden dolu olanları yazar. */
 const yaz = (...c) => c.filter(([v, set]) => v && (set(String(v).replace('.', ',')), true)).length;
