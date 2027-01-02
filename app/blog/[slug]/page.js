@@ -1,3 +1,4 @@
+import { aracYazi } from '@/lib/araclar.js';
 import '../blog.css';
 import { headers } from 'next/headers';
 import { notFound } from 'next/navigation';
@@ -49,6 +50,7 @@ function Block({ b, products, links }) {
 export default async function BlogPost({ params }) {
   const post = postBySlug((await params).slug);
   if (!post) notFound();
+  const arac = aracYazi(post.slug);
   const related = relatedPosts(post);
   const [products, category, links] = await Promise.all([postProducts([post, ...related]), categoryMeta(post.kategori).catch(() => null), productLinks(post)]);
   const names = Object.fromEntries(await Promise.all(related.map(async (p) => [p.kategori, (await categoryMeta(p.kategori).catch(() => null))?.name])));
@@ -78,6 +80,7 @@ export default async function BlogPost({ params }) {
         {/* Yazının sorusuna doğrudan cevap (tasarim/BLOG-BICIMI.md). */}
         {post.kisaCevap && <section className="bl-kisa" aria-labelledby="bl-kisa"><h2 id="bl-kisa">Kısa cevap</h2><p>{nbspTL(post.kisaCevap)}</p></section>}
         {toc.length > 2 && <nav className="bl-toc" aria-labelledby="bl-ic"><h2 id="bl-ic">İçindekiler</h2><ol>{toc.map((b, i) => <li key={i}><a href={`#${anchor(b.x)}`}>{plain(b.x).replace(/^\d+\.\s+/, '')}</a></li>)}</ol></nav>}
+        {arac && <p className="ar-bag"><a className="am-btn" href={`/araclar/${arac.slug}`}>Kendi teknenize göre hesaplayın</a></p>}
         <div className="bl-text">
           {post.govde.map((b, i) => <Block key={i} b={b} products={products} links={links} />)}
           {post.sss?.length > 0 && <section className="am-faq"><h2 id="sorular">Sık sorulan sorular</h2><div>{post.sss.map((x, i) => <details key={i}><summary>{x.s}</summary><p><Rich x={x.c} links={links} /></p></details>)}</div></section>}

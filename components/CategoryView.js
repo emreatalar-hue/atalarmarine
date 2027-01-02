@@ -1,3 +1,4 @@
+import { aracKategori } from '@/lib/araclar.js';
 import { catThumb } from '@/lib/kategori-gorsel.js';
 import SafeImg from '@/components/SafeImg.js';
 import Vitrin from '@/components/Vitrin.js';
@@ -125,6 +126,7 @@ export default function CategoryView({ data, content, image = null, thumbs = {},
             {first && intro.length > 1 && <details className="kt-read"><summary>Devamını oku</summary>{intro.slice(1).map((t, i) => <p key={i}>{nbspTL(t)}</p>)}</details>}
             {toc.length > 0 && <a href="#rehber">Seçim rehberi ve karşılaştırma</a>}
             {toc.length > 0 && content.sss.length > 0 && <a href="#sorular">Sık sorulan sorular</a>}
+            {first && aracKategori(category.slug, sub?.slug).map((a) => <a key={a.slug} href={`/araclar/${a.slug}`}>{a.ad} hesaplama</a>)}
             {sub && content.bloklar.length > 0 && <a href={`${groupUrl}#rehber`}>{category.name} seçim rehberi</a>}
           </div>
         </div>

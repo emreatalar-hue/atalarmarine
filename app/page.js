@@ -1,3 +1,4 @@
+import AracListe from '@/components/AracListe.js';
 import './blog/blog.css';
 import BlogCard from '@/components/BlogCard.js';
 import { livePosts } from '@/lib/blog.js';
@@ -253,6 +254,11 @@ export default async function HomePage() {
           </ul>
         </section>
       )}
+
+      <section className="pk-wrap am-blog" id="araclar" aria-labelledby="am-arac-b">
+        <div className="am-blog-h"><h2 id="am-arac-b">Teknenize göre hesaplayın</h2><a className="am-more" href="/araclar">Bütün araçlar</a></div>
+        <AracListe />
+      </section>
 
       {posts.length > 0 && (
         <section className="pk-wrap am-blog" aria-labelledby="am-blog-b">

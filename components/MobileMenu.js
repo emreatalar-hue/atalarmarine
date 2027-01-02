@@ -164,6 +164,7 @@ export default function MobileMenu({ depts }) {
             <li><a href="/siparis-takip">Sipariş takibi</a></li>
             <li><a href="/favoriler"><span>Favoriler</span><FavCount /></a></li>
             <li><a href="/blog">Blog</a></li>
+            <li><a href="/araclar">Hesaplama araçları</a></li>
             <li><a href="/hesap">Hesabım</a></li>
             <li><a href="/iletisim">İletişim</a></li>
           </ul>
