@@ -18,7 +18,7 @@ function Kayitli({ doldur, eksik }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ready]);
   if (!ready) return null;
-  return <p className="ar-kayitli">{tekne && n > 0 ? <>{eksik?.(tekne) || ''}{tekne.ad ? `${tekne.ad} için kayıtlı ölçülerle` : 'Teknenizin kayıtlı ölçüleriyle'} dolduruldu. <a href="/teknem">Değiştirin</a></> : !tekne ? <>Ölçüleri her seferinde yazmayın: <a href="/teknem">teknenizi kaydedin</a></> : <><a href="/teknem">Teknem sayfasından</a> eksik ölçüleri ekleyebilirsiniz.</>}</p>;
+  return <p className="ar-kayitli">{tekne && n > 0 ? <>{eksik?.(tekne) || <>{tekne.ad ? `${tekne.ad} için kayıtlı ölçülerle` : 'Teknenizin kayıtlı ölçüleriyle'} dolduruldu. </>}<a href="/teknem">{eksik?.(tekne) ? 'Teknem’e ekleyin' : 'Değiştirin'}</a></> : !tekne ? <>Ölçüleri her seferinde yazmayın: <a href="/teknem">teknenizi kaydedin</a></> : <><a href="/teknem">Teknem sayfasından</a> eksik ölçüleri ekleyebilirsiniz.</>}</p>;
 }
 /** [değer, kutuyu dolduran işlev] çiftlerinden dolu olanları yazar. */
 const yaz = (...c) => c.filter(([v, set]) => v && (set(String(v).replace('.', ',')), true)).length;
@@ -118,6 +118,9 @@ function Usturmaca({ urunler, hepsi }) {
   );
 }
 
+/** Boya hesabına yetmeyen kayıt: eksik ölçülerin adları. */
+const boyaEksik = (t) => [t.tip !== 'motorlu' && !t.suhatti && 'Su hattı boyu', !t.en && 'En', t.tip !== 'motorlu' && !t.cekim && 'Su çekimi'].filter(Boolean);
+
 function Boya({ urunler, hepsi }) {
   const [tip, setTip] = useState('motorlu');
   const [boy, setBoy] = useState('7,5');
@@ -133,7 +136,15 @@ function Boya({ urunler, hepsi }) {
   for (const u of kutular) { const k = u.name.split(/ (?:Yumuşak|Sert|Zehirli)/)[0]; if (!marka.has(k)) marka.set(k, u); }
   return (
     <>
-      <Kayitli eksik={(t) => t.tip !== 'motorlu' && !t.suhatti && 'Su hattı boyu kayıtlı değil, aşağıya yazın. Diğer kutular: '} doldur={(t) => { setTip(t.tip); if (t.tip !== 'motorlu' && !t.suhatti) setBoy(''); return yaz([t.tip === 'motorlu' ? t.boy : t.suhatti, setBoy], [t.en, setEn], [t.cekim, setCekim]); }} />
+      <Kayitli eksik={(t) => { const e = boyaEksik(t); return e.length > 0 && `${e.join(', ')} kayıtlı değil, aşağıya yazın. `; }} doldur={(t) => {
+        setTip(t.tip);
+        // Kayıtta olmayan ölçünün kutusu örnek değerle kalmaz, boşalır: litre başka teknenin ölçüsüyle hesaplanmasın.
+        const tr = (v) => (v ? String(v).replace('.', ',') : '');
+        setBoy(tr(t.tip === 'motorlu' ? t.boy : t.suhatti));
+        setEn(tr(t.en));
+        setCekim(tr(t.cekim));
+        return 1;
+      }} />
       <Duzen form={<>
         <Secim ad="Gövde" v={tip} set={setTip} liste={Object.entries(GOVDE).map(([k, [t]]) => [k, t])} />
         <Sayi ad={yelken ? 'Su hattı boyu' : 'Tam boy'} birim="m" v={boy} set={setBoy} min={2} max={40} />
