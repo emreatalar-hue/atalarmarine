@@ -27,5 +27,10 @@ test('kısayollar: bütün görseller var, kategori tekrar etmez, ürünü kalma
   assert.equal(l.length, 6);
   assert.ok(!adlar(l).includes('Elektronik'));
   assert.ok(!TAKIMLAR[1].some((x) => adlar(l).includes(x[1])), 'yedek bir sonraki takımdan gelmez');
+  // Üst kategori dolu, alt kategori boş: Ringo'nun yeri dolar; sabit elektrikli motor yerinde kalır.
+  const m = adlar(kisayollar((s) => !['tekne-su-sporu/ringo', 'deniz-motoru/elektrikli'].includes(s), gun(150)));
+  assert.equal(m.length, 6);
+  assert.ok(!m.includes('Ringo') && m.includes('Benzinli motor'));
+  assert.equal(m[1], 'Elektrikli motor');
   assert.deepEqual(kisayollar(() => false, gun(0)), []);
 });

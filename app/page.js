@@ -7,8 +7,8 @@ import { headers } from 'next/headers';
 import ProductTile from '@/components/ProductTile.js';
 import RouteMap from '@/components/RouteMap.js';
 import Tabs from '@/components/Tabs.js';
-import { menuGroups } from '@/lib/catalog.js';
-import { kisayollar } from '@/lib/kisayol.js';
+import { hasStock, menuGroups } from '@/lib/catalog.js';
+import { ALT_ADRESLER, kisayollar } from '@/lib/kisayol.js';
 import { catThumb } from '@/lib/kategori-gorsel.js';
 import { waHref, waAsk, telHref } from '@/lib/contact.js';
 import { toDepartments } from '@/lib/departments.js';
@@ -83,7 +83,9 @@ export default async function HomePage() {
     const o = opts.find(([slug]) => names[slug]);
     return o ? <a className="am-more" href={`/kategori/${o[0]}${o[2] || ''}`}>{o[1]}</a> : null;
   };
-  const balloons = kisayollar((slug) => Boolean(names[slug]));
+  // Alt kategoriye giden kısayolun stoku ayrıca sorulur; okunamazsa kısayol yerinde kalır.
+  const altStok = Object.fromEntries(await Promise.all(ALT_ADRESLER().map(async (u) => [u, await hasStock(...u.split('/')).catch(() => true)])));
+  const balloons = kisayollar((u) => Boolean(names[u.split('/')[0]]) && altStok[u] !== false);
   const brandKeys = new Set(data.brands.map((b) => b.key));
   // Marka vitrini: yalnız logolar (Emre'nin isteği, 2026-12-28). Önce öne çıkan markalar, ardından ürünü en çok olanlar; logosu olmayan marka yazılmaz.
   const withLogo = new Set(brandLogos());
